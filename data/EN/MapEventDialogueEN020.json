@@ -171,7 +171,6 @@
       "Can't stay sitting here forever.",
       "I should probably head out—"
     ],
-
     "21": [
       "\"Ah, we're all out of toilet paper—\""
     ],
@@ -233,6 +232,58 @@
     "5": [
       "\"I can't see anything inside...",
       "Is someone there...?\""
+    ]
+  },
+  "5": {
+    "1": [
+      "I've made it to the toilet door...",
+      "Should I do something...?"
+    ],
+    "2": [
+      "Peek",
+      "Knock",
+      "Leave"
+    ],
+    "3": [
+      "It's gone quiet inside again...",
+      "What should I do next?"
+    ],
+    "4": [
+      "\\nl< >\"Eek!? S-Someone's in here!!\""
+    ],
+    "5": [
+      "\\nl< >\"...I-I already told you it's occupied! ",
+      "Stop knocking!\""
+    ],
+    "6": [
+      "\\nl< >\"\\str[121]... ",
+      "You're totally doing this on purpose, aren't you!?",
+      "Jeez, stop teasing me at a time like this!\""
+    ],
+    "7": [
+      "\\nl< >\"Hmph... ",
+      "I knew it was you knocking out here, \\str[121]...\""
+    ],
+    "8": [
+      "\\nl< >\"Honestly, ",
+      "stop coming all the way here for pointless pranks!\""
+    ],
+    "9": [
+      "...J-Just one tiny peek.",
+      "Holding my breath, I carefully pushed the door open a crack."
+    ],
+    "10": [
+      "\\nl< >\"...Huh?\""
+    ],
+    "11": [
+      "\\nl< >\"\\str[121]...?!",
+      "W-What are you peeking at—?! ",
+      "Get out right now!!\""
+    ],
+    "12": [
+      "With a loud slam of the door, ",
+      "I was mercilessly kicked out...",
+      "Yeah, peeking really is way too risky..."
     ]
   },
   "6": {

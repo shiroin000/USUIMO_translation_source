@@ -2576,6 +2576,26 @@
     "27": [
       "…Forget it.",
       "Going to peek with such a flimsy excuse really isn't right."
+    ],
+    "28": [
+      "Follow Her",
+      "Kill Time"
+    ],
+    "29": [
+      "\\nl< >\"*Yawn*... So sleepy...",
+      "I'm gonna... go to the toilet...\""
+    ],
+    "30": [
+      "\\str[120] stumbled off to the toilet half-asleep...",
+      "Is she really going to be okay like that?"
+    ],
+    "31": [
+      "\\nl< >\"Hmph... I'm going to the toilet.",
+      "Don't you dare follow me!\""
+    ],
+    "32": [
+      "\\str[120] stomped off to the toilet in a huff...",
+      "Probably best not to poke the bear right now, huh?"
     ]
   },
   "40": {
@@ -3047,6 +3067,10 @@
       "I wonder what her face will look like",
       "the first time she steps outside this room.",
       "...I can't wait for that day."
+    ],
+    "70": [
+      "\\nl< >\"Huh? Didn't we just have something to ",
+      "drink a little while ago…?\""
     ]
   },
   "51": {

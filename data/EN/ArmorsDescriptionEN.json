@@ -471,7 +471,8 @@
       "really expect any defense. But the apples are so delicious"
     ],
     "ability": [
-      "There's a chance to activate healing when injured"
+      "Taking damage has a chance to trigger a healing effect",
+      "The activation chance is affected by Luck and current HP"
     ]
   },
   "34": {
@@ -1187,6 +1188,23 @@
     "ability": [
       "Time seems to pass faster while this watch is equipped",
       "At the start of each hour, time seems to slow down"
+    ]
+  },
+  "85": {
+    "name": [
+      "Diver Meow"
+    ],
+    "subtitle": [
+      "\"Diver Meow likes thick bushes and the little creatures that live in them\""
+    ],
+    "description": [
+      "An unnameable thing in the shape of a cat",
+      "It has always liked lurking in the shadows. Now it has taken up residence in a human's shadow as a servant"
+    ],
+    "ability": [
+      "Takes 10% of the damage the wearer would otherwise receive",
+      "Automatically attacks enemies that approach the wearer",
+      "Its shadow tentacles have a chance to inflict Blind"
     ]
   },
   "100": {

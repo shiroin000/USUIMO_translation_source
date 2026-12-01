@@ -798,6 +798,21 @@
       "carries an aura that inspires quiet awe."
     ]
   },
+  "20": {
+    "objectName": [
+      "The Unnameable M"
+    ],
+    "sentouryoku": [
+      "400"
+    ],
+    "description": [
+      "A black cat congealed from shadow. It ",
+      "always walks with one paw raised high. ",
+      "It looks a little silly, but if it ever ",
+      "stares at you, move—once those eyes go ",
+      "wide, a scorching beam follows."
+    ]
+  },
   "22": {
     "objectName": [
       "\\c[116]Tower Zealot"
@@ -811,6 +826,21 @@
       "They believe this untamable power will bring ",
       "the world rebirth, even if it is built upon ",
       "the suffering of all—"
+    ]
+  },
+  "23": {
+    "objectName": [
+      "The Unnameable M³"
+    ],
+    "sentouryoku": [
+      "500"
+    ],
+    "description": [
+      "A creature of shadow whose name ",
+      "cannot be spoken. It usually lurks ",
+      "in dark corners. No one can say how many ",
+      "eyes or hands it has. If your own shadow ",
+      "starts to look strange, leave at once…"
     ]
   },
   "24": {

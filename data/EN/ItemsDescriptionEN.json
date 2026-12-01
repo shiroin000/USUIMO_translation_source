@@ -3192,9 +3192,37 @@
       ""
     ]
   },
+  "297": {
+    "name": [
+      "Grilled Shark Onigiri"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
   "298": {
     "name": [
       "Hell Ramen"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "299": {
+    "name": [
+      "Grilled Dragon Tail"
     ],
     "subtitle": [
       ""
@@ -4072,7 +4100,8 @@
       "Morning Care"
     ],
     "subtitle": [
-      ""
+      "\"Um, \\str[121]…",
+      "Can you really get excited even when you're this hurt...?\""
     ],
     "ability": ""
   },
@@ -4152,6 +4181,16 @@
     ],
     "subtitle": [
       ""
+    ],
+    "ability": ""
+  },
+  "482": {
+    "name": [
+      "Angels in White?"
+    ],
+    "subtitle": [
+      "\"So... angels in white...",
+      "really do... exist...\""
     ],
     "ability": ""
   },

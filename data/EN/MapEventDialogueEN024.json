@@ -76,6 +76,55 @@
       "So as her family, no matter how many times it takes, ",
       "I must venture into that place to find a way to ",
       "cure \\str[120] once and for all."
+    ],
+    "21": [
+      "\\nl< >\"Um... \\str[121].",
+      "Are your injuries... really okay now?\""
+    ],
+    "22": [
+      "\\nl< >\"You came home so badly hurt yesterday,",
+      "and then you... you passed right out",
+      "and slept all the way until morning...\""
+    ],
+    "23": [
+      "\"I'm really fine.",
+      "After a good night's sleep, I feel way lighter already.\""
+    ],
+    "24": [
+      "That said, yesterday's expedition still left a dull ache,",
+      "and I subconsciously reached up to rub my stiff shoulder."
+    ],
+    "25": [
+      "\\nl< >\"Ah... It really still hurts, doesn't it!",
+      "You're always like this, \\str[121]—acting like you're fine",
+      "even when you're in pain...\""
+    ],
+    "26": [
+      "\"I-It's just a little muscle soreness, that's all.",
+      "Once I move around a bit it'll go away. Really, I'm fine.\""
+    ],
+    "27": [
+      "\\nl< >\"...Th-Then promise me, okay?",
+      "If you start feeling worn out out there,",
+      "come straight home early!\""
+    ],
+    "28": [
+      "\\nl< >\"I don't care if you don't gather any materials...",
+      "To me, you coming home safe and sound, \\str[121],",
+      "means more than anything.\""
+    ],
+    "29": [
+      "\"Yeah, I promise.",
+      "The moment things look dicey, I'll head right back.\""
+    ],
+    "30": [
+      "\\nl< >\"Mm! And when you do...",
+      "Nurse \\str[120] will give you a proper 'treatment' again...♪\""
+    ],
+    "31": [
+      "...Seriously though, what on earth is this 'naughty treatment'",
+      "she's talking about...? With mixed feelings and a strange",
+      "hint of anticipation, I waved to \\str[120] and stepped outside."
     ]
   },
   "3": {
@@ -852,6 +901,300 @@
     ],
     "24": [
       "Anyway, let's head to the dining room first."
+    ]
+  },
+  "10": {
+    "0": [
+      "\\nl< >\"Honestly...",
+      "You got yourself all battered and bruised again, \\str[121]...\""
+    ],
+    "1": [
+      "\\nl< >\"...Oh! I know!\""
+    ],
+    "2": [
+      "\\nl< >\"Stay right here and wait for me, \\str[121]!",
+      "Don't move an inch, okay?!\""
+    ],
+    "3": [
+      "Before I could even ask what she was up to,",
+      "\\str[120]'s eyes lit up and she scampered upstairs.",
+      "Left sprawled on the entryway floor like a beached fish,",
+      "all I could do was stare blankly at the ceiling."
+    ],
+    "4": [
+      "Moments later, a frantic rummaging sound echoed from upstairs...",
+      "Wait a second, judging by where that's coming from...",
+      "isn't that my room?"
+    ],
+    "5": [
+      "\"...I've got a really bad feeling about this.\""
+    ],
+    "6": [
+      "\\nl< >\"Sorry to keep you waiting~♪\""
+    ],
+    "7": [
+      "\\nl< >\"Your personal Nurse \\str[120], reporting for duty!\""
+    ],
+    "8": [
+      "Appearing with that cheerful declaration was \\str[120],",
+      "dressed in a pink-and-white nurse uniform.",
+      "With a nurse cap perched crookedly on her head,",
+      "she struck a proud pose."
+    ],
+    "9": [
+      "\"W-Wait a minute! That outfit...!?",
+      "I stuffed that into a box at the very back of my closet...!\""
+    ],
+    "10": [
+      "\"Did you go snooping through my room while cleaning again!?\""
+    ],
+    "11": [
+      "\\nl< >\"What do you mean 'again'?!",
+      "You make me sound like a repeat offender!",
+      "It's your fault for hiding weird stuff in your room, \\str[121]!\""
+    ],
+    "13": [
+      "\"Wait, did you sneak into my room...?!\""
+    ],
+    "14": [
+      "\\nl< >\"I wasn't sneaking around, I was cleaning for you!",
+      "You never tidy up, \\str[121]—if I didn't take care of it,",
+      "mushrooms would start growing in your room!\""
+    ],
+    "15": [
+      "\\nl< >\"...More importantly, \\str[121].",
+      "Care to explain why you had an outfit like this",
+      "hidden away in your closet?\""
+    ],
+    "16": [
+      "\"I-I found it in a treasure chest in the dungeon!",
+      "I just brought it back on a whim, I swear!",
+      "It's not some weird hobby!\""
+    ],
+    "17": [
+      "\\nl< >\"Hmmmm?     \\w[60]",
+      "Fine, I'll take your word for it this once, \\str[121].\""
+    ],
+    "18": [
+      "Setting aside her look that practically screamed,",
+      "'I bet \\str[121] was thinking of something lewd,'",
+      "the nurse uniform didn't seem to fit her quite right.",
+      " ",
+      "The fabric clung tightly to \\str[120], and she tugged lightly",
+      "at the hem looking a bit stiff—it must have felt way too snug."
+    ],
+    "19": [
+      "\\nl< >\"Alright, enough chitchat!",
+      "A critical patient shouldn't get so worked up!",
+      "From now on, I'm your personal nurse, \\str[121]!\""
+    ],
+    "20": [
+      "\\nl< >\"With injuries this bad, regular bandages won't cut it.",
+      "You need to leave it to a professional for proper treatment!\""
+    ],
+    "22": [
+      "\\nl< >\"So for step one—time for your shot♪\""
+    ],
+    "23": [
+      "Beaming sweetly, \\str[120] pulled a rather hefty syringe",
+      "from behind her back.",
+      "Its long, sharp metal needle caught the entryway light",
+      "with a chilling glint."
+    ],
+    "24": [
+      "\\{\"Whoa, whoa, hold on!!",
+      "Where did you pull out a weapon like that!?\""
+    ],
+    "25": [
+      "\\nl< >\"It's not a weapon, it's a syringe!",
+      "Don't nurses on TV always give their patients",
+      "a shot right off the bat?\""
+    ],
+    "26": [
+      "\"That's not the point—where on earth did you get it!?\""
+    ],
+    "27": [
+      "\\nl< >\"Huh? It came in the same box as the uniform!",
+      "It even came pre-filled with medicine.",
+      "Pretty thoughtful, right?\""
+    ],
+    "28": [
+      "Big mistake... When I decided to take that outfit home,",
+      "I really should've checked what else was inside...!"
+    ],
+    "29": [
+      "\"N-No thanks! Seriously, I'm fine!",
+      "I'm tough, I'll sleep it off!",
+      "Just bandages will do, ahaha!\""
+    ],
+    "30": [
+      "\\nl< >\"No way! ",
+      "You always push yourself too hard, \\str[121]!",
+      "At least let me handle taking care of you!\""
+    ],
+    "31": [
+      "\\nl< >\"Now, now—",
+      "Be a good patient, lie face down, and drop your pants♪\""
+    ],
+    "32": [
+      "\"Why are you going straight for my butt!?\""
+    ],
+    "33": [
+      "Pure survival instinct overrode my aching body",
+      "as I scrambled backward.",
+      "But \\str[120] caught right up, sat squarely on my legs",
+      "to pin me down, and started tugging at my pants—"
+    ],
+    "34": [
+      "\\nl< >\"Stop squirming, \\str[121]!",
+      "Just close your eyes—it'll be over in a pinch!\""
+    ],
+    "35": [
+      "\"Stay the hell away from me!!\""
+    ],
+    "36": [
+      "In the nick of time, I channeled the same desperation",
+      "I'd use against a dungeon boss,",
+      "grabbing \\str[120]'s wrist as we locked into a tug-of-war."
+    ],
+    "37": [
+      "\\nl< >\"L-Let go, \\str[121]!",
+      "Wrestling like this is dangerous!\""
+    ],
+    "38": [
+      "\"The one aiming a mystery needle at my butt",
+      "is the dangerous one here!!\""
+    ],
+    "39": [
+      "\\nl< >\"Nngh... How are you still this strong while injured...?!",
+      "Just trust me a little, \\str[121], I'm sure this'll work...!\""
+    ],
+    "40": [
+      "At the exact peak of our fierce struggle",
+      "for the dignity of my backside—"
+    ],
+    "41": [
+      "The already tight fabric stretched to its absolute limit",
+      "from our tussling, and an ominous feeling made both of us",
+      "freeze mid-struggle."
+    ],
+    "42": [
+      "The air froze.",
+      "As if on cue, both of our gazes slowly drifted downward,",
+      "locking onto the chest button trembling violently",
+      "under unbearable strain."
+    ],
+    "43": [
+      "\\nl< >\"...Uh-oh.\""
+    ],
+    "44": [
+      "\\nl< >\"Kyaaaaaaah!?\""
+    ],
+    "45": [
+      "Finally giving way, the button launched off like a bullet—",
+      "and with a crisp snap, struck me dead center between the eyes."
+    ],
+    "46": [
+      "That unexpected critical hit drained the very last of my strength.",
+      "My whole body went limp as the world spun and faded into white..."
+    ],
+    "47": [
+      "In the final second before consciousness slipped into darkness,",
+      "all that remained in my blurred vision was the dazzling",
+      "snow-white glimpse beneath her popped-open collar..."
+    ],
+    "48": [
+      "\"So... angels in white...",
+      "really do... exist...\""
+    ],
+    "49": [
+      "\\nl< >\"\\str[121]!? What's wrong, \\str[121]?!\""
+    ],
+    "50": [
+      "\\nl< >\"\\str[121]... Wake up...!\""
+    ],
+    "60": [
+      "\\nl< >\"Honestly...",
+      "You got yourself covered in wounds again, \\str[121]...\""
+    ],
+    "61": [
+      "\\nl< >\"Don't worry, though!",
+      "This is Nurse \\str[120]'s time to shine!\""
+    ],
+    "62": [
+      "\\nl< >\"Stay right here and wait for me, \\str[121]!\""
+    ],
+    "63": [
+      "Without waiting for an answer, \\str[120] scampered upstairs",
+      "bursting with energy.",
+      "Judging by how practiced that was... is she doing it again!?"
+    ],
+    "64": [
+      "\\nl< >\"Your personal Nurse \\str[120], making a house call~♪\""
+    ],
+    "65": [
+      "\"...So we're going with that outfit today too, huh.\""
+    ],
+    "66": [
+      "\\nl< >\"Of course!",
+      "Just putting this uniform on makes me feel like",
+      "I can cure any injury!\""
+    ],
+    "67": [
+      "\\nl< >\"Now sit still like a good patient—",
+      "No running away like last time, okay?!\""
+    ],
+    "68": [
+      "\"A-Alright, alright...",
+      "As long as you don't pull out that syringe,",
+      "I'll cooperate with anything...\""
+    ],
+    "69": [
+      "\\nl< >\"Ehehe~",
+      "That all depends on how well you behave",
+      "during treatment today, \\str[121]~♪\""
+    ],
+    "70": [
+      "In her nurse uniform, \\str[120] looked unusually focused.",
+      "She disinfected, applied ointment, and wrapped the bandages",
+      "in one smooth flow—just like a real professional nurse."
+    ],
+    "71": [
+      "In her nurse uniform, \\str[120] looked unusually focused,",
+      "muttering each step under her breath as she bandaged me.",
+      "A little clumsy still, yet far more thorough than usual."
+    ],
+    "72": [
+      "In her nurse uniform, \\str[120] looked unusually focused.",
+      "Her hands were still a bit flustered and clumsy,",
+      "but at least she didn't wrap me up like a mummy this time."
+    ],
+    "73": [
+      "Once she finished, the stinging faded and my body felt lighter.",
+      "...Wait, does that nurse uniform actually have some kind of",
+      "hidden stat boost?"
+    ],
+    "74": [
+      "\\nl< >\"Treatment complete!",
+      "Good work out there today, \\str[121]~♪\""
+    ],
+    "75": [
+      "\\nl< >\"I'll go get changed,",
+      "then whip up dinner for you right away, \\str[121]!\""
+    ],
+    "76": [
+      "\"N-No, let me handle dinner today!!",
+      "Your treatment worked wonders—I've got all my strength back!",
+      "So please, leave dinner to me!!\""
+    ],
+    "77": [
+      "I waved my arms frantically to prove I was fit as a fiddle—",
+      "After barely escaping the dungeon alive, I really didn't want",
+      "to face that indescribable mystery cooking again..."
+    ],
+    "78": [
+      "\\nl< >\"O-Oh, okay...",
+      "Just don't push yourself too hard, \\str[121]...\""
     ]
   },
   "13": {
