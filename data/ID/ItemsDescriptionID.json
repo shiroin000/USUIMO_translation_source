@@ -3319,9 +3319,37 @@
       ""
     ]
   },
+  "297": {
+    "name": [
+      "Onigiri Hiu Bakar"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
   "298": {
     "name": [
       "Ramen Neraka"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "299": {
+    "name": [
+      "Ekor Naga Bakar"
     ],
     "subtitle": [
       ""
@@ -4204,7 +4232,8 @@
       "Perawatan Pagi"
     ],
     "subtitle": [
-      ""
+      "\"Anu, \\str[121]…",
+      "Kamu beneran masih bisa terangsang padahal terluka separah ini...?\""
     ],
     "ability": ""
   },
@@ -4277,6 +4306,16 @@
     "name": [
       "Batin"
     ]
+  },
+  "482": {
+    "name": [
+      "Malaikat Berbaju Putih?"
+    ],
+    "subtitle": [
+      "\"Jadi... malaikat berbaju putih...",
+      "memang... benar-benar ada...\""
+    ],
+    "ability": ""
   },
   "500": {
     "name": [

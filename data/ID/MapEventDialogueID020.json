@@ -2,7 +2,7 @@
   "2": {
     "0": [
       "—Aku sudah tidak kuat lagi. ",
-	  "Aku terus berkhayal.",
+      "Aku terus berkhayal.",
       "Inspirasiku sudah benar-benar habis..."
     ],
     "1": [
@@ -15,7 +15,7 @@
     ],
     "3": [
       "Kalau dipikir-pikir, ",
-	  "bahkan para Resi Agung dulunya juga manusia biasa.",
+      "bahkan para Resi Agung dulunya juga manusia biasa.",
       "Mungkin mereka juga, saat duduk di toilet seperti ini,",
       "mendapatkan tingkat fokus yang belum pernah terjadi sebelumnya—"
     ],
@@ -29,7 +29,7 @@
     ],
     "6": [
       "Aku menghabiskan waktu beberapa saat ",
-	  "dengan pikiran-pikiran kosong di toilet..."
+      "dengan pikiran-pikiran kosong di toilet..."
     ],
     "7": [
       "Alam semesta lahir dari ketiadaan pada awalnya,",
@@ -65,7 +65,7 @@
     ],
     "16": [
       "Aku terharu sampai meneteskan air mata bahagia karena telah ",
-	  "memahami makna pamungkas dari hidup ini."
+      "memahami makna pamungkas dari hidup ini."
     ],
     "17": [
       "Hmm... hidup bersama \\str[120] belakangan ini akhirnya",
@@ -73,7 +73,7 @@
     ],
     "18": [
       "Perjalanannya memang menegangkan, ",
-	  "tapi syukurlah, dia tumbuh dengan selamat,",
+      "tapi syukurlah, dia tumbuh dengan selamat,",
       "dan kondisinya akhirnya sudah stabil..."
     ],
     "19": [
@@ -82,16 +82,16 @@
     "20": [
       "\\{Tapi...!        \\}\\w[40]",
       "\\str[120] toh seorang gadis, ",
-	  "dan tubuhnya perlahan mulai berkembang.",
-	  "\\w[10]",
+      "dan tubuhnya perlahan mulai berkembang.",
+      "\\w[10]",
       "Sebagai satu-satunya pria di rumah sekarang, ",
-	  "perubahan-perubahan ini... agak terlalu merangsang."
+      "perubahan-perubahan ini... agak terlalu merangsang."
     ],
     "21": [
       "Lagipula, setiap hari dia berkeliaran memakai piyama longgar",
       "yang kebesaran itu, sama sekali tanpa pertahanan.",
       "Meski tidak ada orang lain, ",
-	  "bukankah dia terlalu menguji pengendalian diriku—"
+      "bukankah dia terlalu menguji pengendalian diriku—"
     ],
     "22": [
       "Ya, persis seperti itu!",
@@ -171,7 +171,6 @@
       "Tidak bisa terus duduk di sini selamanya.",
       "Sepertinya aku harus keluar—"
     ],
-
     "21": [
       "\"Ah, tisu toiletnya habis—\""
     ],
@@ -180,11 +179,11 @@
     ],
     "23": [
       "Aku menyobek beberapa lembar tisu toilet dan mencoba ",
-	  "mengepangnya menjadi bentuk tertentu, tapi gagal total."
+      "mengepangnya menjadi bentuk tertentu, tapi gagal total."
     ],
     "24": [
       "\"Aneh... ",
-	  "tidak sesulit ini waktu mengikat rambut \\str[120]...\""
+      "tidak sesulit ini waktu mengikat rambut \\str[120]...\""
     ],
     "25": [
       "...Rasanya hidupku cuma terbuang sia-sia."
@@ -202,13 +201,13 @@
     ],
     "29": [
       "Tapi pesawat kertas itu langsung meluncur jatuh ",
-	  "sebelum sempat terbang jauh..."
+      "sebelum sempat terbang jauh..."
     ],
     "30": [
       "Mungkin aku coba bikin burung kertas—    \\w[40]",
       "Aku menyobek kertas lagi,",
       "tapi bentuknya tidak pernah mau rapi..."
-    ]	
+    ]
   },
   "4": {
     "0": [
@@ -233,6 +232,58 @@
     "5": [
       "\"Aku tidak bisa melihat apa-apa di dalam...",
       "Apakah ada orang di sana...?\""
+    ]
+  },
+  "5": {
+    "1": [
+      "Aku sudah sampai di depan pintu toilet...",
+      "Haruskah aku melakukan sesuatu...?"
+    ],
+    "2": [
+      "Intip",
+      "Ketuk",
+      "Keluar"
+    ],
+    "3": [
+      "Di dalam jadi sunyi lagi...",
+      "Selanjutnya aku harus ngapain?"
+    ],
+    "4": [
+      "\\nl< >\"Kyaa!? A-Ada orang di sini!!\""
+    ],
+    "5": [
+      "\\nl< >\"...U-Udah kubilang ada orangnya! ",
+      "Berhenti ngetuk!\""
+    ],
+    "6": [
+      "\\nl< >\"\\str[121]... ",
+      "Kamu pasti sengaja kan!?",
+      "Astaga, jangan godain aku di saat kayak gini dong!\""
+    ],
+    "7": [
+      "\\nl< >\"Hmph... ",
+      "Udah kuduga yang ngetuk di luar itu kamu, \\str[121]...\""
+    ],
+    "8": [
+      "\\nl< >\"Beneran deh, ",
+      "berhenti jauh-jauh ke sini cuma buat iseng nggak jelas!\""
+    ],
+    "9": [
+      "...C-Cuma ngintip sedikit aja.",
+      "Sambil menahan napas, aku pelan-pelan mendorong pintunya hingga sedikit terbuka."
+    ],
+    "10": [
+      "\\nl< >\"...Eh?\""
+    ],
+    "11": [
+      "\\nl< >\"\\str[121]...?!",
+      "K-Kamu ngintip apaan—?! ",
+      "Keluar sekarang juga!!\""
+    ],
+    "12": [
+      "Dengan suara pintu yang dibanting keras, ",
+      "aku diusir tanpa ampun...",
+      "Yah, ngintip memang terlalu berisiko..."
     ]
   },
   "6": {
@@ -265,11 +316,11 @@
     "8": [
       "\\str[120] gemetaran di atas dudukan toilet. ",
       "Tentu saja, dia tidak memakai apa pun dari pinggang ke bawah...",
-	  "Aku bahkan tidak tahu harus melihat ke mana..."
+      "Aku bahkan tidak tahu harus melihat ke mana..."
     ],
     "9": [
       "Hm... jadi \\str[120] belum mulai ",
-	  "menumbuhkan bulu kemaluan di sana..  \\w[25]\\^"
+      "menumbuhkan bulu kemaluan di sana..  \\w[25]\\^"
     ],
     "10": [
       "Tidak, tidak, sekarang bukan waktunya berkhayal!"
@@ -283,19 +334,19 @@
     "13": [
       "C...!?",
       "Makhluk itu lagi! ",
-	  "Beraninya dia menakuti \\str[120] kesayanganku sampai menangis!"
+      "Beraninya dia menakuti \\str[120] kesayanganku sampai menangis!"
     ],
     "14": [
       "Setelah itu aku mencari ke seluruh toilet, ",
-	  "tapi pada akhirnya, tidak ada jejak C sama sekali yang kutemukan."
+      "tapi pada akhirnya, tidak ada jejak C sama sekali yang kutemukan."
     ],
     "15": [
       "Setelah \\str[120] masuk ke toilet, ",
-	  "aku diam-diam merayap mendekati pintu toilet."
+      "aku diam-diam merayap mendekati pintu toilet."
     ],
     "16": [
       "Perlahan membuka pintunya sedikit... ",
-	  "Aku tidak boleh sampai ketahuan \\str[120].."
+      "Aku tidak boleh sampai ketahuan \\str[120].."
     ],
     "17": [
       "\\nl< >\"Mnya—\""
@@ -345,38 +396,38 @@
     ],
     "30": [
       "\"Sekarang sudah aman. ",
-	  "\\str[121] sudah mengurus si jahat tadi.\""
+      "\\str[121] sudah mengurus si jahat tadi.\""
     ],
     "31": [
       "\\nl< >\"Ugh... \\str[121], jangan pergi,",
-	  "aku masih takut...\""
+      "aku masih takut...\""
     ],
     "32": [
       "\".......Kalau begitu aku akan tetap di sini sambil membelakang.\""
     ],
     "33": [
       "\"....Hm? Eh... ",
-	  "kalau begitu aku akan berjaga di pintu.\""
+      "kalau begitu aku akan berjaga di pintu.\""
     ],
     "34": [
       "Untuk menenangkan \\str[120],",
       "aku berjaga di pintu toilet dengan ",
-	  "wajah serius, seperti seorang penjaga."
+      "wajah serius, seperti seorang penjaga."
     ],
     "35": [
       "Menunggu \\str[120] selesai terasa sangat lama. ",
       "Begitu aku tenang, bayangan vaginanya yang barusan ",
-	  "terlihat sekilas mulai berkelebat di pikiranku."
+      "terlihat sekilas mulai berkelebat di pikiranku."
     ],
     "36": [
       "Di sana... masih belum ada bulu sama sekali. ",
       "Tiba-tiba, aku penasaran ingin melihat bagaimana \\str[120] ",
-	  "sedang buang air sekarang—",
-	  "\\w[30]\\^"
+      "sedang buang air sekarang—",
+      "\\w[30]\\^"
     ],
     "37": [
       "Tidak, tidak! Aku tidak boleh berpikir seperti ini ",
-	  "di saat seperti ini...!"
+      "di saat seperti ini...!"
     ],
     "38": [
       "............Mungkin cuma melirik sebentar?"
@@ -407,14 +458,14 @@
     ],
     "46": [
       "\\nl< >\"Aku sudah tidak takut lagi! ",
-	  "\\str[121], keluar!\""
+      "\\str[121], keluar!\""
     ],
     "47": [
       "Dan akhirnya aku diusir keluar dari toilet..."
     ],
     "48": [
       "\\str[120] masih gemetar karena kaget, ",
-	  "dan karena itu, dia sepertinya tidak menyadari ",
+      "dan karena itu, dia sepertinya tidak menyadari ",
       "kalau aku sedang memiringkan kepala untuk mengintip..."
     ],
     "49": [
@@ -423,11 +474,11 @@
     ],
     "50": [
       "\\>Tunggu, bukankah aku sering melihat ini ",
-	  "waktu kita masih kecil!?     \\w[30]"
+      "waktu kita masih kecil!?     \\w[30]"
     ],
     "51": [
       "Dengan bayangan vagina \\str[120] yang montok dan mulus ",
-	  "terpatri di benakku, aku diam-diam memalingkan wajah."
+      "terpatri di benakku, aku diam-diam memalingkan wajah."
     ],
     "52": [
       "\\nl< >\"Fiuh... akhirnya selesai...\""
@@ -435,7 +486,7 @@
     "53": [
       "\\nl< >\"...\\str[121], sekarang kamu sudah boleh keluar.\""
     ]
-  },    
+  },
   "9": {
     "0": [
       "\\nl< >\"\\str[121]! Kamu masih di dalam toilet?\""
