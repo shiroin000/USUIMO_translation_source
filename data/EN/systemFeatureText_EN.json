@@ -253,7 +253,7 @@
     "Detected treasures in the grass"
   ],
   "guideHint": [
-    "Press Ctrl+F to open the search bar. Click the buttons below the document to switch its content."
+    "Press Ctrl+F to open the search bar. Use the navigation bar at the top to switch pages and the display language."
   ],
   "steamWishlist": [
     "Our Steam store page is finally live!",
@@ -494,5 +494,13 @@
   "completionUpdateFailed": [
     "The update could not be completed: ${}",
     "Updating again will resume with the files that are still missing."
+  ],
+  "majorUpdateNetworkFailed": [
+    "Network connection failed! The major update was not completed.",
+    "Error code: ${}",
+    "Your save data is not affected, so you can simply try again:",
+    "- Switch to another network (a different Wi-Fi or a mobile hotspot), or use a VPN, then try again",
+    "- The connection to the update server (nlch.io) can be slow or drop at peak hours; try again later",
+    "If it keeps failing, you can also download the latest version manually from the platform where you purchased the game."
   ]
 }
