@@ -472,7 +472,8 @@
       "berharap banyak pada pertahanannya. Tapi apelnya enak banget"
     ],
     "ability": [
-      "Ada peluang untuk mengaktifkan penyembuhan saat terluka"
+      "Menerima damage memiliki peluang memicu efek penyembuhan",
+      "Peluang aktivasi dipengaruhi oleh Keberuntungan dan HP saat ini"
     ]
   },
   "34": {
@@ -1188,6 +1189,23 @@
     "ability": [
       "Waktu tampak berlalu lebih cepat selama jam ini dipakai",
       "Setiap awal jam, waktu tampak melambat"
+    ]
+  },
+  "85": {
+    "name": [
+      "Diver Meow"
+    ],
+    "subtitle": [
+      "\"Diver Meow suka semak-semak lebat dan makhluk-makhluk kecil yang tinggal di dalamnya\""
+    ],
+    "description": [
+      "Sesuatu tak bernama yang berwujud kucing",
+      "Sejak dulu ia suka bersembunyi di dalam kegelapan. Kini ia tinggal di dalam bayangan seorang manusia sebagai pelayannya"
+    ],
+    "ability": [
+      "Menanggung 10% damage yang seharusnya diterima pemakainya",
+      "Secara otomatis menyerang musuh yang mendekati pemakainya",
+      "Tentakel bayangannya memiliki peluang menyebabkan Buta"
     ]
   },
   "100": {

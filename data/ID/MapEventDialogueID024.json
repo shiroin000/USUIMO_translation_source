@@ -76,6 +76,55 @@
       "Jadi sebagai keluarganya, berapa kali pun harus dilakukan, ",
       "aku harus menjelajah ke tempat itu untuk menemukan cara ",
       "menyembuhkan \\str[120] sekali dan untuk selamanya."
+    ],
+    "21": [
+      "\\nl< >\"Anu... \\str[121].",
+      "Luka-lukamu... beneran udah nggak apa-apa?\""
+    ],
+    "22": [
+      "\\nl< >\"Kemarin kamu pulang dalam keadaan luka parah,",
+      "terus kamu... kamu langsung pingsan",
+      "dan tidur terus sampai pagi...\""
+    ],
+    "23": [
+      "\"Aku beneran nggak apa-apa.",
+      "Setelah tidur nyenyak semalaman, badanku udah jauh lebih enteng.\""
+    ],
+    "24": [
+      "Meski begitu, ekspedisi kemarin masih meninggalkan nyeri yang tumpul,",
+      "dan tanpa sadar aku mengangkat tangan untuk mengusap bahuku yang kaku."
+    ],
+    "25": [
+      "\\nl< >\"Ah... Tuh kan, masih sakit!",
+      "Kamu selalu begini, \\str[121]—pura-pura baik-baik aja",
+      "padahal lagi kesakitan...\""
+    ],
+    "26": [
+      "\"I-Ini cuma pegal-pegal otot, itu aja kok.",
+      "Nanti juga hilang kalau aku gerak sedikit. Beneran, aku nggak apa-apa.\""
+    ],
+    "27": [
+      "\\nl< >\"...K-Kalau gitu janji, ya?",
+      "Kalau di luar sana kamu mulai ngerasa capek,",
+      "langsung pulang lebih awal!\""
+    ],
+    "28": [
+      "\\nl< >\"Aku nggak peduli kamu nggak dapat bahan apa pun...",
+      "Buatku, kamu pulang dengan selamat, \\str[121],",
+      "itu lebih penting dari apa pun.\""
+    ],
+    "29": [
+      "\"Iya, aku janji.",
+      "Begitu keadaannya mulai bahaya, aku langsung balik.\""
+    ],
+    "30": [
+      "\\nl< >\"Mm! Terus nanti...",
+      "Perawat \\str[120] bakal kasih kamu 'pengobatan' yang layak lagi...♪\""
+    ],
+    "31": [
+      "...Tapi serius deh, sebenarnya 'pengobatan mesum' yang dia omongin",
+      "itu apa sih...? Dengan perasaan campur aduk dan sedikit rasa",
+      "penasaran yang aneh, aku melambai pada \\str[120] dan melangkah keluar."
     ]
   },
   "3": {
@@ -852,6 +901,300 @@
     ],
     "24": [
       "Bagaimanapun juga, ayo kita ke ruang makan dulu."
+    ]
+  },
+  "10": {
+    "0": [
+      "\\nl< >\"Ya ampun...",
+      "Kamu babak belur lagi, \\str[121]...\""
+    ],
+    "1": [
+      "\\nl< >\"...Oh! Aku tahu!\""
+    ],
+    "2": [
+      "\\nl< >\"Tunggu aku di sini, \\str[121]!",
+      "Jangan gerak sedikit pun, ya?!\""
+    ],
+    "3": [
+      "Sebelum aku sempat bertanya apa yang mau dia lakukan,",
+      "mata \\str[120] berbinar dan dia berlari kecil ke lantai atas.",
+      "Tergeletak di lantai pintu masuk seperti ikan terdampar,",
+      "aku cuma bisa menatap kosong ke langit-langit."
+    ],
+    "4": [
+      "Tak lama kemudian, suara bongkar-bongkar yang heboh terdengar dari atas...",
+      "Tunggu sebentar, kalau dilihat dari arah suaranya...",
+      "bukannya itu kamarku?"
+    ],
+    "5": [
+      "\"...Firasatku buruk banget soal ini.\""
+    ],
+    "6": [
+      "\\nl< >\"Maaf udah bikin nunggu~♪\""
+    ],
+    "7": [
+      "\\nl< >\"Perawat pribadimu, \\str[120], siap bertugas!\""
+    ],
+    "8": [
+      "Yang muncul dengan pernyataan ceria itu adalah \\str[120],",
+      "mengenakan seragam perawat pink-putih.",
+      "Dengan topi perawat yang bertengger miring di kepalanya,",
+      "dia berpose dengan bangga."
+    ],
+    "9": [
+      "\"T-Tunggu dulu! Baju itu...!?",
+      "Padahal udah kujejalkan ke kardus di bagian paling belakang lemari...!\""
+    ],
+    "10": [
+      "\"Kamu ngubek-ngubek kamarku lagi pas bersih-bersih, ya!?\""
+    ],
+    "11": [
+      "\\nl< >\"Maksudnya 'lagi' apa?!",
+      "Kamu ngomong seolah aku ini residivis!",
+      "Salahmu sendiri nyembunyiin barang aneh di kamar, \\str[121]!\""
+    ],
+    "13": [
+      "\"Tunggu, kamu diam-diam masuk ke kamarku...?!\""
+    ],
+    "14": [
+      "\\nl< >\"Aku bukan diam-diam masuk, aku bersihin kamarmu!",
+      "Kamu nggak pernah beres-beres, \\str[121]—kalau bukan aku yang ngurus,",
+      "bakal tumbuh jamur di kamarmu!\""
+    ],
+    "15": [
+      "\\nl< >\"...Yang lebih penting, \\str[121].",
+      "Coba jelasin kenapa kamu nyimpen baju kayak gini",
+      "di dalam lemarimu?\""
+    ],
+    "16": [
+      "\"A-Aku nemu itu di peti harta karun di dungeon!",
+      "Aku cuma iseng bawa pulang, sumpah!",
+      "Bukan hobi aneh atau apa!\""
+    ],
+    "17": [
+      "\\nl< >\"Hmmmm?     \\w[60]",
+      "Ya udah, kali ini aku percaya, \\str[121].\""
+    ],
+    "18": [
+      "Terlepas dari tatapannya yang seolah berteriak,",
+      "'Pasti \\str[121] lagi mikirin yang mesum-mesum,'",
+      "seragam perawat itu sepertinya kurang pas di tubuhnya.",
+      " ",
+      "Kainnya menempel ketat di tubuh \\str[120], dan dia menarik pelan",
+      "ujung roknya dengan agak kaku—pasti rasanya terlalu sesak."
+    ],
+    "19": [
+      "\\nl< >\"Udah, cukup ngobrolnya!",
+      "Pasien kritis nggak boleh terlalu heboh!",
+      "Mulai sekarang, aku perawat pribadimu, \\str[121]!\""
+    ],
+    "20": [
+      "\\nl< >\"Luka separah ini nggak cukup cuma pakai perban biasa.",
+      "Kamu harus serahkan ke ahlinya untuk pengobatan yang tepat!\""
+    ],
+    "22": [
+      "\\nl< >\"Jadi langkah pertama—waktunya disuntik♪\""
+    ],
+    "23": [
+      "Sambil tersenyum manis, \\str[120] mengeluarkan jarum suntik yang cukup besar",
+      "dari balik punggungnya.",
+      "Jarum logamnya yang panjang dan tajam memantulkan cahaya lampu pintu masuk",
+      "dengan kilauan yang mengerikan."
+    ],
+    "24": [
+      "\\{\"Wah, wah, tunggu dulu!!",
+      "Dari mana kamu ngeluarin senjata kayak gitu!?\""
+    ],
+    "25": [
+      "\\nl< >\"Ini bukan senjata, ini jarum suntik!",
+      "Bukannya perawat di TV selalu langsung",
+      "nyuntik pasiennya?\""
+    ],
+    "26": [
+      "\"Bukan itu masalahnya—kamu dapat itu dari mana!?\""
+    ],
+    "27": [
+      "\\nl< >\"Hm? Itu ada di kardus yang sama dengan seragamnya!",
+      "Bahkan udah diisi obat dari sananya.",
+      "Perhatian banget, kan?\""
+    ],
+    "28": [
+      "Kesalahan besar... Waktu aku memutuskan membawa pulang baju itu,",
+      "harusnya aku periksa dulu apa lagi isinya...!"
+    ],
+    "29": [
+      "\"N-Nggak usah, makasih! Serius, aku nggak apa-apa!",
+      "Aku kuat kok, tidur aja nanti juga sembuh!",
+      "Perban aja cukup, ahaha!\""
+    ],
+    "30": [
+      "\\nl< >\"Nggak boleh! ",
+      "Kamu selalu memaksakan diri, \\str[121]!",
+      "Setidaknya biarin aku yang ngerawat kamu!\""
+    ],
+    "31": [
+      "\\nl< >\"Nah, nah—",
+      "Jadi pasien yang baik, tengkurap, terus turunin celanamu♪\""
+    ],
+    "32": [
+      "\"Kenapa langsung ngincer pantatku!?\""
+    ],
+    "33": [
+      "Naluri bertahan hidup mengalahkan tubuhku yang sakit",
+      "saat aku buru-buru mundur.",
+      "Tapi \\str[120] langsung menyusul, duduk tepat di atas kakiku",
+      "untuk menahanku, lalu mulai menarik-narik celanaku—"
+    ],
+    "34": [
+      "\\nl< >\"Jangan menggeliat terus, \\str[121]!",
+      "Tutup aja matamu—sebentar doang kok!\""
+    ],
+    "35": [
+      "\"Jauh-jauh dariku!!\""
+    ],
+    "36": [
+      "Di saat-saat terakhir, aku mengerahkan keputusasaan yang sama",
+      "seperti saat melawan bos dungeon,",
+      "mencengkeram pergelangan tangan \\str[120] hingga kami saling tarik-menarik."
+    ],
+    "37": [
+      "\\nl< >\"L-Lepasin, \\str[121]!",
+      "Gulat-gulatan kayak gini bahaya!\""
+    ],
+    "38": [
+      "\"Yang bahaya di sini justru orang yang ngarahin",
+      "jarum misterius ke pantatku!!\""
+    ],
+    "39": [
+      "\\nl< >\"Nngh... Kok kamu masih sekuat ini padahal lagi luka...?!",
+      "Percaya sedikit aja sama aku, \\str[121], ini pasti manjur...!\""
+    ],
+    "40": [
+      "Tepat di puncak pergulatan sengit kami",
+      "demi martabat bokongku—"
+    ],
+    "41": [
+      "Kain yang memang sudah ketat itu meregang sampai batas maksimalnya",
+      "akibat pergumulan kami, dan firasat buruk membuat kami berdua",
+      "membeku di tengah pergulatan."
+    ],
+    "42": [
+      "Udara seakan membeku.",
+      "Seolah sudah diatur, tatapan kami berdua perlahan turun ke bawah,",
+      "terpaku pada kancing dada yang bergetar hebat",
+      "menahan tekanan yang tak tertahankan."
+    ],
+    "43": [
+      "\\nl< >\"...Gawat.\""
+    ],
+    "44": [
+      "\\nl< >\"Kyaaaaaaah!?\""
+    ],
+    "45": [
+      "Akhirnya menyerah, kancing itu melesat seperti peluru—",
+      "dan dengan bunyi tak yang nyaring, menghantam tepat di antara kedua mataku."
+    ],
+    "46": [
+      "Serangan kritis tak terduga itu menguras sisa-sisa terakhir tenagaku.",
+      "Seluruh tubuhku lemas saat dunia berputar dan memudar menjadi putih..."
+    ],
+    "47": [
+      "Di detik terakhir sebelum kesadaranku tenggelam dalam kegelapan,",
+      "yang tersisa di pandanganku yang kabur hanyalah sekilas warna",
+      "putih salju yang menyilaukan di balik kerahnya yang terbuka..."
+    ],
+    "48": [
+      "\"Jadi... malaikat berbaju putih...",
+      "memang... benar-benar ada...\""
+    ],
+    "49": [
+      "\\nl< >\"\\str[121]!? Kamu kenapa, \\str[121]?!\""
+    ],
+    "50": [
+      "\\nl< >\"\\str[121]... Bangun...!\""
+    ],
+    "60": [
+      "\\nl< >\"Ya ampun...",
+      "Kamu penuh luka lagi, \\str[121]...\""
+    ],
+    "61": [
+      "\\nl< >\"Tapi tenang aja!",
+      "Sekarang waktunya Perawat \\str[120] beraksi!\""
+    ],
+    "62": [
+      "\\nl< >\"Tunggu aku di sini, \\str[121]!\""
+    ],
+    "63": [
+      "Tanpa menunggu jawaban, \\str[120] berlari kecil ke lantai atas",
+      "dengan penuh semangat.",
+      "Kalau dilihat dari betapa terbiasanya dia... jangan-jangan dia mau begitu lagi!?"
+    ],
+    "64": [
+      "\\nl< >\"Perawat pribadimu, \\str[120], datang berkunjung~♪\""
+    ],
+    "65": [
+      "\"...Jadi hari ini pakai baju itu lagi, ya.\""
+    ],
+    "66": [
+      "\\nl< >\"Tentu aja!",
+      "Cuma dengan pakai seragam ini aku ngerasa",
+      "bisa nyembuhin luka apa pun!\""
+    ],
+    "67": [
+      "\\nl< >\"Sekarang duduk diam kayak pasien yang baik—",
+      "Jangan kabur kayak waktu itu, oke?!\""
+    ],
+    "68": [
+      "\"I-Iya, iya...",
+      "Asal kamu nggak ngeluarin jarum suntik itu,",
+      "aku bakal nurut apa aja...\""
+    ],
+    "69": [
+      "\\nl< >\"Ehehe~",
+      "Itu tergantung seberapa baik kelakuanmu",
+      "selama pengobatan hari ini, \\str[121]~♪\""
+    ],
+    "70": [
+      "Dalam seragam perawatnya, \\str[120] terlihat luar biasa fokus.",
+      "Dia mendisinfeksi, mengoleskan salep, dan membalut perban",
+      "dalam satu gerakan mulus—persis seperti perawat profesional sungguhan."
+    ],
+    "71": [
+      "Dalam seragam perawatnya, \\str[120] terlihat luar biasa fokus,",
+      "menggumamkan setiap langkah pelan-pelan sambil membalut lukaku.",
+      "Masih agak canggung, tapi jauh lebih teliti dari biasanya."
+    ],
+    "72": [
+      "Dalam seragam perawatnya, \\str[120] terlihat luar biasa fokus.",
+      "Tangannya masih agak gugup dan canggung,",
+      "tapi setidaknya kali ini dia nggak membungkusku kayak mumi."
+    ],
+    "73": [
+      "Begitu dia selesai, rasa perihnya memudar dan tubuhku terasa lebih ringan.",
+      "...Tunggu, jangan-jangan seragam perawat itu sebenarnya punya",
+      "bonus stat tersembunyi?"
+    ],
+    "74": [
+      "\\nl< >\"Pengobatan selesai!",
+      "Kamu udah kerja keras hari ini, \\str[121]~♪\""
+    ],
+    "75": [
+      "\\nl< >\"Aku ganti baju dulu,",
+      "terus langsung bikinin makan malam buatmu, \\str[121]!\""
+    ],
+    "76": [
+      "\"J-Jangan, biar aku aja yang masak makan malam hari ini!!",
+      "Pengobatanmu manjur banget—tenagaku udah pulih sepenuhnya!",
+      "Jadi tolong, serahin makan malam ke aku!!\""
+    ],
+    "77": [
+      "Aku melambai-lambaikan tangan dengan panik untuk membuktikan aku sehat bugar—",
+      "Setelah nyaris tak selamat keluar dari dungeon, aku benar-benar tak mau",
+      "berhadapan lagi dengan masakan misterius yang tak terlukiskan itu..."
+    ],
+    "78": [
+      "\\nl< >\"O-Oh, oke...",
+      "Tapi jangan terlalu memaksakan diri, ya, \\str[121]...\""
     ]
   },
   "13": {

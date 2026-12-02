@@ -716,8 +716,8 @@
       "Secara otomatis menyerap energi kehidupan dari musuh yang dikalahkan untuk memulihkan ketahanan senjata dan menumbuhkannya",
       "Ketahanan senjata dapat melebihi 100%, dengan kelebihan ketahanan tersebut menyumbang pertumbuhannya",
       "Setiap 1% kelebihan ketahanan memberikan 1 poin tambahan kekuatan serangan fisik",
-      "Setiap 33% kelebihan ketahanan meningkatkan kecepatan serangan sebesar 1%",
-      "Setiap 33% kelebihan ketahanan meningkatkan kecepatan gerak sebesar 1%"
+      "Setiap 100% kelebihan ketahanan meningkatkan kecepatan serangan sebesar 2%",
+      "Setiap 100% kelebihan ketahanan meningkatkan kecepatan gerak sebesar 1%"
     ]
   },
   "63": {
