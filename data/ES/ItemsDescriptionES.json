@@ -3530,7 +3530,7 @@
     },
     "438": {
         "name": [
-            "La triple elección de los recién casados I"
+            "Triple opción de los recién casados I"
         ],
         "recallEventName": [
             "Triple elección de recién casados: ¿Primero el baño~?"
@@ -3546,13 +3546,13 @@
         "subtitle": [
             "\"¿Quieres el baño primero?",
             "¿Quieres la cena primero?",
-            "¿O prefieres... ¿a m·í?\""
+            "¿O prefieres... a m·í~?\""
         ],
         "ability": ""
     },
     "439": {
         "name": [
-            "La triple elección de los recién casados II"
+            "Triple opción de los recién casados II"
         ],
         "recallEventName": [
             "Triple elección de recién casados: ¿O primero \\str[120]~?"
@@ -3568,7 +3568,7 @@
         "subtitle": [
             "\"¿Quieres el baño primero?",
             "¿Quieres la cena primero?",
-            "¿O prefieres... ¿a m·í?\""
+            "¿O prefieres... a m·í~?\""
         ],
         "ability": ""
     },
