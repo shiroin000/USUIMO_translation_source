@@ -4187,6 +4187,33 @@
         ],
         "ability": ""
     },
+    "483": {
+        "name": [
+            "¿Demasiado calor?"
+        ],
+        "recallEventName": [
+            "¿No estarías más fresca si te lo quitas?"
+        ],
+        "subtitle": [
+            "Eso le propuse a \\str[120]…",
+            "¡No es una idea rara, ¿verdad?!"
+        ],
+        "ability": ""
+    },
+    "485": {
+        "name": [
+            "Junto al ventilador"
+        ],
+        "recallEventName": [
+            "Bueno, ¡al fin y al cabo es verano!"
+        ],
+        "subtitle": [
+            "Para ser una chica, estaba un poco demasiado desprevenida,",
+            "quería decirle algo a \\str[120],",
+            "pero la imagen que me ofreció sin darse cuenta me distrajo un poco."
+        ],
+        "ability": ""
+    },
     "500": {
         "name": [
             "Guía de misiones ocultas"

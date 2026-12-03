@@ -1442,5 +1442,35 @@
             "El esqueleto del pasillo lo compramos en una tienda.",
             "Dejad de asustar a la gente diciendo que fue el último paciente que se portó mal."
         ]
+    },
+    "keyConfigScene": {
+        "title": "Asignación de teclas",
+        "hint": "Haz clic en una acción y pulsa la nueva tecla. Z, X, Esc y F7 no se pueden cambiar.",
+        "capture": "Pulsa una tecla para «%1» (Esc para cancelar)",
+        "reserved": "Esta tecla no se puede asignar.",
+        "swapped": "Has intercambiado las teclas con «%1».",
+        "reset": "Restaurar valores predeterminados",
+        "resetDone": "Se han restaurado las teclas predeterminadas.",
+        "actions": {
+            "moveUp": "Mover arriba",
+            "moveLeft": "Mover a la izquierda",
+            "moveDown": "Mover abajo",
+            "moveRight": "Mover a la derecha",
+            "senpo": "Senpo",
+            "runToggle": "Caminar / Correr",
+            "weaponSkill": "Habilidad del arma",
+            "useItem": "Usar objeto",
+            "prevItem": "Objeto anterior",
+            "nextItem": "Objeto siguiente",
+            "inventory": "Objetos",
+            "skills": "Habilidades",
+            "settings": "Ajustes",
+            "goHome": "Volver a casa",
+            "textBox": "Fondo oscuro del cuadro de texto",
+            "confirm": "Confirmar / Examinar",
+            "cancel": "Cancelar",
+            "escape": "Ajustes / Volver",
+            "screenshot": "Captura de pantalla"
+        }
     }
 }
