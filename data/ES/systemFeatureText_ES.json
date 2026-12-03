@@ -514,5 +514,11 @@
         "Se ha producido un error. Por favor, informe del error en el servidor de Discord de NLCH.",
         "(Haga clic en <Aceptar> para abrir el enlace de invitación)",
         "(Adjunte una captura de pantalla del error)"
+    ],
+    "translationNotes": [
+        "Traducción al español completada y revisada por la comunidad.",
+        "Base original de @xavmb; finalización y revisión por @xdfkenny.",
+        "Si encuentras algún error o algún texto que haya quedado sin traducir, repórtalo en el Discord oficial de NLCH.",
+        "¡Gracias por jugar!"
     ]
 }
