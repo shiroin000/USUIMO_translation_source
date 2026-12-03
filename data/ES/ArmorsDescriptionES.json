@@ -60,7 +60,7 @@
     },
     "5": {
         "name": [
-            "Guantes de seguridads"
+            "Guantes de seguridad"
         ],
         "subtitle": "",
         "description": [
@@ -84,7 +84,7 @@
         ],
         "ability": [
             "Aumenta los HP. Mejora los efectos de recuperación de HP en un 25%",
-            "Otorga regeneración automática cuando está equipadod"
+            "Otorga regeneración automática cuando está equipado"
         ]
     },
     "7": {
@@ -285,7 +285,7 @@
     },
     "21": {
         "name": [
-            "Armadura de caballer"
+            "Armadura de caballero"
         ],
         "subtitle": "",
         "description": [
@@ -302,7 +302,7 @@
         ],
         "subtitle": "",
         "description": [
-            "La armadura estándar de los caballeros de la corte. Su diseño ornamentado y robust",
+            "La armadura estándar de los caballeros de la corte. Su diseño ornamentado y robusto",
             "simboliza su adhesión al código caballeresco"
         ],
         "ability": [
@@ -540,7 +540,7 @@
             "Sin embargo, incluso con el vientre lleno de oro, su codicia no tiene límites"
         ],
         "ability": [
-            "Emite el aura de la Demanda de Mamon. Ahorro actual: \\c[6]${$gameSelfVariables.value([1, 110, 'deposit'])}\\c[0]yen!",
+            "Emite el aura de la Demanda de Mammon. Ahorro actual: \\c[6]${$gameSelfVariables.value([1, 110, 'deposit'])}\\c[0] yenes!",
             "Recauda dinero sin parar, devolviendo intereses cada 10 segundos"
         ]
     },
@@ -602,7 +602,7 @@
     },
     "43": {
         "name": [
-            "Insignia de los Guardianes de la Espadae"
+            "Insignia de los Guardianes de la Espada"
         ],
         "subtitle": [
             "\"¡Ustedes, los aventureros, me dan asco!",
@@ -706,7 +706,7 @@
             "¡Hasta que se convirtió en un cometa que cruzó el cielo!"
         ],
         "ability": [
-            "Cuando está completamente cargado, Senpo no tiene tiempo de reutilización y se mueve más rápidor",
+            "Cuando está completamente cargado, Senpo no tiene tiempo de reutilización y se mueve más rápido",
             "Una vez agotada la carga, se recargará automáticamente"
         ]
     },
@@ -810,7 +810,7 @@
         ],
         "ability": [
             "Entra a la fuerza en Modo Sabio",
-            "Gana más afinidad al acariciar la cabeza de \\str[120]’s head"
+            "Gana más afinidad al acariciar la cabeza de \\str[120]"
         ]
     },
     "57": {
@@ -840,8 +840,8 @@
         ],
         "description": [
             "La preciada reliquia del mago caído. ",
-            "Un colgante elaborado a partir de una pequeña cantidad de Fragmento del Filósof ",
-            "Imbuido de un poder alquímico débil pero etern"
+            "Un colgante elaborado a partir de una pequeña cantidad de Fragmento del Filósofo ",
+            "Imbuido de un poder alquímico débil pero eterno"
         ],
         "ability": [
             "Aumenta el ataque mágico según el número de Fragmentos del Filósofo que tengas",
@@ -925,7 +925,7 @@
             "Protegen las articulaciones a la vez que mejoran la precisión del movimiento"
         ],
         "ability": [
-            "-12% de consumo de durabilidad del arm",
+            "-12% de consumo de durabilidad del arma",
             "Mayor velocidad de ataque y mayor daño combinado sin armas"
         ]
     },
@@ -1015,7 +1015,7 @@
             "Usarlo alivia el dolor tanto del frío como de las llamas"
         ],
         "ability": [
-            "Reduce enormemente la posibilidad de congelars",
+            "Reduce enormemente la posibilidad de congelarse",
             "Reduce la posibilidad de quemaduras"
         ]
     },

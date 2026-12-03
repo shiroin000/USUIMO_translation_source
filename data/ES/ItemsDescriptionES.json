@@ -10,7 +10,7 @@
         ],
         "ability": [
             "Se puede introducir en la máquina gacha sin dañarla para activar el tirón",
-            "Siempre da un 11-pull con al menos una bola dorada"
+            "Siempre da una tirada de 11 con al menos una bola dorada"
         ],
         "relatedTags": {
             "keyItem": true,
@@ -304,8 +304,8 @@
         "howToUse": [
             "<<Guía de Códigos Secretos>>",
             "",
-            "Mantén presionado el marco del avatar del personaje (área de barra de vida) para abrir el cuadro de entrada.",
-            "Escribe el código y presiona Enter para activarlo.",
+            "Mantén pulsado el marco del avatar del personaje (área de barra de vida) para abrir el cuadro de entrada.",
+            "Escribe el código y pulsa Intro para activarlo.",
             "Tras usar un código, recibirás el título 'ZAKO'.",
             "Puedes alternar los efectos de este título en el menú de Ajustes.",
             "Esto no tendrá ningún impacto negativo en tus estadísticas, historia o finales.",
@@ -392,7 +392,7 @@
     },
     "24": {
         "name": [
-            "Leche de zanahoriak"
+            "Leche de zanahoria"
         ],
         "subtitle": [
             "\"Patrocinado por: NLCH\""
@@ -432,7 +432,7 @@
             "No importa el sabor, ¿por qué hay una máquina expendedora?"
         ],
         "ability": [
-            "HP +75, Ataque mágico +50% por un tiempoe"
+            "HP +75, Ataque mágico +50% por un tiempo"
         ]
     },
     "27": {
