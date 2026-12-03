@@ -97,7 +97,7 @@
             "\\nl< >\"¡Rueda, rueda, rueda, rueda, rueda, rueda~!\""
         ],
         "13": [
-            "\\nl< >\"Uweeeeh~~~~\" \\w[120]"
+            "\\nl< >\"¡Chof, chof, chof, chof, chof~!\"  \\w[120]"
         ],
         "14": [
             "Mareado y aturdido, \\str[120] se dejó caer de nuevo en la cama...",
@@ -704,10 +704,10 @@
         ],
         "3": [
             "Charlar",
-            "Nave de papel",
-            "Ofrezco Cola",
-            "Sintiendo sueño",
-            "Montar piscina"
+            "Contacto físico",
+            "Ofrecer Cola",
+            "Echar una siesta",
+            "Preparar la piscina"
         ],
         "4": [
             "\\nl< >\"Hace mucho calor todavía…",

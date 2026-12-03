@@ -201,7 +201,7 @@
         ],
         "ability": [
             "Max HP +\\c[29]${QJ.MPMZ.tl.ex_fragrantGrassRingEffectResolve()}\\c[0]",
-            "Usar varias veces este equipo potencia su efecto"
+            "Equipar varias copias potencia el efecto y otorga bonificaciones adicionales"
         ]
     },
     "15": {
@@ -395,8 +395,8 @@
             "Para los humanos, es una fuerza demasiado difícil de controlar"
         ],
         "ability": [
-            "Poder de ataque físico +100%. La velocidad de ataque disminuye",
-            "Es más probable que las armas se rompan durante los ataques"
+            "Aumenta enormemente el ataque físico, pero también el consumo de durabilidad",
+            "Inflige daño extra cuando el arma está a punto de romperse"
         ]
     },
     "29": {
@@ -453,9 +453,8 @@
             "«¡Hyaa—!! ¡No te metas conmigo, miau!»"
         ],
         "description": [
-            "\"¡Hyaa—!! ¡No te metas conmigo, nya!\"",
             "Guantes de pata de gato con acolchado suave, el arma preciada de cierta chica gato",
-            "Usarlos otorga agilidad felina y un antojo de pescado..."
+            "Usarlos otorga agilidad felina y un antojo de pescado…"
         ],
         "ability": [
             "Velocidad de ataque aumentada. Golpes de ataque adicionales +1",
@@ -472,7 +471,8 @@
             "Realmente no esperaba ninguna defensa. Pero las manzanas están deliciosas."
         ],
         "ability": [
-            "Existe la posibilidad de activar la curación cuando se lesiona"
+            "Recibir daño tiene una probabilidad de activar un efecto de curación",
+            "La probabilidad de activación se ve afectada por la Suerte y el HP actual"
         ]
     },
     "34": {
@@ -581,7 +581,7 @@
             "¡No importa quién lo use, se verá absolutamente adorable!"
         ],
         "ability": [
-            "¡Qué suerte! ¡Es más probable que caigan objetos!"
+            "Derrotar a un enemigo tiene un 25% de probabilidad de otorgar una tirada extra de botín"
         ]
     },
     "42": {
@@ -827,8 +827,7 @@
             "Quemado por las emociones del destino, ¡tú también heredas esta técnica prohibida! "
         ],
         "ability": [
-            "Desata un movimiento especial con el comando correcto ",
-            "Cuanto menor sea tu HP, más fuerte será el movimiento especial"
+            "Desbloquea y permite usar la habilidad \\is[12]"
         ]
     },
     "59": {
@@ -1219,8 +1218,7 @@
             "Aún demuestra un increíble poder computacional y de detección"
         ],
         "ability": [
-            "Otorga detección de área cuando está equipado",
-            "Los tipos de objetos detectados aumentan a medida que aumenta el nivel del núcleo"
+            "Al equipar objetos específicos, los absorbe automáticamente para potenciarse a sí mismo"
         ]
     },
     "125": {
@@ -1361,9 +1359,8 @@
         ],
         "subtitle": "",
         "description": [
-            "Un traje hecho a medida del caballero,",
-            "supuestamente para promocionar el juego",
-            "Pero realmente no quiero usarlo"
+            "Una camiseta de regalo hecha a mano por el caballero, al parecer para promocionar el juego",
+            "Aprecio su entusiasmo, pero la verdad es que no quiero salir a la calle con esto puesto…"
         ],
         "ability": []
     },
