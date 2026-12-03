@@ -352,8 +352,8 @@
         "majorUpdateFailed": [
             "¡La actualización mayor ha fallado!",
             "Código de error: ${}",
-            "Vuelve a iniciar sesión para verificarte e inicia la actualización de nuevo,",
-            "o envía esta captura a nuestro servidor de Discord para recibir ayuda."
+            "Cierra la sesión en la pantalla de inicio de sesión (omite este paso si ya aparece como desconectado), vuelve a iniciar sesión para verificarte y ejecuta la actualización.",
+            "Si sigue fallando, envía esta captura a nuestro servidor de Discord para recibir ayuda."
         ]
     },
     "cloudSave": {
@@ -511,5 +511,9 @@
     ],
     "KeyConfig": [
         "Asignación de teclas"
+    ],
+    "majorUpdateReloginHint": [
+        "Este intento de actualización ha consumido tus credenciales de inicio de sesión, así que se ha cerrado la sesión automáticamente.",
+        "Vuelve a iniciar sesión y verifícate antes de reintentar la actualización."
     ]
 }

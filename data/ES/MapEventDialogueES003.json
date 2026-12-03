@@ -89,7 +89,7 @@
         "20": [
             "Respiración, latidos del corazón, movimiento: todo en perfecta sincronía.",
             "Esto ya no es solo entrenamiento. Es arte.",
-            "Sólo un verdadero ninja puede actuar en tal situación",
+            "Solo un verdadero ninja puede actuar en tal situación",
             "¡Escenario peligroso!"
         ],
         "21": [
@@ -116,7 +116,7 @@
         ],
         "26": [
             "...Siento que he mejorado mis habilidades de sigilo",
-            "sólo un poco."
+            "solo un poco."
         ],
         "27": [
             "…¡Uf! Me resbalé, casi choqué con…",
@@ -681,7 +681,7 @@
         ],
         "20": [
             "\\nl< >\"Tu respiración se está volviendo tan pesada...      \\w[120]",
-            "se ve que de verdad te gusta...♥\""
+            "\\str[121], ¿ya te has excitado otra vez?\""
         ],
         "21": [
             "\"...¡Ngh!\""
@@ -704,7 +704,7 @@
         ],
         "26": [
             "\\nl< >\"Siento que... ",
-            "se está poniendo más duro y grande en mi mano...\""
+            "ya voy entendiendo dónde le gusta a \\str[121] que lo toquen...\""
         ],
         "27": [
             "Pero frente a la ofensiva provocadora de \\str[120], ",
@@ -719,19 +719,19 @@
         ],
         "29": [
             "\\nl< >\"Siempre haciendo travesuras cuando no miro...      \\w[90]",
-            "¿tanto te gusta mi ropa interior...?\""
+            "¿eso no está bien, sabes?\""
         ],
         "30": [
             "\\nl< >\"Sinceramente, \\str[121]...       \\w[90]",
-            "eres un pervertido incorregible...♥\""
+            "ahora mismo estoy muy avergonzada...\""
         ],
         "31": [
-            "Aunque me seguía regañando,",
-            "el movimiento de su mano no se detuvo en ningún momento."
+            "Aunque me regaña con la boca,",
+            "hay algo de alegría en su voz."
         ],
         "32": [
-            "Como respondiendo a su cariño,",
-            "la punta de mi miembro comenzó a palpitar con violencia."
+            "Como si respondiera a eso,",
+            "los movimientos de la mano de \\str[120] se vuelven cada vez más intensos..."
         ],
         "33": [
             "\\{¡E-Estoy al límite...!"
@@ -747,15 +747,14 @@
         ],
         "37": [
             "Tomada completamente por sorpresa,",
-            "\\str[120] vio cómo chorros blancos y espesos",
-            "salpicaban por todas partes sobre sus pequeñas manos."
+            "\\str[120] quedó bañada por todo el cuerpo con el espeso semen que brotó."
         ],
         "38": [
             "\\nl< >\"Uweh... ¡mis manos están todas pegajosas...!\""
         ],
         "39": [
             "\"Tranquila... ",
-            "solo... déjame ayudarte a limpiarte...\""
+            "¡Es la prueba de lo bien que \\str[121] me hizo sentir!\""
         ],
         "40": [
             "Ante este repentino giro de los acontecimientos, se quedó aturdida un instante.",
@@ -853,12 +852,11 @@
             "No puedo cargarla con más peso del que ya tiene."
         ],
         "62": [
-            "\\nl< >\"\\str[121], volviste a disparar tanto otra vez...",
-            "¡mira todo el desastre que hiciste en mis manos...!\""
+            "\\{ Bien, hasta aquí. ¡Volvamos!"
         ],
         "63": [
-            "Le limpié las manos cuidadosamente con agua tibia,",
-            "sonriendo con ternura ante sus pequeños pucheros."
+            "\\nl< >\"\\str[121], volviste a disparar tanto otra vez...",
+            "¡mira todo el desastre que hiciste en mis manos...!\""
         ]
     },
     "11": {
@@ -1046,7 +1044,7 @@
             "\\nl< >\"...E-Entonces, ¿qué hacemos?\""
         ],
         "9": [
-            "Sólo usa tu mano.",
+            "Solo usa tu mano.",
             "Si sigues acariciándolo, saldrá..."
         ],
         "10": [
@@ -1116,7 +1114,7 @@
         ],
         "27": [
             "\\nl< >\"...Bien, lo entiendo... \\w[60]",
-            "Sólo por esta vez, te ayudaré..."
+            "Solo por esta vez, te ayudaré..."
         ],
         "28": [
             "Supongo que el soborno funcionó",
@@ -1130,7 +1128,7 @@
             "claramente no tengo ni idea de este tipo de cosas."
         ],
         "31": [
-            "Sólo su suave y cálida palma agarrándome fue suficiente.",
+            "Solo su suave y cálida palma agarrándome fue suficiente.",
             "para hacerme palpitar de emoción."
         ],
         "32": [
@@ -1227,7 +1225,7 @@
         ],
         "1": [
             "Como si pudiera hacerme un pequeño hueco para ver",
-            "este ángulo al que sólo yo podía acceder—",
+            "este ángulo al que solo yo podía acceder—",
             "siempre y cuando lo gestione con cuidado y no lo estropee",
             "insonorización o impermeabilización… entonces podría—",
             "\\{Jejejeje~~~~~"
@@ -1276,7 +1274,7 @@
             "¡Parece que estará listo para empezar mañana!"
         ],
         "10": [
-            "Por supuesto, sólo hago esto por preocupación",
+            "Por supuesto, solo hago esto por preocupación",
             "¡Por la salud y el bienestar de \\str[120]!",
             "¡Ciertamente no es por nada raro!"
         ],
@@ -1311,7 +1309,7 @@
             "Partida"
         ],
         "5": [
-            "Bueno entonces... sólo un vistazo rápido..."
+            "Bueno entonces... solo un vistazo rápido..."
         ],
         "6": [
             "La silueta de \\str[120] es claramente visible a través de",
@@ -1496,8 +1494,7 @@
             "\\str[121] definitivamente no está aquí para hacer nada malo.\""
         ],
         "15": [
-            "\\{\"Solo quería vigilar",
-            "¡Mi adorable hermanita de las sombras! "
+            "\\{\"Solo quería vigilar a mi adorable \\str[120] desde las sombras.\""
         ],
         "16": [
             "Así es, ¡es solo un chequeo de salud! "
@@ -1552,8 +1549,7 @@
             "¡Voy a bañarme, así que sal ya!\""
         ],
         "30": [
-            "\\nl< >\\{",
-            "¡¡De ninguna manera! ¡str[121], idiota! "
+            "\\nl< >\\{ \"¡De ninguna manera! ¡\\str[121], idiota!\""
         ],
         "31": [
             "Me empujó fuera del baño \\str[120]. \\w[30]",
@@ -1564,7 +1560,7 @@
             "¡¡Donde morirá si no ve desnudez……!!\""
         ],
         "33": [
-            "Fue sólo una excusa al azar que se me ocurrió",
+            "Fue solo una excusa al azar que se me ocurrió",
             "Pero aún así logré hacer una expresión de dolor convincente."
         ],
         "34": [
@@ -1702,7 +1698,7 @@
         "13": [
             "\\str[120] caminó obedientemente hacia mí.",
             "Como todavía se estaba bañando, ",
-            "Ella sólo tenía una toalla enrollada sin apretar alrededor de ella",
+            "Ella solo tenía una toalla enrollada sin apretar alrededor de ella",
             "su cuerpo desprendía un aroma a gel de baño mezclado con vapor."
         ],
         "14": [
@@ -1809,7 +1805,7 @@
         "41": [
             "\\str[120] de repente se deslizó justo frente a mí,",
             "cayendo de cara al suelo—",
-            "Parecía doloroso sólo verla..."
+            "Parecía doloroso solo verla..."
         ],
         "42": [
             "\\{\"¡Ah! ¿Estás...?",

@@ -171,7 +171,7 @@
             "Temas casuales"
         ],
         "43": [
-            "\\nl< >\"¡Qué ganas tengo de tomarme un poco de leche con fresa después del baño~\""
+            "\\nl< >\"¡Qué ganas tengo de tomarme un poco de leche con fresa después del baño~!\""
         ],
         "44": [
             "\\nl< >\"\\str[121], ¿se te han tonificado los músculos?\""
@@ -233,7 +233,7 @@
         ],
         "59": [
             "\\nl< >\"\\str[121]... siempre estás pensando en ese tipo de cosas.",
-            "Es realmente preocupante, ¿sabes...\""
+            "Es realmente preocupante, ¿sabes...?\""
         ],
         "60": [
             "Tras enjuagarnos brevemente, como un títere sin alma,",
@@ -262,10 +262,10 @@
         "2": [
             "Antes de que pudiera decir nada, ",
             "sus muslos comenzaron a moverse, lenta y suavemente, hacia adelante y hacia atrás,",
-            "El roce de nuestra piel",
+            "el roce de nuestra piel",
             "cada vez más claro con cada movimiento",
             "y podía sentir el sutil ritmo y la calidez de su",
-            "su cuerpo apretándose y soltándose alrededor de mi brazo."
+            "cuerpo apretándose y soltándose alrededor de mi brazo."
         ],
         "3": [
             "Su repentina y atrevida acción me dejó momentáneamente nervioso",
@@ -1611,12 +1611,11 @@
         ],
         "19": [
             "\\nl< >\"...¿Aún no está listo?",
-            "El agua se va a enfriar...\""
+            "\\str[121], ¡qué lento vas~!\""
         ],
         "20": [
-            "¡Venirme sobre ella!",
-            "Acelerar más",
-            "Parar"
+            "¡Correrme!",
+            "¡Aguantar!"
         ],
         "21": [
             "\"...¡S-Sí! ¡Ya casi está listo...!\"",
@@ -1629,11 +1628,11 @@
         ],
         "23": [
             "\\nl< >\"¡Kya...! ¡¿Está caliente...?!",
-            "¿Qué clase de jabón es este...?\""
+            "¿E-Este es el 'gel de baño especial' del que hablabas..., \\str[121]?\""
         ],
         "24": [
-            "\"¡Jajaja... sí~! ¡Es una loción hidratante de alta gama!\"",
-            "respondí fingiendo serenidad mientras limpiaba el desastre."
+            "\"¡Jajaja... así es~!?\"",
+            "\"¿A que está un poco caliente? ¡Es una mezcla especial!\""
         ],
         "25": [
             "Sintiéndome culpable, vertí agua tibia rápidamente,",
@@ -1819,7 +1818,7 @@
         ],
         "61": [
             "\"Buena chica, buena chica~ Lo hiciste genial...\"",
-            "Le acaricié la cabeza con cariño y satisfacción."
+            "Ahora, todo lo que tienes en la boca... trágatelo entero."
         ],
         "62": [
             "\\nl< >\"¿¡Mngh!? Wuu-wuu...\"",
@@ -2248,7 +2247,7 @@
             "¡Deja de jugar con el champú!\""
         ],
         "20": [
-            "\\nl< >\"El champú se ha acabado muy rápido últimamente...",
+            "\\nl< >\"¡El champú se ha acabado muy rápido últimamente—",
             "así que de verdad fue culpa tuya, \\str[121]!\""
         ],
         "21": [
@@ -2495,7 +2494,7 @@
             "\\w[180]"
         ],
         "29": [
-            "\\nl< >\"Nnf~♥ Mmh~~♥ ¡M-me voyyy~♥♥\""
+            "\\nl< >\"Nnf~♥ Mmh~~♥ ¡M-me voyyy~♥♥!\""
         ],
         "30": [
             "Impulsado por una excitación aún mayor, ",
@@ -2578,7 +2577,7 @@
         ],
         "21": [
             "\\nl< >\"\\str[121]... lo sabía...",
-            "Llevas un rato... pensando en cosas tan lascivas, ¿verdad...\""
+            "Llevas un rato... pensando en cosas tan lascivas, ¿verdad...?\""
         ],
         "22": [
             "\"Eso también es culpa tuya, \\str[120], ¿no? ",
@@ -2708,13 +2707,13 @@
         ],
         "7": [
             "\\nl< >\"¡Ahwa, ahwahwahwahwah! \\w[30]",
-            "\\¿¡Las bolas de str[121] se están volviendo aún más brillantes!!?\" \\w[30]"
+            "¿¡Las bolas de \\str[121] se están volviendo aún más brillantes!?\" \\w[30]"
         ],
         "8": [
-            "《Ritual de contrato demoníaco: ",
-            "La maldición absoluta del humano de corazón puro =",
-            "¡Desde hoy, tu vida es el modo infierno!》",
-            "Has sido maldecido— (Ciallo～(∠・ω< )⌒☆)"
+            "《Ritual del contrato demoníaco:",
+            "maldición absoluta al humano de corazón puro =",
+            "Desde hoy, tu vida es modo infierno》!!",
+            "Ya estás maldito— (Ciallo～(∠・ω< )⌒☆)"
         ],
         "9": [
             "En ese momento, ",
@@ -2731,7 +2730,7 @@
             "tragando todo el espacio en un instante..."
         ],
         "12": [
-            "\\nl< >\"\\str[121]¡¿se está convirtiendo en luz?\""
+            "\\nl< >\"\\str[121] ¡se está convirtiendo en luz!!?\""
         ],
         "13": [
             "En el vacío blanco puro donde no se veía nada, ",

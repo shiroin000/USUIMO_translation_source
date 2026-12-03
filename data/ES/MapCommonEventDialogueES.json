@@ -122,7 +122,9 @@
         "unlockCondition": "Requisitos: ",
         "howToObtain": "Se obtiene de: ",
         "traceControls": "Arrastra para recorrer la línea temporal · Rueda / pellizco para ampliar o reducir",
-        "readMoreControls": "Desplázate o desliza hacia arriba/abajo para leer"
+        "readMoreControls": "Desplázate o desliza hacia arriba/abajo para leer",
+        "viewEffectDescription": "Ver descripción del efecto",
+        "viewCompendiumDescription": "Ver información del compendio"
     },
     "magicCamera": {
         "record": "Grabar Vídeo",
@@ -603,7 +605,7 @@
     },
     "cookingSystem": {
         "0": [
-            "\\ii[\\v[\\v[85]]]está listo. ¿Qué hago?"
+            "\\ii[\\v[85]] está listo. ¿Qué hago?"
         ],
         "1": [
             "Cambiarlo",
@@ -777,7 +779,7 @@
         ],
         "10": [
             "Sniff sniff… sniff sniff…",
-            "T¿Ese olor… es comida?"
+            "Ese olor… ¿es comida?"
         ],
         "11": [
             "¡¡El olor a comida!!"
