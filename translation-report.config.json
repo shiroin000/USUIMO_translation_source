@@ -11,8 +11,8 @@
     "ES": {
       "label": "Spanish",
       "nativeLabel": "Español",
-      "baseCommit": "7c1de8ad21b5158c720f411da385017c9e5d17cf",
-      "baseNote": "Last repository revision that updated Spanish translation files"
+      "baseCommit": "131aa1786f631a6be7ccb602875c2c10e84e6e4f",
+      "baseNote": "Spanish review checkpoint after 1.5.1 sync (PR #85)"
     },
     "FR": {
       "label": "French",
