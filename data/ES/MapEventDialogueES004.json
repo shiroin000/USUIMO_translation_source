@@ -381,8 +381,8 @@
             "quizás deberías parar…\" \\w[210]\\^"
         ],
         "21": [
-            "\\nl< >\"¡Caray, no me toques por todas partes!\" \\w[240]",
-            "\\nl< >\"¡No soy tu juguete, lo sabes!\" \\w[120]\\^"
+            "\\nl< >\"¡Caray, no me toques por todas partes!\"  \\w[240]",
+            "¡No soy tu juguete, lo sabes!\"    \\w[120]\\^"
         ],
         "22": [
             "\\nl< >\"Uweh-eh-eh… \\str[121], \\w[150]",
@@ -2212,7 +2212,7 @@
             "\\str[120] escuchaba distraídamente, como si estuviera soportando algo."
         ],
         "14": [
-            "\\nl< >\"—¡Onii-chaaaan~!\""
+            "\\nl< >\"¡\\str[121]~!\""
         ],
         "15": [
             "¡Anímate, \\str[120]!"
@@ -2847,8 +2847,8 @@
         ],
         "37": [
             "\\nl< >\"Esa es la medicina que has estado buscando ",
-            "todo este tiempo, ¿verdad? \\w[90]\"",
-            "¿Estás preocupado por mí, \\str[121]?"
+            "todo este tiempo, ¿verdad?   \\w[90]",
+            "¿Estás preocupado por mí, \\str[121]?\""
         ],
         "38": [
             "De repente, ella tomó la mano ",
