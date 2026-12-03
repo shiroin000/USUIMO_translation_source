@@ -122,7 +122,9 @@
     "howToObtain": "获取途径：",
     "unlockTime": "第%1天 · %2",
     "traceControls": "拖拽浏览时间线 · 滚轮 / 双指捏合缩放时间线视图",
-    "readMoreControls": "滚轮 / 上下滑动进行阅读"
+    "readMoreControls": "滚轮 / 上下滑动进行阅读",
+    "viewEffectDescription": "查看效果描述",
+    "viewCompendiumDescription": "查看图鉴描述"
   },
   "magicCamera": {
     "record": "录制视频",

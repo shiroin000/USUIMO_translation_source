@@ -122,7 +122,9 @@
     "unlockCondition": "Requirements: ",
     "howToObtain": "Obtained From: ",
     "traceControls": "Drag to browse the timeline · Scroll / Pinch to zoom the timeline",
-    "readMoreControls": "Scroll / Swipe up or down to read"
+    "readMoreControls": "Scroll / Swipe up or down to read",
+    "viewEffectDescription": "View Description",
+    "viewCompendiumDescription": "View Compendium Info"
   },
   "magicCamera": {
     "record": "Record Video",

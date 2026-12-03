@@ -122,7 +122,9 @@
     "unlockCondition": "達成条件：",
     "howToObtain": "入手方法：",
     "traceControls": "ドラッグでタイムラインを移動 · ホイール / ピンチ操作でタイムラインを拡大・縮小",
-    "readMoreControls": "ホイール / 上下スワイプで閲覧"
+    "readMoreControls": "ホイール / 上下スワイプで閲覧",
+    "viewEffectDescription": "効果説明を見る",
+    "viewCompendiumDescription": "図鑑説明を見る"
   },
   "magicCamera": {
     "record": "動画撮影",

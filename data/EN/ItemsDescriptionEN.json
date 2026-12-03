@@ -4221,6 +4221,32 @@
     ],
     "ability": ""
   },
+  "486": {
+    "name": [
+      "Demon's Curse"
+    ],
+    "recallEventName": [
+      "Ah— it really is my balls that are glowing—"
+    ],
+    "subtitle": [
+      "\\{\\c[2]《Demonic Contract Ritual: Purehearted Human’s Absolute Curse =",
+      "From Today, Your Life Is Hell Mode》!!",
+      "You’ve been cursed— (Ciallo～(∠・ω< )⌒☆)"
+    ],
+    "ability": ""
+  },
+  "487": {
+    "name": [
+      "\\str[120]'s Cooking"
+    ],
+    "recallEventName": [
+      "I’ll handle dinner tonight!"
+    ],
+    "subtitle": [
+      "\\{\"\\str[121], just sit nicely at the table and wait for the food to be ready!\""
+    ],
+    "ability": ""
+  },
   "500": {
     "name": [
       "Hidden Quest Guide"

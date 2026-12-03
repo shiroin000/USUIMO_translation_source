@@ -355,8 +355,8 @@
     "majorUpdateFailed": [
       "Major version update failed!",
       "Error code: ${}",
-      "Please try logging in for verification and start the update again,",
-      "or send this screenshot to our Discord server for assistance!"
+      "Please log out on the login screen first (skip this if it already shows you as logged out), then log in again to verify and start the update.",
+      "If it still fails, send this screenshot to our Discord server for assistance!"
     ]
   },
   "cloudSave": {
@@ -505,5 +505,9 @@
     "- Switch to another network (a different Wi-Fi or a mobile hotspot), or use a VPN, then try again",
     "- The connection to the update server (nlch.io) can be slow or drop at peak hours; try again later",
     "If it keeps failing, you can also download the latest version manually from the platform where you purchased the game."
+  ],
+  "majorUpdateReloginHint": [
+    "This update attempt has used up your login credentials, so you have been logged out automatically.",
+    "Please log in and verify again before retrying the update."
   ]
 }
