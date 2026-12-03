@@ -1546,9 +1546,10 @@
             "Me quedé tan sorprendido que apenas pude echarle un buen vistazo."
         ],
         "29": [
-            "\\nl< >\"¡Está bien, ya es suficiente!",
-            "\\str[121] terminó su chequeo de salud, ¿verdad?",
-            "¡Me voy a bañar ahora, así que sal ya!"
+            "\\nl< >\"¡Bien, ya es suficiente!",
+            "Ya has mirado bastante para tu 'chequeo de salud', ",
+            "¿verdad, \\str[121]?",
+            "¡Voy a bañarme, así que sal ya!\""
         ],
         "30": [
             "\\nl< >\\{",

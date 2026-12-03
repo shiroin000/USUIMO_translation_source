@@ -284,8 +284,8 @@
             "—¿De verdad funcionará? En fin, intentémoslo..."
         ],
         "ability": [
-            "Prácticas completadas: \\{\\c[6]${$gameActors.actor(1).skillMasteryUses(26)}\\c[0]",
-            "El daño de ataque base de las armas cuerpo a cuerpo aumentó en \\c[6]${Math.ceil(1.8**$gameActors.actor(1).skillMasteryLevel(26))}%"
+            "Prácticas de esgrima completadas: ${QJ.MPMZ.tl.playerSwordsmanshipTraining(1)}",
+            "Al usar armas cuerpo a cuerpo, el ataque físico aumenta hasta ${QJ.MPMZ.tl.playerSwordsmanshipTraining(2)} de su valor base"
         ]
     },
     "53": {
