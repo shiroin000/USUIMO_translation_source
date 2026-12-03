@@ -132,7 +132,7 @@
             "\"He vuelto.\""
         ],
         "1": [
-            "\\nl< >\"\\str[121]? Has vuelto temprano hoy.\""
+            "\\nl< >\"¿\\str[121]? Has vuelto temprano hoy.\""
         ],
         "2": [
             "\"Sí, me sentía un poco cansado hoy,",
@@ -188,7 +188,7 @@
             "y como se sintió tan bien, me quedé dormido…"
         ],
         "17": [
-            "\\nl< >\"\\str[121]? Llegaste muy temprano a casa hoy.\""
+            "\\nl< >\"¿\\str[121]? Llegaste muy temprano a casa hoy.\""
         ],
         "18": [
             "\\nl< >\"Bienvenido de nuevo, \\str[121].\""
@@ -738,7 +738,7 @@
             "\\nl< >«¡Kyaa...! E-espera... ¡¿Uah?!»"
         ],
         "54": [
-            "«Jejeje...! Ahora sí que te he atrapado, ¿eh?»"
+            "«¡Jejeje...! Ahora sí que te he atrapado, ¿eh?»"
         ],
         "55": [
             "Me levanté orgulloso con \\str[120] en brazos.",
@@ -1467,11 +1467,11 @@
             "pasos apresurados bajando las escaleras."
         ],
         "22": [
-            "…¡Guau, tan rápido?"
+            "…¿Guau, tan rápido?"
         ],
         "23": [
-            "\\nl< >\"\\str[121]!?",
-            "Has vuelto muy temprano hoy—\""
+            "\\nl< >\"¿\\str[121]!?",
+            "Has vuelto muy temprano hoy-\""
         ],
         "24": [
             "Probablemente porque vino corriendo",

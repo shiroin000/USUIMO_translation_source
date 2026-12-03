@@ -421,7 +421,7 @@
             "O-Okay... Voy a tratar de...\"       \\w[210]"
         ],
         "34": [
-            "\\nl< >\"H-Haré lo mejor que pueda...!",
+            "\\nl< >\"¡H-Haré lo mejor que pueda...!",
             "ho...  ho...                   \\w[120]",
             "¿Esto te hace sentir bien?\"     \\w[120]"
         ],
@@ -1667,9 +1667,9 @@
             "\\str[120] por fin se dio cuenta de que algo iba mal—"
         ],
         "30": [
-            "\\nl< >\"\\str[121], de verdad estás muy raro...!       \\w[60]",
+            "\\nl< >\"¡\\str[121], de verdad estás muy raro...!       \\w[60]",
             "Llevas un buen rato haciendo ruidos extraños, ",
-            "¿qué se supone que—\"",
+            "¿qué se supone que-\"",
             "\\w[90]\\^"
         ],
         "31": [
@@ -2245,7 +2245,7 @@
             "Ya estoy limpia, es hora de salir."
         ],
         "19": [
-            "\\nl< >\"\\str[121]!? ",
+            "\\nl< >\"¿\\str[121]!? ",
             "¡Deja de jugar con el champú!\""
         ],
         "20": [

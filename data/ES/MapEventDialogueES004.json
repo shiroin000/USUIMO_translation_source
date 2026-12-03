@@ -820,7 +820,7 @@
             "\"¿Que no voy a poder hacer cosas verdes con \\str[120]...? ¡No, eso no lo quiero—\""
         ],
         "31": [
-            "\\nl< >\"¡Kyaaa!? ¡\\str[121], p-por qué gritas de repente!?\""
+            "\\nl< >\"¡Kyaaa!? ¡\\str[121], ¿p-por qué gritas de repente?!\""
         ],
         "32": [
             "Cuando me agarré la cabeza y solté un grito desgarrador en la esquina,",
@@ -1866,7 +1866,7 @@
             "No lo recuerdo"
         ],
         "32": [
-            "\\nl< >\"\\str[121] cuando era pequeño?",
+            "\\nl< >\"¿\\str[121] cuando era pequeño?",
             "Ojalá hubiera podido ver al pequeño \\str[121]~\""
         ],
         "33": [
@@ -2142,7 +2142,7 @@
             "Hablé con \\str[120] sobre la vida diaria de los aventureros."
         ],
         "10": [
-            "\"¿Sabías que hay hongos que realmente pueden correr!\"",
+            "\"¿Sabías que hay hongos que realmente pueden correr?\"",
             "Le conté a \\str[120] sobre los extraños monstruos que encontré en el Abismo."
         ],
         "11": [
@@ -2638,7 +2638,7 @@
             "¿Puedo hacer una petición?\""
         ],
         "20": [
-            "\"Sí, \\str[121] dirá que sí a todo!\""
+            "\"¡Sí, \\str[121] dirá que sí a todo!\""
         ],
         "21": [
             "\\nl< >\"No vuelvas a casa toda golpeada mañana…\""
