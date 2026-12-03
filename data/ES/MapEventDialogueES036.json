@@ -5,7 +5,7 @@
             "el Señor Demonio fue derrotado por el Héroe."
         ],
         "1": [
-            "El otrora famoso Héroe y Sabio,",
+            "El otrora [en otro tiempo] famoso Héroe y Sabio,",
             "sus leyendas ahora no son más",
             "que cuentos de hadas que los adultos usan para regañar a los niños."
         ],
@@ -220,6 +220,204 @@
             "Luego, como huyendo de alguna oscura premonición, ",
             "se sentó de nuevo en su silla y se sumergió ",
             "en su investigación una vez más."
+        ]
+    },
+    "6": {
+        "1": [
+            "—Al final, padre se marchó y nos dejó atrás."
+        ],
+        "2": [
+            "Los experimentos apenas acababan de empezar a dar frutos.",
+            "Y se fue, dejándonos a nosotros y un montón de trabajo a medias."
+        ],
+        "3": [
+            "Qué hombre tan irresponsable...",
+            "Nunca llegaba a tiempo cuando más lo necesitábamos.",
+            "...Con mamá pasó lo mismo."
+        ],
+        "4": [
+            "—¿Y qué será de ella ahora?",
+            "¿Podré terminar los experimentos yo solo?"
+        ],
+        "5": [
+            "\\nl<\\str[121]>«...Ahora solo quedamos nosotros dos, ¿eh?»"
+        ],
+        "6": [
+            "\\nl<\\str[121]>«Pero no pasa nada.",
+            "A partir de ahora yo cuidaré de ti.»"
+        ],
+        "7": [
+            "\\nl<\\str[121]>«La comida, las medicinas...",
+            "ya me las arreglaré yo.»"
+        ],
+        "8": [
+            "\\nl< >«...¿Tú sabes hacer medicinas, \\str[121]?»"
+        ],
+        "9": [
+            "\\nl<\\str[121]>«...N-no mucho. Todavía no.",
+            "¡Pero he visto a mi maestro trabajar todos los días!",
+            "¡Hay registros de experimentos! ¡Y cuadernos!",
+            "¡Si aprendo de ellos, al final lo entenderé!»"
+        ],
+        "10": [
+            "\\nl< >«...Pero aún eres un niño.»"
+        ],
+        "11": [
+            "\\nl<\\str[121]>«Tú también eres una niña, ¿sabes...?",
+            "En momentos así, al menos di: «Entonces te lo dejo a ti, Onii-chan».»"
+        ],
+        "12": [
+            "\\nl< >«...¿Por qué?»"
+        ],
+        "13": [
+            "\\nl< >«...¿Por qué te esfuerzas tanto?»"
+        ],
+        "14": [
+            "\\nl<\\str[121]>«¿Cómo que por qué...? Todavía no te has curado.",
+            "No puedo dejarte tirada a ti también.",
+            "Si lo hiciera, sería igual que él.»"
+        ],
+        "15": [
+            "\\nl<\\str[121]>«...Los experimentos que él no pudo terminar, los continuaré yo.",
+            "¡Encontraré la forma de curarte!»"
+        ],
+        "16": [
+            "\\nl<\\str[121]>«Además, no querrás quedarte en esta habitación para siempre, ¿no?",
+            "¡Yo no aguantaría ni dos o tres días!",
+            "¡Algún día seré aventurero y exploraré el Abismo!»"
+        ],
+        "17": [
+            "\\nl< >«...¿Está mal quedarse aquí?»"
+        ],
+        "18": [
+            "\\nl<\\str[121]>«No es que esté mal, pero...",
+            "¿No te aburres de ver las mismas cosas todos los días?»"
+        ],
+        "19": [
+            "\\nl< >«...Hay comida y libros que leer.",
+            "Todavía me quedan muchos libros sin terminar.»"
+        ],
+        "20": [
+            "\\nl<\\str[121]>«Ehh, ¿qué tiene de divertido leer todo el día?",
+            "¡Solo de pensar en estar sentado tanto rato me pongo nervioso!»"
+        ],
+        "21": [
+            "\\nl< >«...Los libros lo contienen todo.»"
+        ],
+        "22": [
+            "\\nl<\\str[121]>«Pero eso es solo lo que alguien escribió, ¿no?",
+            "¡Tienes que verlo con tus propios ojos para saber si es verdad!»"
+        ],
+        "23": [
+            "\\nl<\\str[121]>«Ah, por cierto, ¿lo sabías?",
+            "¡En lo más profundo del Abismo hasta hay un mar!»"
+        ],
+        "24": [
+            "\\nl<\\str[121]>«Está bajo tierra, pero dicen que es tan grande",
+            "¡que no se ve dónde termina!",
+            "¡Y el agua brilla!",
+            "¡Centellea por todas partes, más bonito que las estrellas del cielo!»"
+        ],
+        "25": [
+            "\\nl< >«...Bajo tierra no hay sol.»"
+        ],
+        "26": [
+            "\\nl<\\str[121]>«¡Exacto! No hay sol ni luna,",
+            "pero el mar brilla. ¿No es increíble?»"
+        ],
+        "27": [
+            "\\nl< >«...¿Por qué brilla?»"
+        ],
+        "28": [
+            "\\nl<\\str[121]>«¡No lo sé!",
+            "Quizá hay algo en el agua.",
+            "Puede que peces que brillan...",
+            "¡Por eso quiero bajar y verlo!»"
+        ],
+        "29": [
+            "\\nl<\\str[121]>«Además, es el mar del Abismo.",
+            "¡Quién sabe qué más habrá ahí!",
+            "¡Puede que hasta exista un Señor del Río que nadie ha visto!»"
+        ],
+        "30": [
+            "\\nl<\\str[121]>«Yo ni siquiera sé pescar un pez normal,",
+            "¡así que tengo aún más curiosidad por saber cómo es el Señor del Río!",
+            "¡Ojalá pudiera verlo con mis propios ojos!»"
+        ],
+        "31": [
+            "\\nl< >«...¿Cómo es un mar que brilla?»"
+        ],
+        "32": [
+            "\\nl<\\str[121]>«Dicen que brilla por todas partes,",
+            "desde la orilla hasta muy lejos.",
+            "Cuando las olas se mueven, las luces también se mecen,",
+            "¡como si todas las estrellas del cielo hubieran caído al agua!»"
+        ],
+        "33": [
+            "\\nl<\\str[121]>«Y no es solo una página de un libro de cuentos.",
+            "¡Mires a la derecha o a la izquierda, está en todas partes!",
+            "¡Seguro que no sabrías dónde mirar primero!»"
+        ],
+        "34": [
+            "\\nl< >«...Luz por todas partes.»"
+        ],
+        "35": [
+            "\\nl<\\str[121]>«¡Sí! Puedes acercarte,",
+            "quitarte los zapatos y quedarte en la parte poco profunda.",
+            "¡Cuando llega una ola, las luces corren hasta tus pies!»"
+        ],
+        "36": [
+            "\\nl<\\str[121]>«El agua está fresquita y bajo tus pies hay arena suave.",
+            "Cuando la ola se retira, la arena se mueve con ella,",
+            "¡y si no te mantienes firme, los pies se hunden un poco!»"
+        ],
+        "37": [
+            "\\nl<\\str[121]>«Luego llega la siguiente ola,",
+            "centelleando, fluyendo justo entre tus dedos...",
+            "¡como si estuvieras de pie entre las estrellas!»"
+        ],
+        "38": [
+            "\\nl< >«...Quiero tocarlo.»"
+        ],
+        "39": [
+            "\\nl<\\str[121]>«¡Pues hazlo!",
+            "Puedes recogerlo con las manos y ver qué son esas luces.",
+            "¡Ah, llevemos también un frasco!",
+            "¡Quizá podamos traernos un poco a casa!»"
+        ],
+        "40": [
+            "\\nl< >«...¿Puedo ir yo también?»"
+        ],
+        "41": [
+            "\\nl<\\str[121]>«¡Claro! Cuando te cures, iremos juntos.",
+            "Así que venga, ¡ten algo que esperar!",
+            "¡Ahí fuera hay más cosas que lo mismo de todos los días!»"
+        ],
+        "42": [
+            "\\nl< >«...¿Cuándo?»"
+        ],
+        "43": [
+            "\\nl<\\str[121]>«Eso... tendrás que esperar un poco.",
+            "Primero tengo que aprender a hacer medicinas y encontrar el camino hasta allí...»"
+        ],
+        "44": [
+            "\\nl<\\str[121]>«En fin, ¡iré a buscarte cuando todo esté listo!",
+            "Lo veremos juntos, en vez de solo oír hablar de ello.»"
+        ],
+        "45": [
+            "\\nl< >«...Lleva un frasco.»"
+        ],
+        "46": [
+            "\\nl<\\str[121]>«¡Ya lo sé, no me olvidaré!»"
+        ],
+        "47": [
+            "\\nl< >«...Es una promesa.»"
+        ],
+        "48": [
+            "\\nl<\\str[121]>«¡Sí, es una promesa!»"
+        ],
+        "49": [
+            "\\c[10]«Esta promesa no debe olvidarse jamás.»"
         ]
     }
 }

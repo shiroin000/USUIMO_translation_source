@@ -39,12 +39,28 @@
             "¿Es un conejo... o un bollo...?"
         ],
         "ability": [
-            ""
+            "Facilita obtener más cápsulas de la máquina de gacha",
+            "Aumenta la probabilidad de obtener objetos raros en el gacha"
+        ]
+    },
+    "4": {
+        "name": [
+            "Botas de cazador"
+        ],
+        "subtitle": "",
+        "description": [
+            "Botas fabricadas con cuero grueso y suelas de madera,",
+            "forradas con una suave capa de piel para amortiguar cada paso",
+            "Moverse en silencio es el primer paso de un cazador"
+        ],
+        "ability": [
+            "Aumenta la velocidad de movimiento mientras tensas el arco",
+            "Otorga el efecto de la habilidad \\ss[10] mientras esté equipado"
         ]
     },
     "5": {
         "name": [
-            "Guantes de seguridads"
+            "Guantes de seguridad"
         ],
         "subtitle": "",
         "description": [
@@ -68,7 +84,7 @@
         ],
         "ability": [
             "Aumenta los HP. Mejora los efectos de recuperación de HP en un 25%",
-            "Otorga regeneración automática cuando está equipadod"
+            "Otorga regeneración automática cuando está equipado"
         ]
     },
     "7": {
@@ -147,14 +163,15 @@
             "Garras de Neko prestadas"
         ],
         "subtitle": [
-            " \"...Meow~?\""
+            "«...¿Miau~?»"
         ],
         "description": [
             "Garras de Neko ocultas dentro de un Slime de Neko, aparentemente infundidas",
             "Con espíritu felino. ¡Equiparlos aumenta tu agilidad!"
         ],
         "ability": [
-            "Aumenta el poder de ataque y la velocidad de ataque"
+            "Aumenta la potencia de ataque y la velocidad de ataque",
+            "Reduce el daño por caída un 30%"
         ]
     },
     "13": {
@@ -162,14 +179,15 @@
             "Patas de Neko prestadas"
         ],
         "subtitle": [
-            " \"...Meow~?\""
+            "«...¿Miau~?»"
         ],
         "description": [
             "Patas de Neko ocultas dentro de un Slime de Neko, aparentemente infundidas",
             "Con espíritu felino. ¡Equiparlos aumenta tu agilidad!"
         ],
         "ability": [
-            "Aumenta la velocidad de ataque y movimiento, reduce el tiempo de recuperación de Senpo."
+            "Aumenta la velocidad de ataque y de movimiento, reduce el tiempo de recarga de Senpo",
+            "Reduce el daño por caída un 30%"
         ]
     },
     "14": {
@@ -267,7 +285,7 @@
     },
     "21": {
         "name": [
-            "Armadura de caballer"
+            "Armadura de caballero"
         ],
         "subtitle": "",
         "description": [
@@ -284,7 +302,7 @@
         ],
         "subtitle": "",
         "description": [
-            "La armadura estándar de los caballeros de la corte. Su diseño ornamentado y robust",
+            "La armadura estándar de los caballeros de la corte. Su diseño ornamentado y robusto",
             "simboliza su adhesión al código caballeresco"
         ],
         "ability": [
@@ -431,7 +449,9 @@
         "name": [
             "Puñetazo Neko"
         ],
-        "subtitle": "",
+        "subtitle": [
+            "«¡Hyaa—!! ¡No te metas conmigo, miau!»"
+        ],
         "description": [
             "\"¡Hyaa—!! ¡No te metas conmigo, nya!\"",
             "Guantes de pata de gato con acolchado suave, el arma preciada de cierta chica gato",
@@ -444,7 +464,7 @@
     },
     "33": {
         "name": [
-            "Apple Headgear"
+            "Casco de manzana"
         ],
         "subtitle": "",
         "description": [
@@ -465,9 +485,7 @@
             "Incrustó una espada en un anillo. Es demasiado pequeña para usarla, ",
             "Pero seguro que realza la presencia de uno"
         ],
-        "ability": [
-            "Poder de ataque físico +15%"
-        ]
+        "ability": []
     },
     "35": {
         "name": [
@@ -494,7 +512,7 @@
             "Recoge con entusiasmo todos los objetos que caen, sin importar su valor"
         ],
         "ability": [
-            "Maneki Neko recoge automáticamente todo tipo de drops para ti",
+            "Maneki Neko recoge automáticamente todo tipo de objetos para ti",
             "Equipar varios solo aumentará el alcance de la recolección."
         ]
     },
@@ -522,7 +540,7 @@
             "Sin embargo, incluso con el vientre lleno de oro, su codicia no tiene límites"
         ],
         "ability": [
-            "Emite el aura de la Demanda de Mamon. Ahorro actual: \\c[6]${$gameSelfVariables.value([1, 110, 'deposit'])}\\c[0]yen!",
+            "Emite el aura de la Demanda de Mammon. Ahorro actual: \\c[6]${$gameSelfVariables.value([1, 110, 'deposit'])}\\c[0] yenes!",
             "Recauda dinero sin parar, devolviendo intereses cada 10 segundos"
         ]
     },
@@ -584,7 +602,7 @@
     },
     "43": {
         "name": [
-            "Insignia de los Guardianes de la Espadae"
+            "Insignia de los Guardianes de la Espada"
         ],
         "subtitle": [
             "\"¡Ustedes, los aventureros, me dan asco!",
@@ -633,7 +651,9 @@
         "name": [
             "Puño de Furia"
         ],
-        "subtitle": "",
+        "subtitle": [
+            "«La mano izquierda golpea fuerte; la derecha, más fuerte.»"
+        ],
         "description": [
             "Un poderoso puño mágico",
             "Hirviendo de una rabia desconocida, permanece firmemente apretada..."
@@ -686,7 +706,7 @@
             "¡Hasta que se convirtió en un cometa que cruzó el cielo!"
         ],
         "ability": [
-            "Cuando está completamente cargado, Senpo no tiene tiempo de reutilización y se mueve más rápidor",
+            "Cuando está completamente cargado, Senpo no tiene tiempo de reutilización y se mueve más rápido",
             "Una vez agotada la carga, se recargará automáticamente"
         ]
     },
@@ -701,6 +721,21 @@
         ],
         "ability": [
             "Atrae a las gaviotas que te roban las patatas fritas"
+        ]
+    },
+    "51": {
+        "name": [
+            "Guantes de cazador"
+        ],
+        "subtitle": "",
+        "description": [
+            "Guantes confeccionados con cuero curtido,",
+            "con puntas de los dedos reforzadas para un uso prolongado del arco",
+            "Los viejos cazadores creen que unos buenos guantes le dan ojos propios a las flechas"
+        ],
+        "ability": [
+            "Las flechas disparadas obtienen 2 impactos de penetración adicionales",
+            "Los disparos tienen una pequeña probabilidad de disparar múltiples flechas a la vez"
         ]
     },
     "52": {
@@ -729,7 +764,8 @@
             "Aún le otorga al usuario un poco de libertad respecto a la gravedad"
         ],
         "ability": [
-            "Reduce el daño por caída en un 66%"
+            "Reduce el daño por caída un 80%",
+            "El daño en área por caída aumenta un 100%"
         ]
     },
     "54": {
@@ -774,7 +810,7 @@
         ],
         "ability": [
             "Entra a la fuerza en Modo Sabio",
-            "Gana más afinidad al acariciar la cabeza de \\str[120]’s head"
+            "Gana más afinidad al acariciar la cabeza de \\str[120]"
         ]
     },
     "57": {
@@ -804,8 +840,8 @@
         ],
         "description": [
             "La preciada reliquia del mago caído. ",
-            "Un colgante elaborado a partir de una pequeña cantidad de Fragmento del Filósof ",
-            "Imbuido de un poder alquímico débil pero etern"
+            "Un colgante elaborado a partir de una pequeña cantidad de Fragmento del Filósofo ",
+            "Imbuido de un poder alquímico débil pero eterno"
         ],
         "ability": [
             "Aumenta el ataque mágico según el número de Fragmentos del Filósofo que tengas",
@@ -821,10 +857,7 @@
             "Un círculo maldito contaminado por magia oscura,",
             "Acosado por un rencor obstinado que roe la carne"
         ],
-        "ability": [
-            "Poder de ataque mágico +100%",
-            "Max HP -50%"
-        ]
+        "ability": []
     },
     "61": {
         "name": [
@@ -892,7 +925,7 @@
             "Protegen las articulaciones a la vez que mejoran la precisión del movimiento"
         ],
         "ability": [
-            "-12% de consumo de durabilidad del arm",
+            "-12% de consumo de durabilidad del arma",
             "Mayor velocidad de ataque y mayor daño combinado sin armas"
         ]
     },
@@ -939,6 +972,39 @@
             "Con 0 HP, permaneces activo un poco más antes de caer"
         ]
     },
+    "71": {
+        "name": [
+            "Cristal de permafrost"
+        ],
+        "subtitle": [
+            "\"Mi corazón se ha enfriado por completo,",
+            "tal vez ya no pueda volver a sentir alegría o tristeza en toda mi vida...\""
+        ],
+        "description": [
+            "Un cristal de poder mágico que emite un frío cortante.",
+            "Incluso en el calor más abrasador, se puede sentir su gélido aliento."
+        ],
+        "ability": [
+            "Inmunidad a los estados «En llamas» y «Golpe de calor»",
+            "Encanta las armas cuerpo a cuerpo y los arcos con hielo, dando a los ataques una probabilidad de infligir Congelación",
+            "Aumenta los efectos de frío y el daño por estallido al romper el estado Congelación de un enemigo"
+        ]
+    },
+    "72": {
+        "name": [
+            "Alas de cristal fantasmal"
+        ],
+        "subtitle": "",
+        "description": [
+            "Alas espirituales condensadas a partir de maná puro",
+            "Conocidas por provocar fenómenos físicos de forma espontánea,",
+            "son altamente valoradas como catalizadores alquímicos de alto nivel"
+        ],
+        "ability": [
+            "Reduce el daño por caída en un 40%",
+            "Al equiparse, aumenta la velocidad de lanzamiento y el poder mágico"
+        ]
+    },
     "73": {
         "name": [
             "Anillo de lava"
@@ -949,7 +1015,7 @@
             "Usarlo alivia el dolor tanto del frío como de las llamas"
         ],
         "ability": [
-            "Reduce enormemente la posibilidad de congelars",
+            "Reduce enormemente la posibilidad de congelarse",
             "Reduce la posibilidad de quemaduras"
         ]
     },
@@ -966,7 +1032,84 @@
             "permiten una comprensión más profunda del fuego cuando se estudia"
         ],
         "ability": [
-            "Fortalece el daño y la forma de la magia del elemento fuego"
+            "Aumenta la probabilidad de que los ataques de fuego inflijan Quemadura y amplía el alcance de las ondas de espada ardientes",
+            "Refuerza el daño y la forma de la magia de fuego"
+        ]
+    },
+    "75": {
+        "name": [
+            "Globo ocular de demonio"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un ojo extraído de un demonio. Todavía sigue observando.",
+            "Los demonios expertos en manipular mentes a menudo poseen la habilidad",
+            "de ver a través de las cosas. Quizás te permita notar detalles",
+            "que de otro modo pasarían desapercibidos..."
+        ],
+        "ability": [
+            "Revela objetos y caminos ocultos mientras esté equipado"
+        ]
+    },
+    "76": {
+        "name": [
+            "Mirada del Gobernante"
+        ],
+        "subtitle": [
+            "\"Te está observando—\""
+        ],
+        "description": [
+            "Un anillo maldito con el ojo del Gobernante incrustado",
+            "Su poder residual brota constantemente, dándole al portador la ilusión continua",
+            "de ser observado fríamente por una existencia desconocida"
+        ],
+        "ability": [
+            "Aumenta la velocidad de ataque y movimiento en zonas de agua o estado anegado",
+            "Aumenta la probabilidad de ser detectado por monstruos, pero también puede aterrorizarlos"
+        ]
+    },
+    "77": {
+        "name": [
+            "Plegaria de una doncella"
+        ],
+        "subtitle": [
+            "\"Pescado... tanto pescado... montones de salmón...\""
+        ],
+        "description": [
+            "Una plegaria ofrecida por una archidemonio obsesionada con comer salmón",
+            "Decir que puede distorsionar la realidad tal vez sea una exageración...",
+            "pero ella está genuina y seriamente esperando a que lleguen las ofrendas"
+        ],
+        "ability": [
+            "Mayor probabilidad de obtener \\ii[142] y \\ii[143]"
+        ]
+    },
+    "78": {
+        "name": [
+            "Gabardina de protección bendita"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una gabardina que según se cuenta usó el Gran Sabio en sus días de aventurero",
+            "La bendición otorgada por los espíritus en aquel entonces aún mora entre sus pliegues"
+        ],
+        "ability": [
+            "Atacar o conjurar con un báculo activa la bendición de los espíritus",
+            "Bajo la bendición, aumentan la velocidad de ataque, movimiento y defensa mágica"
+        ]
+    },
+    "79": {
+        "name": [
+            "Losa de demonio"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un fragmento restante de un portal demoníaco destruido",
+            "Al fin y al cabo es una creación demoníaca; aún conserva poder oscuro siendo un fragmento",
+            "...Pero sinceramente, ¿esta cosa no desatará una venganza demoníaca?"
+        ],
+        "ability": [
+            ""
         ]
     },
     "80": {
@@ -983,9 +1126,91 @@
             "Agranda a todos los sirvientes y realza sus atributos especiales"
         ]
     },
+    "81": {
+        "name": [
+            "Asistencia de Mistilteinn"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una espada de luz envuelta en ondas carmesí, que al parecer posee voluntad propia",
+            "Se ha vuelto mucho más dócil después de ser sometida a golpes,",
+            "pero si no le das de comer, se enfada y se declara en huelga..."
+        ],
+        "ability": [
+            "Ataca automáticamente a los enemigos cercanos como sirviente",
+            "Consume un \\ii[20] para despertar a Mistilteinn y activarlo durante 10 minutos",
+            "Mientras está activo, Mistilteinn se vuelve más agresivo y obtiene ataques adicionales",
+            "Cuando termina el estado activo, Mistilteinn ejecuta automáticamente un tajo giratorio antes de volver a su estado normal"
+        ]
+    },
+    "82": {
+        "name": [
+            "Corazón de víbora"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un anillo inquietante con forma de serpiente venenosa mordiéndose su propia cola",
+            "Su veneno circula eternamente en su interior, sin desvanecerse jamás",
+            "Al final, la serpiente ni siquiera se perdonó a sí misma, y su veneno se volvió eterno"
+        ],
+        "ability": [
+            ""
+        ]
+    },
+    "83": {
+        "name": [
+            "Núcleo del Guardián"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un núcleo de energía extraído del interior de un Gólem Guardián",
+            "Nadie sabe quién creó este gólem ni cuándo fue colocado aquí",
+            "Incluso lo que protegía... se ha perdido en la historia",
+            "Solo el cristal de energía mágica del núcleo sigue brillando intensamente hoy"
+        ],
+        "ability": [
+            "Mientras está equipado, otorga automáticamente una capa de escudo cada 10 minutos",
+            "Mientras el escudo está activo, aumenta la Defensa física en 24 adicionales",
+            "Mientras el escudo está activo, reduce la probabilidad de sufrir Veneno, Sangrado, Rayo, Quemadura o Congelación"
+        ]
+    },
+    "84": {
+        "name": [
+            "¡Ya casi es la hora!"
+        ],
+        "subtitle": [
+            "«Luguanluguanlulushijiandaole»"
+        ],
+        "description": [
+            "Un reloj de bolsillo que el Demonio de la Lujuria lleva siempre consigo",
+            "Para ser un demonio, es sorprendentemente puntual",
+            "Parece que el instante en que las agujas marcan la hora exacta le resulta especialmente especial..."
+        ],
+        "ability": [
+            "Mientras está equipado, el tiempo parece pasar más rápido",
+            "Sin embargo, al comenzar cada hora, el tiempo parece ralentizarse"
+        ]
+    },
+    "85": {
+        "name": [
+            "Diver Meow"
+        ],
+        "subtitle": [
+            "\"A Diver Meow le gustan los matorrales espesos y las pequeñas criaturas que viven en ellos\""
+        ],
+        "description": [
+            "Una cosa innombrable con forma de gato",
+            "Siempre le ha gustado acechar en las sombras. Ahora se ha instalado en la sombra de un humano como sirviente"
+        ],
+        "ability": [
+            "Soporta el 10% del daño que recibiría el portador",
+            "Ataca automáticamente a los enemigos que se acercan al portador",
+            "Sus tentáculos de sombra tienen una probabilidad de infligir Ceguera"
+        ]
+    },
     "100": {
         "name": [
-            "Unit I Nexus"
+            "Nexo Unidad I"
         ],
         "subtitle": "",
         "description": [
@@ -1079,7 +1304,8 @@
         ],
         "description": [
             "Bragas recibidas de \\str[120] debido a un malentendido",
-            "unca volví, pero en el fondo, hay felicidad"
+            "Aunque nunca ha surgido una ocasión adecuada para devolverlas,",
+            "en el fondo, una leve sensación de alegría permanece en silencio..."
         ],
         "ability": [
             "Inspirado en \\str[120]. Cuando HP < 50%, obtienes recuperación automática"
@@ -1110,6 +1336,24 @@
             ""
         ],
         "ability": []
+    },
+    "149": {
+        "name": [
+            "Uniforme de enfermera"
+        ],
+        "subtitle": [
+            "«Para mi querida Jefa de Enfermería:",
+            "¡Siento mucho haber cortado tu uniforme con las tijeras el otro día!",
+            "Mi hermana mayor y yo elegimos este regalo para ti. ¡Espero que te guste!♥»"
+        ],
+        "description": [
+            "Un uniforme de enfermera nuevo, con un corte adorable y cuidadosamente ajustado al cuerpo",
+            "Al parecer, las hermanas recorrieron varias tiendas hasta dar con esta pieza de la que se sienten orgullosas",
+            "Sin embargo, este regalo tan sincero no parece haber recibido la reacción que esperaban..."
+        ],
+        "ability": [
+            ""
+        ]
     },
     "150": {
         "name": [
@@ -1159,7 +1403,7 @@
     },
     "155": {
         "name": [
-            "Bragas blancas rosas"
+            "Bragas blancas y rosas"
         ],
         "subtitle": "",
         "description": [
@@ -1179,7 +1423,7 @@
     },
     "157": {
         "name": [
-            "Woundplast"
+            "Tirita"
         ],
         "subtitle": "",
         "description": [
@@ -1196,6 +1440,92 @@
             ""
         ],
         "ability": []
+    },
+    "161": {
+        "name": [
+            "Medias blancas"
+        ],
+        "subtitle": [
+            "«Para mi querida Jefa de Enfermería:",
+            "¡Siento mucho haber cortado tu uniforme con las tijeras el otro día!",
+            "Mi hermana mayor y yo elegimos este regalo para ti. ¡Espero que te guste!♥»"
+        ],
+        "description": [
+            "Medias blancas a juego con el uniforme de enfermera, suaves y ligeras al tacto",
+            "Aunque la tela parece bastante delicada, y un tirón descuidado podría rasgarla..."
+        ],
+        "ability": [
+            ""
+        ]
+    },
+    "202": {
+        "name": [
+            "El sueño del feto"
+        ],
+        "subtitle": [
+            "«Oh, feto,",
+            "oh, feto,",
+            "¿por qué te agitas?",
+            "¿Acaso conocer el corazón de tu madre",
+            "te aterroriza?»"
+        ],
+        "description": [
+            ""
+        ],
+        "ability": [
+            ""
+        ]
+    },
+    "204": {
+        "name": [
+            "☆Miembro Platino☆"
+        ],
+        "subtitle": [
+            "«¿Te has vuelto a hacer daño, Onii-san? Qué debilucho♥»"
+        ],
+        "description": [
+            "Un contrato con la hermana pequeña del Equipo de Rescate de Traumas",
+            "Una enfermera pequeña y traviesa que cree firmemente que la electroterapia puede resolverlo todo",
+            "Y la pequeña traviesa que más dolores de cabeza le da a la Jefa de Enfermería"
+        ],
+        "ability": [
+            "Invoca automáticamente a \\dMPFCstart[TraumaRescueTeam] cuando tu HP llega a cero y no puedes ser reanimado, pero la invocación falla si el lugar no cumple las condiciones",
+            "La probabilidad de rescate se ve afectada por la Suerte y la resistencia al Rayo",
+            "El rescate puede activarse varias veces al día, pero los intentos sucesivos reducen gradualmente la probabilidad de éxito"
+        ]
+    },
+    "205": {
+        "name": [
+            "☆Miembro Platino☆"
+        ],
+        "subtitle": [
+            "«¡Ya basta, deja de morir en los sitios más raros!»"
+        ],
+        "description": [
+            "Un contrato de rescate con la hermana mayor del Equipo de Rescate de Traumas",
+            "Parece madura y de fiar, pero en realidad siempre le endosa las tareas molestas a su hermana pequeña",
+            "Al parecer, prefiere pasar los días con calma y a su aire"
+        ],
+        "ability": [
+            "Invoca automáticamente a \\dMPFCstart[TraumaRescueTeam] cuando tu HP llega a cero y no puedes ser reanimado, pero la invocación falla si el lugar no cumple las condiciones",
+            "La probabilidad de rescate es fija del 95% y solo puede activarse una vez al día"
+        ]
+    },
+    "295": {
+        "name": [
+            "Alas de cristal de la Reina Hada"
+        ],
+        "subtitle": [
+            "\"En las profundidades, el explorador Kyurame contempló el ascenso iridiscente de la Reina—\""
+        ],
+        "description": [
+            "Alas de cristal prismáticas rebosantes de un resplandor iridiscente.",
+            "Un catalizador único que solo la \"Reina\", en la cima de los espíritus, puede poseer"
+        ],
+        "ability": [
+            "Inmunidad al daño por caída",
+            "Reduce el daño final recibido en un 60%"
+        ]
     },
     "296": {
         "name": [
@@ -1226,7 +1556,8 @@
             "contra la mecánica de muerte instantánea"
         ],
         "ability": [
-            "Restaura 100% de HP por segundo cuando está equipado"
+            "Restaura el 100% del HP por segundo mientras está equipado",
+            "Contrata automáticamente con \\dMPFCstart[TraumaRescueTeam] y permite que el rescate se active cada vez que caes"
         ]
     },
     "298": {
@@ -1277,175 +1608,6 @@
         ],
         "ability": [
             "Aumenta enormemente las estadísticas obtenidas al tocar \\str[120]"
-        ]
-    },
-    "4": {
-        "name": [
-            "Botas de cazador"
-        ],
-        "subtitle": "",
-        "description": [
-            "Botas fabricadas con cuero grueso y suelas de madera,",
-            "forradas con una suave capa de piel para amortiguar cada paso",
-            "Moverse en silencio es el primer paso de un cazador"
-        ],
-        "ability": [
-            "Aumenta la velocidad de movimiento mientras tensas el arco",
-            "Otorga el efecto de la habilidad \\ss[10] mientras esté equipado"
-        ]
-    },
-    "51": {
-        "name": [
-            "Guantes de cazador"
-        ],
-        "subtitle": "",
-        "description": [
-            "Guantes confeccionados con cuero curtido,",
-            "con puntas de los dedos reforzadas para un uso prolongado del arco",
-            "Los viejos cazadores creen que unos buenos guantes le dan ojos propios a las flechas"
-        ],
-        "ability": [
-            "Las flechas disparadas obtienen 2 impactos de penetración adicionales",
-            "Los disparos tienen una pequeña probabilidad de disparar múltiples flechas a la vez"
-        ]
-    },
-    "71": {
-        "name": [
-            "Cristal de permafrost"
-        ],
-        "subtitle": [
-            "\"Mi corazón se ha enfriado por completo,",
-            "tal vez ya no pueda volver a sentir alegría o tristeza en toda mi vida...\""
-        ],
-        "description": [
-            "Un cristal de poder mágico que emite un frío cortante.",
-            "Incluso en el calor más abrasador, se puede sentir su gélido aliento."
-        ],
-        "ability": [
-            "Inmunidad a los estados 'En llamas' y 'Golpe de calor'",
-            "Aumenta el daño por estallido infligido al romper el estado de congelación de un enemigo"
-        ]
-    },
-    "72": {
-        "name": [
-            "Alas de cristal fantasmal"
-        ],
-        "subtitle": "",
-        "description": [
-            "Alas espirituales condensadas a partir de maná puro",
-            "Conocidas por provocar fenómenos físicos de forma espontánea,",
-            "son altamente valoradas como catalizadores alquímicos de alto nivel"
-        ],
-        "ability": [
-            "Reduce el daño por caída en un 40%",
-            "Al equiparse, aumenta la velocidad de lanzamiento y el poder mágico"
-        ]
-    },
-    "75": {
-        "name": [
-            "Globo ocular de demonio"
-        ],
-        "subtitle": "",
-        "description": [
-            "Un ojo extraído de un demonio. Todavía sigue observando.",
-            "Los demonios expertos en manipular mentes a menudo poseen la habilidad",
-            "de ver a través de las cosas. Quizás te permita notar detalles",
-            "que de otro modo pasarían desapercibidos..."
-        ],
-        "ability": [
-            "Revela objetos y caminos ocultos mientras esté equipado"
-        ]
-    },
-    "76": {
-        "name": [
-            "Mirada del Gobernante"
-        ],
-        "subtitle": [
-            "\"Te está observando—\""
-        ],
-        "description": [
-            "Un anillo maldito con el ojo del Gobernante incrustado",
-            "Su poder residual brota constantemente, dándole al portador la ilusión continua",
-            "de ser observado fríamente por una existencia desconocida"
-        ],
-        "ability": [
-            "Aumenta la velocidad de ataque y movimiento en zonas de agua o estado anegado",
-            "Aumenta la probabilidad de ser detectado por monstruos, pero también puede aterrorizarlos"
-        ]
-    },
-    "77": {
-        "name": [
-            "Plegaria de una doncella"
-        ],
-        "subtitle": [
-            "\"Pescado... tanto pescado... montones de salmón...\""
-        ],
-        "description": [
-            "Una plegaria ofrecida por una archidemonio obsesionada con comer salmón",
-            "Decir que puede distorsionar la realidad tal vez sea una exageración...",
-            "pero ella está genuina y seriamente esperando a que lleguen las ofrendas"
-        ],
-        "ability": [
-            "Mayor probabilidad de obtener \\ii[142] y \\ii[143]"
-        ]
-    },
-    "78": {
-        "name": [
-            "Gabardina de protección bendita"
-        ],
-        "subtitle": "",
-        "description": [
-            "Una gabardina que según se cuenta usó el Gran Sabio en sus días de aventurero",
-            "La bendición otorgada por los espíritus en aquel entonces aún mora entre sus pliegues"
-        ],
-        "ability": [
-            "Atacar o conjurar con un báculo activa la bendición de los espíritus",
-            "Bajo la bendición, aumentan la velocidad de ataque, movimiento y defensa mágica"
-        ]
-    },
-    "79": {
-        "name": [
-            "Losa de demonio"
-        ],
-        "subtitle": "",
-        "description": [
-            "Un fragmento restante de un portal demoníaco destruido",
-            "Al fin y al cabo es una creación demoníaca; aún conserva poder oscuro siendo un fragmento",
-            "...Pero sinceramente, ¿esta cosa no desatará una venganza demoníaca?"
-        ],
-        "ability": [
-            "Libera una onda de choque para contraatacar a los enemigos cercanos al recibir daño",
-            "Libera una onda curativa que cura a los enemigos cercanos cuando eres curado"
-        ]
-    },
-    "82": {
-        "name": [
-            "Corazón de víbora"
-        ],
-        "subtitle": "",
-        "description": [
-            "Un anillo inquietante con forma de serpiente venenosa mordiéndose su propia cola",
-            "Su veneno circula eternamente en su interior, sin desvanecerse jamás",
-            "Al final, la serpiente ni siquiera se perdonó a sí misma, y su veneno se volvió eterno"
-        ],
-        "ability": [
-            ""
-        ]
-    },
-    "295": {
-        "name": [
-            "Alas de cristal de la Reina Hada"
-        ],
-        "subtitle": [
-            "\"En las profundidades, el explorador Kyurame contempló el ascenso iridiscente de la Reina—\""
-        ],
-        "description": [
-            "Alas de cristal prismáticas rebosantes de un resplandor iridiscente.",
-            "Un catalizador único que solo la \"Reina\", en la cima de los espíritus, puede poseer"
-        ],
-        "ability": [
-            "Inmunidad al daño por caída",
-            "Reduce el daño final recibido en un 60%"
         ]
     }
 }

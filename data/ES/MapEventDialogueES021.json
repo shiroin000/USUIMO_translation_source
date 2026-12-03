@@ -113,20 +113,6 @@
             "quedarme en casa con \\str[120] es mucho más divertido.\""
         ]
     },
-    "4": {
-        "0": [
-            "\"...¡¿Eh!?\\w[60]...Espera, \\w[60]",
-            "¿ya es de mañana...?\""
-        ],
-        "1": [
-            "Tengo la cabeza mareada... ",
-            "¿Me quedé dormido así anoche...?"
-        ],
-        "2": [
-            "\"No puedo recordar qué pasó anoche... \\w[90]",
-            "Bueno, probablemente estaba demasiado cansado.\""
-        ]
-    },
     "3": {
         "0": [
             "Mi mente se aclara lentamente...",
@@ -147,7 +133,7 @@
             "en su cabello, suave como la seda."
         ],
         "3": [
-            "\\nl< >\"Uu... mm... ♥\""
+            "\\nl< >«Mm... uu... ♥»"
         ],
         "4": [
             "Como si sintiera el afecto, deja escapar un tarareo difuso y",
@@ -159,9 +145,6 @@
         "6": [
             "Le doy un empujoncito suave en el hombro,",
             "intentando despertarla de su sueño."
-        ],
-        "6.5": [
-            "\\nl< >\".................. Nnn.\""
         ],
         "7": [
             "Después de que sus largas pestañas aletean unas cuantas veces,",
@@ -240,8 +223,8 @@
             "siento con avidez cada centímetro de su piel."
         ],
         "22": [
-            "\\nl< >\"...Hnngh ♥      \\w[180]",
-            "Uu... nnh... ah... ♥\""
+            "\\nl< >«...Mmmh... ♥      \\w[180]",
+            "Ah... mmm... ♥»"
         ],
         "23": [
             "Incluso mientras dormía, su cuerpo que acababa de perder la inocencia",
@@ -273,17 +256,6 @@
         "29": [
             "\"Pellizco... Ahora te tengo atrapada la nariz...        \\w[150]",
             "¿Cuántos segundos aguantarás, \\str[121]~?\""
-        ],
-        "29.2": [
-            "Mi respiración se volvió difícil en un instante.",
-            "Podía sentir a alguien pellizcándome las fosas nasales con dos dedos,",
-            "e incluso podía escuchar sus respiraciones cortas",
-            "y rápidas mientras reprimía una risa."
-        ],
-        "29.4": [
-            "............Es \\str[120], ¿verdad?",
-            "Los recuerdos comenzaron a inundar mi mente—",
-            "Cierto, terminamos durmiendo juntos anoche."
         ],
         "30": [
             "Me sorprendió que se hubiera despertado antes que yo,",
@@ -382,6 +354,651 @@
             "Escuchando su encantadora risa,",
             "recé desde el fondo de mi corazón para que",
             "esta vida pudiera durar para siempre..."
+        ],
+        "6.5": [
+            "\\nl< >«.................. Mmm.»"
+        ],
+        "29.2": [
+            "De repente me costó respirar.",
+            "Sentí que alguien me pellizcaba la nariz con dos dedos,",
+            "y hasta podía oír su respiración entrecortada y ",
+            "agitada mientras contenía la risa."
+        ],
+        "29.4": [
+            "............Es \\str[120], ¿verdad?",
+            "Los recuerdos empezaron a volver de golpe—",
+            "Cierto, anoche terminamos durmiendo juntos."
+        ]
+    },
+    "4": {
+        "0": [
+            "\"...¡¿Eh!?\\w[60]...Espera, \\w[60]",
+            "¿ya es de mañana...?\""
+        ],
+        "1": [
+            "Tengo la cabeza mareada... ",
+            "¿Me quedé dormido así anoche...?"
+        ],
+        "2": [
+            "\"No puedo recordar qué pasó anoche... \\w[90]",
+            "Bueno, probablemente estaba demasiado cansado.\""
+        ]
+    },
+    "6": {
+        "1": [
+            "Uf... El cuerpo me pesa tanto... No puedo moverme...",
+            "Me cuesta respirar..."
+        ],
+        "2": [
+            "...¿Eh? ¿Ya es de día?"
+        ],
+        "3": [
+            "¿Por qué el futón... está abultado?",
+            "...¿Eres tú, \\str[120]?"
+        ],
+        "4": [
+            "«...En serio, ¿otra vez te cuelas a escondidas para asustarme?",
+            "Ya hace tiempo que conozco ese truco tuyo—",
+            "\\w[60]\\^"
+        ]
+    },
+    "7": {
+        "1": [
+            "Uf... El cuerpo me pesa tanto... No puedo moverme...",
+            "Me cuesta respirar..."
+        ],
+        "2": [
+            "«...O...nii...chan...»"
+        ],
+        "3": [
+            "El pecho también me pesa...",
+            "Como si algo me estuviera aplastando."
+        ],
+        "4": [
+            "«...Despierta... ya...»"
+        ],
+        "5": [
+            "...Pensándolo bien, ",
+            "llevo un rato oyendo algo.",
+            "Zumba y zumba... ¿Se habrá metido un bicho en la habitación?"
+        ],
+        "6": [
+            "«...Si no... te despiertas... te voy a...»"
+        ],
+        "7": [
+            "...¿Mmm?",
+            "La nariz... me pica...",
+            "Como si algo me hubiera tocado..."
+        ],
+        "8": [
+            "Otra vez...",
+            "Una, dos veces... No para de toquetearme la punta de la nariz."
+        ],
+        "9": [
+            "Todavía medio dormido, sacudí la cabeza,",
+            "intentando espantar al molesto bicho que me rondaba la cara."
+        ],
+        "10": [
+            "El cuerpo me pesaba tanto que hasta levantar un brazo para ahuyentarlo era un esfuerzo.",
+            "¿...Será por haberme acostado tan tarde anoche?"
+        ],
+        "11": [
+            "«...Jeje... no me... pillas...»"
+        ],
+        "12": [
+            "Bzz, bzz, bzz...",
+            "En vez de irse, el bicho se volvía más descarado y me insistía aún más en la punta de la nariz."
+        ],
+        "13": [
+            "Al instante siguiente, de pronto me pinzaron la nariz."
+        ],
+        "14": [
+            "«............¡Mmph!»"
+        ],
+        "15": [
+            "¡N-no puedo respirar...!",
+            "Después de eso, por mucho sueño que tuviera, ya no podía seguir durmiendo.",
+            "Y la risita contenida que oí junto a mi oído por fin me hizo darme cuenta—",
+            "de que probablemente no era un bicho."
+        ],
+        "16": [
+            "Abrí los pesados párpados como pude.",
+            "Lo primero que vi en mi visión borrosa fue un cabello plateado que caía sobre mí.",
+            "Y luego, justo delante de mi cara, un par de ojos rojos ",
+            "que me miraban con evidente diversión."
+        ],
+        "17": [
+            "«............................¡¿\\str[120]?!»"
+        ],
+        "18": [
+            "\\nl< >«Jejeje♥ ¡Por fin despiertas~!",
+            "¡\\str[121], hoy has dormido como una piedra! ",
+            "No me creo que hayas dormido hasta tan tarde~»"
+        ],
+        "19": [
+            "\\nl< >\\{«Buenos días, \\str[121]~♪»"
+        ],
+        "20": [
+            "Me quedé mirándola con la boca abierta, ",
+            "sin saber cómo interpretar la situación durante un momento."
+        ],
+        "21": [
+            "Una suave luz matinal entraba por la ventana. ",
+            "No había duda: era por la mañana.",
+            "Y sin embargo, \\str[120], que a esta hora normalmente seguiría en la cama ",
+            "y sería imposible de despertar—",
+            "ahora estaba llena de energía, ",
+            "subida en mi cama y saludándome alegremente."
+        ],
+        "22": [
+            "«¿Eh...? Ah... Bue... nos días...?»"
+        ],
+        "23": [
+            "\\nl< >«¿Ya es de mañana, sabes? ",
+            "¿Todavía no despiertas, \\str[121]~?",
+            "Si no te levantas, te haré lo mismo que tú me haces siempre a mí—»"
+        ],
+        "24": [
+            "Nada más decirlo, ",
+            "\\str[120] me cogió las mejillas con las dos manos y empezó a apretujármelas."
+        ],
+        "25": [
+            "«¿H-hoy... no te sientes mal?»"
+        ],
+        "26": [
+            "\\nl< >«Mm-hmm~ ¡Estoy llena de energía~!",
+            "Anoche tuve un sueño larguísimo, ",
+            "pero al despertar sentía que me rebosaba la fuerza por todo el cuerpo—",
+            "Jejeje~~ ¡\\str[121], ahora tu cara parece la de un cerdito~»"
+        ],
+        "27": [
+            "\\str[120] apretó aún más y me juntó las dos mejillas hacia el centro.",
+            "Debía de tener una cara de lo más ridícula,",
+            "porque ella no aguantó y soltó una carcajada."
+        ],
+        "28": [
+            "No la paré cuando se vino arriba.",
+            "Es más, una emoción imposible de describir me brotó de repente desde lo más hondo del pecho,",
+            "y, sin darme cuenta, se me humedecieron un poco las comisuras de los ojos."
+        ],
+        "29": [
+            "—El Elixir Rubrum estaba empezando a hacer efecto con claridad.",
+            "La escena ante mis ojos era la prueba más contundente de ello."
+        ],
+        "30": [
+            "\\nl< >«...¿\\str[121]?",
+            "¿Qué pasa...? ¿Por qué te has callado de repente?",
+            "¿Te he hecho daño al apretar tanto?»"
+        ],
+        "31": [
+            "«...Nada.",
+            "Solo pensaba... en lo bueno que es esto.»"
+        ],
+        "32": [
+            "\\nl< >«A lo mejor, de ahora en adelante, ",
+            "puedo ser yo la que despierte a \\str[121] todos los días~♪»",
+            "\\w[120]"
+        ],
+        "33": [
+            "«Sí... No suena nada mal—",
+            "pero antes, ¿me dejas levantarme...? ",
+            "Esto empieza a doler un poco.»"
+        ],
+        "34": [
+            "Por pequeña que sea \\str[120], ",
+            "tenerla sentada en el pecho, meciéndose así,",
+            "acaba dándome la misma sensación de ahogo que la parálisis del sueño."
+        ],
+        "35": [
+            "\\nl< >«Jejeje~ Supongo que tienes razón~»"
+        ],
+        "36": [
+            "\\nl< >«Pero cuando \\str[121] me despertaba a mí,",
+            "también me hacías un montón de cosas malas, ¿te acuerdas~?»"
+        ],
+        "37": [
+            "\\nl< >«Así que a partir de hoy—",
+            "voy a devolverle a \\str[121] una por una, ¡todas y cada una♥»"
+        ],
+        "38": [
+            "...Parece que no todos los cambios que trae el tratamiento",
+            "son para alegrarse."
+        ],
+        "39": [
+            "Aun así, al ver la sonrisa engreída de \\str[120],",
+            "no pude evitar reírme con ella."
+        ],
+        "40": [
+            "«....................¿\\str[120]?»"
+        ],
+        "41": [
+            "Abrí los ojos.",
+            "Como esperaba, \\str[120] estaba subida en mi cama, mirándome desde arriba con una sonrisa.",
+            " ",
+            " ",
+            "Unos mechones de cabello plateado me rozaban suavemente las mejillas, ",
+            "y envuelto por aquel dulce aroma tan familiar,",
+            "me dieron ganas de cerrar los ojos y volver a dormirme."
+        ],
+        "42": [
+            "\\nl< >«¿Eeeh~~? ¿Ya te has despertado?",
+            "No es frecuente que \\str[121] se quede dormido hasta tarde. ",
+            "Podrías haber dormido un poco más~»"
+        ],
+        "43": [
+            "«Ya me has despertado con tus travesuras...",
+            "¿No crees que ya va siendo hora de buscar otra forma de despertarme?",
+            "Que te me subas encima así cada vez es bastante incómodo, la verdad.»"
+        ],
+        "44": [
+            "\\nl< >«No~ El que debería reflexionar eres tú, \\str[121]~",
+            "Cuando me despertabas antes, podrías haber sido un poco más amable.»"
+        ],
+        "45": [
+            "«¿Ah, sí~? ¡Pues la próxima vez te despertaré como a la Bella Durmiente,",
+            "con un beso!»"
+        ],
+        "46": [
+            "\\nl< >«¡Ueeeh~~!?",
+            "¡N-no se permite despertar a nadie de una forma tan pervertida~!»"
+        ],
+        "47": [
+            "\\str[120] apartó la mirada al instante y sus ojos empezaron a vagar nerviosos.",
+            "Al final, incapaz de soportar mi mirada completamente seria, ",
+            "se sonrojó y saltó de la cama con ligereza."
+        ],
+        "48": [
+            "\\nl< >«S-si \\str[121] de verdad me hace eso—",
+            "¡entonces la próxima vez yo también le haré algo malo a \\str[121] mientras duerme~!»"
+        ],
+        "49": [
+            "«Sí, sí~ Entonces lo esperaré con ganas—»"
+        ],
+        "50": [
+            "\\nl< >«Uu...!!",
+            "¡¿P-por qué \\str[121] es el que lo espera con ganas—?",
+            "¡Grrrrrr—!»"
+        ],
+        "51": [
+            "Al ver que no podía ganarme con palabras, ",
+            "\\str[120] renunció a contraatacar verbalmente",
+            "y empezó a darme una lluvia de puñetazos con sus puñitos."
+        ],
+        "52": [
+            "Fui atrapando uno por uno los pequeños puños que \\str[120] lanzaba.",
+            "Al verla tan llena de energía a primera hora de la mañana,",
+            "empezaba a acostumbrarme poco a poco a una escena que antes ni habría podido imaginar."
+        ],
+        "53": [
+            "«...Vale.",
+            "También me llevaré la botella...»"
+        ],
+        "54": [
+            "\\nl< >«...¿Una botella?",
+            "¿Tienes sed, \\str[121]?»"
+        ],
+        "55": [
+            "«...Cuando esté listo, iré a buscarte.",
+            "Así que... espera un poco más...»"
+        ],
+        "56": [
+            "\\nl< >«...¿De qué hablas?",
+            "Ahora mismo soy yo la que te está despertando, \\str[121].»"
+        ],
+        "57": [
+            "\\nl< >«¡Ya es de día, vamos, despierta!»"
+        ],
+        "58": [
+            "La cara borrosa se acercó de repente."
+        ],
+        "59": [
+            "Unos mechones de cabello plateado rozaron suavemente mi mejilla.",
+            "\\str[120] me miraba desde arriba, con una sonrisa que apenas podía contener."
+        ],
+        "60": [
+            "«...Ah.»"
+        ],
+        "61": [
+            "No lleva ningún peluche en brazos.",
+            "Y la luz de la mañana que entra por la ventana",
+            "no se parece en nada a la de la habitación en la que estaba hace un momento."
+        ],
+        "62": [
+            "«...Así que era un sueño.»"
+        ],
+        "63": [
+            "\\nl< >«¿Por fin despierto?",
+            "Llevabas un rato murmurando algo. No he entendido nada.»"
+        ],
+        "64": [
+            "«...Sí, estaba soñando con el pasado.",
+            "Creo que... era una promesa que hicimos de niños.»"
+        ],
+        "65": [
+            "\\nl< >«...¿Una promesa?»"
+        ],
+        "66": [
+            "\\nl< >«¡Ah! ¿Te refieres a...?",
+            "¿que me lleves a una gran aventura cuando me cure?»"
+        ],
+        "67": [
+            "«...¿Una gran aventura?",
+            "Ah... sí, creo que dijimos algo de eso.»"
+        ],
+        "68": [
+            "\\nl< >«¡¿Cómo que «creo»?!",
+            "¡Fuiste tú el que me lo prometió, \\str[121]!»"
+        ],
+        "69": [
+            "«Jaja... Perdona, perdona.",
+            "Es que me acabo de despertar y todavía tengo la cabeza atontada.»"
+        ],
+        "70": [
+            "...Pero en el sueño había algo más...",
+            "Es cierto, creo que había un mar...",
+            "Pero ¿cómo va a haber un mar en el Abismo?"
+        ],
+        "71": [
+            "...Bueno, da igual.",
+            "Seguramente fue algo que mi mente inventó dormida."
+        ],
+        "72": [
+            "\\nl< >«—¡Oye, \\str[121]!",
+            "¡Otra vez estás en las nubes!»"
+        ],
+        "73": [
+            "«...No es nada.",
+            "Solo estaba pensando en el sueño de antes.»"
+        ],
+        "74": [
+            "\\nl< >«¡Deja ya el sueño para después!",
+            "¡Si sigues durmiendo hasta tan tarde, \\str[121],",
+            "voy a venir a hacerte travesuras!»"
+        ],
+        "75": [
+            "«...Ya me levanto.",
+            "Así que, ¿no crees que va siendo hora de que te bajes de mí?»"
+        ],
+        "76": [
+            "\\nl< >«Jejeje~ Solo un poquito más.»"
+        ],
+        "77": [
+            "Mientras decía eso, aprovechó para acercarse aún más.",
+            "El peso sobre mi pecho por fin me despertó del todo."
+        ]
+    },
+    "8": {
+        "0": [
+            "\"...Mmm.\""
+        ],
+        "1": [
+            "Olas de un calor suave y reconfortante envolvieron mi cuerpo,",
+            "sacando poco a poco mi conciencia de un sueño profundo."
+        ],
+        "2": [
+            "Intenté moverme, pero de la cintura al vientre lo sentía pesado,",
+            "como si algo me sujetara y apenas pudiera moverme."
+        ],
+        "3": [
+            "\"...Uf, mi cuerpo sigue pesando muchísimo...",
+            "Ayer debí de llevarme una buena paliza.",
+            "No me queda ni fuerza para incorporarme...\""
+        ],
+        "4": [
+            "Al abrir los ojos parpadeando, la brillante luz del sol de la mañana se colaba",
+            "por la rendija de las cortinas,",
+            "revelando el techo familiar de mi propio dormitorio."
+        ],
+        "5": [
+            "\"¿Ya es la mañana siguiente...?\""
+        ],
+        "6": [
+            "Mi memoria borrosa se detuvo en el momento en que aquel botón que salió volando ayer",
+            "me dio justo entre ceja y ceja.",
+            "Creo recordar vagamente haber visto a la famosa 'ángel de blanco' antes de desmayarme,",
+            "y después, nada... ¿Qué demonios pasó mientras tanto?"
+        ],
+        "7": [
+            "Justo cuando me preguntaba quién me había llevado a la cama,",
+            "algo en la manta que me cubría me llamó la atención."
+        ],
+        "8": [
+            "\"...¿Eh?\""
+        ],
+        "9": [
+            "Al bajar la mirada, me di cuenta de que la manta",
+            "desde la cintura hacia abajo formaba un montículo enorme."
+        ],
+        "10": [
+            "\"Vaya, vaya... Mi cuerpo está tan débil que apenas puedo moverme,",
+            "¿y ya estás deseando entrar en acción, amiguito...?\""
+        ],
+        "11": [
+            "¡Por muy animado que esté,",
+            "mi 'amiguito' no podría armar tanto escándalo!"
+        ],
+        "12": [
+            "Justo en ese instante, aquel bulto elevado bajo la manta",
+            "se retorció ligeramente ante mis ojos."
+        ],
+        "13": [
+            "\"...¡¿S-se movió?!\""
+        ],
+        "14": [
+            "De golpe me desperté del todo y comprendí que algo se escondía bajo la manta.",
+            "Olvidando el peso de mi cuerpo, agarré la manta con ambas manos",
+            "y la levanté de un tirón—"
+        ],
+        "15": [
+            "\\nl< >\"...Mmm...?",
+            "B-buenos días, \\str[121]...♪\""
+        ],
+        "16": [
+            "Cuando la suave luz de la mañana se coló bajo la manta,",
+            "quien apareció ante mí no era otra que \\str[120],",
+            "¡todavía con el uniforme de enfermera rosa de ayer!"
+        ],
+        "17": [
+            "Estaba tumbada justo encima de mí, con sus manitas",
+            "apoyadas suavemente sobre mi pecho, las mejillas sonrojadas,",
+            "mirándome hacia arriba con ojos húmedos y aún somnolientos."
+        ],
+        "18": [
+            "\"¡¿\\str[120]!? ¿P-por qué te escondes bajo mi manta?",
+            "¡¿Y por qué sigues con ese atuendo...?!\""
+        ],
+        "19": [
+            "\\nl< >\"Uuuh... Pues, verás...",
+            "Ayer quería cuidarte bien, \\str[121],",
+            "ya que estabas herido...\""
+        ],
+        "20": [
+            "Al oír mi grito de sorpresa, ",
+            "el sueño se desvaneció un poco del rostro de \\str[120].",
+            "Sus orejas puntiagudas se hundieron un poco mientras bajaba la mirada",
+            "con culpabilidad."
+        ],
+        "21": [
+            "\\nl< >\"En lugar de ayudar, ",
+            "no hice más que un desastre,",
+            "y acabé haciendo que te desmayaras cuando ya estabas",
+            "herido, \\str[121]...\""
+        ],
+        "22": [
+            "\\nl< >\"Después de conseguir por fin llevarte a la cama,",
+            "me sentí muy, muy mal por ello—\""
+        ],
+        "23": [
+            "\\nl< >\"Así que pensé...",
+            "Si mi torpe enfermería solo te hace sentir peor, \\str[121]—\""
+        ],
+        "24": [
+            "Al decir eso, un nuevo rubor se extendió por las mejillas de \\str[120].",
+            "Se mordió ligeramente el labio inferior y volvió a mirarme,",
+            "como reuniendo todo su valor."
+        ],
+        "25": [
+            "\\nl< >\"Entonces quizá debería curarte de una forma",
+            "que de verdad te haga feliz, \\str[121]...!\""
+        ],
+        "26": [
+            "\"¿U-una forma que me haga feliz...?\""
+        ],
+        "27": [
+            "\\nl< >\"¡Mmm...! Pensé que si estaba justo aquí cuando despertaras,",
+            "sería una gran sorpresa y te animaría...\""
+        ],
+        "28": [
+            "\\nl< >\"Así que me colé bajo tu manta para esperarte,",
+            "\\str[121], solo que... estabas tan calentito que",
+            "acabé durmiéndome también... Jeje...\""
+        ],
+        "29": [
+            "\\str[120] sacó la lengua con timidez.",
+            "Verla tan apenada y aun así esforzándose tanto por alegrarme",
+            "disipó mi confusión matutina y dejó mi corazón revoloteando."
+        ],
+        "30": [
+            "\"...Así que eso era.",
+            "La verdad es que... fue una sorpresa enorme.\""
+        ],
+        "31": [
+            "\\nl< >\"¿De verdad? Me alegra que no estés enfadado, \\str[121]...♪\""
+        ],
+        "32": [
+            "\\str[120] se inclinó un poco y su suave cabello cayó sobre mí",
+            "mientras sus ojos carmesí, ligeramente brillantes,",
+            "me miraban fijamente sin parpadear."
+        ],
+        "33": [
+            "Me dio directo en el corazón lo dulce y cariñosa que parecía—",
+            "por no hablar de su aliento cálido tan cerca",
+            "y ese ajustado uniforme de enfermera rosa..."
+        ],
+        "34": [
+            "Una oleada de calor y excitación incontenible me subió de golpe,",
+            "y mi 'amiguito', que hacía un momento solo era una broma,",
+            "empezó a ponerse firme bajo las mantas."
+        ],
+        "35": [
+            "M-mierda...",
+            "¡¿Justo ahora tenía que pasar...?!"
+        ],
+        "36": [
+            "\\nl< >\"...¿Eh? Espera un momento...\""
+        ],
+        "37": [
+            "Aún pegada a mí, \\str[120] notó",
+            "aquella extraña sensación contra su barriga casi al instante."
+        ],
+        "38": [
+            "\\nl< >\"\\str[121], ¿escondes algo?",
+            "Hay algo duro y grande que me está pinchando la barriga...\""
+        ],
+        "39": [
+            "Antes de que terminara de hablar, la curiosidad pudo con",
+            "\\str[120]: metió la mano bajo la manta y lo agarró",
+            "directamente a través del pantalón del pijama—"
+        ],
+        "40": [
+            "\"¡E-espera! ¡No toques ahí!\""
+        ],
+        "41": [
+            "Por desgracia, llegué un instante tarde.",
+            "Al sentir contra la palma aquel calor y aquella forma inconfundible,",
+            "los dedos de \\str[120] se quedaron completamente helados."
+        ],
+        "42": [
+            "\\nl< >\"...¡Ay!\""
+        ],
+        "43": [
+            "Un silencio incómodo se apoderó de la habitación una vez más.",
+            "\\str[120] retiró la mano de golpe como si la hubiera electrocutado,",
+            "con la cara roja hasta las orejas mientras me miraba."
+        ],
+        "44": [
+            "\\nl< >\"P-perdón, \\str[121]... No lo hacía a propósito...\""
+        ],
+        "45": [
+            "Bajó la mirada tartamudeando, pero no pudo evitar",
+            "echar otro vistazo disimulado hacia abajo antes de bajar la voz",
+            "y preguntar con incredulidad—"
+        ],
+        "46": [
+            "\\nl< >\"Esto... \\str[121]...",
+            "¿De verdad te excitas incluso con tantas heridas...?\""
+        ],
+        "47": [
+            "\"¡Ejem...! B-bueno, verás...\""
+        ],
+        "48": [
+            "Para conservar el último ápice de mi dignidad como hermano mayor,",
+            "puse cara seria, aparté la mirada y rebusqué a toda prisa",
+            "una excusa que sonara convincente."
+        ],
+        "49": [
+            "\"¡Los hombres estamos hechos así!",
+            "¡Incluso en un momento cálido y reconfortante como este,",
+            "el cuerpo reacciona solo! ¡Es un fenómeno fisiológico normal, ¿vale!?\""
+        ],
+        "50": [
+            "\\nl< >\"¿E-en serio...?",
+            "No lo entiendo muy bien, pero si estás con tanta energía,",
+            "me quedo más tranquila, \\str[121]...\""
+        ],
+        "51": [
+            "Ver a \\str[120] asentir con tanta seriedad sin entender del todo",
+            "me hizo pensar que aquello se descontrolaría por completo",
+            "si seguíamos charlando pegados el uno al otro."
+        ],
+        "52": [
+            "\"¡V-vamos! Ya estamos despiertos los dos,",
+            "¡así que bájate primero, \\str[120]!",
+            "¡Tenemos que preparar el desayuno, que aún no he comido nada!\""
+        ],
+        "53": [
+            "\\nl< >\"¡Ah, sí! ¡Tienes razón!",
+            "E-entonces voy a cambiarme primero...\""
+        ],
+        "54": [
+            "Probablemente también se sentía incómoda por el ambiente tenso,",
+            "\\str[120] se bajó de la cama con el rostro aún rojo",
+            "y corrió hacia la puerta del dormitorio."
+        ],
+        "55": [
+            "Sin embargo, en el instante en que tocó el pomo, se detuvo,",
+            "como si acabara de caer en algo,",
+            "y se volvió hacia mí con duda."
+        ],
+        "56": [
+            "\\nl< >\"Oye... \\str[121].",
+            "Antes decías que sentirse curado y excitarse",
+            "era como una prueba de que el cuerpo se está recuperando, ¿no...?\""
+        ],
+        "57": [
+            "\\nl< >\"Así que si... si prefieres el 'tratamiento picante'",
+            "antes que las vendas normales, \\str[121]...\""
+        ],
+        "58": [
+            "\\nl< >\"L-la próxima vez que te hagas daño, \\str[121],",
+            "yo también intentaré curarte así, ¿vale...?\""
+        ],
+        "59": [
+            "En el instante en que salieron esas palabras de su boca, la cara de \\str[120] se puso",
+            "roja como una manzana madura. Sin atreverse a ver mi reacción,",
+            "abrió la puerta de golpe y salió disparada como una ráfaga de viento."
+        ],
+        "60": [
+            "\"................................\""
+        ],
+        "61": [
+            "...Espera, ¿qué acaba de decir?",
+            "'¿Tratamiento picante'...? ¿¡Qué clase de tratamiento es picante!?"
+        ],
+        "62": [
+            "Sentado solo en la cama, completamente aturdido,",
+            "me quedé mirando la puerta abierta",
+            "sin poder asimilarlo durante un buen rato..."
         ]
     }
 }

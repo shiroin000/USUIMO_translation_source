@@ -1,184 +1,524 @@
-{ 
-  "gameTitle": [ 
-    "Una vida sencilla con mi chica discreta " 
-  ], 
-  "goldHeld": [ 
-    "Oro" 
-  ], 
-  "quantityHeld": [ 
-    "\\fs[16]•Cantidad retenida:\\c[17] ${} \\c[0]\\py[-8]" 
-  ], 
-  "autoUpdate": [ 
-    "Actualización disponible: Se detectaron datos del juego de la versión ${}. ", 
-    "¿Quieres descargar y actualizar ahora?" 
-  ], 
-  "fullScreen": [ 
-    "Pantalla completa" 
-  ], 
-  "masterVolume": [ 
-    "Volumen maestro" 
-  ], 
-  "voiceVolume": [ 
-    "Volumen de voz" 
-  ],     
-  "BgmVolume": [ 
-    "Volumen de música de fondo" 
-  ], 
-  "BgsVolume": [ 
-    "Volumen de música de fondo" 
-  ], 
-  "SeVolume": [ 
-    "Volumen de SE" 
-  ], 
-  "MaxPlayerMsgs": [ 
-    "Mensajes máximos del jugador" 
-  ], 
-  "GameFAQ": [ 
-    "Guía del juego" 
-  ], 
-  "ShowWeaponDurability": [ 
-    "Mostrar durabilidad del arma" 
-  ], 
-  "DisableAutoUpdate": [ 
-    "Deshabilitar actualización automática" 
-  ], 
-  "LockedFPS": [ 
-    "60 FPS bloqueados" 
-  ], 
-  "Language": [ 
-    "Idioma del juego" 
-  ], 
-  "SwitchLanguage": [ 
-    "¡Cambio de idioma del juego detectado!", 
-    "¡Reiniciando ahora para aplicar la nueva configuración de idioma!" 
-  ], 
-  "ErrorReport": [ 
-    "Se ha producido un error. Por favor, informe del error en el servidor de Discord de NLCH.", 
-    "(Haga clic en <Aceptar> para abrir el enlace de invitación)", 
-    "(Adjunte una captura de pantalla del error)" 
-  ], 
-  "UpdateComplete1": [ 
-    "¡Actualización del juego completada!", 
-    "El juego se reiniciará automáticamente después de cerrar esta ventana.", 
-    "¡Puedes cargar el guardado automático para reanudar el progreso!" 
-  ], 
-  "UpdateComplete2": [ 
-    "¡Actualización del juego completada!", 
-    "¡El juego se reiniciará en breve para aplicar la actualización!" 
-  ], 
-  "RemindToUpdate": [ 
-    "Se ha producido un error y el juego está congelado.", 
-    "Hay un parche más reciente disponible—", 
-    "¡Utilice la actualización automática para solucionar el problema!" 
-  ],
-  "bagFull": [ 
-    "¡Límite de inventario excedido!" 
-  ], 
-  "noStatusEffects": [ 
-    "¡Sin efectos de estado!" 
-  ], 
-  "unimplementedDoor": [ 
-    "Esta puerta no se abre desde este lado" 
-  ], 
-  "zipUpdateComplete": [ 
-    "Parche instalado correctamente. ",
-	"¡Reiniciando el juego para aplicar la actualización!" 
-  ], 
-  "zipUpdateFail": [ 
-    "¡Error al extraer e instalar el parche!", 
-    "Por favor, intenta la actualización automática de nuevo o", 
-    "extrae manualmente los archivos del parche para instalarlo!" 
-  ], 
-  "fileDownloadedSuccessfully": [ 
-    "¡${} se descargó correctamente!" 
-  ], 
-  "fileDownloadFailed": [ 
-    "¡${} no se pudo descargar! ¡Intentando de nuevo!" 
-  ], 
-  "installPatch": [ 
-    "El parche requiere extracción; se está instalando. Esto puede causar que el juego se ralentice, ¡ten paciencia! " 
-  ], 
-  "totalFilesToUpdate": [ 
-    "¡Se detectaron ${} archivos para actualizar; se está iniciando la descarga!" 
-  ], 
-  "renameCharacter": [ 
-    "Ahora lo recuerdo—", 
-	"ella es..." 
-  ], 
-  "heroName": [ 
-    "Onii-chan" 
-  ], 
-  "heroineName": [ 
-    "Imouto" 
-  ],   
-  "nonHardwareAccelerated": [ 
-    "¡El juego se está ejecutando con gráficos integrados!", 
-	"Si tu PC tiene una GPU dedicada, te recomendamos configurar Game.exe", 
-	"para usarlo en el panel de control de gráficos y disfrutar de una experiencia de juego más fluida." 
-  ],   
-  "isAmdCPU": [ 
-    "Tu CPU se detecta como un procesador AMD.", 
-	"Algunos chips AMD pueden experimentar caídas de fotogramas al reproducir vídeos VP9 (WebM)", 
-	"en un entorno Chromium. Si te encuentras con este problema, intenta forzar el juego para que ",
-	"use el renderizado de la GPU o actualiza los controladores para solucionar el problema." 
-  ],   
-  "failedToLoad": [ 
-    "Este tipo de problema puede deberse a:", 
-    "① Archivos del juego dañados o nombres de archivo ilegibles debido a problemas de codificación durante la extracción/instalación.", 
-    "② El desarrollador olvidó incluir el archivo; espera una actualización del parche para solucionarlo." 
-  ], 
-  "LowResMode": [ 
-    "Modo de gráficos bajos" 
-  ],     
-  "lowResModeWarning": [ 
-    "Esta función es principalmente para optimizar el rendimiento en dispositivos Android y puede tener poco efecto en la versión para PC.", 
-	"Cuando está habilitada, el juego renderiza mapas e imágenes a una resolución más baja y luego los amplía,", 
-	"reduciendo la carga de la GPU en dispositivos móviles y disminuyendo la generación de calor y el consumo de energía.", 
-	"Nota: Esta es una función experimental. y su efectividad puede variar según el dispositivo.", 
-	"Puedes desactivar esta función en cualquier momento para restaurar inmediatamente la claridad total de la imagen." 
-  ], 
-  "nearbyMonstersCount": [ 
-    "Monstruos cercanos detectados" 
-  ], 
-  "nearbyTreasuresCount": [
-    "Tesoros cercanos detectados" 
-  ], 
-  "underwaterTreasuresCount": [ 
-    "Tesoros submarinos detectados" 
-  ], 
-  "steamWishlist": [ 
-    "¡Nuestra página de la tienda de Steam finalmente está activa!", 
-	"¡Por favor, agréganos a tu lista de deseos y apóyanos! (*´∀`)~♥", 
-	"⬇Haz clic a continuación para abrir la página de Steam." 
-  ], 
-  "AdventurersPathway": { 
-    "mapName": " -Sendero del Aventurero- " 
-  }, 
-  "ShallowRuinsLabyrinth": { 
-    "mapName": " -Laberinto de Ruinas Superficiales- " 
-  }, 
-  "ForgottenCatacombe": { 
-    "mapName": " -Catacumba Olvidada- " 
-  }, 
-  "ForestofRuins": { 
-    "mapName": " -Bosque de Ruinas- " 
-  }, 
-  "AbandonedForest": { 
-    "mapName": " -Bosque Abandonado- " 
-  }, 
-  "ExcavationSite": { 
-    "mapName": " -Sitio de Excavación- " 
-  }, 
-  "TheFallenChurch": { 
-    "mapName": " -La Iglesia Caída- " 
-  }, 
-  "DoorofStar": { 
-    "mapName": " -Puerta de la Estrella- " 
-  }, 
-  "ScorchingLavaZone": { 
-    "mapName": " -Zona de Lava Abrasadora- " 
-  }, 
-  "Nibelungen": { 
-    "mapName": " -Nibelungos- " 
-  }       
+{
+    "gameTitle": [
+        "Una vida sencilla con mi hermana discreta "
+    ],
+    "versionAnnotation": {
+        "majorTitle": "Versión mayor ${}",
+        "majorBody": [
+            "La versión mayor cambia cuando se añaden nuevos eventos y jugabilidad",
+            "Inicia sesión con una cuenta verificada para obtener la nueva versión",
+            "O descarga manualmente la última versión desde la tienda"
+        ],
+        "patchTitle": "Parche menor ${}",
+        "patchBody": [
+            "Correcciones habituales de errores y mejoras de jugabilidad",
+            "Algunos parches también pueden añadir contenido experimental",
+            "Recibirás un aviso en el juego cuando se publique un parche"
+        ],
+        "revisionTitle": "Revisión ${}",
+        "revisionBody": [
+            "Los avisos de actualización frecuentes no son muy elegantes",
+            "Las correcciones urgentes y los cambios menores se aplican en silencio",
+            "Reinicia el juego tras una actualización silenciosa para cargar los últimos datos"
+        ]
+    },
+    "goldHeld": [
+        "Oro"
+    ],
+    "numberDays": [
+        "DÍA"
+    ],
+    "tipSaveMobile": [
+        "La versión de Android no permite acceder rápidamente a la carpeta de guardado por ahora",
+        "debido a restricciones de permisos.",
+        "Ve tú mismo a la ruta '/storage/emulated/0/Documents/sister_save'",
+        "para consultar los archivos de guardado. Puedes transferir datos de otros dispositivos o",
+        "de la versión de PC para conservar tu progreso."
+    ],
+    "quantityHeld": [
+        "\\fs[16]•Cantidad retenida:\\c[17] ${} \\c[0]\\py[-8]"
+    ],
+    "autoUpdate": [
+        "Actualización disponible: Se detectaron datos del juego de la versión ${}. ",
+        "¿Quieres descargar y actualizar ahora?"
+    ],
+    "fullScreen": [
+        "Pantalla completa"
+    ],
+    "masterVolume": [
+        "Volumen maestro"
+    ],
+    "voiceVolume": [
+        "Volumen de voz"
+    ],
+    "BgmVolume": [
+        "Volumen de música de fondo"
+    ],
+    "BgsVolume": [
+        "Volumen de música de fondo"
+    ],
+    "SeVolume": [
+        "Volumen de SE"
+    ],
+    "MaxPlayerMsgs": [
+        "Mensajes máximos del jugador"
+    ],
+    "GameFAQ": [
+        "Guía del juego"
+    ],
+    "ShowWeaponDurability": [
+        "Mostrar durabilidad del arma"
+    ],
+    "fullUIMode": [
+        "Botón siempre resaltado"
+    ],
+    "LockedFPS": [
+        "60 FPS bloqueados"
+    ],
+    "FPSDisplay": [
+        "Mostrar monitor de FPS"
+    ],
+    "ZakoMode": [
+        "Modo ZAKO"
+    ],
+    "Language": [
+        "Idioma del juego"
+    ],
+    "loadConfirm": [
+        "¿Quieres",
+        "cargar?"
+    ],
+    "OverwriteConfirmed": [
+        "¿Quieres",
+        "guardar?"
+    ],
+    "SVConfirmText": [
+        "Sí",
+        "No"
+    ],
+    "EnterCheatCode": [
+        "ZAKO~♥ ZAKO~♥",
+        "Introduce el código de trucos aquí..."
+    ],
+    "AnnouncementMenu": [
+        "Anuncios",
+        "Historial de cambios"
+    ],
+    "mvSaveToMzConvertConfirmText": [
+        "Se han detectado ${} archivo(s) de guardado de una versión anterior (MV).",
+        "¿Quieres convertir estos archivos al formato de la versión MZ actual ",
+        "para poder seguir cargándolos y usándolos?"
+    ],
+    "mvSaveToMzConvertTipsText": [
+        "Al colocar archivos de guardado de la versión MV en la carpeta save, ",
+        "se activará automáticamente el proceso de conversión.",
+        "Tras una conversión correcta, los archivos se convertirán a ",
+        "un formato legible por la versión MZ actual y aparecerán en la pantalla de carga.",
+        " ",
+        "Este proceso no elimina los archivos originales de la versión MV. ",
+        "Sin embargo, si ya existe un archivo de guardado MZ con el mismo número de ranura, ",
+        "la conversión no volverá a activarse.",
+        " ",
+        "Esta función aún está en desarrollo y pruebas. ",
+        "Si crees que se han perdido datos tras la conversión,",
+        "conserva tus archivos originales de la versión MV e informa del problema en nuestro servidor de Discord."
+    ],
+    "mvSaveToMzFailed": "No se ha encontrado ningún archivo de guardado que requiera conversión.",
+    "mvSaveToMzSuccess": [
+        "Se han convertido correctamente ${} ranura(s) de guardado.",
+        "Se han añadido nuevos registros de ranura a la pantalla de carga:"
+    ],
+    "UpdateComplete1": [
+        "¡Actualización del juego completada!",
+        "El juego se reiniciará automáticamente después de cerrar esta ventana.",
+        "¡Puedes cargar el guardado automático para reanudar el progreso!"
+    ],
+    "UpdateComplete2": [
+        "¡Actualización del juego completada!",
+        "¡El juego se reiniciará en breve para aplicar la actualización!"
+    ],
+    "RemindToUpdate": [
+        "Se ha producido un error y el juego está congelado.",
+        "Hay un parche más reciente disponible—",
+        "¡Utilice la actualización automática para solucionar el problema!"
+    ],
+    "bagFull": [
+        "¡Límite de inventario excedido!"
+    ],
+    "noStatusEffects": [
+        "¡Sin efectos de estado!"
+    ],
+    "unimplementedDoor": [
+        "Esta puerta no se abre desde este lado"
+    ],
+    "zipUpdateComplete": [
+        "Parche instalado correctamente. ",
+        "¡Reiniciando el juego para aplicar la actualización!"
+    ],
+    "zipUpdateFail": [
+        "¡Error al extraer e instalar el parche!",
+        "Por favor, intenta la actualización automática de nuevo o",
+        "extrae manualmente los archivos del parche para instalarlo!"
+    ],
+    "fileDownloadedSuccessfully": [
+        "¡${} se descargó correctamente!"
+    ],
+    "fileDownloadFailed": [
+        "¡${} no se pudo descargar! ¡Intentando de nuevo!"
+    ],
+    "installPatch": [
+        "El parche requiere extracción; se está instalando. Esto puede causar que el juego se ralentice, ¡ten paciencia! "
+    ],
+    "totalFilesToUpdate": [
+        "¡Se detectaron ${} archivos para actualizar; se está iniciando la descarga!"
+    ],
+    "silentUpdateSuccess": [
+        "El contenido del nuevo parche ${} se ha instalado correctamente y se aplicará en el próximo reinicio."
+    ],
+    "outdatedVersionWarning": [
+        "Hay una actualización mayor disponible. La última versión es ${}.",
+        "Las actualizaciones automáticas de versiones mayores solo están disponibles para usuarios que hayan iniciado sesión y completado la verificación de compra.",
+        "Si no puedes completar la verificación de compra, descarga e instala la última versión manualmente desde la plataforma donde compraste el juego.",
+        "Tras actualizar, puedes transferir tus archivos de guardado manualmente o usar la función de guardado en la nube para conservar tu progreso."
+    ],
+    "outdatedVersionWarningForJapanPlatform": [
+        "Hay una actualización mayor disponible. La última versión es ${}.",
+        "Las actualizaciones automáticas de versiones mayores solo están disponibles para usuarios que hayan iniciado sesión y completado la verificación de compra.",
+        "Tu copia actual del juego es de DLsite o FANZA.",
+        "Estas plataformas no admiten actualmente la verificación de compra, por lo que las actualizaciones automáticas de versiones mayores no están disponibles.",
+        "Descarga e instala la última versión desde la plataforma donde compraste el juego.",
+        "Tras actualizar, puedes transferir tus archivos de guardado manualmente o usar la función de guardado en la nube para conservar tu progreso."
+    ],
+    "renameCharacter": [
+        "Ahora lo recuerdo—",
+        "ella es..."
+    ],
+    "heroName": [
+        "Onii-chan"
+    ],
+    "heroineName": [
+        "Hermana"
+    ],
+    "nonHardwareAccelerated": [
+        "¡El juego se está ejecutando con gráficos integrados!",
+        "Si tu PC tiene una GPU dedicada, te recomendamos configurar Game.exe",
+        "para usarlo en el panel de control de gráficos y disfrutar de una experiencia de juego más fluida."
+    ],
+    "isAmdCPU": [
+        "Tu CPU se detecta como un procesador AMD.",
+        "Algunos chips AMD pueden experimentar caídas de fotogramas al reproducir vídeos VP9 (WebM)",
+        "en un entorno Chromium. Si te encuentras con este problema, intenta forzar el juego para que ",
+        "use el renderizado de la GPU o actualiza los controladores para solucionar el problema."
+    ],
+    "failedToLoad": [
+        "Este tipo de problema puede deberse a:",
+        "① Archivos del juego dañados o nombres de archivo ilegibles debido a problemas de codificación durante la extracción/instalación.",
+        "② El desarrollador olvidó incluir el archivo; espera una actualización del parche para solucionarlo."
+    ],
+    "LowResMode": [
+        "Modo de gráficos bajos"
+    ],
+    "lowResModeWarning": [
+        "Esta función es principalmente para optimizar el rendimiento en dispositivos Android y puede tener poco efecto en la versión para PC.",
+        "Cuando está habilitada, el juego renderiza mapas e imágenes a una resolución más baja y luego los amplía,",
+        "reduciendo la carga de la GPU en dispositivos móviles y disminuyendo la generación de calor y el consumo de energía.",
+        "Nota: Esta es una función experimental. y su efectividad puede variar según el dispositivo.",
+        "Puedes desactivar esta función en cualquier momento para restaurar inmediatamente la claridad total de la imagen."
+    ],
+    "cloudSaveServiceWarning": [
+        "Esta es la antigua función de guardado en la nube basada en Google Drive.",
+        "Ahora que el sistema oficial de guardado en la nube está terminado,",
+        "esta función está previsto que se retire en una futura actualización.",
+        " ",
+        "Esta función de guardado en la nube se conectará a tu Google Drive",
+        "y almacenará tus guardados del juego en la carpeta NLCH/save.",
+        "Los archivos subidos solo se usarán para futuras sincronizaciones y para volver a descargarlos ",
+        "en el juego. No se usarán con ningún otro fin.",
+        "¿Aceptas conceder al juego acceso a tu Google Drive?"
+    ],
+    "uploadSaveFile": [
+        "¡Descargar un archivo de guardado de Google Drive sobrescribirá tus datos locales actuales!",
+        "¿Quieres continuar?"
+    ],
+    "nearbyMonstersCount": [
+        "Monstruos cercanos detectados"
+    ],
+    "nearbyTreasuresCount": [
+        "Tesoros cercanos detectados"
+    ],
+    "underwaterTreasuresCount": [
+        "Tesoros submarinos detectados"
+    ],
+    "grassTreasuresCount": [
+        "Tesoros detectados en la hierba"
+    ],
+    "guideHint": [
+        "Pulsa Ctrl+F para abrir la barra de búsqueda. Usa la barra de navegación de arriba para cambiar de página y el idioma de visualización."
+    ],
+    "steamWishlist": [
+        "¡Nuestra página de la tienda de Steam finalmente está activa!",
+        "¡Por favor, agréganos a tu lista de deseos y apóyanos! (*´∀`)~♥",
+        "⬇Haz clic a continuación para abrir la página de Steam."
+    ],
+    "memberMenu": {
+        "firstTimeNotice": [
+            "Aquí puedes verificar la propiedad del juego.",
+            "Haz clic en el botón de inicio de sesión",
+            "y selecciona la plataforma donde compraste el juego.",
+            "Una vez verificada, podrás usar funciones como la actualización automática de versiones mayores.",
+            "",
+            "La verificación de propiedad no afecta al juego sin conexión.",
+            "Las actualizaciones normales de parches tampoco requieren iniciar sesión ni verificarse."
+        ],
+        "patreonVerificationInfo": [
+            "Debido a limitaciones de la API de Patreon,",
+            "la verificación solo admite actualmente a suscriptores con una membresía de pago activa.",
+            "Si compraste el juego a través de Patreon Shop,",
+            "envíanos un mensaje privado en Patreon para solicitar una clave de itch.io.",
+            "Tras canjear la clave y añadir el juego a tu cuenta de itch.io,",
+            "podrás verificar tu propiedad a través de itch.io."
+        ],
+        "discordVerificationInfo": [
+            "La verificación de propiedad en Discord solo está disponible para jugadores",
+            "con determinados roles especiales en el servidor oficial.",
+            "Una vez verificada, también recibirás el rol \"onii-chan\"",
+            "como insignia exclusiva que te identifica como propietario verificado.",
+            "",
+            "Roles especiales actualmente válidos para la verificación:"
+        ],
+        "shortHint": " Ahora puedes activar el guardado en la nube y las actualizaciones mayores",
+        "waitingLogin": "Esperando a que se complete el inicio de sesión...",
+        "loginCanceled": "Inicio de sesión cancelado.",
+        "notLoggedIn": "No has iniciado sesión",
+        "RequestingLogin": "Enviando enlace de inicio de sesión...",
+        "openingWindow": "Abriendo la ventana de inicio de sesión de Patreon...",
+        "saikeyVerify": "Verificar compra con Saikey",
+        "saikeyVerified": "Compra verificada con Saikey. Las actualizaciones mayores están disponibles.",
+        "saikeyNotOwned": "Esta cuenta de Saikey no posee el juego.",
+        "saikeySessionInvalid": "Vuelve a iniciar sesión en tu plataforma original antes de vincular Saikey.",
+        "saikeyConflict": "Estas cuentas de jugador tienen identidades de plataforma en conflicto.",
+        "saikeySaveConflict": "Ambas cuentas tienen guardados en la misma ranura en la nube. Se han conservado ambas cuentas y sus guardados.",
+        "saikeyRetry": "Selecciona Saikey para verificar tu compra de nuevo.",
+        "saikeyUnavailable": "La verificación de Saikey no está disponible. Inténtalo de nuevo.",
+        "saikeyWaiting": "Completa la verificación de Saikey en tu navegador.",
+        "fansaikoVerify": "Verificar compra con Fansaiko",
+        "buyGame": "Comprar el juego",
+        "itchVerify": "Verificar compra con itch.io",
+        "fansaikoNotOwned": "Esta cuenta de Fansaiko todavía no ha comprado el juego.",
+        "fansaikoSessionInvalid": "Vuelve a iniciar sesión en tu plataforma original antes de vincular Fansaiko.",
+        "fansaikoConflict": "Estas cuentas de jugador tienen identidades de plataforma en conflicto.",
+        "fansaikoSaveConflict": "Ambas cuentas tienen guardados en la misma ranura en la nube. Se han conservado ambas cuentas y sus guardados.",
+        "fansaikoRetry": "Selecciona Fansaiko para verificar tu compra de nuevo.",
+        "fansaikoUnavailable": "La verificación de Fansaiko no está disponible. Inténtalo de nuevo.",
+        "fansaikoWaiting": "Completa el inicio de sesión de Fansaiko en tu navegador.",
+        "saveConflict": {
+            "title": "Elige qué guardados en la nube conservar",
+            "intro": "Estas dos cuentas van a fusionarse, pero ambas tienen guardados en la nube y solo se puede conservar uno.\nLos guardados en la nube de la otra cuenta se eliminarán de la nube. Los guardados de este dispositivo no se verán afectados.",
+            "currentAccount": "Esta cuenta (%1)",
+            "otherAccount": "Cuenta de %1",
+            "saveCount": "Guardados: %1",
+            "noSaves": "Sin guardados",
+            "day": "Día %1",
+            "playtime": "Tiempo de juego %1",
+            "uploaded": "Subido %1",
+            "keepCurrent": "Conservar los de esta cuenta",
+            "keepOther": "Conservar los de la cuenta de %1",
+            "cancel": "Cancelar",
+            "confirm": "¿Conservar los guardados en la nube de «%1»?\nLos guardados en la nube de «%2» se eliminarán de la nube.",
+            "ok": "Conservar",
+            "back": "Volver",
+            "done": "Cuentas fusionadas. Se han conservado los guardados en la nube de «%1».",
+            "cancelled": "Cancelado. Ninguna de las dos cuentas ha cambiado.",
+            "expired": "Ha pasado demasiado tiempo. Vuelve a vincular la cuenta.",
+            "failed": "No se pudo completar la fusión. Inténtalo de nuevo."
+        },
+        "chooseLoginMethod": "Elige una plataforma para iniciar sesión",
+        "openingWindowItch": "Abriendo la ventana de inicio de sesión de itch.io...",
+        "cloudSave": "Usar guardado en la nube",
+        "logInFirst": "Pulsa este botón para iniciar sesión primero",
+        "CheckUpdates": "Actualizar a la última versión",
+        "Subscribed": "¡Confirmado como patrocinador o jugador verificado!",
+        "NotSubscribed": "No se ha detectado una suscripción activa. Algunas funciones no están disponibles.",
+        "lastCheck": "Última comprobación: ",
+        "checkLatestVersion": "Comprobando la última versión, espera un momento...",
+        "isLatestVersion": "¡Ya tienes la última versión!",
+        "notSponsor": "¡Los usuarios no verificados deben suscribirse primero!",
+        "ImoutoFavorite": "Favorito de Imouto",
+        "nonItchUser": "¡No se ha encontrado este juego en tu biblioteca de Itch!",
+        "additionalPlatformVerifyNotice": [
+            "También puedes vincular cuentas de otras plataformas ",
+            "para compartir los mismos datos de playerId."
+        ],
+        "majorUpdateFailed": [
+            "¡La actualización mayor ha fallado!",
+            "Código de error: ${}",
+            "Vuelve a iniciar sesión para verificarte e inicia la actualización de nuevo,",
+            "o envía esta captura a nuestro servidor de Discord para recibir ayuda."
+        ]
+    },
+    "cloudSave": {
+        "title": "Guardado en la nube",
+        "lastSync": "Última sincronización: ",
+        "neverSynced": "Nunca sincronizado",
+        "nextUploadIn": "(Se podrá subir de nuevo en %1 h %2 min)",
+        "nextSaveWillUpload": "(Tu guardado en la nube se subirá automáticamente la próxima vez que guardes)",
+        "loading": "Cargando guardados en la nube...",
+        "hint": "Descarga un guardado en la nube, o usa el botón superior para sincronizarlos todos (sobrescribe las ranuras locales coincidentes)",
+        "empty": "¡No se han encontrado guardados en la nube!",
+        "notLoggedIn": "¡Inicia sesión primero para usar el guardado en la nube!",
+        "listFailed": "¡No se pudo obtener la lista de guardados en la nube!",
+        "desktopOnly": "La restauración desde la nube solo está disponible en PC por ahora",
+        "downloading": "Descargando...",
+        "downloadDone": "Restaurado en el guardado local",
+        "downloadFailed": "¡No se pudo descargar el guardado en la nube!",
+        "uploading": "Subiendo el guardado local...",
+        "uploadDone": "Subida completada: %1 correctos, %2 fallidos",
+        "uploadSkipped": "No hay datos que necesiten subirse",
+        "confirmDownload": "Descargar y sobrescribir el guardado local: ",
+        "syncAll": "Sincronizar todos los guardados en la nube",
+        "confirmSyncAll": [
+            "¿Descargar %1 guardados en la nube no sincronizados?",
+            "Sobrescribe las ranuras locales coincidentes."
+        ],
+        "confirmSyncAllLocalNewer": "Aviso: %1 guardados locales son más recientes.",
+        "syncAllProgress": "Sincronizando guardados en la nube... %1/%2",
+        "syncAllDone": "Guardados en la nube sincronizados: %1 restaurados",
+        "syncAllPartial": "Sincronización terminada: %1 restaurados, %2 fallidos",
+        "reconcileChecking": "Comparando guardados locales y en la nube...",
+        "confirmReconcileOverlap": [
+            "[Sincronización automática de guardados en la nube]",
+            "Descargando %2 guardados que solo están en la nube al directorio local...",
+            " ",
+            "¡Se han detectado %1 archivos de guardado en conflicto entre local y nube!",
+            "Selecciona [OK] para sobrescribir los guardados locales con las versiones en la nube (los datos locales se perderán).",
+            "Selecciona [Cancel] para conservar los guardados locales y subirlos al servidor en la próxima sincronización."
+        ],
+        "reconcileProgress": "Restaurando guardados en la nube... %1/%2",
+        "reconcileDone": "Comparación completada: %1 descargados, %2 sobrescritos, %3 conservados en local.",
+        "reconcilePartial": "Comparación terminada: %1 restaurados, %2 fallidos.",
+        "reconcileFailed": "La comparación automática de guardados en la nube ha fallado. Inicia sesión de nuevo para reintentarlo.",
+        "reconcileNothing": "No se han encontrado guardados en la nube; los guardados locales se sincronizarán con normalidad.",
+        "slotAuto": "Guardado automático",
+        "slotN": "Ranura %1",
+        "statusNoLocal": "Solo en la nube",
+        "statusCloudNewer": "Versión en la nube más reciente",
+        "statusLocalNewer": "Versión local más reciente",
+        "statusSynced": "Sincronizado"
+    },
+    "minimapName": {
+        "5": "Catacumbas del Olvido: capa inferior",
+        "9": "Tierra del Sueño…",
+        "10": "Bosque de las Ruinas",
+        "13": "Bosque de las Ruinas",
+        "16": "Bosque de las Ruinas",
+        "18": "Paseo del Aventurero: punto de reunión",
+        "26": "Bosque de las Ruinas",
+        "27": "Bosque de las Ruinas",
+        "28": "Catacumbas del Olvido: capa superior",
+        "37": "Laberinto de Ruinas Superficiales",
+        "40": "Zona en desarrollo",
+        "44": "Bosque Abandonado",
+        "46": "Zona en desarrollo",
+        "47": "Bosque de las Ruinas",
+        "48": "Paseo del Aventurero: monumento",
+        "49": "Paseo del Aventurero: arboleda",
+        "50": "Tumba de ???",
+        "51": "Puerta Estelar",
+        "52": "Catacumbas del Olvido: guarida",
+        "53": "La Iglesia Caída",
+        "55": "Zona de Lava Abrasadora",
+        "56": "Bosque de las Ruinas: jardín oculto",
+        "58": "Paseo del Aventurero: arboleda",
+        "59": "Zona en desarrollo",
+        "60": "Zona en desarrollo",
+        "61": "Zona en desarrollo",
+        "62": "Paseo del Aventurero: arboleda",
+        "67": "El País de las Maravillas",
+        "73": "Zona en desarrollo: ruinas abandonadas"
+    },
+    "AdventurersPathway": {
+        "mapName": " -Sendero del Aventurero- "
+    },
+    "ShallowRuinsLabyrinth": {
+        "mapName": " -Laberinto de Ruinas Superficiales- ",
+        "mapDescription": "Un vasto laberinto lleno de innumerables misterios"
+    },
+    "ForgottenCatacombe": {
+        "mapName": " -Catacumba Olvidada- "
+    },
+    "MakaFushigiWonderland": {
+        "mapName": "El País de las Maravillas"
+    },
+    "ForestofRuins": {
+        "mapName": " -Bosque de Ruinas- "
+    },
+    "AbandonedForest": {
+        "mapName": " -Bosque Abandonado- "
+    },
+    "ExcavationSite": {
+        "mapName": " -Sitio de Excavación- "
+    },
+    "TheFallenChurch": {
+        "mapName": " -La Iglesia Caída- ",
+        "mapDescription": "¡Mi amada oveja! ¿Por qué me has abandonado?"
+    },
+    "ThePureChurch": {
+        "mapName": "La Iglesia Inmaculada",
+        "mapDescription": "Bienaventurados los limpios de corazón, porque ellos verán a Dios."
+    },
+    "DoorofStar": {
+        "mapName": " -Puerta de la Estrella- "
+    },
+    "ScorchingLavaZone": {
+        "mapName": " -Zona de Lava Abrasadora- ",
+        "mapDescription": "Una tierra abrasadora tejida por el fuego, donde las pruebas arden eternamente"
+    },
+    "Nibelungen": {
+        "mapName": " -Nibelungos- "
+    },
+    "completionScanning": [
+        "Comprobando los archivos locales del juego..."
+    ],
+    "completionDownloadPlan": [
+        "Es necesario descargar ${} archivos (${})."
+    ],
+    "completionNothingToDownload": [
+        "Todos los archivos del juego ya están en su sitio. Finalizando la actualización..."
+    ],
+    "completionInstalling": [
+        "Instalando la actualización..."
+    ],
+    "completionUpdateUnavailable": [
+        "La actualización no está disponible ahora mismo. Inténtalo de nuevo más tarde."
+    ],
+    "completionUpdateFailed": [
+        "No se pudo completar la actualización: ${}",
+        "Si actualizas de nuevo, se reanudará con los archivos que aún faltan."
+    ],
+    "majorUpdateNetworkFailed": [
+        "¡Error de conexión de red! No se pudo completar la actualización mayor.",
+        "Código de error: ${}",
+        "Tus datos de guardado no se verán afectados, así que puedes reintentarlo:",
+        "- Cambia a otra red (otra Wi-Fi o el punto de acceso de tu móvil), o usa una VPN, y vuelve a intentarlo",
+        "- La conexión al servidor de actualizaciones (nlch.io) puede ir lenta o caerse en horas punta; vuelve a intentarlo más tarde",
+        "Si sigue fallando, también puedes descargar la última versión manualmente desde la plataforma donde compraste el juego."
+    ],
+    "DisableAutoUpdate": [
+        "Deshabilitar actualización automática"
+    ],
+    "SwitchLanguage": [
+        "¡Cambio de idioma del juego detectado!",
+        "¡Reiniciando ahora para aplicar la nueva configuración de idioma!"
+    ],
+    "ErrorReport": [
+        "Se ha producido un error. Por favor, informe del error en el servidor de Discord de NLCH.",
+        "(Haga clic en <Aceptar> para abrir el enlace de invitación)",
+        "(Adjunte una captura de pantalla del error)"
+    ],
+    "translationNotes": [
+        "Traducción al español completada y revisada por la comunidad.",
+        "Base original de @xavmb; finalización y revisión por @xdfkenny.",
+        "Si encuentras algún error o algún texto que haya quedado sin traducir, repórtalo en el Discord oficial de NLCH.",
+        "¡Gracias por jugar!"
+    ]
 }

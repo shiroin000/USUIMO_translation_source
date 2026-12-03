@@ -76,6 +76,55 @@
             "Así que, como su familia, no importa cuántas veces sea necesario, ",
             "debo aventurarme en ese lugar para encontrar la manera de ",
             "curar \\str[120] de una vez por todas."
+        ],
+        "21": [
+            "\\nl< >\"Oye... \\str[121].",
+            "Tus heridas... ¿de verdad ya están bien?\""
+        ],
+        "22": [
+            "\\nl< >\"Ayer volviste tan malherido,",
+            "y al final... te desmayaste",
+            "y dormiste hasta esta mañana...\""
+        ],
+        "23": [
+            "\"De verdad que estoy bien.",
+            "Gracias a dormir toda la noche a pierna suelta, mi cuerpo ya está mucho más ligero.\""
+        ],
+        "24": [
+            "Aunque lo dije, la verdad es que aún notaba algo de pesadez por las heridas de la expedición de ayer,",
+            "y sin darme cuenta me llevé la mano al hombro tenso para masajearlo."
+        ],
+        "25": [
+            "\\nl< >\"¡Ah...! ¡Sabía que todavía te duele!",
+            "Siempre eres así, \\str[121], finges estar bien",
+            "aunque estés sufriendo...\""
+        ],
+        "26": [
+            "\"E-esto es solo un poco de agujetas.",
+            "Con moverme un poco se me pasa. De verdad, no me pasa nada.\""
+        ],
+        "27": [
+            "\\nl< >\"...E-entonces prométemelo, ¿vale?",
+            "Si empiezas a sentirte agotado ahí fuera,",
+            "¡vuelve a casa enseguida!\""
+        ],
+        "28": [
+            "\\nl< >\"No me importa si no reúnes materiales...",
+            "Para mí, que vuelvas sano y salvo, \\str[121],",
+            "es lo más importante de todo.\""
+        ],
+        "29": [
+            "\"Sí, te lo prometo.",
+            "En cuanto vea que la cosa se pone fea, daré media vuelta.\""
+        ],
+        "30": [
+            "\\nl< >\"¡Mmm! Y cuando lo hagas...",
+            "la enfermera \\str[120] volverá a darte un buen 'tratamiento'...♪\""
+        ],
+        "31": [
+            "...En serio, ¿qué se supone que es ese 'tratamiento picante'?",
+            "Con sentimientos encontrados y una extraña sensación de expectación,",
+            "me despedí de \\str[120] con la mano y salí de casa."
         ]
     },
     "3": {
@@ -83,7 +132,7 @@
             "\"He vuelto.\""
         ],
         "1": [
-            "\\nl< >\"\\str[121]? Has vuelto temprano hoy.\""
+            "\\nl< >\"¿\\str[121]? Has vuelto temprano hoy.\""
         ],
         "2": [
             "\"Sí, me sentía un poco cansado hoy,",
@@ -139,7 +188,7 @@
             "y como se sintió tan bien, me quedé dormido…"
         ],
         "17": [
-            "\\nl< >\"\\str[121]? Llegaste muy temprano a casa hoy.\""
+            "\\nl< >\"¿\\str[121]? Llegaste muy temprano a casa hoy.\""
         ],
         "18": [
             "\\nl< >\"Bienvenido de nuevo, \\str[121].\""
@@ -185,6 +234,178 @@
             "De todos modos, debería darme prisa y ducharme primero…"
         ]
     },
+    "4": {
+        "0": [
+            "\\nl< >«..............................",
+            "..............................»"
+        ],
+        "1": [
+            "Esperaba que las cosas fueran como de costumbre,",
+            "con \\str[120] corriendo a saludarme con una sonrisa reconfortante.",
+            "Pero tan pronto como regresé, la vi de pie en la entrada",
+            "con las manos en las caderas.",
+            "Su delicado y pequeño rostro estaba cubierto de un resentimiento inocultable,",
+            "como un juez esperando que un criminal sea llevado ante la justicia."
+        ],
+        "2": [
+            "Juzgando por su postura inmóvil,",
+            "claramente ha estado manteniendo esta pose",
+            "y esperándome aquí durante mucho tiempo."
+        ],
+        "3": [
+            "Qué raro. ¿Acaso he hecho algo últimamente",
+            "para hacer enojar a \\str[120]...?",
+            "Repaso rápidamente en mi mente mis acciones recientes,",
+            "pero no puedo encontrar ninguna pista."
+        ],
+        "4": [
+            "\\nl< >\"Bienvenido a casa... \\str[121].\""
+        ],
+        "5": [
+            "¡Oh no! ¡Incluso la voz de \\str[120] está helada! \\{",
+            "¡Definitivamente está molesta!?"
+        ],
+        "6": [
+            "Rendirse al instante",
+            "Hacerse el inocente",
+            "Sondear con cautela"
+        ],
+        "7": [
+            "Innumerables 'escenas del crimen' pasan por mi mente en un instante.",
+            "¿Fue porque le robé y me tomé su leche el otro día?",
+            "¿O fue porque le pellizqué las mejillas mientras tomaba una siesta?",
+            "¡¿O tal vez me guarda rencor por haberla espiado en el baño!?"
+        ],
+        "8": [
+            "Cuanto más lo pienso, más siento que estoy en serios problemas.",
+            "Tomo una decisión rápida y ejecuto la reacción más apropiada—"
+        ],
+        "9": [
+            "\"¡Lo siento! ¡Lo confieso todo!\""
+        ],
+        "10": [
+            "Me abalancé hacia adelante y ejecuté un Dogeza de libro frente a mi \\str[120].",
+            "En una situación como esta, mostrar un sincero arrepentimiento postrándome",
+            "es la forma más fácil de ganarme su perdón..."
+        ],
+        "11": [
+            "\"Ya sea por la leche o por esas bromas...",
+            "¡¡Por favor, ten piedad con el castigo!!\""
+        ],
+        "12": [
+            "\\nl< >\"¡¿Eh!? E-Espera un minuto...",
+            "\\str[121]... ¿de qué demonios estás hablando?\""
+        ],
+        "13": [
+            "Mi majestuosa \\str[120] dio un salto hacia atrás de medio",
+            "paso por mi exagerada postura.",
+            "Incluso el resentimiento en su rostro se disipó a la mitad debido",
+            "al puro asombro."
+        ],
+        "14": [
+            "\"—Espera, ¿así que no estás enojada por esas cosas...?\""
+        ],
+        "15": [
+            "\\nl< >\"¡Por supuesto que no—!",
+            "Quiero decir, ¡estoy enojada, pero no por eso!\""
+        ],
+        "16": [
+            "\\nl< >\"¡Es por esto...!",
+            "¡¡Encontré esto debajo de tu cama mientras",
+            "limpiaba la habitación hoy!!\""
+        ],
+        "17": [
+            "\\str[120] se hizo a un lado para revelar una gran caja de cartón",
+            "llena de varios objetos.",
+            "Como estaba tan concentrado en ella, no me había dado cuenta",
+            "de la existencia de la caja hasta ahora."
+        ],
+        "18": [
+            "\"Ah, son solo las cosas que conseguí en las máquinas de Gacha...\""
+        ],
+        "19": [
+            "\\nl< >\"¡Exactamente por eso! ¡La colección no para de crecer!",
+            "\\str[121], ¿no has estado gastando demasiado dinero últimamente?\""
+        ],
+        "20": [
+            "Ser cuestionado de esa manera por \\str[120] me hizo sentir culpable.",
+            "Solo pude mantener la cabeza gacha mientras permanecía en la posición de Dogeza."
+        ],
+        "21": [
+            "\\nl< >\"Aunque sea dinero que ganaste tú mismo,",
+            "¡aún necesitas tener cuidado con cómo lo gastas...!",
+            "¡El dinero que ganas luchando tan duro debería usarse adecuadamente!\""
+        ],
+        "22": [
+            "«Guh...»"
+        ],
+        "23": [
+            "Escuchando la atenta reprimenda de mi \\str[120],",
+            "solo pude agachar la cabeza y asentir,",
+            "sin atreverme a ofrecer ni una sola palabra de objeción.",
+            " ",
+            "En esta estrecha entrada,",
+            "su pequeña figura parecía increíblemente alta y confiable en este momento."
+        ],
+        "24": [
+            "\"Pero... cuando se trata del Gacha... ¡no puedo controlar mis manos...!\""
+        ],
+        "25": [
+            "Es la verdad.",
+            "Cada vez que acciono una máquina de Gacha,",
+            "la sensación en la punta de mis dedos se siente como magia.",
+            " ",
+            "Ese hechizo llamado 'El próximo intento es el definitivo'",
+            "siempre me hace perder el control por completo.",
+            "Para cuando me doy cuenta, mi billetera ya está vacía."
+        ],
+        "26": [
+            "\\nl< >\"...Uff. Me imaginé que dirías eso...",
+            "¡Como no puedes controlar tus propias manos,",
+            "deberías dejar que yo guarde el dinero por ti!\""
+        ],
+        "27": [
+            "\\nl< >\"De todos modos, no es como si yo pudiera usar este dinero...",
+            "Si hay algo que realmente quieras comprar,",
+            "¡solo tienes que pedírmelo!\""
+        ],
+        "28": [
+            "Escuchando esta propuesta, me quedé atónito por un momento,",
+            "pero luego un extraño calor brotó en mi corazón.",
+            "Pensándolo bien, debido a su condición física,",
+            "ella nunca puede salir, por lo que nunca ha recibido una mesada."
+        ],
+        "29": [
+            "Tal vez hacer esto no tenga strictly un significado práctico,",
+            "pero esa no es razón para no dejarla sentirse especial."
+        ],
+        "30": [
+            "\"Sí... eso realmente sería de gran ayuda.\""
+        ],
+        "31": [
+            "\\nl< >\"Jeje...",
+            "¡Ya que confías tanto en mí,",
+            "me aseguraré de llevar la cuenta de cada centavo!\""
+        ],
+        "32": [
+            "\\nl< >\"Por último...",
+            "más tarde me vas a explicar exactamente qué pasó con",
+            "mi leche...\""
+        ],
+        "33": [
+            "\"................................\""
+        ],
+        "34": [
+            "\\{\\c[2]",
+            "¡Ahora puedes darle una mesada a \\str[120]!"
+        ],
+        "16.5": [
+            "\\nl< >«Ya me había dado cuenta de que ",
+            "estabas coleccionando estas cosas a escondidas...",
+            "¡Pero el montón no para de crecer!",
+            "¡Más te vale darme una explicación!»"
+        ]
+    },
     "5": {
         "0": [
             "\"N-no más… \\w[30]",
@@ -203,7 +424,7 @@
             "\\nl< >\"Bienvenido a casa, \\w[60]\\^"
         ],
         "4": [
-            "\\nl< >\"\\str[121]!?\""
+            "\\nl< >«¡¿\\str[121]?!»"
         ],
         "5": [
             "\\nl< >\"\\str[121], ¿estás bien? \\w[60]",
@@ -263,6 +484,339 @@
         "20": [
             "¿Fue solo mi imaginación, ",
             "¿O acaso \\str[120] parecía aún más emocionado de lo habitual…?"
+        ]
+    },
+    "7": {
+        "0": [
+            "——La entrada está completamente en silencio.",
+            "Normalmente a esta hora, \\str[120] debería haber salido",
+            "a recibirme de inmediato ya que volví temprano."
+        ],
+        "1": [
+            "\"Qué raro...",
+            "No seguirá durmiendo a esta hora, ¿verdad?\""
+        ],
+        "2": [
+            "Suavicé mis pasos y me puse las pantuflas,",
+            "con la intención de ir directamente al ático a revisar cómo estaba,",
+            "pero me tomaron desprevenido una serie de gemidos sonrojados",
+            "que venían desde la sala."
+        ],
+        "3": [
+            "\\nl< >\\}\"Ngh... Ah...♥",
+            "Mmm... Nnnngh...♥\""
+        ],
+        "4": [
+            "\"E-Esta voz...     \\{\\w[60]",
+            "¡¿Acaso es \\str[120]!?\""
+        ],
+        "5": [
+            "Mi corazón dio un vuelco.",
+            "Impulsado por un intenso deseo de mirar a escondidas mezclado con nerviosismo y emoción,",
+            "me moví en silencio como un ladrón hacia la entrada de la sala,",
+            "y luego me asomé lentamente hacia adentro——"
+        ]
+    },
+    "8": {
+        "1": [
+            "«Voy a bañarme primero... ",
+            "He sudado bastante.»"
+        ],
+        "2": [
+            "\\nl< >«¡Entonces voy a preparar el baño~! ",
+            "¡\\str[121], descansa un poco mientras~!»"
+        ],
+        "3": [
+            "Invitar a \\str[120]",
+            "Mejor no"
+        ],
+        "4": [
+            "\\nl< >«¿Y-yo también me baño contigo?»"
+        ],
+        "5": [
+            "\\nl< >«...¡Ni hablar! ",
+            "¡Ahora mismo estás chorreando sudor, \\str[121]! ",
+            "¿Por qué me pides que me bañe contigo...?»"
+        ],
+        "6": [
+            "«Eeeh... Ya que estás haciendo de esposa recién casada, ",
+            "¿no deberías interpretar bien tu papel? ",
+            "Lavar el sudor y el cansancio de un marido que ha trabajado todo el día ",
+            "es el deber más básico de una esposa joven, ¿sabes?»"
+        ],
+        "7": [
+            "\\nl< >«¡¿E-esposa recién casada?! ¡¿Por qué dices eso de repente?!",
+            "¡Lo de antes era solo una frase que imitaba de la tele...!»"
+        ],
+        "8": [
+            "¿Así que no tenía ni idea de lo que estaba diciendo...?",
+            "Esta chica... ni siquiera se da cuenta de qué clase de programa veía..."
+        ],
+        "9": [
+            "\\nl< >«¡E-en fin!",
+            "¡Voy a preparar el agua del baño primero~~! ",
+            "¡¿Recién casados y todo eso?!",
+            "¡Todavía es demasiado pronto~~!»"
+        ],
+        "10": [
+            "\\str[120] se puso roja como un tomate y salió corriendo hacia el baño como si huyera.",
+            "Aunque... ¿me pareció que estaba contenta? ¿Será impresión mía?"
+        ],
+        "11": [
+            "\\nl< >«¿Eh? ¿E-es así como funciona...?»"
+        ],
+        "12": [
+            "Parece que la palabra «esposa recién casada» le daba mucha vergüenza,",
+            "porque a \\str[120] se le puso la cara roja al instante ",
+            "y sus dos orejas largas no paraban de moverse inquietas.",
+            "Aunque, viendo su reacción... ¿tendré alguna posibilidad?"
+        ],
+        "13": [
+            "«Sí, sí~ Podría decirse que es una especie de «entrenamiento de novia», ¿no? ",
+            "Acostumbrarse pronto a los deberes de una esposa también sería una buena práctica para \\str[120]~ ",
+            "\\}¡Es broma!»"
+        ],
+        "14": [
+            "\\nl< >«Uu... ¡¿E-entrenamiento de novia y qué sé yo...?!",
+            "¡Y-ya lo he entendido...! ¡Está bien, me bañaré contigo...!",
+            "Total... total, es lo mismo de siempre...»"
+        ],
+        "15": [
+            "Aunque el rubor le había llegado hasta el cuello,",
+            "\\str[120] fingió tranquilidad, sacó el pecho y actuó como si ",
+            "todavía tuviera margen de sobra. Visto así... ",
+            "la verdad es que parece una esposa recién casada."
+        ],
+        "16": [
+            "\\nl< >«...¿Bañarnos juntos? Bueno, está bien...",
+            "\\str[121] se ha esforzado todo el día, así que hay que darle un buen premio♥»"
+        ],
+        "17": [
+            "«¡Entonces... primero voy a disfrutar de \\str[120]~!",
+            "¡Ujijijiji, yajuuu~~!»"
+        ],
+        "18": [
+            "Para seguirle el juego a \\str[120],",
+            "puse cara de malo, como un secuaz de ",
+            "un cómic postapocalíptico de fin de siglo,",
+            "y, con una sonrisa siniestra, abrí los brazos y me acerqué despacio hacia ella."
+        ],
+        "19": [
+            "\\nl< >«¡Kyaaa~~! ¡\\str[121] me va a devorar~~!»"
+        ],
+        "21": [
+            "\\nl< >«¿Quieres bañarte primero?    \\w[60]",
+            "¿O quieres cenar primero?                \\w[60]",
+            "¿O prefieres..."
+        ],
+        "22": [
+            "\\nl< >\\{«¿Y yo~?»"
+        ],
+        "23": [
+            "—¡¿Qué clase de nuevo estilo de recibimiento es este?!",
+            "¡Esto es peligroso! ¡\\str[120] está demasiado linda~!"
+        ],
+        "24": [
+            "Comerte a \\str[120]",
+            "Bañarte primero",
+            "Cenar primero"
+        ],
+        "25": [
+            "«¡Primero cenemos!»"
+        ],
+        "26": [
+            "\\nl< >«Lo siento~ Todavía no he hecho nada~»"
+        ],
+        "27": [
+            "«—Eh.»"
+        ],
+        "28": [
+            "\\nl< >«Hoy vi esto en la tele y pensé que parecía divertido~»"
+        ],
+        "29": [
+            "\\nl< >«Pero si \\str[121] quiere comer, ",
+            "¡justo acabo de tener una idea para un plato nuevo~!»"
+        ],
+        "30": [
+            "«—¡¿Eeeh?!»"
+        ],
+        "31": [
+            "Antes de que pudiera recuperarme del susto,",
+            "\\str[120] se fue trotando a la cocina con cara de emoción.",
+            "Al recordar la comida que \\str[120] había preparado otras veces,",
+            "un escalofrío me recorrió la espalda."
+        ],
+        "32": [
+            "«Por si acaso... mejor voy a echar un vistazo...»"
+        ],
+        "33": [
+            "Aunque me acercaba a ella con los brazos abiertos,",
+            "\\str[120] no parecía tener ni pizca de miedo. Más bien seguía riéndose entre dientes.",
+            "Corría de un lado a otro del recibidor con pasos ligeros",
+            "y esquivaba con agilidad todos mis intentos de atraparla."
+        ],
+        "34": [
+            "Hacer tropezar a \\str[120]",
+            "Abalanzarte sobre \\str[120]"
+        ],
+        "35": [
+            "«¡Maldita sea... no te vengas tan arriba!»"
+        ],
+        "36": [
+            "Con un grito salvaje, doblé las rodillas y me impulsé desde el suelo,",
+            "salté por los aires con todas mis fuerzas",
+            "¡y me lancé sobre \\str[120] como un lobo hambriento tras su presa!"
+        ],
+        "37": [
+            "\\nl< >«¡Demasiaaado lento~!»"
+        ],
+        "38": [
+            "Parece que \\str[120] había previsto desde el principio dónde iba a caer.",
+            "Justo cuando estaba a punto de atraparla, se escabulló con ligereza hacia un lado.",
+            "Y al pasar a su lado, hasta tuvo tiempo de girarse y sacarme la lengua."
+        ],
+        "39": [
+            "¡¡BUM——!!"
+        ],
+        "40": [
+            "Al desaparecer mi objetivo, era imposible que frenara a tiempo,",
+            "así que fallé por completo y me estrellé contra el suelo en una postura de lo más patética."
+        ],
+        "41": [
+            "\\nl< >«¡Jajajajaja~! ¡\\str[121], qué tonto eres! ¡Tonto, tonto~!»"
+        ],
+        "42": [
+            "\\str[120] me miraba desde arriba, tirado en el suelo, ",
+            "riéndose tanto que apenas podía contenerse."
+        ],
+        "43": [
+            "\\nl< >«Jejeje~ No me has atrapado, \\str[121], así que gano yo~♪",
+            "¡Y como has perdido, esta noche te toca preparar la cena~!»"
+        ],
+        "44": [
+            "«Oye, ¿desde cuándo hay castigo por perder...?»"
+        ],
+        "45": [
+            "\\nl< >«¡Me lo acabo de inventar~♪»"
+        ],
+        "46": [
+            "\\str[120] se agachó y, divertida, me acarició la frente, que me dolía un poco.",
+            "Y antes de que pudiera protestar,",
+            "se levantó de un salto y salió corriendo hacia el comedor entre risitas."
+        ],
+        "47": [
+            "Viéndola marcharse toda orgullosa, \\str[120],",
+            "no me quedó más remedio que aceptar la derrota y levantarme del suelo.",
+            " ",
+            " ",
+            "...La próxima vez no voy a lanzarme de frente como un tonto.",
+            "Tendré que pensar en otra artimaña para darle su merecido a esa presumida."
+        ],
+        "48": [
+            "«...¡No creas que el mismo truco va a funcionar dos veces!»"
+        ],
+        "49": [
+            "Esta vez, ",
+            "en lugar de lanzarme otra vez sin pensar sobre \\str[120], bajé de golpe el centro de gravedad,",
+            "calculé hacia dónde iba a esquivar y me lancé pegado al suelo."
+        ],
+        "50": [
+            "\\nl< >«¿E-eh...?»"
+        ],
+        "51": [
+            "Seguro que no esperaba que le hiciera una embestida tan sorpresiva.",
+            "Pillada por sorpresa, \\str[120] se retorció a toda prisa para esquivarme,",
+            "pero tropezó conmigo, que me había colado hasta sus pies,",
+            "y perdió el equilibrio, cayendo de bruces hacia delante."
+        ],
+        "52": [
+            "Pero yo ya contaba con eso, así que extendí los brazos al instante,",
+            "atrapé a \\str[120] con firmeza justo antes de que chocara contra el suelo ",
+            "y la estreché contra mi pecho."
+        ],
+        "53": [
+            "\\nl< >«¡Kyaa...! E-espera... ¡¿Uah?!»"
+        ],
+        "54": [
+            "«¡Jejeje...! Ahora sí que te he atrapado, ¿eh?»"
+        ],
+        "55": [
+            "Me levanté orgulloso con \\str[120] en brazos.",
+            "Atrapada firmemente en mi abrazo, \\str[120] solo podía retorcerse indignada,",
+            "pataleando en el aire con las piernas, pero por mucho que forcejeara,",
+            "esta vez no había forma de que se me escapara."
+        ],
+        "56": [
+            "\\nl< >«¡N-no vale! ¡Eso no cuenta!",
+            "Hacerme tropezar así... ¡Es trampa!",
+            "¡No puedes atraparme de esa forma!»"
+        ],
+        "57": [
+            "Al darse cuenta de que no podía zafarse,",
+            "\\str[120] hinchó las mejillas y me miró desde abajo con indignación.",
+            "Aunque ya estaba completamente atrapada en mis brazos,",
+            "no parecía dispuesta a admitir la derrota por nada del mundo."
+        ],
+        "58": [
+            "«Nunca dijimos con qué reglas tenía que atraparte, ¿verdad?",
+            "El que gana manda~ Lo mires como lo mires, esta vez he ganado yo.»"
+        ],
+        "59": [
+            "Expuse mi argumento con toda la cara dura y expresión seria,",
+            "mientras apretaba un poco más los brazos alrededor de \\str[120].",
+            "Al ver que quería replicar pero no encontraba palabras para hacerlo,",
+            "no pude evitar esbozar una sonrisa traviesa."
+        ],
+        "60": [
+            "«Ahora que te he atrapado—",
+            "toca pensar en cómo voy a comerte como castigo~»"
+        ],
+        "61": [
+            "\\nl< >«¡¿C-comerme?!",
+            "¡E-espera! ¡¿No estábamos solo jugando al pilla-pilla?!",
+            "¡¿Desde cuándo hay castigo por dejarse atrapar~?!»"
+        ],
+        "62": [
+            "«¡Me lo acabo de inventar~♪»"
+        ],
+        "63": [
+            "\\nl< >«¡U-uaaaaaaaah—!»"
+        ],
+        "64": [
+            "Al darse cuenta por fin de la gravedad del asunto,",
+            "\\str[120] entró en pánico y empezó a forcejear en mis brazos con más desesperación que antes.",
+            " ",
+            " ",
+            "Pero ya era demasiado tarde.",
+            "Convertida del todo en mi presa, lo único que podía hacer era gimotear indefensa,",
+            "mientras yo la sostenía firme y me la llevaba hacia el comedor."
+        ],
+        "65": [
+            "Al verla con las mejillas hinchadas,",
+            "contuve la risa y decidí dejar de burlarme de ella por un rato."
+        ],
+        "66": [
+            "«Vale, vale. Esta vez lo dejamos en empate.",
+            "Pero, a cambio, ¿te encargas tú de la cena de esta noche?",
+            "Con tanto corretear me ha entrado hambre.»"
+        ],
+        "67": [
+            "\\nl< >«...Vale.",
+            "Pero ya que me has cogido en brazos,",
+            "llévame así hasta el comedor, \\str[121]~»"
+        ],
+        "68": [
+            "Cuando se dio cuenta de que ya no iba a discutir quién había ganado,",
+            "el mohín de \\str[120] se desvaneció al instante.",
+            "Sonrió y levantó una mano para señalar hacia el comedor."
+        ],
+        "69": [
+            "\\nl< >«¡Ya vamos~!",
+            "Cuando lleguemos, te preparo la cena, \\str[121].»"
+        ],
+        "70": [
+            "«Sabes muy bien cómo hacer que trabaje...",
+            "Vale, vale. Entonces te dejo la cena en tus manos.»"
         ]
     },
     "9": {
@@ -341,7 +895,8 @@
             "¿O prefieres...\""
         ],
         "22": [
-            "\\nl< >\\{\"¿A M·í~?\""
+            "\\nl< >«Esta noche también me dejarás prepararte la cena, ",
+            "¿verdad, \\str[121]~?»"
         ],
         "23": [
             "——¡¿Qué clase de nuevo estilo de bienvenida es este?!",
@@ -379,6 +934,299 @@
         ],
         "32": [
             "\"Por si acaso... será mejor que vaya a echar un vistazo...\""
+        ]
+    },
+    "10": {
+        "0": [
+            "\\nl< >\"Vaya...",
+            "\\str[121], otra vez hecho un desastre...\""
+        ],
+        "1": [
+            "\\nl< >\"...¡Ah! ¡Ya sé!\""
+        ],
+        "2": [
+            "\\nl< >\"¡\\str[121], quédate aquí quietecito!",
+            "¡No te muevas ni un centímetro, de verdad!\""
+        ],
+        "3": [
+            "Antes de que pudiera preguntar qué tramaba,",
+            "a \\str[120] se le iluminaron los ojos y subió correteando las escaleras.",
+            "Tirado en el suelo del recibidor como un pez fuera del agua,",
+            "solo pude quedarme mirando el techo."
+        ],
+        "4": [
+            "Al poco, desde el piso de arriba llegó un ruido de cosas removidas...",
+            "Espera, por la dirección de ese sonido...",
+            "¿no viene de mi habitación?"
+        ],
+        "5": [
+            "\"...Tengo un mal presentimiento.\""
+        ],
+        "6": [
+            "\\nl< >\"¡Perdona la espera~♪\""
+        ],
+        "7": [
+            "\\nl< >\"¡Tu enfermera personal, \\str[120], ya está aquí!\""
+        ],
+        "8": [
+            "Con aquella alegre declaración apareció \\str[120],",
+            "vestida con un uniforme de enfermera rosa y blanco.",
+            "Con un gorro de enfermera torcido sobre la cabeza,",
+            "adoptó una pose orgullosa."
+        ],
+        "9": [
+            "\"¡E-espera un momento! Ese uniforme...!",
+            "¡¿No lo había metido en una caja al fondo del armario...?!\""
+        ],
+        "10": [
+            "\"¡¿Has vuelto a rebuscar en mi habitación mientras limpiabas?!\""
+        ],
+        "11": [
+            "\\nl< >\"¡¿Qué quieres decir con 'otra vez'?!",
+            "¡Haces que parezca una reincidente!",
+            "¡Y es culpa tuya por esconder cosas raras en tu habitación, \\str[121]!\""
+        ],
+        "13": [
+            "\"¡¿Has entrado a escondidas en mi habitación...?!\""
+        ],
+        "14": [
+            "\\nl< >\"¡No he entrado a escondidas, te estaba limpiando!",
+            "¡Nunca recoges nada, \\str[121]! Si no me encargara yo,",
+            "acabarían saliéndote setas en la habitación!\""
+        ],
+        "15": [
+            "\\nl< >\"...Y dejando eso de lado, \\str[121].",
+            "¿Me quieres explicar por qué tenías escondido",
+            "un atuendo como este en el armario?\""
+        ],
+        "16": [
+            "\"¡L-lo encontré en un cofre del calabozo!",
+            "¡De verdad que solo me lo traje de paso!",
+            "¡No es ningún fetiche raro, lo juro!\""
+        ],
+        "17": [
+            "\\nl< >\"¿Mmm...?     \\w[60]",
+            "Bueno, esta vez te creeré, \\str[121].\""
+        ],
+        "18": [
+            "Dejando de lado esa mirada que gritaba,",
+            "'Seguro que \\str[121] estaba pensando en algo pervertido',",
+            "el uniforme de enfermera no parecía quedarle bien.",
+            " ",
+            "La tela se le pegaba ajustada a \\str[120] y ella tiraba un poco",
+            "del bajo con gesto incómodo: debía de apretarle demasiado."
+        ],
+        "19": [
+            "\\nl< >\"¡Muy bien, se acabó la charla!",
+            "¡Un paciente grave no debería excitarse tanto!",
+            "¡Desde ahora soy tu enfermera personal, \\str[121]!\""
+        ],
+        "20": [
+            "\\nl< >\"Con heridas tan graves, las vendas normales no bastan.",
+            "¡Hay que dejarlo en manos de una profesional y tratarlo bien!\""
+        ],
+        "22": [
+            "\\nl< >\"Así que, primer paso: ¡vamos a ponerte una inyección!♪\""
+        ],
+        "23": [
+            "Con una sonrisa dulcísima, \\str[120] sacó de detrás de la espalda una jeringuilla",
+            "bastante imponente.",
+            "Su larga y afilada aguja metálica brilló con un destello frío",
+            "bajo la luz del recibidor."
+        ],
+        "24": [
+            "\\{\"¡Espera, espera, espera, espera!!",
+            "¡¿De dónde has sacado un arma así?!\""
+        ],
+        "25": [
+            "\\nl< >\"No es un arma, es una jeringuilla.",
+            "En la tele, las enfermeras siempre le ponen una inyección",
+            "al paciente nada más empezar, ¿no?\""
+        ],
+        "26": [
+            "\"¡Pero ¿de dónde demonios la has sacado?!\""
+        ],
+        "27": [
+            "\\nl< >\"¿Eh? Venía en la misma caja que el uniforme.",
+            "Además ya traía el líquido dentro,",
+            "¡qué detalle, ¿verdad?\""
+        ],
+        "28": [
+            "Maldición... Cuando decidí llevarme ese atuendo a casa,",
+            "¡debería haber comprobado bien lo que había dentro...!"
+        ],
+        "29": [
+            "\"¡N-no, gracias! ¡De verdad que estoy bien!",
+            "¡Soy duro, con dormir una noche se me pasa!",
+            "¡Con las vendas basta, jajaja!\""
+        ],
+        "30": [
+            "\\nl< >\"¡De eso nada! ",
+            "¡Siempre te exiges demasiado, \\str[121]!",
+            "¡Al menos déjame encargarme yo de cuidarte!\""
+        ],
+        "31": [
+            "\\nl< >\"Venga, venga—",
+            "Sé buen paciente, túmbate boca abajo y bájate los pantalones♪\""
+        ],
+        "32": [
+            "\"¡¿Por qué vas directa al trasero?!\""
+        ],
+        "33": [
+            "El puro instinto de supervivencia se impuso al dolor de todo el cuerpo",
+            "y me arrastré hacia atrás desesperadamente.",
+            "Pero \\str[120] me alcanzó enseguida, se sentó sobre mis piernas",
+            "para inmovilizarme y empezó a tirarme de los pantalones—"
+        ],
+        "34": [
+            "\\nl< >\"¡No te escapes, \\str[121]!",
+            "¡Cierra los ojos, que solo será un pinchacito!\""
+        ],
+        "35": [
+            "\"¡No te acerques a mííííííí!\""
+        ],
+        "36": [
+            "En el último instante, recurrí a la misma desesperación",
+            "que cuando me enfrentaba al jefe del calabozo,",
+            "y agarré la muñeca de \\str[120] mientras forcejeábamos."
+        ],
+        "37": [
+            "\\nl< >\"¡S-suéltame, \\str[121]! ¡Que es peligroso forcejear así!\""
+        ],
+        "38": [
+            "\"¡El peligroso es el que apunta con una aguja misteriosa",
+            "al trasero de la gente!\""
+        ],
+        "39": [
+            "\\nl< >\"Nngg... ¡Qué fuerza tienes aunque estés herido...!",
+            "¡Confía un poco en mí, \\str[121], seguro que sale bien...!\""
+        ],
+        "40": [
+            "En el momento exacto en que nuestra feroz lucha",
+            "por la dignidad de mi trasero llegaba a su punto álgido—"
+        ],
+        "41": [
+            "La tela, ya de por sí ajustada, se estiró hasta el límite por el forcejeo,",
+            "y una sensación extraña y desagradable hizo que ambos",
+            "nos quedáramos inmóviles a mitad de la pelea."
+        ],
+        "42": [
+            "El aire se heló.",
+            "Como si se hubieran puesto de acuerdo, nuestras miradas bajaron despacio,",
+            "y se quedaron clavadas en el botón del pecho,",
+            "que temblaba sin parar bajo una tensión insoportable."
+        ],
+        "43": [
+            "\\nl< >\"...Uy.\""
+        ],
+        "44": [
+            "\\nl< >\"¡Aaaah!?\""
+        ],
+        "45": [
+            "El botón, que por fin cedió, salió disparado como una bala—",
+            "y con un chasquido seco, me dio justo en plena frente."
+        ],
+        "46": [
+            "Aquel golpe crítico inesperado acabó con la última pizca de fuerzas de mi cuerpo.",
+            "Todo mi cuerpo se aflojó y el mundo dio vueltas y se desvaneció en blanco..."
+        ],
+        "47": [
+            "En el último instante antes de que mi conciencia se hundiera en la oscuridad,",
+            "lo único que quedó en mi visión borrosa fue el deslumbrante",
+            "blanco que asomaba por su cuello abierto..."
+        ],
+        "48": [
+            "\"Ya veo... así que los ángeles de blanco...",
+            "de verdad... existen...\""
+        ],
+        "49": [
+            "\\nl< >\"¡¿\\str[121]!? ¡\\str[121], ¿qué te pasa?!\""
+        ],
+        "50": [
+            "\\nl< >\"\\str[121]... ¡despierta...!\""
+        ],
+        "60": [
+            "\\nl< >\"Vaya...",
+            "\\str[121], otra vez lleno de heridas...\""
+        ],
+        "61": [
+            "\\nl< >\"¡Pero no te preocupes!",
+            "¡Es ahora cuando la enfermera \\str[120] entra en acción!\""
+        ],
+        "62": [
+            "\\nl< >\"¡\\str[121], quédate ahí quietecito y espérame!\""
+        ],
+        "63": [
+            "Sin esperar respuesta, \\str[120] subió las escaleras correteando",
+            "llena de energía.",
+            "Por lo bien que se le da... ¡¿no estará volviendo a hacerlo otra vez?!"
+        ],
+        "64": [
+            "\\nl< >\"¡Tu enfermera personal, \\str[120], de visita a domicilio~♪\""
+        ],
+        "65": [
+            "\"...Así que hoy también vamos con ese atuendo, ¿eh?\""
+        ],
+        "66": [
+            "\\nl< >\"¡Pues claro!",
+            "Con solo ponerme este uniforme",
+            "¡siento que puedo curar cualquier herida!\""
+        ],
+        "67": [
+            "\\nl< >\"Bien, siéntate quietecito como un buen paciente—",
+            "¡Y hoy no te escapes como la última vez!\""
+        ],
+        "68": [
+            "\"V-vale, vale...",
+            "Mientras no saques esa jeringuilla,",
+            "haré lo que sea...\""
+        ],
+        "69": [
+            "\\nl< >\"Jeje~",
+            "Eso depende de lo bien que te portes",
+            "en el tratamiento de hoy, \\str[121]~♪\""
+        ],
+        "70": [
+            "Con el uniforme de enfermera, \\str[120] tenía una expresión inusualmente seria.",
+            "Desinfectó, aplicó la pomada y puso las vendas",
+            "en un solo movimiento fluido, como una enfermera profesional de verdad."
+        ],
+        "71": [
+            "Con el uniforme de enfermera, \\str[120] tenía una expresión inusualmente seria",
+            "y fue vendándome con cuidado mientras musitaba cada paso.",
+            "Aún un poco torpe, pero mucho más minuciosa que de costumbre."
+        ],
+        "72": [
+            "Con el uniforme de enfermera, \\str[120] tenía una expresión inusualmente seria.",
+            "Sus manos seguían siendo un poco torpes e inseguras,",
+            "pero al menos esta vez no me envolvió como una momia."
+        ],
+        "73": [
+            "Cuando terminó, el escozor disminuyó y mi cuerpo se sintió mucho más ligero.",
+            "...Espera, ¿acaso ese uniforme de enfermera tiene",
+            "alguna clase de bonificación oculta?"
+        ],
+        "74": [
+            "\\nl< >\"¡Tratamiento completado!",
+            "¡Buen trabajo hoy también, \\str[121]~♪\""
+        ],
+        "75": [
+            "\\nl< >\"Voy a cambiarme de ropa,",
+            "¡y enseguida te preparo la cena, \\str[121]!\""
+        ],
+        "76": [
+            "\"¡N-no! ¡Hoy la cena la preparo yo!",
+            "¡Gracias a ti me ha sentado de maravilla y ya estoy recuperado!",
+            "¡Así que déjame la cena a mí, por favor!\""
+        ],
+        "77": [
+            "Agité los brazos como un loco para demostrar que estaba rebosante de salud—",
+            "Después de escapar por los pelos del calabozo, la verdad es que no tenía",
+            "ganas de enfrentarme otra vez a esa comida misteriosa e indescriptible..."
+        ],
+        "78": [
+            "\\nl< >\"V-vaya...",
+            "Entonces no te esfuerces demasiado, \\str[121]...\""
         ]
     },
     "13": {
@@ -619,11 +1467,11 @@
             "pasos apresurados bajando las escaleras."
         ],
         "22": [
-            "…¡Guau, tan rápido?"
+            "…¿Guau, tan rápido?"
         ],
         "23": [
-            "\\nl< >\"\\str[121]!?",
-            "Has vuelto muy temprano hoy—\""
+            "\\nl< >\"¿\\str[121]!?",
+            "Has vuelto muy temprano hoy-\""
         ],
         "24": [
             "Probablemente porque vino corriendo",
@@ -706,209 +1554,6 @@
             "Bueno... lo que sea.",
             "De todos modos, la verdadera identidad del Caballero no le importa a mi \\str[120].",
             "Mientras ella pueda disfrutarlo felizmente, eso es todo lo que cuenta—"
-        ]
-    },
-    "4": {
-        "0": [
-            "\\nl< >\"..............................",
-            "..............................\""
-        ],
-        "1": [
-            "Esperaba que las cosas fueran como de costumbre,",
-            "con \\str[120] corriendo a saludarme con una sonrisa reconfortante.",
-            "Pero tan pronto como regresé, la vi de pie en la entrada",
-            "con las manos en las caderas.",
-            "Su delicado y pequeño rostro estaba cubierto de un resentimiento inocultable,",
-            "como un juez esperando que un criminal sea llevado ante la justicia."
-        ],
-        "2": [
-            "Juzgando por su postura inmóvil,",
-            "claramente ha estado manteniendo esta pose",
-            "y esperándome aquí durante mucho tiempo."
-        ],
-        "3": [
-            "Qué raro. ¿Acaso he hecho algo últimamente",
-            "para hacer enojar a \\str[120]...?",
-            "Repaso rápidamente en mi mente mis acciones recientes,",
-            "pero no puedo encontrar ninguna pista."
-        ],
-        "4": [
-            "\\nl< >\"Bienvenido a casa... \\str[121].\""
-        ],
-        "5": [
-            "¡Oh no! ¡Incluso la voz de \\str[120] está helada! \\{",
-            "¡Definitivamente está molesta!?"
-        ],
-        "6": [
-            "Rendirse al instante",
-            "Hacerse el inocente",
-            "Sondear con cautela"
-        ],
-        "7": [
-            "Innumerables 'escenas del crimen' pasan por mi mente en un instante.",
-            "¿Fue porque le robé y me tomé su leche el otro día?",
-            "¿O fue porque le pellizqué las mejillas mientras tomaba una siesta?",
-            "¡¿O tal vez me guarda rencor por haberla espiado en el baño!?"
-        ],
-        "8": [
-            "Cuanto más lo pienso, más siento que estoy en serios problemas.",
-            "Tomo una decisión rápida y ejecuto la reacción más apropiada—"
-        ],
-        "9": [
-            "\"¡Lo siento! ¡Lo confieso todo!\""
-        ],
-        "10": [
-            "Me abalancé hacia adelante y ejecuté un Dogeza de libro frente a mi \\str[120].",
-            "En una situación como esta, mostrar un sincero arrepentimiento postrándome",
-            "es la forma más fácil de ganarme su perdón..."
-        ],
-        "11": [
-            "\"Ya sea por la leche o por esas bromas...",
-            "¡¡Por favor, ten piedad con el castigo!!\""
-        ],
-        "12": [
-            "\\nl< >\"¡¿Eh!? E-Espera un minuto...",
-            "\\str[121]... ¿de qué demonios estás hablando?\""
-        ],
-        "13": [
-            "Mi majestuosa \\str[120] dio un salto hacia atrás de medio",
-            "paso por mi exagerada postura.",
-            "Incluso el resentimiento en su rostro se disipó a la mitad debido",
-            "al puro asombro."
-        ],
-        "14": [
-            "\"—Espera, ¿así que no estás enojada por esas cosas...?\""
-        ],
-        "15": [
-            "\\nl< >\"¡Por supuesto que no—!",
-            "Quiero decir, ¡estoy enojada, pero no por eso!\""
-        ],
-        "16": [
-            "\\nl< >\"¡Es por esto...!",
-            "¡¡Encontré esto debajo de tu cama mientras",
-            "limpiaba la habitación hoy!!\""
-        ],
-        "16.5": [
-            "\\nl< >\"Ya me había dado cuenta antes de que",
-            "estabas coleccionando estas cosas a escondidas...",
-            "¡Pero la montaña sigue creciendo!",
-            "¡Tienes mucho que explicar!\""
-        ],
-        "17": [
-            "\\str[120] se hizo a un lado para revelar una gran caja de cartón",
-            "llena de varios objetos.",
-            "Como estaba tan concentrado en ella, no me había dado cuenta",
-            "de la existencia de la caja hasta ahora."
-        ],
-        "18": [
-            "\"Ah, son solo las cosas que conseguí en las máquinas de Gacha...\""
-        ],
-        "19": [
-            "\\nl< >\"¡Exactamente por eso! ¡La colección no para de crecer!",
-            "\\str[121], ¿no has estado gastando demasiado dinero últimamente?\""
-        ],
-        "20": [
-            "Ser cuestionado de esa manera por \\str[120] me hizo sentir culpable.",
-            "Solo pude mantener la cabeza gacha mientras permanecía en la posición de Dogeza."
-        ],
-        "21": [
-            "\\nl< >\"Aunque sea dinero que ganaste tú mismo,",
-            "¡aún necesitas tener cuidado con cómo lo gastas...!",
-            "¡El dinero que ganas luchando tan duro debería usarse adecuadamente!\""
-        ],
-        "22": [
-            "\"Guh...\""
-        ],
-        "23": [
-            "Escuchando la atenta reprimenda de mi \\str[120],",
-            "solo pude agachar la cabeza y asentir,",
-            "sin atreverme a ofrecer ni una sola palabra de objeción.",
-            " ",
-            "En esta estrecha entrada,",
-            "su pequeña figura parecía increíblemente alta y confiable en este momento."
-        ],
-        "24": [
-            "\"Pero... cuando se trata del Gacha... ¡no puedo controlar mis manos...!\""
-        ],
-        "25": [
-            "Es la verdad.",
-            "Cada vez que acciono una máquina de Gacha,",
-            "la sensación en la punta de mis dedos se siente como magia.",
-            " ",
-            "Ese hechizo llamado 'El próximo intento es el definitivo'",
-            "siempre me hace perder el control por completo.",
-            "Para cuando me doy cuenta, mi billetera ya está vacía."
-        ],
-        "26": [
-            "\\nl< >\"...Uff. Me imaginé que dirías eso...",
-            "¡Como no puedes controlar tus propias manos,",
-            "deberías dejar que yo guarde el dinero por ti!\""
-        ],
-        "27": [
-            "\\nl< >\"De todos modos, no es como si yo pudiera usar este dinero...",
-            "Si hay algo que realmente quieras comprar,",
-            "¡solo tienes que pedírmelo!\""
-        ],
-        "28": [
-            "Escuchando esta propuesta, me quedé atónito por un momento,",
-            "pero luego un extraño calor brotó en mi corazón.",
-            "Pensándolo bien, debido a su condición física,",
-            "ella nunca puede salir, por lo que nunca ha recibido una mesada."
-        ],
-        "29": [
-            "Tal vez hacer esto no tenga strictly un significado práctico,",
-            "pero esa no es razón para no dejarla sentirse especial."
-        ],
-        "30": [
-            "\"Sí... eso realmente sería de gran ayuda.\""
-        ],
-        "31": [
-            "\\nl< >\"Jeje...",
-            "¡Ya que confías tanto en mí,",
-            "me me aseguraré de llevar la cuenta de cada centavo!\""
-        ],
-        "32": [
-            "\\nl< >\"Por último...",
-            "más tarde me vas a explicar exactamente qué pasó con",
-            "mi leche...\""
-        ],
-        "33": [
-            "\"................................\""
-        ],
-        "34": [
-            "\\{\\c[2]",
-            "¡Ahora puedes darle una mesada a \\str[120]!"
-        ]
-    },
-    "7": {
-        "0": [
-            "——La entrada está completamente en silencio.",
-            "Normalmente a esta hora, \\str[120] debería haber salido",
-            "a recibirme de inmediato ya que volví temprano."
-        ],
-        "1": [
-            "\"Qué raro...",
-            "No seguirá durmiendo a esta hora, ¿verdad?\""
-        ],
-        "2": [
-            "Suavicé mis pasos y me puse las pantuflas,",
-            "con la intención de ir directamente al ático a revisar cómo estaba,",
-            "pero me tomaron desprevenido una serie de gemidos sonrojados",
-            "que venían desde la sala."
-        ],
-        "3": [
-            "\\nl< >\\}\"Ngh... Ah...♥",
-            "Mmm... Nnnngh...♥\""
-        ],
-        "4": [
-            "\"E-Esta voz...     \\{\\w[60]",
-            "¡¿Acaso es \\str[120]!?\""
-        ],
-        "5": [
-            "Mi corazón dio un vuelco.",
-            "Impulsado por un intenso deseo de mirar a escondidas mezclado con nerviosismo y emoción,",
-            "me moví en silencio como un ladrón hacia la entrada de la sala,",
-            "y luego me asomé lentamente hacia adentro——"
         ]
     }
 }

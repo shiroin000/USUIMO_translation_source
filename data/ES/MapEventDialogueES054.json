@@ -20,7 +20,7 @@
             "Ella estaba esforzándose mucho para soportarlo."
         ],
         "4": [
-            "\\nl< >\"Mmm... hmm…\""
+            "\\nl< >\"Mmm... hm…\""
         ],
         "5": [
             "Ya es de mañana. ¿Crees que podrás levantarte?"
@@ -37,7 +37,7 @@
         "8": [
             "\\nl< >\"Mnyaa…\"",
             "\\nl< >\"—\\str[121]…\"",
-            "\\nl< >\"Mmm… mmhm…\""
+            "\\nl< >\"Mmm… mmm…\""
         ],
         "9": [
             "Ella sólo murmuró un poco y siguió durmiendo.",
@@ -68,7 +68,7 @@
             "¡Entonces \\str[121] se va a poner serio~!\""
         ],
         "4": [
-            "\\nl< >\"Mmmmmm…\""
+            "\\nl< >\"Mmmmm…\""
         ],
         "5": [
             "\"Aquí vamos---\""
@@ -110,271 +110,6 @@
         ],
         "16": [
             "\"…Supongo que es hora de empezar a preparar el desayuno.\""
-        ]
-    },
-    "6": {
-        "0": [
-            "Tan picante... duele..."
-        ],
-        "1": [
-            "\\nl< >\"Uuuu... mi boca está tan picante... ",
-            "Duele... uuuu...\""
-        ],
-        "2": [
-            "\\str[120] estaba acostado en la cama, ",
-            "sufriendo por el picante",
-            "Necesito hacer algo rápido por ella..."
-        ],
-        "3": [
-            "Dale una palmadita en la cabeza",
-            "Dale una palmadita en el trasero",
-            "Prepara una bebida"
-        ],
-        "4": [
-            "Le di unas palmaditas suaves en la cabeza a \\str[120]",
-            "Me pregunto si esto la haría sentir mejor..."
-        ],
-        "5": [
-            "\\nl< >\"Uuuu... ahora siento que también me duele la cabeza...\""
-        ],
-        "6": [
-            "\\nl< >\"Ue e e...\""
-        ],
-        "7": [
-            "No parece tener ningún efecto..."
-        ],
-        "8": [
-            "Le di unas palmaditas suaves en el trasero a \\str[120]",
-            "Me pregunto si esto la haría sentir mejor..."
-        ],
-        "9": [
-            "\\nl< >\"Uuu... \\str[121]...\""
-        ],
-        "10": [
-            "\\nl< >\"Uee... ahora también me duele el trasero...\""
-        ],
-        "11": [
-            "Busqué rápidamente por todos lados y finalmente",
-            "Encontré una botella de \\ii[\\v[85]]!"
-        ],
-        "12": [
-            "\"Aquí está \\ii[\\v[85]], ",
-            "¿Quieres beberlo...?"
-        ],
-        "13": [
-            "\\nl< >\\{ \"¡Lo quiero!\""
-        ],
-        "14": [
-            "\\str[120] se tragó \\ii[\\v[85]] de una sola vez..."
-        ],
-        "15": [
-            "Busqué rápidamente por todos lados, pero parecía...",
-            "no quedaban bebidas en casa...",
-            "Sin otra opción, le preparé un vaso de agua."
-        ],
-        "16": [
-            "\\str[120] bebió el vaso de agua de un trago..."
-        ],
-        "17": [
-            "\\nl< >\"Uuuu... todavía me duele la boca...\""
-        ],
-        "18": [
-            "\\nl< >\"Finalmente me siento un poco mejor... ",
-            "Pero mi lengua todavía está entumecida.\""
-        ],
-        "19": [
-            "\\nl< >\"Los chiles realmente son el enemigo...\""
-        ],
-        "20": [
-            "Mirando sus labios ligeramente hinchados, ",
-            "Empecé a tener algunos pensamientos extraños..."
-        ],
-        "21": [
-            "Control oral"
-        ],
-        "22": [
-            "\\nl< >\"Ehh... no, eso es un poco vergonzoso...",
-            "\\str[121] olerá algo raro!\""
-        ],
-        "23": [
-            "\\str[120] rechazó la verificación oral. ",
-            "Tal vez mi petición fue realmente demasiado extraña..."
-        ],
-        "24": [
-            "De todos modos, me alegro de que se sienta mejor",
-            "Tengo que tener cuidado de no hacer comida",
-            "La próxima vez demasiado picante..."
-        ],
-        "25": [
-            "Está bien. ¡Solo me preocupas por ti!",
-            "¡Es solo un chequeo normal!"
-        ],
-        "26": [
-            "\\nl< >\"Un chequeo de c, ¿eh?\""
-        ],
-        "27": [
-            "Bajo mi intensa mirada, \\str[120] se sonrojó aún más",
-            "Pero sus ojos estaban llenos de dulzura y curiosidad",
-            "y apareció un leve indicio de anticipación",
-            "en sus mejillas sonrosadas."
-        ],
-        "28": [
-            "Sí, ¡sería malo si se te formaran ampollas en la boca!"
-        ],
-        "29": [
-            "\\nl< >\"Lo entiendo... entonces...",
-            "Solo puedes mirar, ¿de acuerdo? No hagas nada raro..."
-        ],
-        "30": [
-            "\\nl< >\"Ah, ahh———\""
-        ],
-        "31": [
-            "\\str[120] ya no resistió más, ",
-            "obedientemente de pie frente a mí",
-            "inclinando lentamente la cabeza hacia arriba y abriendo su pequeña boca",
-            "su lengüita sobresaliendo tímidamente."
-        ],
-        "32": [
-            "Tal vez porque comió demasiada comida picante, se le quemó la lengua",
-            "se veía especialmente rojo brillante, temblando ligeramente",
-            "con la saliva rebosante por el fuerte picante",
-            "gotitas claras cayendo por sus suaves labios."
-        ],
-        "33": [
-            "Parecía avergonzada y aturdida",
-            "sus ojos estaban empañados por las lágrimas, no lo pude distinguir",
-            "si todavía le dolía el picante."
-        ],
-        "34": [
-            "\\nl< >\"O-\\str[121]——— ¿ya terminaste?\"",
-            "\\w[150]"
-        ],
-        "35": [
-            "¡Tratamiento oral!"
-        ],
-        "36": [
-            "Al ver una visión tan suave y tentadora, ",
-            "Tragué inconscientemente una oleada incontrolable",
-            "El deseo brota en mi pecho."
-        ],
-        "37": [
-            "\"\\str[121] te ayudará a sentirte mejor, ¿de acuerdo? ",
-            "Pronto dejará de doler..."
-        ],
-        "38": [
-            "\\nl< >\"—————¿Eh?\""
-        ],
-        "39": [
-            "Casi como si intentara convencerme a mí mismo",
-            "Me incliné más cerca del rostro de \\str[120]",
-            "y saqué mi lengua para tocar suavemente su suave piel, ",
-            "pequeña y delicada lengua, lamiéndola lenta y tiernamente."
-        ],
-        "40": [
-            "En el momento en que nuestras lenguas se tocaron, ella se estremeció levemente.",
-            "Parecía tímida y confundida por mis acciones",
-            "pero no lo evitó ni se resistió, seguía mirándome fijamente",
-            "con esos grandes ojos llorosos, llenos de curiosidad."
-        ],
-        "41": [
-            "Saboreando su tierna lengua y la dulzura",
-            "en su boca, olvidé por completo mi original",
-            "propósito, la sensación de su lengua y el ",
-            "la calidez de su boca tejiendo un placer poderoso,",
-            "haciendo mis acciones más audaces y codiciosas como",
-            "Busqué más y más profundamente su dulce aliento."
-        ],
-        "42": [
-            "Su pequeña lengua parecía adaptarse gradualmente a",
-            "mis movimientos, incluso empezando a responder levemente,",
-            "su cooperación gentil y tímida insinuando",
-            "una sutil sensación de anticipación y apego."
-        ],
-        "43": [
-            "\\nl< >\"Mmm... jaja, \\str[121]...\""
-        ],
-        "44": [
-            "No sabía cuánto tiempo duró",
-            "pero \\str[120] empezó a quedarse sin aliento,",
-            "sus dedos presionando ligeramente contra mi pecho",
-            "mientras dejaba escapar gemidos ahogados",
-            "hasta que su carita se puso aún más roja por",
-            "falta de oxígeno, y sólo entonces, a regañadientes",
-            "suelta su boca."
-        ],
-        "45": [
-            "\\nl< >\"Ja... ja...\""
-        ],
-        "46": [
-            "\\nl< >\"Mmph, \\str[121]! ",
-            "¡Dijiste que era solo un cheque...!"
-        ],
-        "47": [
-            "Aunque sus palabras llevan consigo una queja malcriada,",
-            "su expresión realmente no parecía la de ella",
-            "Me estaba regañando, pero más bien estaba jugando"
-        ],
-        "48": [
-            "Lo siento, lo siento, tendré cuidado la próxima vez...",
-            "Pero, ¿no se siente mejor tu lengua ahora?"
-        ],
-        "49": [
-            "\\nl< >\"¿Eh...? Mmm, sí...\""
-        ],
-        "50": [
-            "\\nl< >\"¡No...! ¡Ese no es el punto! ",
-            "\\w[160]\\^"
-        ],
-        "51": [
-            "\\nl< >\\{",
-            "¡Eres un idiota, \\str[121]!\""
-        ],
-        "52": [
-            "\\str[120] se escapó."
-        ],
-        "53": [
-            "Observo su figura tímida y nerviosa mientras sale corriendo",
-            "Mi lengua todavía hormiguea con el dulce y",
-            "sensación húmeda de antes",
-            " ",
-            "un fuerte placer mezclado con una sensación indescriptible",
-            "de tabú que se arremolina en lo más profundo de mi ser",
-            "negándose a desaparecer..."
-        ]
-    },
-    "7": {
-        "0": [
-            "Hmm... Estoy empezando a tener un poco de hambre.",
-            "Ya es hora de preparar la cena."
-        ],
-        "1": [
-            "Oye, ya es de noche.",
-            "Es hora de despertar, dormilón."
-        ],
-        "2": [
-            "\\nl< >\"Mmnn—\\w[60]déjame dormir una hora más...\""
-        ],
-        "3": [
-            "\\str[120] sigue tumbado perezosamente en la cama, negándose a moverse.",
-            "Oh querido, supongo que no hay manera de evitarlo entonces..."
-        ],
-        "4": [
-            "\"Ah, por cierto, ",
-            "Esta noche hay filete de hamburguesa recién frito..."
-        ],
-        "5": [
-            "\\nl< >\"Ugh... Tengo mucho sueño—\""
-        ],
-        "6": [
-            "\\nl< >\"¿Pero dónde está el filete de hamburguesa? ",
-            "¿¡Dónde está!?"
-        ],
-        "7": [
-            "Lo siento, eso fue algo",
-            "Solo podías ver en tus sueños—"
-        ],
-        "8": [
-            "\\nl< >\"¿Ehh... en serio? ¡Qué cruel, \\str[121]!\""
         ]
     },
     "5": {
@@ -574,6 +309,271 @@
         "35": [
             "¡Estoy totalmente emocionado por el próximo episodio!",
             "¡Compartí un momento tenso pero emocionante viendo anime con \\str[120]!"
+        ]
+    },
+    "6": {
+        "0": [
+            "Tan picante... duele..."
+        ],
+        "1": [
+            "\\nl< >\"Uuuu... mi boca está tan picante... ",
+            "Duele... uuuu...\""
+        ],
+        "2": [
+            "\\str[120] estaba acostado en la cama, ",
+            "sufriendo por el picante",
+            "Necesito hacer algo rápido por ella..."
+        ],
+        "3": [
+            "Dale una palmadita en la cabeza",
+            "Dale una palmadita en el trasero",
+            "Prepara una bebida"
+        ],
+        "4": [
+            "Le di unas palmaditas suaves en la cabeza a \\str[120]",
+            "Me pregunto si esto la haría sentir mejor..."
+        ],
+        "5": [
+            "\\nl< >\"Uuuu... ahora siento que también me duele la cabeza...\""
+        ],
+        "6": [
+            "\\nl< >\"Neee...\""
+        ],
+        "7": [
+            "No parece tener ningún efecto..."
+        ],
+        "8": [
+            "Le di unas palmaditas suaves en el trasero a \\str[120]",
+            "Me pregunto si esto la haría sentir mejor..."
+        ],
+        "9": [
+            "\\nl< >\"Uuu... \\str[121]...\""
+        ],
+        "10": [
+            "\\nl< >\"Uee... ahora también me duele el trasero...\""
+        ],
+        "11": [
+            "Busqué rápidamente por todos lados y finalmente",
+            "Encontré una botella de \\ii[\\v[85]]!"
+        ],
+        "12": [
+            "\"Aquí está \\ii[\\v[85]], ",
+            "¿Quieres beberlo...?"
+        ],
+        "13": [
+            "\\nl< >\\{ \"¡Lo quiero!\""
+        ],
+        "14": [
+            "\\str[120] se tragó \\ii[\\v[85]] de una sola vez..."
+        ],
+        "15": [
+            "Busqué rápidamente por todos lados, pero parecía...",
+            "no quedaban bebidas en casa...",
+            "Sin otra opción, le preparé un vaso de agua."
+        ],
+        "16": [
+            "\\str[120] bebió el vaso de agua de un trago..."
+        ],
+        "17": [
+            "\\nl< >\"Uuuu... todavía me duele la boca...\""
+        ],
+        "18": [
+            "\\nl< >\"Finalmente me siento un poco mejor... ",
+            "Pero mi lengua todavía está entumecida.\""
+        ],
+        "19": [
+            "\\nl< >\"Los chiles realmente son el enemigo...\""
+        ],
+        "20": [
+            "Mirando sus labios ligeramente hinchados, ",
+            "Empecé a tener algunos pensamientos extraños..."
+        ],
+        "21": [
+            "Control oral"
+        ],
+        "22": [
+            "\\nl< >\"Ehh... no, eso es un poco vergonzoso...",
+            "\\str[121] olerá algo raro!\""
+        ],
+        "23": [
+            "\\str[120] rechazó la verificación oral. ",
+            "Tal vez mi petición fue realmente demasiado extraña..."
+        ],
+        "24": [
+            "De todos modos, me alegro de que se sienta mejor",
+            "Tengo que tener cuidado de no hacer comida",
+            "La próxima vez demasiado picante..."
+        ],
+        "25": [
+            "Está bien. ¡Solo me preocupas por ti!",
+            "¡Es solo un chequeo normal!"
+        ],
+        "26": [
+            "\\nl< >\"Un chequeo de c, ¿eh?\""
+        ],
+        "27": [
+            "Bajo mi intensa mirada, \\str[120] se sonrojó aún más",
+            "Pero sus ojos estaban llenos de dulzura y curiosidad",
+            "y apareció un leve indicio de anticipación",
+            "en sus mejillas sonrosadas."
+        ],
+        "28": [
+            "Sí, ¡sería malo si se te formaran ampollas en la boca!"
+        ],
+        "29": [
+            "\\nl< >\"Lo entiendo... entonces...",
+            "Solo puedes mirar, ¿de acuerdo? No hagas nada raro..."
+        ],
+        "30": [
+            "\\nl< >\"Ah, aah———\""
+        ],
+        "31": [
+            "\\str[120] ya no resistió más, ",
+            "obedientemente de pie frente a mí",
+            "inclinando lentamente la cabeza hacia arriba y abriendo su pequeña boca",
+            "su lengüita sobresaliendo tímidamente."
+        ],
+        "32": [
+            "Tal vez porque comió demasiada comida picante, se le quemó la lengua",
+            "se veía especialmente rojo brillante, temblando ligeramente",
+            "con la saliva rebosante por el fuerte picante",
+            "gotitas claras cayendo por sus suaves labios."
+        ],
+        "33": [
+            "Parecía avergonzada y aturdida",
+            "sus ojos estaban empañados por las lágrimas, no lo pude distinguir",
+            "si todavía le dolía el picante."
+        ],
+        "34": [
+            "\\nl< >\"O-\\str[121]——— ¿ya terminaste?\"",
+            "\\w[150]"
+        ],
+        "35": [
+            "¡Tratamiento oral!"
+        ],
+        "36": [
+            "Al ver una visión tan suave y tentadora, ",
+            "Tragué inconscientemente una oleada incontrolable",
+            "El deseo brota en mi pecho."
+        ],
+        "37": [
+            "\"\\str[121] te ayudará a sentirte mejor, ¿de acuerdo? ",
+            "Pronto dejará de doler..."
+        ],
+        "38": [
+            "\\nl< >\"—————¿Eh?\""
+        ],
+        "39": [
+            "Casi como si intentara convencerme a mí mismo",
+            "Me incliné más cerca del rostro de \\str[120]",
+            "y saqué mi lengua para tocar suavemente su suave piel, ",
+            "pequeña y delicada lengua, lamiéndola lenta y tiernamente."
+        ],
+        "40": [
+            "En el momento en que nuestras lenguas se tocaron, ella se estremeció levemente.",
+            "Parecía tímida y confundida por mis acciones",
+            "pero no lo evitó ni se resistió, seguía mirándome fijamente",
+            "con esos grandes ojos llorosos, llenos de curiosidad."
+        ],
+        "41": [
+            "Saboreando su tierna lengua y la dulzura",
+            "en su boca, olvidé por completo mi original",
+            "propósito, la sensación de su lengua y el ",
+            "la calidez de su boca tejiendo un placer poderoso,",
+            "haciendo mis acciones más audaces y codiciosas como",
+            "Busqué más y más profundamente su dulce aliento."
+        ],
+        "42": [
+            "Su pequeña lengua parecía adaptarse gradualmente a",
+            "mis movimientos, incluso empezando a responder levemente,",
+            "su cooperación gentil y tímida insinuando",
+            "una sutil sensación de anticipación y apego."
+        ],
+        "43": [
+            "\\nl< >\"Mmm... jaja, \\str[121]...\""
+        ],
+        "44": [
+            "No sabía cuánto tiempo duró",
+            "pero \\str[120] empezó a quedarse sin aliento,",
+            "sus dedos presionando ligeramente contra mi pecho",
+            "mientras dejaba escapar gemidos ahogados",
+            "hasta que su carita se puso aún más roja por",
+            "falta de oxígeno, y sólo entonces, a regañadientes",
+            "suelta su boca."
+        ],
+        "45": [
+            "\\nl< >\"Ja... ja...\""
+        ],
+        "46": [
+            "\\nl< >\"Mmph, \\str[121]! ",
+            "¡Dijiste que era solo un cheque...!"
+        ],
+        "47": [
+            "Aunque sus palabras llevan consigo una queja malcriada,",
+            "su expresión realmente no parecía la de ella",
+            "Me estaba regañando, pero más bien estaba jugando"
+        ],
+        "48": [
+            "Lo siento, lo siento, tendré cuidado la próxima vez...",
+            "Pero, ¿no se siente mejor tu lengua ahora?"
+        ],
+        "49": [
+            "\\nl< >\"¿Eh...? Mmm, sí...\""
+        ],
+        "50": [
+            "\\nl< >\"¡No...! ¡Ese no es el punto! ",
+            "\\w[160]\\^"
+        ],
+        "51": [
+            "\\nl< >\\{",
+            "¡Eres un idiota, \\str[121]!\""
+        ],
+        "52": [
+            "\\str[120] se escapó."
+        ],
+        "53": [
+            "Observo su figura tímida y nerviosa mientras sale corriendo",
+            "Mi lengua todavía hormiguea con el dulce y",
+            "sensación húmeda de antes",
+            " ",
+            "un fuerte placer mezclado con una sensación indescriptible",
+            "de tabú que se arremolina en lo más profundo de mi ser",
+            "negándose a desaparecer..."
+        ]
+    },
+    "7": {
+        "0": [
+            "Hmm... Estoy empezando a tener un poco de hambre.",
+            "Ya es hora de preparar la cena."
+        ],
+        "1": [
+            "Oye, ya es de noche.",
+            "Es hora de despertar, dormilón."
+        ],
+        "2": [
+            "\\nl< >\"Mmnn—\\w[60]déjame dormir una hora más...\""
+        ],
+        "3": [
+            "\\str[120] sigue tumbado perezosamente en la cama, negándose a moverse.",
+            "Oh querido, supongo que no hay manera de evitarlo entonces..."
+        ],
+        "4": [
+            "\"Ah, por cierto, ",
+            "Esta noche hay filete de hamburguesa recién frito..."
+        ],
+        "5": [
+            "\\nl< >\"Ugh... Tengo mucho sueño—\""
+        ],
+        "6": [
+            "\\nl< >\"¿Pero dónde está el filete de hamburguesa? ",
+            "¿¡Dónde está!?"
+        ],
+        "7": [
+            "Lo siento, eso fue algo",
+            "Solo podías ver en tus sueños—"
+        ],
+        "8": [
+            "\\nl< >\"¿Ehh... en serio? ¡Qué cruel, \\str[121]!\""
         ]
     },
     "8": {
@@ -829,7 +829,7 @@
         ],
         "33": [
             "\\{",
-            "\"Puaj…!\""
+            "\"¡Puaj…!\""
         ],
         "34": [
             "Y así, sin más, fui rechazado rotundamente."
@@ -876,6 +876,24 @@
             "Atrapados en el calor del verano",
             "Charlé con ella sobre todo tipo de temas de verano",
             "¡Pero aún así hacía mucho calor!"
+        ],
+        "46": [
+            "\"Hace tanto calor hoy... ",
+            "¿y si sacamos la piscina de plástico que usamos la otra vez?\""
+        ],
+        "47": [
+            "\\nl< >\"¡Oooh--! ¡Quiero jugar! ¡Quiero jugar!\""
+        ],
+        "48": [
+            "\"Entonces ve a cambiarte, yo iré inflando la piscina mientras tanto.\""
+        ],
+        "49": [
+            "\\nl< >\\{\"¡Listo, ya me cambié~!\""
+        ],
+        "50": [
+            ".......¡¿Tan rápido!? ¿Eh, eeeeeh!? ",
+            "¿\\str[120] solo se quitó la camiseta...?",
+            "¡¿Cómo no me di cuenta de que ya llevaba puesto el traje de baño debajo!?"
         ]
     },
     "10": {
@@ -936,7 +954,7 @@
             "Me pregunto qué nuevas recetas puedo aprender—"
         ],
         "13": [
-            "Qué es esto...?",
+            "¿Qué es esto...?",
             "Siento que no aprendí nada..."
         ],
         "14": [
@@ -1007,11 +1025,11 @@
             "¿Esto es... realmente una película de terror?"
         ],
         "29": [
-            "\\nl< >\"Ee——————————\"",
+            "\\nl< >\"Eee——————————\"",
             "\\w[30]\\^"
         ],
         "30": [
-            "\\nl< >\"Eeeeaaaaahhhhh",
+            "\\nl< >\"¡Aaaaahhhh",
             "aaaaahhh—————————\""
         ],
         "31": [
@@ -1089,6 +1107,10 @@
             "Incluso yo me sobresalté con esa escena de terror de ahora mismo",
             "Así que no es difícil entender por qué ella es así..."
         ],
+        "9": [
+            "¡Ya estoy llegando a mi límite...!",
+            "Qué tengo que hacer...?!"
+        ],
         "10": [
             "¿Cómo debería calmarme \\str[120] ahora...",
             "Ya que ella está completamente obsesionada conmigo, ",
@@ -1117,6 +1139,14 @@
         ],
         "15": [
             "\\nl< >\\{\"¡No! ¡No te vayas!\""
+        ],
+        "16": [
+            "La voz de \\str[120] era intermitente debido al nerviosismo, ",
+            "y su cuerpo estaba tenso como la cuerda de un arco completamente tensada.",
+            "Pero con un avance lento y constante, ",
+            "mi pene aún logró penetrar—",
+            "Los pliegues interiores se abrieron capa por capa",
+            "Y las paredes interiores, cálidas y húmedas, inmediatamente se adhirieron firmemente."
         ],
         "17": [
             "\\str[120] enterró su rostro más profundamente, ",
@@ -1212,14 +1242,6 @@
             "La cuerda de mi racionalidad se rompió en un instante.",
             "Inmediatamente después, olas de calor me envolvieron por completo"
         ],
-        "16": [
-            "La voz de \\str[120] era intermitente debido al nerviosismo, ",
-            "y su cuerpo estaba tenso como la cuerda de un arco completamente tensada.",
-            "Pero con un avance lento y constante, ",
-            "mi pene aún logró penetrar—",
-            "Los pliegues interiores se abrieron capa por capa",
-            "Y las paredes interiores, cálidas y húmedas, inmediatamente se adhirieron firmemente."
-        ],
         "34": [
             "Onii-chan♥",
             "Mmm♥ Ahn♥",
@@ -1298,10 +1320,6 @@
             "\\str[120] respondió con seriedad con su lógica equivocada, ",
             "Una sonrisa pura en su cara."
         ],
-        "9": [
-            "¡Ya estoy llegando a mi límite...!",
-            "Qué tengo que hacer...?!"
-        ],
         "51": [
             "Corre dentro",
             "Corre afuera"
@@ -1362,8 +1380,8 @@
             "y mi miembro ablandado rápidamente recuperó su vigor."
         ],
         "64": [
-            "\\nl< >\"Nnh♥ \\str[121]!?",
-            "Está... ¿está creciendo de nuevo...?"
+            "\\nl< >\"Nnh ¿\\str[121]!?",
+            "Está... ¿está creciendo de nuevo...?\""
         ],
         "65": [
             "\\nl< >\"¿\\str[121] también quiere intentarlo de nuevo...♥",
@@ -1680,117 +1698,15 @@
             "\"Tienes razón. Al verlos dándole tan intensamente en la televisión,",
             "mi propio cuerpo también quiere intentarlo muy en serio—\""
         ],
-        "39.5": [
-            "Levantar la camiseta"
-        ],
         "40": [
             "Antes de que pudiera reaccionar, le subí la delgada camiseta.",
             "Liberados de sus ataduras, sus pechos carnosos y blancos ",
             "rebotaron ligeramente en el aire al apartarse la tela."
         ],
-        "40.1": [
-            "\\nl< >\"...¿¡Eh!? \\str[121]...        \\w[120]",
-            "ya no puedes contenerte...!?\""
-        ],
-        "40.2": [
-            "Aunque sorprendida por este ataque repentino,",
-            "no huyó en pánico como solía hacerlo. ",
-            "En su lugar, su respiración simplemente se volvió más agitada."
-        ],
-        "40.3": [
-            "Sus jadeos se superpusieron y resonaron gradualmente ",
-            "con los gemidos procedentes de la televisión,",
-            "y el aire se volvió al instante ardiente y denso de tensión."
-        ],
-        "40.4": [
-            "\"¿Todavía tienes tanta curiosidad por lo que ",
-            "pasa después en la película, incluso estando así...?",
-            "Parece que \\str[120] se está convirtiendo en una chica bastante pervertida...\""
-        ],
-        "40.5": [
-            "\\nl< >\"¿P-Pervertida...?                \\w[120]",
-            "\\str[121], ¿tú... odias a las chicas pervertidas...?\""
-        ],
-        "40.6": [
-            "La atmósfera actual, ardiente y ambigua,",
-            "la impulsaba a soportar en silencio",
-            "esa extraña excitación que brotaba desde ",
-            "lo más profundo de su cuerpo, a pesar de su vergüenza."
-        ],
-        "40.7": [
-            "\"Mientras seas tú, ",
-            "te querré sin importar cómo seas...",
-            "En todo caso, de la forma en que estás ahora... ",
-            "eres tan linda que casi no puedo contener me.\""
-        ],
-        "40.8": [
-            "Mis manos comenzaron a vagar lentamente sobre su piel expuesta,",
-            "sintiendo el calor y la elasticidad que ",
-            "solo se intensificaban a medida que aumentaba su temperatura corporal."
-        ],
-        "40.9": [
-            "\"Entonces, ¿quieres intentarlo por ti misma...",
-            "esa sensación placentera, tal como en la película?\""
-        ],
         "41": [
             "\\nl< >\"N-No lo sé...    \\w[120]",
             "En este momento, siento que...    \\w[120]",
             "no puedo decirte que no...\""
-        ],
-        "41.1": [
-            "\\nl< >\"Pero... la chica de la televisión             \\w[120]",
-            "parecía estar sintiendo tanto placer...    \\w[120]",
-            "Tengo un poco de... curiosidad por esa sensación...\""
-        ],
-        "41.2": [
-            "Al ver su demostración de inocencia, ",
-            "el fuego de mi lujuria finalmente se encendió en una llamarada.",
-            "Mis manos errantes se deslizaron por su cintura hacia ",
-            "el borde de sus pantalones cortos.",
-            "Con un ligero crujido, ",
-            "la tela que cubría sus partes íntimas cayó en un instante."
-        ],
-        "41.3": [
-            "\\nl< >\"¡Ugh...! \\str[121]...            \\w[120]",
-            "se ha vuelto todo pegajoso ahí abajo...\""
-        ],
-        "41.4": [
-            "En el momento en que se quitó las bragas, ",
-            "\\str[120] se sorprendió al encontrar un hilo brillante y transparente",
-            "estirándose entre su cuerpo y la tela.",
-            "Sus mejillas, ya sonrojadas, parecían a punto de estallar en lágrimas de pánico."
-        ],
-        "41.5": [
-            "\"Está bien, no estás enferma...",
-            "solo significa que tu cuerpo está siendo honesto ",
-            "y ya me está anhelando."
-        ],
-        "41.6": [
-            "\\nl< >\"¿A-Anhelando? Ese lugar...      \\w[120]",
-            "¿ya te desea tanto...?     \\w[120]",
-            "Entonces... ¿vas a...            \\w[120]",
-            "seguir molestándome igual que en la película?\""
-        ],
-        "41.7": [
-            "Su voz ya no estaba llena de ",
-            "su vergüenza e inquietud anteriores.",
-            "En su lugar había un anhelo denso y pesado. ",
-            " ",
-            "Para responder a esa expectativa, ",
-            "la enganché por debajo de las rodillas, levantando su entrepierna en alto ",
-            "y exponiéndola por completo bajo la luz brillante."
-        ],
-        "41.8": [
-            "\\nl< >\"...¡Kyaa~!",
-            "E-Esta posición... es tan vergonzosa...\""
-        ],
-        "41.9": [
-            "Repentinamente forzada a una postura humillante, como si ",
-            "estuviera a punto de hacer sus necesidades justo delante de mí,",
-            "instintivamente intentó juntar las piernas. ",
-            " ",
-            "Pero mis manos la sujetaron firmemente en su lugar,",
-            "dejando que su pequeño cuerpo no pudiera hacer más que temblar indefenso."
         ],
         "42": [
             "\\nl< >\"Uuueeee... \\str[121], eres tan malo...   \\w[120]",
@@ -1979,6 +1895,108 @@
         "77": [
             "Parece que este tipo de juego todavía es demasiado temprano para ella...",
             "Reprimí el impulso y decidí no forzarlo."
+        ],
+        "39.5": [
+            "Levantar la camisola"
+        ],
+        "40.1": [
+            "\\nl< >\"...¿¡Eh!? \\str[121]...        \\w[120]",
+            "¿ya no puedes contenerte...!?\""
+        ],
+        "40.2": [
+            "Aunque se sobresaltó por este ataque repentino,",
+            "no salió huyendo presa del pánico como solía hacer. ",
+            "En su lugar, su respiración simplemente se volvió más agitada."
+        ],
+        "40.3": [
+            "Sus jadeos se fueron superponiendo y resonando ",
+            "con los gemidos que salían de la televisión,",
+            "y el aire se volvió al instante abrasador y denso de tensión."
+        ],
+        "40.4": [
+            "\"¿Todavía tienes tanta curiosidad por saber ",
+            "qué pasa después en la película, incluso así...?",
+            "Parece que \\str[120] se está volviendo una chica bastante pervertida...\""
+        ],
+        "40.5": [
+            "\\nl< >\"¿P-Perver...?                \\w[120]",
+            "\\str[121], ¿a ti... te disgustan las chicas pervertidas...?\""
+        ],
+        "40.6": [
+            "La ardiente y ",
+            "ambigua atmósfera la obligó a soportar en silencio",
+            "esa extraña excitación que brotaba desde ",
+            "lo más profundo de su cuerpo, a pesar de su vergüenza."
+        ],
+        "40.7": [
+            "\"Mientras seas tú, ",
+            "te amaré sin importar cómo seas...",
+            "Es más, tal como estás ahora... ",
+            "eres tan linda que apenas puedo contenerme.\""
+        ],
+        "40.8": [
+            "Mis manos empezaron a recorrer lentamente su piel expuesta,",
+            "sintiendo el calor y la elasticidad que ",
+            "se intensificaban a medida que subía la temperatura de su cuerpo."
+        ],
+        "40.9": [
+            "\"Entonces, ¿quieres probarlo tú misma...",
+            "esa sensación tan placentera, igual que en la película?\""
+        ],
+        "41.1": [
+            "\\nl< >\"Pero... la chica de la tele             \\w[120]",
+            "parecía estar sintiéndolo tan bien...    \\w[120]",
+            "Tengo un poco de... curiosidad por esa sensación...\""
+        ],
+        "41.2": [
+            "Al ver su inocente expresión, ",
+            "el fuego de mi lujuria por fin se avivó en una llamarada.",
+            "Mis manos errantes se deslizaron por su cintura hacia ",
+            "el borde de sus pantalones cortos.",
+            "Con un leve susurro de tela, ",
+            "la prenda que cubría sus partes íntimas cayó al instante."
+        ],
+        "41.3": [
+            "\\nl< >\"¡Ugh...! \\str[121]...            \\w[120]",
+            "se ha puesto toda pegajosa ahí abajo...\""
+        ],
+        "41.4": [
+            "En el momento en que se quitó las bragas, ",
+            "\\str[120] se quedó impactada al ver un hilo brillante ",
+            "y transparente estirándose entre su cuerpo y la tela.",
+            "Sus mejillas, ya sonrojadas, parecían a punto de estallar en lágrimas de pánico."
+        ],
+        "41.5": [
+            "\"No pasa nada, no estás enferma...",
+            "solo significa que tu cuerpo está siendo sincero ",
+            "y ya me está deseando."
+        ],
+        "41.6": [
+            "\\nl< >\"¿D-Deseando? Este lugar...      \\w[120]",
+            "¿ya te desea tanto...?     \\w[120]",
+            "Ahora... ¿vas a...            \\w[120]",
+            "¿seguir provocándome igual que en la película?\""
+        ],
+        "41.7": [
+            "Su voz ya no estaba llena ",
+            "de la vergüenza e inquietud de antes.",
+            "En su lugar había un anhelo denso y profundo. ",
+            " ",
+            "Para responder a esa expectativa, ",
+            "la enganché por debajo de las rodillas, levantando bien alto su entrepierna ",
+            "y dejándola completamente expuesta bajo la luz brillante."
+        ],
+        "41.8": [
+            "\\nl< >\"...¡Kyaa~!",
+            "E-Esta postura... es tan vergonzosa...\""
+        ],
+        "41.9": [
+            "De repente forzada a una postura humillante, como si ",
+            "fuera a aliviarse justo delante de mí,",
+            "intentó instintivamente juntar las piernas. ",
+            " ",
+            "Pero mis manos la sujetaban firmemente en su sitio,",
+            "dejando a su pequeño cuerpo sin más opción que temblar indefenso."
         ]
     },
     "13": {
@@ -1993,27 +2011,27 @@
         ],
         "3": [
             "\\nl< >\"No... en realidad... \\str[121], eres muy amable...    \\w[60]",
-            "poder tener esta experiencia... es tambien.....           \\w[60]",
+            "poder tener esta experiencia... es también.....           \\w[60]",
             "gracias a la medicina que \\str[121] me trajo...\""
         ],
         "4": [
-            "\\nl< >\"Aun asi... \\str[121] sigues trabajando duro por mi...   \\w[60]",
+            "\\nl< >\"Aun así... \\str[121], sigues trabajando duro por mí...   \\w[60]",
             "siento que... no puedo darte nada a cambio...\""
         ],
         "5": [
-            "\\nl< >\"Asi que, si esto..                   \\w[60]",
+            "\\nl< >\"Así que, si esto...                   \\w[60]",
             "hace que \\str[121] se sienta relajado...      \\w[60]",
-            "no impotar cuantas veces sean... ",
-            "quiero entregarme a ti... ♥\""
+            "no importa cuántas veces sea... ",
+            "quiero entregarme a ti... \""
         ],
         "6": [
-            "\\nl< >\"Aunque... \\str[121], en momentos asi...    \\w[60]",
-            "siempre me provocas y molestas a proposito...    \\w[60]",
-            "pero aun asi...\\str[121] es \\str[121]...\""
+            "\\nl< >\"Aunque... \\str[121], en momentos así...    \\w[60]",
+            "siempre me provocas y molestas a propósito...    \\w[60]",
+            "pero aun así... \\str[121] es \\str[121]...\""
         ],
         "7": [
             "\\nl< >\\}\"Tu eres... mi...    \\w[60]",
-            "unica persona especial...       \\w[60]",
+            "única persona especial...       \\w[60]",
             "en el mundo entero...\""
         ],
         "8": [
@@ -2028,7 +2046,7 @@
             " ",
             "Así que, manteniendo esta incómoda postura, ",
             "cargue con cuidado a \\str[120],",
-            "y sali despacio de la sala."
+            "y salí despacio de la sala."
         ],
         "10": [
             "Aunque era temprano, ",
@@ -2037,7 +2055,7 @@
         ],
         "11": [
             "Al ver cómo su frágil cuerpo temblaba, ",
-            "mi pene finalmente perdio su poder.",
+            "mi pene finalmente perdió su poder.",
             "Era hora de dar por terminado el día."
         ],
         "12": [
@@ -2074,8 +2092,10 @@
             "estaba claramente mucho más allá de la comprensión de su pequeña mente."
         ],
         "2": [
-            "\"La verdad es que ese lugar también es extremadamente sensible y puede sentirse muy bien.\"",
-            "\"Si no lo intentas, te perderás de sensaciones increíbles.\""
+            "\"En realidad, ese es un punto extremadamente sensible ",
+            "que también puede hacerte sentir muy bien.",
+            "Si no lo pruebas, te estarás perdiendo ",
+            "unas sensaciones increíbles.\""
         ],
         "3": [
             "\\nl< >\"¿Sentirse bien...? Estás mintiendo...\"",
@@ -2161,8 +2181,10 @@
             "encerrándose en su propia habitación."
         ],
         "18": [
-            "Parece que intentar forzar esta clase de desarrollo era demasiado pronto para \\str[120]...",
-            "Si quiero intentar este tipo de juego, necesitaré mucha más preparación previa..."
+            "Parece que intentar forzar este tipo de desarrollo ",
+            "fue demasiado para la \\str[120] actual...",
+            "Si quiero probar este estilo de juego, ",
+            "necesitaré mucha más preparación de antemano..."
         ],
         "19": [
             "\\nl< >\"Ugh... mmm-haah...\"",
@@ -2272,17 +2294,6 @@
             "Conforme mi miembro penetraba, su ano se abría con suavidad,",
             "como si de forma consciente y activa se tragara el tronco entero",
             "hasta sus profundidades más recónditas."
-        ],
-        "38.1": [
-            "Incluso con la ayuda de la medicina y la lubricación,",
-            "después de ser invadida por un miembro tan masivo,",
-            "las delicadas paredes internas de su conducto anal estaban inevitablemente",
-            "estiradas hasta su límite absoluto."
-        ],
-        "38.2": [
-            "Al mismo tiempo, su extrema sensibilidad hacía que cada pliegue se convulsionara intensamente, como si recibiera descargas eléctricas.",
-            "Como una trampa consciente, resistía desesperadamente el intenso dolor y la plenitud,",
-            "pero el placer supremo hacía que aprisionara mi miembro en lo más profundo con una fuerza implacable."
         ],
         "39": [
             "Cada vez que empujaba hacia arriba y dejaba caer su cuerpo",
@@ -2473,6 +2484,18 @@
         "74": [
             "\"Sí... buenas noches.\"",
             "\"Aún quedan muchos mañanas esperándonos—\""
+        ],
+        "38.1": [
+            "Incluso con la ayuda del medicamento y el lubricante, ",
+            "tras ser invadida por una polla tan enorme,",
+            "las tiernas paredes internas de su ano acabaron ",
+            "estirándose hasta su límite absoluto."
+        ],
+        "38.2": [
+            "Al mismo tiempo, su extrema sensibilidad hizo que ",
+            "cada uno de sus pliegues convulsionara con violencia, como golpeado por la electricidad.",
+            "Como una trampa consciente, resistió desesperadamente el dolor y la plenitud intensos,",
+            "pero el placer supremo la hizo apretar mi polla con fuerza en lo más profundo."
         ]
     },
     "15": {
@@ -2480,8 +2503,10 @@
             "\\nl< >\"Este... \\str[121], yo... ya me terminé de cambiar...\""
         ],
         "2": [
-            "Estaba encorvado, sudando a mares mientras me esforzaba por inflar la piscina de plástico.",
-            "Al escuchar su voz, me limpié el sudor, me di la vuelta y miré hacia \\str[120]—"
+            "Estaba encorvado, ",
+            "sudando a mares mientras me esforzaba por inflar la piscina de plástico.",
+            "Al oír su voz, me limpié el sudor, me di la vuelta ",
+            "y miré hacia \\str[120]—"
         ],
         "3": [
             "El refinado traje de baño blanco resaltaba su piel clara y delicada con una perfección deslumbrante,",
@@ -2516,13 +2541,14 @@
             "en realidad la hacía lucir aún más erótica."
         ],
         "10": [
-            "\"Para ser honesto, ver a \\str[120] así realmente me da ganas de hacerte travesuras—\""
+            "\"Sinceramente, ",
+            "verte así, \\str[120], de verdad me dan ganas de hacerte alguna travesura—\""
         ],
         "11": [
             "\\nl< >\"\\str[121]... eres un gran pervertido.\""
         ],
         "12": [
-            "\"........................Ngh.\""
+            "\"........................Uf.\""
         ],
         "13": [
             "Aunque esa mirada ligeramente desdeñosa en los ojos de \\str[120] duele un poco...",
@@ -2534,14 +2560,16 @@
             "\"Normalmente ya eres súper linda, ¡pero llevar esto hace que tu ternura explote por completo!\""
         ],
         "15": [
-            "\\nl< >\"E-Eso es demasiado exagerado... ¡en realidad estaba muy nerviosa~!\""
+            "\\nl< >\"E-Eso es demasiado exagerado... ",
+            "¡y yo estaba realmente muy nerviosa~!\""
         ],
         "16": [
             "\"¡No es exagerado para nada!\"",
             "\"¡Un traje de baño lindo más una \\str[120] linda es igual a una ternura invencible!\""
         ],
         "17": [
-            "\\nl< >\"Cielos... \\str[121], siempre dices cosas tan vergonzosas y raras...\""
+            "\\nl< >\"Ay... \\str[121], ",
+            "siempre dices cosas tan vergonzosas y raras...\""
         ],
         "18": [
             "\"¡Elogiar a mi propia \\str[120] es totalmente natural!\"",
@@ -2552,7 +2580,8 @@
             "\"¡Entonces \\str[121], puedes elogiarme aún más~!\""
         ],
         "20": [
-            "\"¡\\str[120]~! ¡\\str[120]~! ¡La \\str[120] más linda de todo el mundo~!\""
+            "\"¡\\str[120]~! ¡\\str[120]~! ",
+            "¡La \\str[120] más linda de todo el mundo~!\""
         ],
         "21": [
             "Contagiada por mi ráfaga de elogios exagerados y sin reservas,",
@@ -2564,8 +2593,10 @@
             "presumiendo alegremente todos los finos detalles del traje de baño."
         ],
         "22": [
-            "Al verla tan emocionada y orgullosa, no pude evitar dejarme llevar por su ánimo,",
-            "y los dos nos halagamos tontamente en la sala por un buen rato."
+            "Al verla tan emocionada y orgullosa, ",
+            "no pude evitar dejarme contagiar por su ánimo,",
+            "y los dos nos halagamos tontamente y jugueteamos ",
+            "un buen rato en la sala de estar."
         ],
         "23": [
             "\"Te queda realmente bien. El color y el estilo lucen genial,",
@@ -2599,10 +2630,6 @@
             "conecté la manguera y la llené con agua limpia.",
             "Aunque solo era el trabajo físico más simple,",
             "hacerlo en este clima sofocante e insoportable me dejó empapado en sudor y casi sin energía."
-        ],
-        "29.1": [
-            "\"¡Listo! ¡La piscina está lista~! Ya puedes entrar--\"",
-            "\\w[60]\\^"
         ],
         "30": [
             "\\nl< >\"¡¡Woooaaah!! ¡¡Es el... oceáanoo--!!\""
@@ -2707,7 +2734,7 @@
             "¡y la arrojé con precisión justo sobre sus erguidos y tiernos pezones rosados!"
         ],
         "53": [
-            "\\nl< >\"............Nnh, eek♥\""
+            "\\nl< >\"............Nnh, ¡ay♥\""
         ],
         "54": [
             "\\str[120], que aún jugaba alegremente,",
@@ -2775,6 +2802,211 @@
             "Aunque empujar la pesada piscina me hizo sudar profusamente por el cansancio,",
             "ver a \\str[120] sentada en la piscina pasándola de maravilla con esa mirada feliz,",
             "se sintió como una conclusión bastante satisfactoria para el evento de hoy--"
+        ],
+        "68": [
+            "Gracias a mi experiencia anterior, inflé rápidamente la piscina de plástico",
+            "y la llené hasta el borde con agua limpia."
+        ],
+        "69": [
+            "Entre el chapoteo del agua, ",
+            "\\str[120] descansaba cómodamente sobre la superficie, meciendo sus blancas piernas desnudas",
+            "con una sonrisa radiante en el rostro."
+        ],
+        "70": [
+            "\\nl< >\"¡\\str[121], date prisa y entra ya! ¡El agua está buenísima!\""
+        ],
+        "71": [
+            "Beber el agua de la piscina",
+            "Salpicar agua",
+            "Preparar la sandía"
+        ],
+        "72": [
+            "Como si me hubiera poseído algo, me incliné y tomé directamente un sorbo del agua de la piscina—"
+        ],
+        "73": [
+            "\\nl< >\\{\"¡E-Espera! ¡¿Qué estás haciendo, \\str[121]?!\""
+        ],
+        "74": [
+            "\"Ah—no pude evitarlo... ¿Será que el calor me ha dado sed...?\""
+        ],
+        "75": [
+            "\\nl< >\"Aun así...",
+            "yo estaba metida en esta agua... Es súper antihigiénico...\""
+        ],
+        "76": [
+            "Tomar otro sorbo",
+            "Mejor no"
+        ],
+        "77": [
+            "Un impulso extraño me empujó a inclinarme de nuevo y tragarme otro bocado de agua de la piscina—"
+        ],
+        "78": [
+            "\\nl< >\"¡¿Eeeh—!? ¡¿Por qué estás bebiendo otra vez?!\""
+        ],
+        "79": [
+            "Sí, claro... ¿por qué será...?",
+            "Pero está bien fría, y hasta me parece que sabe bien..."
+        ],
+        "80": [
+            "\"Como es el agua en la que se remojó \\str[120], ",
+            "de alguna manera tiene un sabor dulce muy especial...",
+            "Estaría genial si el sabor fuera un poco más intenso.\""
+        ],
+        "81": [
+            "\\nl< >\"\\str[121], ¿el calor te ha afectado la cabeza? ",
+            "¿Cómo va a saber dulce el agua...?",
+            "Y-Y además... yo estaba metida en ella...\""
+        ],
+        "82": [
+            "\\str[120] me miró con preocupación. ",
+            "Quizá mi cerebro realmente se estaba friendo con el calor abrasador,",
+            "pero al ver su piel blanca brillando con un resplandor húmedo sobre la superficie del agua,",
+            "mi garganta, sin explicación, se sentía aún más seca."
+        ],
+        "83": [
+            "\"Mmm... Siento que le falta un poco de sabor...\""
+        ],
+        "84": [
+            "\\nl< >\"¿P-Por qué me miras así...",
+            "\\str[121]... No estarás tramando otra cosa rara, ¿verdad...?\""
+        ],
+        "85": [
+            "\"No es nada, ¡solo quiero pedirte que te quites el traje de baño~!\""
+        ],
+        "86": [
+            "\\nl< >\"¡¡Eso es justamente tramar algo malo~~!!\""
+        ],
+        "87": [
+            "Aunque \\str[120] me reprochó con vehemencia, ante mi súplica ansiosa y persistente,",
+            "aun así se sonrojó y desató obediente las cintas de su traje de baño,",
+            "sin más opción que mirar indefensa y ",
+            "con vergüenza cómo lamía con avidez las gotas de agua de su piel."
+        ],
+        "88": [
+            "\\nl< >\"Beberlo con tanto entusiasmo... ",
+            "\\str[121] se está volviendo cada vez más pervertido...\""
+        ],
+        "89": [
+            "Justo cuando esa dura crítica llegó a mis oídos,",
+            "una espesa gota de líquido azucarado se derritió del helado que \\str[120] sostenía ",
+            "bajo el sol abrasador y goteó justo en mi mejilla.",
+            "La aguda sensación de frío encendió al instante una idea brillante en mi cabeza."
+        ],
+        "90": [
+            "\"Préstame también ese helado—\""
+        ],
+        "91": [
+            "\\nl< >\"...¿Eh? ¿\\str[121] también quieres probar?",
+            "Pero no quiero que uses la boca con la que bebiste esa agua para—",
+            "\\w[300]\\^"
+        ],
+        "92": [
+            "\\nl< >\"¡Uwaaaaaa~!?",
+            "¡¡Tampoco se come así, eeeehhhhh~!!\""
+        ],
+        "93": [
+            "Le arrebaté sin más el helado a medio comer a \\str[120],",
+            "desaté la última prenda de tela de abajo,",
+            "deslicé el helado por la suave cara interna de su muslo,",
+            "y lo introduje despacio justo en la entrada de su cálido y tierno coño."
+        ],
+        "94": [
+            "El intenso shock de frío hizo que \\str[120] encogiera el cuerpo por instinto.",
+            "Las sensibles paredes de su coño se contrajeron con violencia por el estímulo,",
+            "y pronto un rastro de líquido brillante se filtró por los bordes,",
+            "haciendo imposible saber si era jugo de helado derretido o algo más."
+        ],
+        "95": [
+            "\"¿Ves~? El jugo de la fruta se derrite en el agua de la piscina, ",
+            "mezclándose con los fluidos de \\str[120]...",
+            "¡Esto sí que es la mezcla especial definitiva!\""
+        ],
+        "96": [
+            "Mientras soltaba tonterías con cara seria,",
+            "me incliné a tragarme el agua de la piscina infusionada con el helado y los dulces fluidos,",
+            "sin olvidar lamer con avidez sus muslos por dentro de paso."
+        ],
+        "97": [
+            "\\nl< >\"Uf... ¿¡Quién hace una mezcla especial así...!?",
+            "\\str[121] es un tonto... ¡¡un pervertido total!!\""
+        ],
+        "98": [
+            "\"¡¿Puf—!?\""
+        ],
+        "99": [
+            "Incapaz de aguantar más este juego raro, \\str[120]",
+            "estiró sus piernas encogidas y me pateó de lleno ",
+            "en la frente con sus pies descalzos,",
+            "y la fuerza me hizo rodar hacia atrás dos veces, humillado."
+        ],
+        "100": [
+            "\\nl< >\"¡¿Ya te has despejado?!\""
+        ],
+        "101": [
+            "\"Jajaja—Parece que acabo de hacer algo descabellado.\""
+        ],
+        "102": [
+            "Bueno, después de todo es verano...",
+            "Además, la verdad es que sabía increíble..."
+        ],
+        "103": [
+            "Después, bajo la estricta vigilancia de \\str[120],",
+            "vacié hasta la última gota de agua de la piscina, con un toque de pesar,",
+            "y la limpié obedientemente hasta dejarla impecable."
+        ],
+        "104": [
+            "\"¡He traído la sandía~!\""
+        ],
+        "105": [
+            "\\nl< >\"¡¡Ooh~! ¡Sandía bien fría!!\""
+        ],
+        "106": [
+            "\\nl< >\"¡\\str[121], córtala rápido! ¡Esta seguro que está súper dulce!\""
+        ],
+        "107": [
+            "\"Está bien, está bien. Primero sal de la piscina, que se va a ensuciar.\""
+        ],
+        "108": [
+            "\\nl< >\\{\"¡¡Gracias por la comida~~!\""
+        ],
+        "109": [
+            "...¡¿Se la comió así de rápido!?",
+            "Y yo aún no he probado ni un bocado..."
+        ],
+        "110": [
+            "\\nl< >\\{\"Jejeje~ Comer así es lo mejor~\""
+        ],
+        "111": [
+            "Quería regañar a \\str[120] por comer dentro de la piscina,",
+            "pero al verla tan feliz, decidí dejarlo pasar."
+        ],
+        "112": [
+            "\"¡Toma esto—! ¡Es la venganza de la otra vez!\""
+        ],
+        "113": [
+            "En cuclillas junto a la piscina, ",
+            "recogí agua con la mano y se la salpiqué,",
+            "y \\str[120] me devolvió el ataque salpicando con sus pequeños pies."
+        ],
+        "114": [
+            "Aunque solo estábamos jugando inocentemente en una pequeña piscina de plástico,",
+            "escuchar las risas cristalinas y ",
+            "alegres de \\str[120] ahuyentó todo el calor sofocante del verano."
+        ],
+        "29.1": [
+            "\"¡Muy bien! ¡La piscina está lista~! Puedes ir—\"",
+            "\\w[60]\\^"
+        ],
+        "76.1": [
+            "\"Claro, la verdad es que sería bastante raro... Jajaja.\""
+        ],
+        "76.2": [
+            "Con un leve toque de pesar, y para no pensar demasiado,",
+            "tomé la iniciativa como antes de empujar la piscina, dando a \\str[120] un paseo."
+        ],
+        "76.3": [
+            "\"Ah, por cierto...! ",
+            "Si tienes sed, ¡hay sandía en la nevera!\""
         ]
     },
     "16": {
@@ -2794,201 +3026,15 @@
             "\"Quiero decir... es solo el lugar por donde voy al baño,\"",
             "\"¿cómo podría ser que... ugh...\""
         ],
-        "8.1": [
-            "\"Es verdad, ¿sabes?\"",
-            "\"¿Acaso no te preguntabas por qué la gente en la televisión sonaba tan feliz?\"",
-            "\"El cuerpo de una chica está lleno de botones ocultos que ni tú misma conoces...\""
-        ],
-        "8.2": [
-            "\\nl< >\"Ugh... si \\str[121] lo dice...\"",
-            "\"Entonces... probaré solo un poco...\"",
-            "\"¡Pero tienes que ser muy gentil, ¿entendido?!\"",
-            "\"¡Si se siente demasiado raro, tienes que detenerte de inmediato...!\""
-        ],
-        "8.3": [
-            "Al ver que \\str[120] ya no ponía resistencia,",
-            "estiré la mano y tomé una generosa cantidad de los fluidos",
-            "que brotaban de su húmeda vagina,",
-            "para luego untarlos sobre los pliegues de su ano, aún firmemente cerrado."
-        ],
-        "8.4": [
-            "\\nl< >\"Mmh... ah... haa...\"",
-            "\"\\str[121], ¿de verdad... de verdad así es como se hace...?\"",
-            "\"Todo se siente tan extraño en este momento...\""
-        ],
-        "8.5": [
-            "\\nl< >\"Aunque realmente se siente bien...♥\"",
-            "\"Se siente diferente a cuando entra \\str[121]... Mmn♥\""
-        ],
-        "8.6": [
-            "\\nl< >\"Aunque realmente se siente bien...♥\"",
-            "\"Aún se siente diferente a cuando entra \\str[121]... Mmn♥\""
-        ],
-        "8.7": [
-            "Este masaje anal completamente desconocido hizo que \\str[120] se retorciera inquieta,",
-            "su trasero contrayéndose de forma reflexiva bajo mi control.",
-            " ",
-            " ",
-            "Entre esas oleadas de espasmos inexperimentados,",
-            "la yema de mi dedo rompió lentamente la resistencia,",
-            "adentrándose poco a poco en las profundidades."
-        ],
-        "8.8": [
-            "¿Q-Qué se supone que deba hacer ahora...?",
-            "Solo volví a casa un poco temprano,",
-            "jamás esperé encontrarme a \\str[120] haciendo cosas pervertidas...",
-            "¿Cómo se supone que deba reaccionar ante esto...?"
-        ],
         "10": [
             "¡Tener SEXO juntos!",
             "Seguir mirando a escondidas",
             "Alejarse en silencio"
         ],
-        "12.1": [
-            "\"No tengas miedo, seré muy gentil...\"",
-            "\"Solo entraré un poquito con la yema del dedo para ayudarte a acostumbrarte.\""
-        ],
-        "12.2": [
-            "Para evitar la incomodidad, será mejor fingir que no vi nada—"
-        ],
-        "12.3": [
-            "Regresé de puntillas a la entrada por donde vine,",
-            "esperé a propósito unos minutos, tomé aire",
-            "y alcé la voz a propósito para anunciar que había llegado a casa."
-        ],
-        "12.31": [
-            "\\{\"Cielos, me siento un poco cansado hoy, creo que me iré a casa temprano—\""
-        ],
-        "12.4": [
-            "\\nl< >\".........................¡?!\""
-        ],
-        "12.5": [
-            "Como era de esperarse, justo después de hablar, un fuerte golpe resonó desde la sala,",
-            "seguido de ruidos apresurados de cosas cayéndose y el grito de pánico de \\str[120]."
-        ],
-        "12.6": [
-            "Guardé torpemente mi ropa y mi equipo,",
-            "manteniendo los ojos fijos en la dirección de la sala."
-        ],
-        "12.7": [
-            "\\nl< >\"B-Bienvenido a casa... \\str[121]...♥\"",
-            "\"Haa... Haa... Llegaste temprano hoy...\""
-        ],
-        "12.8": [
-            "\"S-Sí... de repente me dieron ganas de tomarme un descanso hoy...\""
-        ],
-        "12.9": [
-            "está sujetándose el pecho y jadeando pesadamente,",
-            "probablemente solo tuvo tiempo de ponerse las bragas en pánico,"
-        ],
-        "12.10": [
-            "Tras lograr dilatarla hasta el grosor de dos dedos, consideré que era el momento adecuado,",
-            "y acomodé mi miembro erguido y completamente congestionado contra su puerta trasera."
-        ],
-        "12.11": [
-            "\\nl< >\"¡¡Mmmgh—!! Duele, duele mucho...!!\"",
-            "\"¡¿\\str[121]...?! Detente... se va a desgarrar... ¡waaaah...!\""
-        ],
-        "12.12": [
-            "Al ser un territorio completamente inexplorado,",
-            "la estrechez era como una muralla de hierro infranqueable.",
-            " ",
-            " ",
-            "Incluso con la lubricación de sus fluidos,",
-            "el grueso miembro solo pudo colarse apenas una fracción de la punta,",
-            "sin poder avanzar más."
-        ],
-        "12.13": [
-            "La intensa resistencia me causó un dolor sordo,",
-            "y \\str[120] rompió en llanto por la agonía,",
-            "su rostro sonrojado volviéndose pálido en un instante."
-        ],
-        "12.14": [
-            "\"¡Lo siento...! Fue mi culpa, no lo haré más ahí...\"",
-            "\"Ya, ya, ¿te dolió mucho?\""
-        ],
-        "12.141": [
-            "Rápidamente retiré mi miembro de la estrecha abertura ardiente y sonrojada,",
-            "y \\str[120], al verse liberada, rodó fuera de mí intentando escapar del calor."
-        ],
-        "12.15": [
-            "\\nl< >\"Waaah... waaaah... ¡\\str[121] es un tonto...!\"",
-            "\"¡Eso no se sintió bien para nada...!\""
-        ],
-        "12.16": [
-            "Aún sollozando y sujetando su ardoroso trasero,",
-            "\\str[120] huyó tambaleándose de la sala,",
-            "encerrándose en su propia habitación."
-        ],
-        "12.17": [
-            "Parece que intentar forzar esta clase de desarrollo era demasiado pronto para \\str[120]...",
-            "Si quiero intentar este tipo de juego, necesitaré mucha más preparación previa..."
-        ],
-        "12.18": [
-            "\\nl< >\"Ugh... mmm-haah...\"",
-            "\"Q-Qué sensación tan extraña...\"",
-            "\"No sigas frotando ahí... mngh...♥\""
-        ],
-        "12.19": [
-            "Quizás por el efecto de los extraños dulces que le di a \\str[120] hace un momento,",
-            "su cuerpo se había vuelto anormalmente sensible,",
-            "haciendo que encogiera los dedos de los pies por la vergüenza con el más mínimo roce."
-        ],
-        "12.20": [
-            "\\nl< >\"Ah... haah... \\str[121]...\""
-        ],
-        "12.21": [
-            "Al ver cómo el color desaparecía al instante de su rostro,",
-            "agité las manos apresuradamente negándolo todo,",
-            "pero esta excusa llena de agujeros solo sirvió para echar más leña al fuego."
-        ],
-        "12.22": [
-            "\\nl< >\"...................¡?!\""
-        ],
-        "12.23": [
-            "Una abrumadora sensación de vergüenza envolvió a \\str[120] al instante.",
-            "Su pequeño rostro se volvió rojo brillante en segundos,",
-            "y casi podía ver humo salir de su cabeza."
-        ],
-        "12.24": [
-            "\"—¡¡Ahhh!! ¡¿Está bien?! ¡\\str[121] no está enojado!\"",
-            "\"¡No hay nada de malo en hacer cosas pervertidas! ¡Lo pervertido es lo mejor!\""
-        ],
-        "12.25": [
-            "\"¡Aunque me dio un poco de pena que usaras un juguete en lugar de pedirle ayuda a \\str[121], de verdad no estoy enojado!\"",
-            "\"¡Me encanta mi \\str[120] pervertida!\""
-        ],
-        "12.26": [
-            "\\str[120] mantuvo la cabeza gacha, su pequeño cuerpo temblando en el aire,",
-            "pero no me gritó con rabia como lo haría normalmente,",
-            "y yo lucía cien veces más nervioso que ella,",
-            "sudando a mares mientras me movía a su alrededor intentando consolarla con palabras incoherentes."
-        ],
-        "12.27": [
-            "\\nl< >\"................Me voy a dormir.\""
-        ],
-        "12.28": [
-            "Tras un largo silencio, \\str[120] finalmente dejó escapar esa frase en un tono al borde del llanto,",
-            "tan bajo como el zumbido de un mosquito.",
-            " ",
-            "Ni siquiera levantó la mirada, solo cubrió sus muslos descubiertos",
-            "y se tambaleó de regreso al ático como un cascarón sin alma."
-        ],
-        "12.29": [
-            "¿D-De verdad esto está bien...?",
-            "No va a quedar traumatizada con las cosas pervertidas después de esto, ¿verdad...?",
-            "Si este incidente hace que \\str[120] se niegue a hacerlo conmigo para siempre...",
-            "¡Definitivamente no quiero eso...!"
-        ],
         "13": [
             "¡Esta es una fase preciosa en la que ella se está esforzando mucho!",
             "En un momento como este, ¡observar en silencio su crecimiento desde un lado",
             "es lo que un verdadero \\str[121] debería hacer como su deber!"
-        ],
-        "13.1": [
-            "—Sí, así es, ¡esto es lo correcto!",
-            "Asentí en silencio, soportando el latido doloroso que venía de mi parte inferior.",
-            "Esto es totalmente por el bien de \\str[120],"
         ],
         "14": [
             "La tenue iluminación de la sala y los gemidos pervertidos",
@@ -3077,73 +3123,13 @@
             "En medio de la extrema vergüenza y el pánico, todo lo que pudo hacer fue balbucear un saludo,",
             "completamente desorientada."
         ],
-        "32.1": [
-            "...Esto es malo.",
-            "Si no manejo esto correctamente,",
-            "¡\\str[120] definitivamente va a morirse de la vergüenza!"
-        ],
         "33": [
             "¡Hacerlo juntos! / Disimularlo"
-        ],
-        "33.1": [
-            "\"¡No te preocupes, \\str[120], lo entiendo perfectamente!    \\w[60]\"",
-            "\"Después de todo, ¡el sexo se siente increíble!————         \\w[20]\\^\""
-        ],
-        "33.2": [
-            "\\nl< >\"¡Waaah-eee-eee-eee~~~~~!\"",
-            "\"¡No quiero escuchar, la-la-la-la-aaaah~~~~~!\""
-        ],
-        "33.3": [
-            "Le dediqué una sonrisa confiada a \\str[120],",
-            "pero antes de que pudiera terminar la frase,",
-            "\\str[120] se levantó de un brinco con lágrimas en los ojos.",
-            " ",
-            "Sin siquiera ponerse bien las bragas,",
-            "se tambaleó y huyó de vuelta al ático."
-        ],
-        "33.4": [
-            "¿De verdad... estuvo bien eso?",
-            "¿\\str[120] no habrá quedado traumatizada con el sexo por culpa de esto...?"
         ],
         "34": [
             "Sin decir una palabra,",
             "me bajé los pantalones rápidamente justo frente a \\str[120],",
             "exponiendo mi grueso y duro miembro que ya estaba completamente erecto y congestionado."
-        ],
-        "34.1": [
-            "\\nl< >\"¡¿Eh...?! \\str[121]... ¿Q-Qué estás haciendo...?!\""
-        ],
-        "34.2": [
-            "Mientras \\str[120] aún estaba en pánico,",
-            "la tomé en brazos y la presioné contra la mesa,",
-            "levantando en el aire su suave y blanco trasero como la nieve."
-        ],
-        "34.3": [
-            "\\nl< >\"¡Kyaah...?! No... \\str[121]... espera...\"",
-            "\"Estaba equivocada~~ No me azotes el trasero—\""
-        ],
-        "34.4": [
-            "\\str[120] parecía estar malinterpretando algo, pero no me molesté en explicar.",
-            "Tras sacar el tentáculo para exponer esa empapada y desordenada vagina,",
-            "sujeté mi ardiente miembro y empujé mis caderas, penetrando por completo hasta el fondo."
-        ],
-        "34.5": [
-            "\\nl< >\"Ngh-aaah~~~\"",
-            "\"¿P-Por qué es este el que entró—!?\"",
-            "\"¡\\str[121], tan de repente... uu-ngh♥\""
-        ],
-        "34.6": [
-            "\"Ya que lo vi todo, no hay necesidad de ser tan tímida.\"",
-            "\"¡Hagamos cosas aún más pervertidas juntos!\""
-        ],
-        "34.7": [
-            "Sujeté con fuerza su cintura con ambas manos",
-            "y comencé a embestir violentamente desde atrás,",
-            "cada empujón enviando ondas en la suave carne de su trasero."
-        ],
-        "34.8": [
-            "\\nl< >\"Haah... ngh-ah...♥\"",
-            "\"\\str[121], eres un gran pervertido... todo el tiempo espiándome...\""
         ],
         "35": [
             "La respiración de \\str[120] se volvió cada vez más agitada,",
@@ -3320,6 +3306,252 @@
             "mi velocidad de embestida volviéndose cada vez más rápida.",
             "Mi miembro palpitaba frenéticamente dentro de su vagina, y muy pronto,",
             "llegué a mi límite—"
+        ],
+        "8.1": [
+            "\"Es verdad, ¿sabes?\"",
+            "\"¿Acaso no te preguntabas por qué la gente en la televisión sonaba tan feliz?\"",
+            "\"El cuerpo de una chica está lleno de botones ocultos que ni tú misma conoces...\""
+        ],
+        "8.2": [
+            "\\nl< >\"Ugh... si \\str[121] lo dice...\"",
+            "\"Entonces... probaré solo un poco...\"",
+            "\"¡Pero tienes que ser muy gentil, ¿entendido?!\"",
+            "\"¡Si se siente demasiado raro, tienes que detenerte de inmediato...!\""
+        ],
+        "8.3": [
+            "Al ver que \\str[120] ya no ponía resistencia,",
+            "estiré la mano y tomé una generosa cantidad de los fluidos",
+            "que brotaban de su húmeda vagina,",
+            "para luego untarlos sobre los pliegues de su ano, aún firmemente cerrado."
+        ],
+        "8.4": [
+            "\\nl< >\"Mmh... ah... haa...\"",
+            "\"\\str[121], ¿de verdad... de verdad así es como se hace...?\"",
+            "\"Todo se siente tan extraño en este momento...\""
+        ],
+        "8.5": [
+            "\\nl< >\"Aunque realmente se siente bien...♥\"",
+            "\"Se siente diferente a cuando entra \\str[121]... Mmn♥\""
+        ],
+        "8.6": [
+            "\\nl< >\"Aunque realmente se siente bien...♥\"",
+            "\"Aún se siente diferente a cuando entra \\str[121]... Mmn♥\""
+        ],
+        "8.7": [
+            "Este masaje anal completamente desconocido hizo que \\str[120] se retorciera inquieta,",
+            "su trasero contrayéndose de forma reflexiva bajo mi control.",
+            " ",
+            " ",
+            "Entre esas oleadas de espasmos inexperimentados,",
+            "la yema de mi dedo rompió lentamente la resistencia,",
+            "adentrándose poco a poco en las profundidades."
+        ],
+        "8.8": [
+            "¿Q-Qué se supone que deba hacer ahora...?",
+            "Solo volví a casa un poco temprano,",
+            "jamás esperé encontrarme a \\str[120] haciendo cosas pervertidas...",
+            "¿Cómo se supone que deba reaccionar ante esto...?"
+        ],
+        "12.1": [
+            "\"No tengas miedo, seré muy gentil...\"",
+            "\"Solo entraré un poquito con la yema del dedo para ayudarte a acostumbrarte.\""
+        ],
+        "12.2": [
+            "Para evitar la incomodidad, será mejor fingir que no vi nada—"
+        ],
+        "12.3": [
+            "Regresé de puntillas a la entrada por donde vine,",
+            "esperé a propósito unos minutos, tomé aire",
+            "y alcé la voz a propósito para anunciar que había llegado a casa."
+        ],
+        "12.31": [
+            "\\{\"Cielos, me siento un poco cansado hoy, creo que me iré a casa temprano—\""
+        ],
+        "12.4": [
+            "\\nl< >\".........................¡?!\""
+        ],
+        "12.5": [
+            "Como era de esperarse, justo después de hablar, un fuerte golpe resonó desde la sala,",
+            "seguido de ruidos apresurados de cosas cayéndose y el grito de pánico de \\str[120]."
+        ],
+        "12.6": [
+            "Guardé torpemente mi ropa y mi equipo,",
+            "manteniendo los ojos fijos en la dirección de la sala."
+        ],
+        "12.7": [
+            "\\nl< >\"B-Bienvenido a casa... \\str[121]...♥\"",
+            "\"Haa... Haa... Llegaste temprano hoy...\""
+        ],
+        "12.8": [
+            "\"S-Sí... de repente me dieron ganas de tomarme un descanso hoy...\""
+        ],
+        "12.9": [
+            "está sujetándose el pecho y jadeando pesadamente,",
+            "probablemente solo tuvo tiempo de ponerse las bragas en pánico,"
+        ],
+        "12.10": [
+            "Tras lograr dilatarla hasta el grosor de dos dedos, consideré que era el momento adecuado,",
+            "y acomodé mi miembro erguido y completamente congestionado contra su puerta trasera."
+        ],
+        "12.11": [
+            "\\nl< >\"¡¡Mmmgh—!! Duele, duele mucho...!!\"",
+            "\"¡¿\\str[121]...?! Detente... se va a desgarrar... ¡waaaah...!\""
+        ],
+        "12.12": [
+            "Al ser un territorio completamente inexplorado,",
+            "la estrechez era como una muralla de hierro infranqueable.",
+            " ",
+            " ",
+            "Incluso con la lubricación de sus fluidos,",
+            "el grueso miembro solo pudo colarse apenas una fracción de la punta,",
+            "sin poder avanzar más."
+        ],
+        "12.13": [
+            "La intensa resistencia me causó un dolor sordo,",
+            "y \\str[120] rompió en llanto por la agonía,",
+            "su rostro sonrojado volviéndose pálido en un instante."
+        ],
+        "12.14": [
+            "\"¡Lo siento...! Fue mi culpa, no lo haré más ahí...\"",
+            "\"Ya, ya, ¿te dolió mucho?\""
+        ],
+        "12.141": [
+            "Rápidamente retiré mi miembro de la estrecha abertura ardiente y sonrojada,",
+            "y \\str[120], al verse liberada, rodó fuera de mí intentando escapar del calor."
+        ],
+        "12.15": [
+            "\\nl< >\"Waaah... waaaah... ¡\\str[121] es un tonto...!\"",
+            "\"¡Eso no se sintió bien para nada...!\""
+        ],
+        "12.16": [
+            "Aún sollozando y sujetando su ardoroso trasero,",
+            "\\str[120] huyó tambaleándose de la sala,",
+            "encerrándose en su propia habitación."
+        ],
+        "12.17": [
+            "Parece que intentar forzar esta clase de desarrollo era demasiado pronto para \\str[120]...",
+            "Si quiero intentar este tipo de juego, necesitaré mucha más preparación previa..."
+        ],
+        "12.18": [
+            "\\nl< >\"Ugh... mmm-haah...\"",
+            "\"Q-Qué sensación tan extraña...\"",
+            "\"No sigas frotando ahí... mngh...♥\""
+        ],
+        "12.19": [
+            "Quizás por el efecto de los extraños dulces que le di a \\str[120] hace un momento,",
+            "su cuerpo se había vuelto anormalmente sensible,",
+            "haciendo que encogiera los dedos de los pies por la vergüenza con el más mínimo roce."
+        ],
+        "12.20": [
+            "\\nl< >\"Ah... haah... \\str[121]...\""
+        ],
+        "12.21": [
+            "Al ver cómo el color desaparecía al instante de su rostro,",
+            "agité las manos apresuradamente negándolo todo,",
+            "pero esta excusa llena de agujeros solo sirvió para echar más leña al fuego."
+        ],
+        "12.22": [
+            "\\nl< >\"...................¡?!\""
+        ],
+        "12.23": [
+            "Una abrumadora sensación de vergüenza envolvió a \\str[120] al instante.",
+            "Su pequeño rostro se volvió rojo brillante en segundos,",
+            "y casi podía ver humo salir de su cabeza."
+        ],
+        "12.24": [
+            "\"—¡¡Ahhh!! ¡¿Está bien?! ¡\\str[121] no está enojado!\"",
+            "\"¡No hay nada de malo en hacer cosas pervertidas! ¡Lo pervertido es lo mejor!\""
+        ],
+        "12.25": [
+            "\"¡Aunque me dio un poco de pena que usaras un juguete en lugar de pedirle ayuda a \\str[121], de verdad no estoy enojado!\"",
+            "\"¡Me encanta mi \\str[120] pervertida!\""
+        ],
+        "12.26": [
+            "\\str[120] mantuvo la cabeza gacha, su pequeño cuerpo temblando en el aire,",
+            "pero no me gritó con rabia como lo haría normalmente,",
+            "y yo lucía cien veces más nervioso que ella,",
+            "sudando a mares mientras me movía a su alrededor intentando consolarla con palabras incoherentes."
+        ],
+        "12.27": [
+            "\\nl< >\"................Me voy a dormir.\""
+        ],
+        "12.28": [
+            "Tras un largo silencio, \\str[120] finalmente dejó escapar esa frase en un tono al borde del llanto,",
+            "tan bajo como el zumbido de un mosquito.",
+            " ",
+            "Ni siquiera levantó la mirada, solo cubrió sus muslos descubiertos",
+            "y se tambaleó de regreso al ático como un cascarón sin alma."
+        ],
+        "12.29": [
+            "¿D-De verdad esto está bien...?",
+            "No va a quedar traumatizada con las cosas pervertidas después de esto, ¿verdad...?",
+            "Si este incidente hace que \\str[120] se niegue a hacerlo conmigo para siempre...",
+            "¡Definitivamente no quiero eso...!"
+        ],
+        "13.1": [
+            "—Sí, así es, ¡esto es lo correcto!",
+            "Asentí en silencio, soportando el latido doloroso que venía de mi parte inferior.",
+            "Esto es totalmente por el bien de \\str[120],"
+        ],
+        "32.1": [
+            "...Esto es malo.",
+            "Si no manejo esto correctamente,",
+            "¡\\str[120] definitivamente va a morirse de la vergüenza!"
+        ],
+        "33.1": [
+            "\"¡No te preocupes, \\str[120], lo entiendo perfectamente!    \\w[60]\"",
+            "\"Después de todo, ¡el sexo se siente increíble!————         \\w[20]\\^\""
+        ],
+        "33.2": [
+            "\\nl< >\"¡Waaah-eee-eee-eee~~~~~!\"",
+            "\"¡No quiero escuchar, la-la-la-la-aaaah~~~~~!\""
+        ],
+        "33.3": [
+            "Le dediqué una sonrisa confiada a \\str[120],",
+            "pero antes de que pudiera terminar la frase,",
+            "\\str[120] se levantó de un brinco con lágrimas en los ojos.",
+            " ",
+            "Sin siquiera ponerse bien las bragas,",
+            "se tambaleó y huyó de vuelta al ático."
+        ],
+        "33.4": [
+            "¿De verdad... estuvo bien eso?",
+            "¿\\str[120] no habrá quedado traumatizada con el sexo por culpa de esto...?"
+        ],
+        "34.1": [
+            "\\nl< >\"¡¿Eh...?! \\str[121]... ¿Q-Qué estás haciendo...?!\""
+        ],
+        "34.2": [
+            "Mientras \\str[120] aún estaba en pánico,",
+            "la tomé en brazos y la presioné contra la mesa,",
+            "levantando en el aire su suave y blanco trasero como la nieve."
+        ],
+        "34.3": [
+            "\\nl< >\"¡Kyaah...?! No... \\str[121]... espera...\"",
+            "\"Estaba equivocada~~ No me azotes el trasero—\""
+        ],
+        "34.4": [
+            "\\str[120] parecía estar malinterpretando algo, pero no me molesté en explicar.",
+            "Tras sacar el tentáculo para exponer esa empapada y desordenada vagina,",
+            "sujeté mi ardiente miembro y empujé mis caderas, penetrando por completo hasta el fondo."
+        ],
+        "34.5": [
+            "\\nl< >\"Ngh-aaah~~~\"",
+            "\"¿P-Por qué es este el que entró—!?\"",
+            "\"¡\\str[121], tan de repente... uu-ngh♥\""
+        ],
+        "34.6": [
+            "\"Ya que lo vi todo, no hay necesidad de ser tan tímida.\"",
+            "\"¡Hagamos cosas aún más pervertidas juntos!\""
+        ],
+        "34.7": [
+            "Sujeté con fuerza su cintura con ambas manos",
+            "y comencé a embestir violentamente desde atrás,",
+            "cada empujón enviando ondas en la suave carne de su trasero."
+        ],
+        "34.8": [
+            "\\nl< >\"Haah... ngh-ah...♥\"",
+            "\"\\str[121], eres un gran pervertido... todo el tiempo espiándome...\""
         ]
     },
     "17": {
@@ -3336,10 +3568,6 @@
             "\"\\str[121]... ya te desahogaste suficiente, ¿verdad...?\"",
             "\"¿Ya me puedes soltar—?\""
         ],
-        "3.1": [
-            "\\nl< >\"...¿Acaso no tuviste suficiente ya?\"",
-            "\"Te viniste tanto, \\str[121]...\""
-        ],
         "4": [
             "¡Otra ronda! / Dejarlo así"
         ],
@@ -3347,10 +3575,6 @@
             "\"¿Terminado? ¡Esto recién empieza!\"",
             "\"Tú también quieres continuar en el fondo, ¿verdad, \\str[120]?\"",
             "\"Tu cuerpo es bastante honesto~\""
-        ],
-        "5.1": [
-            "\"¡Todavía estamos lejos de terminar—!\"",
-            "\"¡\\str[121] apenas está empezando en serio—!\""
         ],
         "6": [
             "Impulsado por un repentino espíritu competitivo que se encendió en mí,",
@@ -3361,39 +3585,18 @@
             "hundiéndome por completo de un solo movimiento rápido",
             "para comenzar una nueva y feroz ronda de embestidas."
         ],
-        "6.1": [
-            "Impulsado por un repentino espíritu competitivo,",
-            "mi miembro resucitó en solo unos segundos.",
-            " ",
-            " ",
-            "Alineé mi miembro contra su vagina, rebosante de fluidos,",
-            "hundiéndome por completo de un solo movimiento",
-            "para comenzar una nueva ronda de embestidas."
-        ],
         "7": [
             "\\nl< >\"¡¿Eh...?! ¿¡A-Aún quieres más...?!\"",
             "\"\\str[121]... De verdad no puedo... Nnn-ah♥\""
-        ],
-        "7.1": [
-            "\\nl< >\"Ugh... No puede ser... ¿Otra ronda...?\"",
-            "\"¿Cómo es que a \\str[121] le vuelve a crecer...?\""
         ],
         "8": [
             "\"¡Pero si estabas súper curiosa sobre los sabores pervertidos hace un momento~!\"",
             "\"¿Por qué te rindes tan rápido ahora~?\""
         ],
-        "8.1": [
-            "\"¡Así es como se siente una herramienta de adultos de verdad~!\"",
-            "\"¡No se parece en nada a tus pequeños juguetes~!\""
-        ],
         "9": [
             "\\nl< >\"¡E-Eso fue...!\"",
             "\"¡Todo es culpa de \\str[121]...!\"",
             "\"¡Siempre estás siendo malo conmigo~!\""
-        ],
-        "9.1": [
-            "\\nl< >\"Ugh... ¡Es \\str[121] el que me está molestando!\"",
-            "\"¡Ni siquiera me das un segundo para descansar~!\""
         ],
         "10": [
             "\"¡Te estás volteando a culpar a otros, eh~!\"",
@@ -3510,6 +3713,35 @@
             "y disculparme profusamente mientras intentaba calmarla dulcemente.",
             "No fue hasta que cayó la noche",
             "que \\str[120] finalmente reunió el valor para volver a hablarme..."
+        ],
+        "3.1": [
+            "\\nl< >\"...¿Acaso no tuviste suficiente ya?\"",
+            "\"Te viniste tanto, \\str[121]...\""
+        ],
+        "5.1": [
+            "\"¡Todavía estamos lejos de terminar—!\"",
+            "\"¡\\str[121] apenas está empezando en serio—!\""
+        ],
+        "6.1": [
+            "Impulsado por un repentino espíritu competitivo,",
+            "mi miembro resucitó en solo unos segundos.",
+            " ",
+            " ",
+            "Alineé mi miembro contra su vagina, rebosante de fluidos,",
+            "hundiéndome por completo de un solo movimiento",
+            "para comenzar una nueva ronda de embestidas."
+        ],
+        "7.1": [
+            "\\nl< >\"Ugh... No puede ser... ¿Otra ronda...?\"",
+            "\"¿Cómo es que a \\str[121] le vuelve a crecer...?\""
+        ],
+        "8.1": [
+            "\"¡Así es como se siente una herramienta de adultos de verdad~!\"",
+            "\"¡No se parece en nada a tus pequeños juguetes~!\""
+        ],
+        "9.1": [
+            "\\nl< >\"Ugh... ¡Es \\str[121] el que me está molestando!\"",
+            "\"¡Ni siquiera me das un segundo para descansar~!\""
         ]
     }
 }

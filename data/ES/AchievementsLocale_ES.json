@@ -1,0 +1,235 @@
+{
+    "categories": {
+        "SLG": {
+            "Category Name": "Recuerdos con \\str[120]",
+            "New Scene Name": "",
+            "Trophy Description": "\\str[120] siempre será la persona más importante"
+        },
+        "RPG": {
+            "Category Name": "Recuerdos de lucha en el Abismo",
+            "New Scene Name": "",
+            "Trophy Description": "Lucha... ¡sigue luchando!"
+        },
+        "Gacha": {
+            "Category Name": "Recuerdos de diversas colecciones",
+            "New Scene Name": "",
+            "Trophy Description": "Dicen que si lo coleccionas todo, podrás invocar—"
+        },
+        "Ryouri": {
+            "Category Name": "Recuerdos de cocina",
+            "New Scene Name": "",
+            "Trophy Description": "Cocinar es algo que trae felicidad a la gente"
+        },
+        "Hentai": {
+            "Category Name": "Recuerdos pervertidos",
+            "New Scene Name": "",
+            "Trophy Description": "Azúcar, especias y todo lo bonito"
+        }
+    },
+    "achievements": {
+        "WhereIsImouto": {
+            "Name": "¿Dónde está Imouto?",
+            "Description": "Debo encontrar a la chica amada—",
+            "Pop Up Desc": "\\fs[20]¿Dónde está mi querida Imouto…?"
+        },
+        "ItsMyImouto": {
+            "Name": "¡Es mi querida Imouto!",
+            "Description": "La chica amada está justo delante de mí",
+            "Pop Up Desc": "¡Es mi querida Imouto!"
+        },
+        "JoyStation V": {
+            "Name": "¡He conseguido una consola!",
+            "Description": "¡Ahora puedo jugar a videojuegos con \\str[120]!",
+            "Pop Up Desc": [
+                "\\fs[18]Esto puede ser un juego,",
+                "pero no es algo con lo que se juegue"
+            ]
+        },
+        "MyImoutoIsJustThatCute": {
+            "Name": "¡Mi hermanita es así de linda!",
+            "Description": "¡El afecto de Imouto ha alcanzado su máximo!",
+            "Pop Up Desc": [
+                "\\fs[22]¡Mi hermanita ",
+                "es así de linda!"
+            ]
+        },
+        "ImoutoBodyPillow": {
+            "Name": "Almohada humana de Imouto",
+            "Description": "¡Ahora Imouto puede sentarse en mi regazo mientras juego!",
+            "Pop Up Desc": "\\fs[20]¿No basta con tener a Imouto?"
+        },
+        "GachaIsBadCivilization": {
+            "Name": "¡Las gachas son una mala civilización!",
+            "Description": "Gasté demasiado dinero en gachas y Imouto me riñó...",
+            "Pop Up Desc": "\\fs[21]¡Las gachas son una mala civilización!"
+        },
+        "CanYouSendMe50K": {
+            "Name": "¿Me puedes enviar 50.000?",
+            "Description": "¡Le di a Imouto más de 50.000 de paga de una vez!",
+            "Pop Up Desc": "¿Me puedes enviar 50.000?"
+        },
+        "ShinkonSantaku": {
+            "Name": "¡Las tres opciones de recién casados!",
+            "Description": "¡Hice que Imouto representara las tres opciones de recién casados!",
+            "Pop Up Desc": "¡Las tres opciones de recién casados!"
+        },
+        "ToBeContinued": {
+            "Name": "Continuará",
+            "Description": "¡Capturé un momento milagroso!",
+            "Pop Up Desc": "Continuará"
+        },
+        "PeopleDieIfTheyAreKilled": {
+            "Name": "La gente muere si la matan... ¿o no?",
+            "Description": "Tu HP llega a cero en el Abismo...",
+            "Pop Up Desc": [
+                "\\fs[22]La gente muere si",
+                "la matan, ¿no?"
+            ]
+        },
+        "HoardingHabit": {
+            "Name": "Hábito de acaparar",
+            "Description": "Coloqué una gran cantidad de objetos en la Puerta Estelar",
+            "Pop Up Desc": [
+                "\\fs[22]He contraído una enfermedad",
+                "que me mata si no acumulo cosas"
+            ]
+        },
+        "TransportedToIsekai": {
+            "Name": "¿Transportado a otro mundo?",
+            "Description": "Me atropelló sin piedad un camión...",
+            "Pop Up Desc": "\\fs[20]¿¡Magia de reencarnación isekai!?"
+        },
+        "YouAreAlreadyDead": {
+            "Name": "Réquiem",
+            "Description": "La Muerte me declaró muerto",
+            "Pop Up Desc": "Ya estás muerto"
+        },
+        "AirKing": {
+            "Name": "Rey del aire",
+            "Description": "Ya he perdido la cuenta de las veces que he caído…",
+            "Pop Up Desc": [
+                "\\fs[22]\"¿¡No quieres hacerte ",
+                "amigo del cielo!?\""
+            ]
+        },
+        "Shichosei": {
+            "Name": "La estrella del presagio de muerte",
+            "Description": "Derrotado por un movimiento especial de ASABA",
+            "Pop Up Desc": [
+                "\\fs[22]\"Mira el cielo... ",
+                "¡¡puedes ver esa estrella del presagio de muerte!!\""
+            ]
+        },
+        "ServantAndMaster": {
+            "Name": "Sirvientes y Amo",
+            "Description": "Comandar cinco sirvientes al mismo tiempo",
+            "Pop Up Desc": [
+                "\\fs[22]\"Te pregunto.",
+                "¿Eres nuestro Amo?\""
+            ]
+        },
+        "BossFirstAppearance": {
+            "Name": "¡Regocijaos ante el nacimiento del rey!",
+            "Description": "Lucha contra un jefe por primera vez",
+            "Pop Up Desc": "\\fs[18]¡Regocijaos ante el nacimiento del rey!"
+        },
+        "UnlimitedBladeWaste": {
+            "Name": "Vertedero de espadas infinitas",
+            "Description": "Rompí más de 100 armas",
+            "Pop Up Desc": [
+                "\\fs[22]\"¿Tienes suficientes ",
+                "armas en reserva?\""
+            ]
+        },
+        "IJustWitnessedAPricelessPieceOfFootage": {
+            "Name": "Acabo de presenciar un metraje invaluable",
+            "Description": "Presencié el nacimiento del Hada de la Manzana",
+            "Pop Up Desc": [
+                "\\fs[21]Acabo de presenciar un metraje",
+                "invaluable."
+            ]
+        },
+        "WhoNeedsAFishingRod": {
+            "Name": "¿Quién necesita una caña de pescar?",
+            "Description": "Haz explotar objetos del agua con bombas 10 veces",
+            "Pop Up Desc": "\\fs[22]¿Quién necesita una caña de pescar?"
+        },
+        "TheSwordSaintOfTheSticks": {
+            "Name": "El Santo de la Espada del campo",
+            "Description": "El fruto del entrenamiento diario con la espada",
+            "Pop Up Desc": "\\fs[18]El Santo de la Espada del campo"
+        },
+        "ItWasToMeasureMyCapacity": {
+            "Name": "Era para medir mi capacidad",
+            "Description": "Adquirí las habilidades del ninja",
+            "Pop Up Desc": [
+                "\\fs[22]\"ERA PARA MEDIR MI ",
+                "CAPACIDAD.\""
+            ]
+        },
+        "DonotYouEverStop": {
+            "Name": "¡No te detengas nunca!",
+            "Description": "Sigue corriendo a una velocidad supersónica",
+            "Pop Up Desc": "¡No te detengas nunca!"
+        },
+        "DefenseMaxedOut": {
+            "Name": "No quiero sufrir, así que subí al máximo la defensa",
+            "Description": "Elevé la Defensa a su valor máximo",
+            "Pop Up Desc": [
+                "\\fs[24]Odio que me hagan daño…",
+                "¡así que subí al máximo la Defensa!"
+            ]
+        },
+        "MakeItBig": {
+            "Name": "Ganar dinero honestamente es aburrido, ¿verdad?",
+            "Description": "¡Hice una fortuna de golpe!",
+            "Pop Up Desc": [
+                "\\fs[22]Ganar dinero honestamente",
+                "es aburrido, ¿verdad?"
+            ]
+        },
+        "YouAreBeingSummoned": {
+            "Name": "Te están invocando, ◉▽◉",
+            "Description": "¡Criatura antigua descubierta!",
+            "Pop Up Desc": "\\fs[18]¡Te están invocando, ◉▽◉!"
+        },
+        "YouTooCanBecomeLight": {
+            "Name": "¡Tú también puedes convertirte en luz!",
+            "Description": "La maldición de Aki se desató",
+            "Pop Up Desc": "\\fs[20]¡Tú también puedes convertirte en luz!"
+        },
+        "ObtainWornPanties": {
+            "Name": "¡Las bragas sin usar no tienen valor!",
+            "Description": "¡Recibí las bragas de Imouto~!",
+            "Pop Up Desc": "\\fs[18]¡Las bragas sin usar no tienen valor!"
+        },
+        "ErogameWithImouto": {
+            "Name": "Siscon sin remedio",
+            "Description": "En la habitación de Imouto, usando su ordenador, hacerle cosas indecentes a Imouto",
+            "Pop Up Desc": "¿Jugar a juegos con Imouto?"
+        },
+        "Milkeddry": {
+            "Name": "Ordeñado hasta secarse...",
+            "Description": "Ya... no queda ni una gota...",
+            "Pop Up Desc": [
+                "\\fs[22]«Ya...",
+                "no queda ni una gota...»"
+            ]
+        },
+        "StairwayToAdulthoodI": {
+            "Name": "Escalera hacia la adultez♥",
+            "Description": "Hacer que Imouto lea doujinshi picante",
+            "Pop Up Desc": "Escalera hacia la adultez♥"
+        },
+        "StairwayToAdulthoodII": {
+            "Name": "Escalera hacia la adultez♥♥",
+            "Description": "Hacer que Imouto use juguetes eróticos",
+            "Pop Up Desc": "\\fs[22]Escalera hacia la adultez♥♥"
+        },
+        "StairwayToAdulthoodIII": {
+            "Name": "Escalera hacia la adultez♥♥♥",
+            "Description": "Enseñar a Imouto los placeres del sexo",
+            "Pop Up Desc": "\\fs[20]Escalera hacia la adultez♥♥♥"
+        }
+    }
+}
