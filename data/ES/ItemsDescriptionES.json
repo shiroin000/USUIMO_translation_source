@@ -11,12 +11,27 @@
         "ability": [
             "Se puede introducir en la máquina gacha sin dañarla para activar el tirón",
             "Siempre da un 11-pull con al menos una bola dorada"
+        ],
+        "relatedTags": {
+            "keyItem": true,
+            "nonConsumableItem": true,
+            "relatedDropPool": [
+                189
+            ],
+            "firstAppearanceVersion": 0.77
+        },
+        "obtainSource": [
+            "Cuando la máquina gacha explota al estar a punto de agotarse su durabilidad, ",
+            "todo el valor restante que aún no se haya convertido en cápsulas ",
+            "se convertirá en la probabilidad de obtención de este objeto. ",
+            "Cuanto mayor sea el valor restante, mayor será la probabilidad de obtención"
         ]
     },
     "2": {
         "name": [
             "Manual del aventurero"
         ],
+        "beIndependent": true,
         "subtitle": [
             "\"Escrito por RORO, comenzado el 1/10/2024\""
         ],
@@ -46,6 +61,7 @@
             "10 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Sólo una moneda que vale 10 yenes",
             "Pero... ¡no se puede comprar nada en absoluto!"
@@ -57,6 +73,7 @@
             "50 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Sólo una moneda que vale 50 yenes",
             "Aún parece que no sirve de nada... pero perderlo dolería igualmente"
@@ -68,6 +85,7 @@
             "100 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Sólo una moneda que vale 100 yenes",
             "Con un poco de suerte, podría ser suficiente para comprar ",
@@ -80,6 +98,7 @@
             "500 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Sólo una moneda que vale 500 yenes",
             "Si entra en el gacha... tal vez, solo tal vez...",
@@ -92,6 +111,7 @@
             "1000 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Solo un billete de 1000 yenes",
             "Nadie sabe por qué empezaron incluso los monstruos ",
@@ -104,6 +124,7 @@
             "5000 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Solo un billete de 5000 yenes",
             "Cualquiera que lo vea no puede evitar sentirse conmovido",
@@ -116,6 +137,7 @@
             "10000 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Solo un billete de 10.000 yenes",
             "Hasta una máquina de gacha sonreiría ante tal valor—"
@@ -127,6 +149,7 @@
             "50000 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Una gruesa pila de billetes de 5000 yenes",
             "A medida que las doncellas Bunny expanden rápidamente su comercio",
@@ -140,6 +163,7 @@
             "100000 yenes"
         ],
         "subtitle": "",
+        "beIndependent": true,
         "description": [
             "Una gruesa pila de billetes de 10.000 yenes",
             "Su aroma a riqueza puede incluso hacer ",
@@ -151,6 +175,7 @@
         "name": [
             "Mapa del Conejito"
         ],
+        "beIndependent": true,
         "subtitle": "",
         "description": [
             "Un mapa usado por conejitas criadas, todavía cubierto de migas de zanahoria",
@@ -166,6 +191,7 @@
         "name": [
             "Cámara mágica"
         ],
+        "beIndependent": true,
         "subtitle": "",
         "description": [
             "Se dice que es un artefacto oriental, exquisitamente elaborado pero perdido",
@@ -173,16 +199,23 @@
             "Fácilmente afectado por la magia, a veces capturando cosas extrañas"
         ],
         "ability": [
-            "Presione F7 para tomar una foto"
+            "Permite grabar vídeos o tomar fotos",
+            "Se puede usar con la tecla de acceso rápido F7"
         ]
     },
     "15": {
         "name": [
             "JoyStation V"
         ],
-        "subtitle": "",
+        "beIndependent": true,
+        "subtitle": [
+            "\"Incluso en la quinta generación, los límites de la técnica de materialización del alma siguen impidiendo",
+            " que los jugadores sumerjan su conciencia directamente en el juego...\""
+        ],
         "description": [
-            ""
+            "Un extraño dispositivo de entretenimiento recreado y fabricado por alquimistas a partir de ",
+            "fragmentos de textos antiguos. Es muy popular entre los aventureros, ",
+            "pero su complejísimo proceso de fabricación hace que circulen muy pocas unidades."
         ],
         "ability": [
             ""
@@ -192,9 +225,13 @@
         "name": [
             "Contenido descargable de Shadow Souls"
         ],
+        "beIndependent": true,
         "subtitle": "",
         "description": [
-            ""
+            "Un paquete de expansión de «Shadow Souls».",
+            "Una obra que el caballero lanzó con total confianza tras acumular numerosas experiencias.",
+            "Incluye una gran cantidad de enemigos y etapas tan brutales que parecen injustos,",
+            "pero, por algún motivo, los jugadores no dejan de buscarlos..."
         ],
         "ability": [
             ""
@@ -216,9 +253,12 @@
         "name": [
             "Patito de goma"
         ],
+        "beIndependent": true,
         "subtitle": "",
         "description": [
-            ""
+            "Un patito de goma abandonado misteriosamente junto al río.",
+            "Quizá por un momento de compasión, acabé recogiéndolo.",
+            "Seguro que a \\str[120] le gustará..."
         ],
         "ability": [
             ""
@@ -228,9 +268,11 @@
         "name": [
             "Ventilador eléctrico"
         ],
+        "beIndependent": true,
         "subtitle": "",
         "description": [
-            ""
+            "Un ventilador pequeño, de modelo antiguo y con una corriente de aire más bien débil.",
+            "Aun así, comparado con la magia de frío, su consumo es mucho más moderado..."
         ],
         "ability": [
             ""
@@ -248,6 +290,90 @@
             "Incluso un solo fragmento contiene un poder inmenso..."
         ],
         "ability": ""
+    },
+    "21": {
+        "name": [
+            "Código misterioso"
+        ],
+        "beIndependent": true,
+        "subtitle": "",
+        "description": [
+            "\"Mantén presionado el marco del avatar para activar el campo de entrada—\""
+        ],
+        "ability": "",
+        "howToUse": [
+            "<<Guía de Códigos Secretos>>",
+            "",
+            "Mantén presionado el marco del avatar del personaje (área de barra de vida) para abrir el cuadro de entrada.",
+            "Escribe el código y presiona Enter para activarlo.",
+            "Tras usar un código, recibirás el título 'ZAKO'.",
+            "Puedes alternar los efectos de este título en el menú de Ajustes.",
+            "Esto no tendrá ningún impacto negativo en tus estadísticas, historia o finales.",
+            "",
+            "<<Lista de Códigos Secretos>>",
+            ""
+        ],
+        "notUnlocked": [
+            "¡Aún no has desbloqueado ningún código secreto! Tal vez ese extraño caballero pueda darte algunas pistas."
+        ],
+        "yes1mh0rny": [
+            "< yes1mh0rny >",
+            "Desbloquea los registros de Rememoración para ${Object.keys(RecallStage.stageSetupMap).length} eventos H (se pueden activar en la habitación de \\str[120])."
+        ],
+        "hard2k1ll": [
+            "< hard2k1ll >",
+            "Obtén el equipo secreto 'Alas de cristal de la Reina Hada'.",
+            "Otorga inmunidad al daño por caída y una reducción masiva de daño."
+        ],
+        "get40rfree": [
+            "< get40rfree >",
+            "Obtén todos los consumibles, ingredientes y materiales. Solo de un solo uso."
+        ],
+        "6a1n60ld": [
+            "< 6a1n60ld >",
+            "Obtén 100,000 Yenes y el equipo 'Mazo de la suerte'. Vencer monstruos otorgará oro extra."
+        ],
+        "healmeplz": [
+            "< healmeplz >",
+            "Obtén el equipo secreto 'Botiquín de primeros auxilios de Mio'. Otorga autorregeneración permanente y potente mientras esté equipado."
+        ],
+        "unshatter": [
+            "< unshatter >",
+            "Obtén el equipo secreto 'Dedo dorado'. Los ataques ya no consumirán durabilidad de las armas mientras esté equipado."
+        ],
+        "60dpat": [
+            "< 60dpat >",
+            "Obtén el equipo secreto 'Catalyst Amatoria'. Otorga un aumento masivo de afecto al acariciar la cabeza de \\str[120] en casa."
+        ],
+        "muestacz": [
+            "< muestacz >",
+            "Obtén el equipo secreto 'Territorio Absoluto'. Otorga una enorme cantidad de espacio adicional en el inventario al equiparse."
+        ],
+        "1f0g0ty0u": [
+            "< 1f0g0ty0u >",
+            "Cambia el nombre de \\str[120]."
+        ]
+    },
+    "22": {
+        "name": [
+            "Conjunto de verano"
+        ],
+        "subtitle": [
+            "\"El mar, tú y yo\""
+        ],
+        "unlockCondition": [
+            "Ya has obtenido \\ii[22]",
+            "Elegir volver a casa temprano en un día de calor sofocante"
+        ],
+        "beIndependent": true,
+        "description": [
+            "Un set de mercancía de colaboración de verano del juego Shadow Souls",
+            "Se dice que su diseño está inspirado en uno de los eventos veraniegos clásicos más queridos del juego",
+            "Pero... ¿por qué un juego de acción tiene un elemento romántico tan desarrollado de todos modos?"
+        ],
+        "ability": [
+            "Puede activar un evento especial al regresar a casa durante un clima caluroso"
+        ]
     },
     "23": {
         "name": [
@@ -324,6 +450,38 @@
             "HP+75, Acelera un poco"
         ]
     },
+    "28": {
+        "name": [
+            "Leche con chocolate"
+        ],
+        "subtitle": [
+            "\"Patrocinador: NLCH\""
+        ],
+        "description": [
+            "Una bebida obtenida de una extraña máquina expendedora",
+            "Dejando de lado el sabor, ¿por qué hay una máquina expendedora en el Abismo?"
+        ],
+        "ability": [
+            "Restaura 75 de vida y otorga un escudo de 300 puntos durante 10 minutos"
+        ]
+    },
+    "29": {
+        "name": [
+            "Leche de dragón salvaje"
+        ],
+        "subtitle": [
+            "\"Tras encontrar rastros de dragones en las profundidades abrasadoras,",
+            "las conejitas sirvientas bien informadas pusieron este producto a la venta de la noche a la mañana\""
+        ],
+        "description": [
+            "Una bebida obtenida de una extraña máquina expendedora",
+            "Por lo visto, en algún momento aparecieron incluso dragones en periodo de lactancia...",
+            "Nadie tendría el valor suficiente para beber algo así..."
+        ],
+        "ability": [
+            "Restaura 375 de vida y aumenta enormemente la defensa durante 10 minutos"
+        ]
+    },
     "30": {
         "name": [
             "Konpeito rosa"
@@ -381,7 +539,24 @@
             "¡Golpea como una descarga en el momento que toca tu lengua!"
         ],
         "ability": [
-            "Efecto no implementado"
+            "Otorga el estado Sensible si se lo das a \\str[120]",
+            "Tras lanzarlo, si el objetivo se lo come, obtiene temporalmente el estado de Sensibilidad aumentada"
+        ]
+    },
+    "34": {
+        "name": [
+            "Chocolate"
+        ],
+        "subtitle": [
+            "\"Por algún motivo, solo los no humanos han sufrido intoxicación.\""
+        ],
+        "description": [
+            "Un extraño dulce marrón que salió de la gacha",
+            "Por el texto del envoltorio, la gente llama a estos cuadrados de aroma dulce y ligeramente amargo «chocolate»",
+            "Su textura única, que se derrite en la boca, lo popularizó por todas partes, pero aumentaron los casos de muerte por intoxicación y la gente empezó a desconfiar"
+        ],
+        "ability": [
+            "Otorga una gran cantidad de puntos de escudo durante 10 minutos"
         ]
     },
     "35": {
@@ -397,6 +572,27 @@
         ],
         "ability": [
             "Una sacudida violenta podría provocar una potente explosión"
+        ],
+        "quickTip": {
+            "1": [
+                "Si lo metes en la nevera o se lo das a beber a \\str[120], puede que te lleves una pequeña sorpresa"
+            ]
+        }
+    },
+    "41": {
+        "name": [
+            "Fehu"
+        ],
+        "subtitle": [
+            "\"El poder de Midas\""
+        ],
+        "description": [
+            "Una piedra grabada con runas mágicas, diseñada para que incluso los novatos",
+            "sin conocimiento de magia puedan activar fácilmente su efecto"
+        ],
+        "ability": [
+            "Al lanzarla, convierte temporalmente en oro cualquier objetivo que toque",
+            "Destrozar un objetivo en este estado dorado generará una gran cantidad de dinero"
         ]
     },
     "42": {
@@ -444,7 +640,12 @@
         ],
         "ability": [
             "Lanza un marcador que permite intercambiar posiciones"
-        ]
+        ],
+        "quickTip": {
+            "1": [
+                "Puede que te sirva para escapar de lugares de los que no se puede salir de la forma normal..."
+            ]
+        }
     },
     "45": {
         "name": [
@@ -459,7 +660,12 @@
         ],
         "ability": [
             "Lanza e intercambia posiciones con el objetivo que toca"
-        ]
+        ],
+        "quickTip": {
+            "1": [
+                "Puede que te sirva para escapar de lugares de los que no se puede salir de la forma normal..."
+            ]
+        }
     },
     "46": {
         "name": [
@@ -506,6 +712,21 @@
             "Usé Rugido de Dragón para aturdir a todos los enemigos en pantalla"
         ]
     },
+    "51": {
+        "name": [
+            "El Hierofante"
+        ],
+        "subtitle": [
+            "\"El momento del despertar está cerca\""
+        ],
+        "description": [
+            "Una carta mágica imbuida con hechizos",
+            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+        ],
+        "ability": [
+            "Al usarse, otorga los estados Ojo de la Mente y Modo Sabio"
+        ]
+    },
     "52": {
         "name": [
             "Los amantes"
@@ -534,7 +755,13 @@
         ],
         "ability": [
             "Cuando se usa, un camión NLCH se estrella contra el jugador"
-        ]
+        ],
+        "quickTip": {
+            "1": [
+                "En cuanto las chicas gato reciben la señal de invocación, llegan a toda velocidad con el claxon sonando y el acelerador a fondo, ¡así que ten mucho cuidado con tu seguridad!",
+                "Si por casualidad te llevan por delante... puede que, cuando despiertes, ya estés en otro mundo..."
+            ]
+        }
     },
     "54": {
         "name": [
@@ -594,7 +821,15 @@
         ],
         "ability": [
             "Cuando se usa, el poder del Diablo de la Muerte se manifiesta aquí"
-        ]
+        ],
+        "quickTip": {
+            "1": [
+                "Hasta la fecha, el alquimista que creó esta carta casi no ha recibido malas críticas..."
+            ],
+            "2": [
+                "El poder del demonio de la muerte solo afecta a los seres vivos; parece que no tiene efecto sobre lo demás"
+            ]
+        }
     },
     "60": {
         "name": [
@@ -611,6 +846,29 @@
             "Cuando se usa, invoca una máquina gacha"
         ]
     },
+    "62": {
+        "name": [
+            "La Torre"
+        ],
+        "subtitle": [
+            "\"Invitación al Festín Abisal\""
+        ],
+        "description": [
+            "Una carta mágica imbuida con hechizos",
+            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+        ],
+        "ability": [
+            "Al usarse, invoca el Pilar Sellado"
+        ],
+        "quickTip": {
+            "1": [
+                "El Pilar del Sello solo aparece en el interior del Gran Laberinto del Abismo"
+            ],
+            "2": [
+                "Como la energía espiritual del Abismo es limitada, el Pilar del Sello solo puede manifestarse una vez al día"
+            ]
+        }
+    },
     "63": {
         "name": [
             "La Estrella"
@@ -624,7 +882,16 @@
         ],
         "ability": [
             "Invoca una Puerta Estelar cerca del jugador para regresar al inicio"
-        ]
+        ],
+        "quickTip": {
+            "1": [
+                "La carta especial «La Estrella» de \\str[121] no se consume, y la salida de la Puerta Estelar parece estar fijada permanentemente en casa"
+            ],
+            "2": [
+                "La Puerta Estelar de \\str[121] contiene incluso un espacio independiente en su interior, y parece que también fue diseñada especialmente...",
+                "Para otros aventureros, una magia espacial de esta magnitud es un milagro inimaginable"
+            ]
+        }
     },
     "65": {
         "name": [
@@ -699,6 +966,21 @@
         ],
         "ability": ""
     },
+    "74": {
+        "name": [
+            "Trampa para osos"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una trampa de metal con púas y un resorte potente. ¡Su mordisco es aterrador!",
+            "Sin importar para qué bestia fue diseñada originalmente,",
+            "su objetivo ahora claramente ha cambiado a las pobres almas del Abismo"
+        ],
+        "ability": [
+            "Coloca una trampa para osos bajo tus pies",
+            "Se activa cada vez que una criatura no voladora pasa sobre ella"
+        ]
+    },
     "75": {
         "name": [
             "Reloj sellado"
@@ -729,13 +1011,101 @@
         "name": [
             "Pudín de sushi"
         ],
+        "beIndependent": true,
         "subtitle": "",
         "description": [
-            "Un familiar de cierto Archidemonio. Dejándolo suelto",
-            "te llevará al paradero del Archidemonio. Pero",
-            "¿Es un neko, un sushi o un pudín? Aun así se ve deliciosos"
+            "Un familiar de cierto Archidemonio.",
+            "Si lo dejas suelto, te llevará hasta el paradero de ella.",
+            "Pero ¿qué es exactamente: un gato, sushi o un pudín?",
+            "En cualquier caso, tiene un aspecto bastante delicioso..."
         ],
-        "ability": ""
+        "ability": [
+            "Tras usarlo, sigue al Sushi Pudding para encontrar la tienda de Aki"
+        ]
+    },
+    "80": {
+        "name": [
+            "Pergamino de sellado"
+        ],
+        "beIndependent": true,
+        "subtitle": "",
+        "description": [
+            "Una herramienta secreta transmitida únicamente entre ninjas",
+            "Activar las Marcas Malditas abre una brecha espacial, sellando objetos en su interior",
+            "Esos objetos pueden volver a invocarse cada vez que surja la necesidad"
+        ],
+        "ability": [
+            "Sella o invoca todo el equipo actualmente equipado",
+            "\\str[110]"
+        ]
+    },
+    "81": {
+        "name": [
+            "Tintura de la novia carmesí"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una poción encantada preparada mediante alquimia",
+            "Desde que el Abismo puede explorarse libremente, ",
+            "los materiales de monstruo que antes casi nunca se veían ",
+            "ahora se amontonan en el mercado a montones..."
+        ],
+        "ability": [
+            "Al usarla, otorga un encantamiento al arma cuerpo a cuerpo equipada. El efecto dura 10 minutos",
+            "Mientras está activa, los ataques tienen cierta probabilidad de infligir Quemadura e infligir daño mágico adicional",
+            "Mientras está activa, el consumo de durabilidad del arma aumenta ligeramente"
+        ]
+    },
+    "82": {
+        "name": [
+            "Tintura del beso de invierno"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una poción encantada preparada mediante alquimia",
+            "Desde que el Abismo puede explorarse libremente, ",
+            "los materiales de monstruo que antes casi nunca se veían ",
+            "ahora se amontonan en el mercado a montones..."
+        ],
+        "ability": [
+            "Al usarla, otorga un encantamiento al arma cuerpo a cuerpo equipada. El efecto dura 10 minutos",
+            "Mientras está activa, los ataques tienen cierta probabilidad de infligir Congelación e infligir daño mágico adicional",
+            "Mientras está activa, el consumo de durabilidad del arma aumenta ligeramente"
+        ]
+    },
+    "83": {
+        "name": [
+            "Tintura de la danza de la serpiente dorada"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una poción encantada preparada mediante alquimia",
+            "Desde que el Abismo puede explorarse libremente, ",
+            "los materiales de monstruo que antes casi nunca se veían ",
+            "ahora se amontonan en el mercado a montones..."
+        ],
+        "ability": [
+            "Al usarla, otorga un encantamiento al arma cuerpo a cuerpo equipada. El efecto dura 10 minutos",
+            "Mientras está activa, los ataques tienen cierta probabilidad de infligir Electrocución e infligir daño mágico adicional",
+            "Mientras está activa, el consumo de durabilidad del arma aumenta ligeramente"
+        ]
+    },
+    "84": {
+        "name": [
+            "Tintura de la viuda negra"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una poción encantada preparada mediante alquimia",
+            "Desde que el Abismo puede explorarse libremente, ",
+            "los materiales de monstruo que antes casi nunca se veían ",
+            "ahora se amontonan en el mercado a montones..."
+        ],
+        "ability": [
+            "Al usarla, otorga un encantamiento al arma cuerpo a cuerpo equipada. El efecto dura 10 minutos",
+            "Mientras está activa, los ataques tienen cierta probabilidad de infligir Veneno e infligir daño mágico adicional",
+            "Mientras está activa, el consumo de durabilidad del arma aumenta ligeramente"
+        ]
     },
     "88": {
         "name": [
@@ -770,6 +1140,17 @@
             "Carne fresca tallada de un monstruo. Deliciosos platos de carne pueden",
             "estar hecho de ello. Los monstruos se comen a la gente, y la gente se come a los monstruos",
             "Este es el orden natural"
+        ],
+        "ability": ""
+    },
+    "91": {
+        "name": [
+            "Cola de dragón joven"
+        ],
+        "subtitle": "",
+        "description": [
+            "Carne gruesa de cola obtenida de un dragón joven que aún está creciendo",
+            "Me da un poco de remordimiento... pero la cola de un dragón también vuelve a crecer como la de un lagarto, ¿no?"
         ],
         "ability": ""
     },
@@ -1052,6 +1433,51 @@
         ],
         "ability": ""
     },
+    "123": {
+        "name": [
+            "Naranja"
+        ],
+        "subtitle": "",
+        "description": [
+            "Fruta recién cosechada, llena de sabor refrescante",
+            "Comerla directamente restaura un poco de salud"
+        ],
+        "ability": ""
+    },
+    "124": {
+        "name": [
+            "Pera verde"
+        ],
+        "subtitle": "",
+        "description": [
+            "Fruta recién cosechada, llena de sabor refrescante",
+            "Comerla directamente restaura un poco de salud"
+        ],
+        "ability": ""
+    },
+    "125": {
+        "name": [
+            "Melocotón"
+        ],
+        "subtitle": "",
+        "description": [
+            "Fruta recién cosechada, llena de sabor refrescante",
+            "Comerla directamente restaura un poco de salud"
+        ],
+        "ability": ""
+    },
+    "126": {
+        "name": [
+            "Manzana dorada"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una manzana dorada que rara vez se encuentra;",
+            "incluso a través de la piel se percibe un aroma dulce y embriagador que recuerda a la miel",
+            "Es un ingrediente de primera categoría, pero la fruta en sí vale una fortuna por una sola pieza"
+        ],
+        "ability": ""
+    },
     "127": {
         "name": [
             "Tentáculos de pulpo"
@@ -1060,6 +1486,20 @@
         "description": [
             "Tentáculos de pulpo rotos, sacados del mar, huelen muy bien a la parrilla",
             "También se puede cocinar con otros ingredientes"
+        ],
+        "ability": ""
+    },
+    "128": {
+        "name": [
+            "Tentáculo del Gobernante"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un grueso tentáculo cercenado del Gobernante",
+            "Incluso sin su cuerpo, todavía se retuerce como si estuviera vivo",
+            "Como ingrediente culinario, es considerado un manjar raro y de primera clase",
+            "Sin embargo, se dice que además de cocinar, puede tener",
+            "usos milagrosamente inesperados en situaciones bastante extrañas..."
         ],
         "ability": ""
     },
@@ -1151,6 +1591,18 @@
         ],
         "ability": ""
     },
+    "139": {
+        "name": [
+            "X△X"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un Sacabambaspis que perdió la vitalidad tras verse envuelto en una explosión",
+            "Probablemente jamás imaginó que su deseo de 'conocer la tierra firme'",
+            "se cumpliría de esta manera..."
+        ],
+        "ability": ""
+    },
     "142": {
         "name": [
             "Salmón"
@@ -1172,6 +1624,19 @@
             "También se puede cocinar con otros ingredientes"
         ],
         "ability": ""
+    },
+    "150": {
+        "name": [
+            "Chile segador"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un chile ultra picante de las profundidades, que irradia ondas visibles de calor",
+            "¡Cómelo crudo y sentirás como si tu lengua se estuviera quemando!"
+        ],
+        "ability": [
+            "¡Un picante lo suficientemente intenso como para prenderle fuego a cualquiera!"
+        ]
     },
     "151": {
         "name": [
@@ -1215,10 +1680,46 @@
         ],
         "ability": ""
     },
+    "184": {
+        "name": [
+            "Champú 13 en 1 para hombres"
+        ],
+        "beIndependent": true,
+        "subtitle": [
+            "\"Como los trece ingredientes aún tienen pequeños desacuerdos,",
+            "¡agítese bien antes de usar!\""
+        ],
+        "description": [
+            "Una magnífica obra maestra de la magia alquímica",
+            "Un legendario producto que combina champú, acondicionador, gel de baño,",
+            "pasta dental, enjuague bucal, desodorante, combustible diésel, bebida isotónica, leche,",
+            "papel aluminio, zapatillas de tenis, hilo dental y píldoras anticonceptivas en una sola botella"
+        ],
+        "ability": ""
+    },
+    "185": {
+        "name": [
+            "Jesús Personal"
+        ],
+        "beIndependent": true,
+        "subtitle": [
+            "\"Crímenes sucios a precios de ganga...\""
+        ],
+        "description": [
+            "Una malévola curiosidad creada por un Archidemonio tras observar",
+            "la civilización humana. Cada pecado del portador queda fielmente",
+            "registrado y convertido en puntos. Estos puntos pueden ofrecerse",
+            "al demonio a cambio de favores profanos—"
+        ],
+        "ability": [
+            "Registra pecados como puntos. Permite el Comercio Demoníaco"
+        ]
+    },
     "187": {
         "name": [
             "Cinta de vídeo antigua"
         ],
+        "beIndependent": true,
         "subtitle": [
             ""
         ],
@@ -1236,6 +1737,7 @@
         "name": [
             "Cinta de vídeo de terror"
         ],
+        "beIndependent": true,
         "subtitle": [
             ""
         ],
@@ -1253,6 +1755,7 @@
         "name": [
             "Video para adultos"
         ],
+        "beIndependent": true,
         "subtitle": [
             ""
         ],
@@ -1270,6 +1773,7 @@
         "name": [
             "Doujinshi Yuri"
         ],
+        "beIndependent": true,
         "subtitle": [
             "\"Onee-chan... Siento que... Ya no puedo vivir sin ti...\""
         ],
@@ -1286,6 +1790,7 @@
         "name": [
             "Doujinshi Moe"
         ],
+        "beIndependent": true,
         "subtitle": [
             "\"Moe moe kyun~♡\""
         ],
@@ -1302,6 +1807,7 @@
         "name": [
             "Doujinshi Nekomimi"
         ],
+        "beIndependent": true,
         "subtitle": [
             "\"Maestro... nya~ ¿Puedo conseguir algunas palmaditas en la cabeza??\""
         ],
@@ -1314,10 +1820,46 @@
             "¡Aumenta el deseo después de leer!"
         ]
     },
+    "193": {
+        "name": [
+            "Consolador de tentáculo"
+        ],
+        "beIndependent": true,
+        "subtitle": [
+            "\"Material: Tentáculo del Gobernante (Macho)\""
+        ],
+        "description": [
+            "Un juguete erótico refinado tras entregar materiales de monstruos a la gatita comerciante",
+            "Se dice que se contrae y mueve automáticamente según el nivel de deseo del usuario...",
+            "Pero ¿por qué fabriqué algo como esto?—¡ESE DEBÍA HABER SIDO YO...!!"
+        ],
+        "productSubtitle": [
+            ""
+        ],
+        "productDescription": [
+            "Un misterioso juguete erótico que desprende un aura extrañamente ominosa",
+            "Sinceramente, me da curiosidad cómo se supone que se debe usar...",
+            "N-No, más importante, hay algo que he querido señalar todo este tiempo—",
+            "¡¿No me digas que los estantes del fondo están completamente repletos de cosas como esta?!"
+        ],
+        "ability": ""
+    },
+    "196": {
+        "name": [
+            "Galería de Recuerdos [Polaroid NLCH]"
+        ],
+        "beIndependent": true,
+        "subtitle": "",
+        "description": [
+            "Entra en la Galería de Recuerdos para ver todas las fotos Polaroid coleccionadas de esta serie"
+        ],
+        "ability": ""
+    },
     "197": {
         "name": [
             "Elixir Rubrum"
         ],
+        "beIndependent": true,
         "subtitle": [
             "\"Haec est totius fortitudinis fortitudo fortis,  ",
             "quia vincet omnem rem subtilem, omnemque solidam penetrabit.\""
@@ -1326,6 +1868,24 @@
             "El Fragmento enrojecido del Filósofo fluye como sangre",
             "Aún se desconoce su uso adecuado, pero por ahora, ",
             "Simplemente intenta beberlo como una bebida..."
+        ],
+        "ability": [
+            ""
+        ]
+    },
+    "198": {
+        "name": [
+            "Camiseta de \\str[120]"
+        ],
+        "beIndependent": true,
+        "subtitle": [
+            "\"¡Caballero...! ¡Incluso tiene un autógrafo...!\""
+        ],
+        "description": [
+            "Una camiseta especial obtenida del Caballero,",
+            "ahora usada como pijama por \\str[120].",
+            "Su corte holgado le da un aire de indefensa tentación.",
+            "Para evitar lavarla tan seguido, solo la usa cuando está de muy buen humor."
         ],
         "ability": [
             ""
@@ -1803,8 +2363,9 @@
     },
     "235": {
         "name": [
-            "Polaroid Album"
+            "Álbum de Polaroid"
         ],
+        "beIndependent": true,
         "subtitle": [
             "\"¡Chicas suaves y adorables♥! ¡Quiero llevármelas a todas a casa!\""
         ],
@@ -1818,8 +2379,9 @@
     },
     "236": {
         "name": [
-            "Polaroid Album"
+            "Álbum de Polaroid"
         ],
+        "beIndependent": true,
         "subtitle": [
             "\"¡Chicas suaves y adorables♥! ¡Quiero llevármelas a todas a casa!\""
         ],
@@ -1829,359 +2391,6 @@
         ],
         "ability": [
             "¡Colección completa! ¡Suerte aumentada permanentemente!"
-        ]
-    },
-    "311": {
-        "name": [
-            "Piedra Azul Radiante"
-        ],
-        "subtitle": "",
-        "description": [
-            "Una piedra preciosa azul con un brillo cautivador",
-            "Aunque carece de valor práctico, alguien podría pagar un alto precio por ello...",
-            "¿o tienes otras intenciones?"
-        ],
-        "ability": ""
-    },
-    "312": {
-        "name": [
-            "Pequeño gel de maná"
-        ],
-        "subtitle": "",
-        "description": [
-            "Una sustancia gelatinosa formada puramente a partir de maná condensado",
-            "Es comestible, pero su sabor varía mucho según la aptitud mágica de cada uno",
-            "Su uso principal es como material consumible para la magia"
-        ],
-        "ability": ""
-    },
-    "314": {
-        "name": [
-            "Piedra romboidal roja"
-        ],
-        "subtitle": "",
-        "description": [
-            "Una piedra preciosa roja con un brillo cautivador",
-            "Aunque carece de valor práctico, alguien podría pagar un alto precio por ello...",
-            "¿o tienes otras intenciones?"
-        ],
-        "ability": ""
-    },
-    "21": {
-        "name": [
-            "Código misterioso"
-        ],
-        "beIndependent": true,
-        "subtitle": "",
-        "description": [
-            "\"Mantén presionado el marco del avatar para activar el campo de entrada—\""
-        ],
-        "ability": "",
-        "howToUse": [
-            "<<Guía de Códigos Secretos>>",
-            "",
-            "Mantén presionado el marco del avatar del personaje (área de barra de vida) para abrir el cuadro de entrada.",
-            "Escribe el código y presiona Enter para activarlo.",
-            "Tras usar un código, recibirás el título 'ZAKO'.",
-            "Puedes alternar los efectos de este título en el menú de Ajustes.",
-            "Esto no tendrá ningún impacto negativo en tus estadísticas, historia o finales.",
-            "",
-            "<<Lista de Códigos Secretos>>",
-            ""
-        ],
-        "notUnlocked": [
-            "¡Aún no has desbloqueado ningún código secreto! Tal vez ese extraño caballero pueda darte algunas pistas."
-        ],
-        "yes1mh0rny": [
-            "< yes1mh0rny >",
-            "Desbloquea los registros de Rememoración para ${Object.keys(RecallStage.stageSetupMap).length} eventos H (se pueden activar en la habitación de \\str[120])."
-        ],
-        "hard2k1ll": [
-            "< hard2k1ll >",
-            "Obtén el equipo secreto 'Alas de cristal de la Reina Hada'.",
-            "Otorga inmunidad al daño por caída y una reducción masiva de daño."
-        ],
-        "get40rfree": [
-            "< get40rfree >",
-            "Obtén todos los consumibles, ingredientes y materiales. Solo de un solo uso."
-        ],
-        "6a1n60ld": [
-            "< 6a1n60ld >",
-            "Obtén 100,000 Yenes y el equipo 'Mazo de la suerte'. Vencer monstruos otorgará oro extra."
-        ],
-        "healmeplz": [
-            "< healmeplz >",
-            "Obtén el equipo secreto 'Botiquín de primeros auxilios de Mio'. Otorga autorregeneración permanente y potente mientras esté equipado."
-        ],
-        "unshatter": [
-            "< unshatter >",
-            "Obtén el equipo secreto 'Dedo dorado'. Los ataques ya no consumirán durabilidad de las armas mientras esté equipado."
-        ],
-        "60dpat": [
-            "< 60dpat >",
-            "Obtén el equipo secreto 'Catalyst Amatoria'. Otorga un aumento masivo de afecto al acariciar la cabeza de \\str[120] en casa."
-        ],
-        "muestacz": [
-            "< muestacz >",
-            "Obtén el equipo secreto 'Territorio Absoluto'. Otorga una enorme cantidad de espacio adicional en el inventario al equiparse."
-        ],
-        "1f0g0ty0u": [
-            "< 1f0g0ty0u >",
-            "Cambia el nombre de \\str[120]."
-        ]
-    },
-    "22": {
-        "name": [
-            "Conjunto de verano"
-        ],
-        "subtitle": [
-            "\"El mar, tú y yo\""
-        ],
-        "beIndependent": true,
-        "description": [
-            "Un set de mercancía de colaboración de verano del juego Shadow Souls",
-            "Se dice que su diseño está inspirado en uno de los eventos veraniegos clásicos más queridos del juego",
-            "Pero... ¿por qué un juego de acción tiene un elemento romántico tan desarrollado de todos modos?"
-        ],
-        "ability": [
-            "Puede activar un evento especial al regresar a casa durante un clima caluroso"
-        ]
-    },
-    "41": {
-        "name": [
-            "Fehu"
-        ],
-        "subtitle": [
-            "\"El poder de Midas\""
-        ],
-        "description": [
-            "Una piedra grabada con runas mágicas, diseñada para que incluso los novatos",
-            "sin conocimiento de magia puedan activar fácilmente su efecto"
-        ],
-        "ability": [
-            "Al lanzarla, convierte temporalmente en oro cualquier objetivo que toque",
-            "Destrozar un objetivo en este estado dorado generará una gran cantidad de dinero"
-        ]
-    },
-    "51": {
-        "name": [
-            "El Hierofante"
-        ],
-        "subtitle": [
-            "\"El momento del despertar está cerca\""
-        ],
-        "description": [
-            "Una carta mágica imbuida con hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
-        ],
-        "ability": [
-            "Al usarse, otorga los estados Ojo de la Mente y Modo Sabio"
-        ]
-    },
-    "62": {
-        "name": [
-            "La Torre"
-        ],
-        "subtitle": [
-            "\"Invitación al Festín Abisal\""
-        ],
-        "description": [
-            "Una carta mágica imbuida con hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
-        ],
-        "ability": [
-            "Al usarse, invoca el Pilar Sellado"
-        ]
-    },
-    "74": {
-        "name": [
-            "Trampa para osos"
-        ],
-        "subtitle": "",
-        "description": [
-            "Una trampa de metal con púas y un resorte potente. ¡Su mordisco es aterrador!",
-            "Sin importar para qué bestia fue diseñada originalmente,",
-            "su objetivo ahora claramente ha cambiado a las pobres almas del Abismo"
-        ],
-        "ability": [
-            "Coloca una trampa para osos bajo tus pies",
-            "Se activa cada vez que una criatura no voladora pasa sobre ella"
-        ]
-    },
-    "80": {
-        "name": [
-            "Pergamino de sellado"
-        ],
-        "beIndependent": true,
-        "subtitle": "",
-        "description": [
-            "Una herramienta secreta transmitida únicamente entre ninjas",
-            "Activar las Marcas Malditas abre una brecha espacial, sellando objetos en su interior",
-            "Esos objetos pueden volver a invocarse cada vez que surja la necesidad"
-        ],
-        "ability": [
-            "Sella o invoca todo el equipo actualmente equipado",
-            "\\str[110]"
-        ]
-    },
-    "123": {
-        "name": [
-            "Naranja"
-        ],
-        "subtitle": "",
-        "description": [
-            "Fruta recién cosechada, llena de sabor refrescante",
-            "Comerla directamente restaura un poco de salud"
-        ],
-        "ability": ""
-    },
-    "124": {
-        "name": [
-            "Pera verde"
-        ],
-        "subtitle": "",
-        "description": [
-            "Fruta recién cosechada, llena de sabor refrescante",
-            "Comerla directamente restaura un poco de salud"
-        ],
-        "ability": ""
-    },
-    "125": {
-        "name": [
-            "Melocotón"
-        ],
-        "subtitle": "",
-        "description": [
-            "Fruta recién cosechada, llena de sabor refrescante",
-            "Comerla directamente restaura un poco de salud"
-        ],
-        "ability": ""
-    },
-    "128": {
-        "name": [
-            "Tentáculo del Gobernante"
-        ],
-        "subtitle": "",
-        "description": [
-            "Un grueso tentáculo cercenado del Gobernante",
-            "Incluso sin su cuerpo, todavía se retuerce como si estuviera vivo",
-            "Como ingrediente culinario, es considerado un manjar raro y de primera clase",
-            "Sin embargo, se dice que además de cocinar, puede tener",
-            "usos milagrosamente inesperados en situaciones bastante extrañas..."
-        ],
-        "ability": ""
-    },
-    "139": {
-        "name": [
-            "X△X"
-        ],
-        "subtitle": "",
-        "description": [
-            "Un Sacabambaspis que perdió la vitalidad tras verse envuelto en una explosión",
-            "Probablemente jamás imaginó que su deseo de 'conocer la tierra firme'",
-            "se cumpliría de esta manera..."
-        ],
-        "ability": ""
-    },
-    "150": {
-        "name": [
-            "Chile segador"
-        ],
-        "subtitle": "",
-        "description": [
-            "Un chile ultra picante de las profundidades, que irradia ondas visibles de calor",
-            "¡Cómelo crudo y sentirás como si tu lengua se estuviera quemando!"
-        ],
-        "ability": [
-            "¡Un picante lo suficientemente intenso como para prenderle fuego a cualquiera!"
-        ]
-    },
-    "184": {
-        "name": [
-            "Champú 13 en 1 para hombres"
-        ],
-        "beIndependent": true,
-        "subtitle": [
-            "\"Como los trece ingredientes aún tienen pequeños desacuerdos,",
-            "¡agítese bien antes de usar!\""
-        ],
-        "description": [
-            "Una magnífica obra maestra de la magia alquímica",
-            "Un legendario producto que combina champú, acondicionador, gel de baño,",
-            "pasta dental, enjuague bucal, desodorante, combustible diésel, bebida isotónica, leche,",
-            "papel aluminio, zapatillas de tenis, hilo dental y píldoras anticonceptivas en una sola botella"
-        ],
-        "ability": ""
-    },
-    "185": {
-        "name": [
-            "Jesús Personal"
-        ],
-        "beIndependent": true,
-        "subtitle": [
-            "\"Crímenes sucios a precios de ganga...\""
-        ],
-        "description": [
-            "Una malévola curiosidad creada por un Archidemonio tras observar",
-            "la civilización humana. Cada pecado del portador queda fielmente",
-            "registrado y convertido en puntos. Estos puntos pueden ofrecerse",
-            "al demonio a cambio de favores profanos—"
-        ],
-        "ability": [
-            "Registra pecados como puntos. Permite el Comercio Demoníaco"
-        ]
-    },
-    "193": {
-        "name": [
-            "Consolador de tentáculo"
-        ],
-        "beIndependent": true,
-        "subtitle": [
-            "\"Material: Tentáculo del Gobernante (Macho)\""
-        ],
-        "description": [
-            "Un juguete erótico refinado tras entregar materiales de monstruos a la gatita comerciante",
-            "Se dice que se contrae y mueve automáticamente según el nivel de deseo del usuario...",
-            "Pero ¿por qué fabriqué algo como esto?—¡ESE DEBÍA HABER SIDO YO...!!"
-        ],
-        "productSubtitle": [
-            ""
-        ],
-        "productDescription": [
-            "Un misterioso juguete erótico que desprende un aura extrañamente ominosa",
-            "Sinceramente, me da curiosidad cómo se supone que se debe usar...",
-            "N-No, más importante, hay algo que he querido señalar todo este tiempo—",
-            "¡¿No me digas que los estantes del fondo están completamente repletos de cosas como esta?!"
-        ],
-        "ability": ""
-    },
-    "196": {
-        "name": [
-            "Galería de Recuerdos [Polaroid NLCH]"
-        ],
-        "beIndependent": true,
-        "subtitle": "",
-        "description": [
-            "Entra en la Galería de Recuerdos para ver todas las fotos Polaroid coleccionadas de esta serie"
-        ],
-        "ability": ""
-    },
-    "198": {
-        "name": [
-            "Camiseta de \\str[120]"
-        ],
-        "beIndependent": true,
-        "subtitle": [
-            "\"¡Caballero...! ¡Incluso tiene un autógrafo...!\""
-        ],
-        "description": [
-            "Una camiseta especial obtenida del Caballero,",
-            "ahora usada como pijama por \\str[120].",
-            "Su corte holgado le da un aire de indefensa tentación.",
-            "Para evitar lavarla tan seguido, solo la usa cuando está de muy buen humor."
-        ],
-        "ability": [
-            ""
         ]
     },
     "240": {
@@ -2982,9 +3191,37 @@
             ""
         ]
     },
+    "297": {
+        "name": [
+            "Onigiri de tiburón a la parrilla"
+        ],
+        "subtitle": [
+            ""
+        ],
+        "description": [
+            ""
+        ],
+        "ability": [
+            ""
+        ]
+    },
     "298": {
         "name": [
             "Ramen del infierno"
+        ],
+        "subtitle": [
+            ""
+        ],
+        "description": [
+            ""
+        ],
+        "ability": [
+            ""
+        ]
+    },
+    "299": {
+        "name": [
+            "Cola de dragón a la parrilla"
         ],
         "subtitle": [
             ""
@@ -3009,6 +3246,42 @@
         "ability": [
             ""
         ]
+    },
+    "311": {
+        "name": [
+            "Piedra Azul Radiante"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una piedra preciosa azul con un brillo cautivador",
+            "Aunque carece de valor práctico, alguien podría pagar un alto precio por ello...",
+            "¿o tienes otras intenciones?"
+        ],
+        "ability": ""
+    },
+    "312": {
+        "name": [
+            "Pequeño gel de maná"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una sustancia gelatinosa formada puramente a partir de maná condensado",
+            "Es comestible, pero su sabor varía mucho según la aptitud mágica de cada uno",
+            "Su uso principal es como material consumible para la magia"
+        ],
+        "ability": ""
+    },
+    "314": {
+        "name": [
+            "Piedra romboidal roja"
+        ],
+        "subtitle": "",
+        "description": [
+            "Una piedra preciosa roja con un brillo cautivador",
+            "Aunque carece de valor práctico, alguien podría pagar un alto precio por ello...",
+            "¿o tienes otras intenciones?"
+        ],
+        "ability": ""
     },
     "315": {
         "name": [
@@ -3103,6 +3376,9 @@
         "name": [
             "Juego vergonzoso en el espejo del baño"
         ],
+        "recallEventName": [
+            "Juego vergonzoso frente al espejo del baño"
+        ],
         "subtitle": [
             "Mientras se bañaban juntos, incapaz de resistir las provocaciones de \\str[120]",
             "y dominado por el impulso de mimarla,",
@@ -3114,6 +3390,15 @@
     "431": {
         "name": [
             "Servicio de lavado especial de \\str[120] II"
+        ],
+        "recallEventName": [
+            "Servicio de lavado especial de \\str[120] II"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]",
+            "Lograr invitar a \\str[120] a bañarse juntos",
+            "Pedir a \\str[120] que te lave la espalda y, a continuación, que te lave el pene",
+            "Primero hay que haber desbloqueado la rama en la que te lava el brazo"
         ],
         "subtitle": [
             "Para profundizar su vínculo, \\str[121] le pidió a \\str[120] que le lavara la espalda,",
@@ -3127,6 +3412,14 @@
         "name": [
             "Servicio de lavado especial de \\str[120] I"
         ],
+        "recallEventName": [
+            "Servicio de lavado especial de \\str[120] I"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]",
+            "Lograr invitar a \\str[120] a bañarse juntos",
+            "Pedir a \\str[120] que te lave la espalda y, a continuación, el brazo"
+        ],
         "subtitle": [
             "Para profundizar su vínculo, \\str[121] le pidió a \\str[120] que le lavara la espalda,",
             "pero tentando a su suerte, pronto le pidió que le lavara también los brazos de enfrente.",
@@ -3138,6 +3431,14 @@
     "433": {
         "name": [
             "Corrigiendo a \\str[120] que se volvió pícara en secreto"
+        ],
+        "recallEventName": [
+            "Castigo para \\str[120], la niña mala"
+        ],
+        "unlockCondition": [
+            "Ya has obtenido \\ii[193]",
+            "Elegir volver a casa temprano en un día que no sea de calor sofocante",
+            "Según el nivel de deseo sexual de \\str[120], puede que la sorprendas masturbándose a escondidas en el salón"
         ],
         "subtitle": [
             "Al volver a casa temprano, \\str[121] atrapó por accidente a \\str[120] viendo en secreto",
@@ -3151,6 +3452,15 @@
     "434": {
         "name": [
             "Viendo una película de terror con \\str[120]"
+        ],
+        "recallEventName": [
+            "Ver una película de terror con \\str[120]"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[16]\\dimg[16]\\dimg[16]\\dimg[16]",
+            "Es necesario completar al menos un tratamiento",
+            "Ver la televisión con \\str[120] en el salón al menos dos veces",
+            "Ver \\ii[188] con \\str[120] en el salón a altas horas de la noche (después de las 22:00)"
         ],
         "subtitle": [
             "\\str[121] invita a \\str[120], que nunca antes se había desvelado, a ver una",
@@ -3166,6 +3476,9 @@
         "name": [
             "Espiando a \\str[120] en el baño"
         ],
+        "recallEventName": [
+            "Espiar a \\str[120] mientras se baña"
+        ],
         "description": [
             ""
         ],
@@ -3179,6 +3492,13 @@
         "name": [
             "¡Volviéndose pervertido por \\str[120]!"
         ],
+        "recallEventName": [
+            "¡Vuélvete un pervertido por \\str[120]!"
+        ],
+        "unlockCondition": [
+            "Cuando \\str[120] se esté desvistiendo en el lavabo para bañarse, irrumpir directamente",
+            "Cuando \\str[120] te interrogue, elegir «Quiero hacer cosas pervertidas»"
+        ],
         "subtitle": [
             "'Mi querida \\str[120], no querrías que \\str[121] siguiera sufriendo así, ¿verdad?'",
             "A pesar de haber sido descubierto espiando a \\str[120],",
@@ -3191,12 +3511,646 @@
         "name": [
             "El servicio con las bragas de \\str[120]"
         ],
+        "recallEventName": [
+            "El servicio de bragas de \\str[120]"
+        ],
+        "unlockCondition": [
+            "Ya has obtenido \\ia[130]",
+            "Que \\str[120] te pille masturbándote con sus bragas en el lavabo",
+            "Se requiere \\dMPFCstart[Receptiveness] de al menos 8"
+        ],
         "subtitle": [
             "'Hacer algo como esto con mis bragas mientras piensas en mí...",
             "De verdad no tienes remedio, \\str[121]♥'",
             "Aunque exasperada por un \\str[121] que siempre trama cosas indecentes,",
             "la dulce y adorable \\str[120] aún lo atiende con devoción",
             "utilizando sus bragas tibias recién quitadas—"
+        ],
+        "ability": ""
+    },
+    "438": {
+        "name": [
+            "La triple elección de los recién casados I"
+        ],
+        "recallEventName": [
+            "Triple elección de recién casados: ¿Primero el baño~?"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+            "\\str[120] está de muy buen humor",
+            "Al volver a casa al atardecer, has activado el evento de la triple elección de \\str[120] en la entrada",
+            "Te has bañado con \\str[120] al menos una vez",
+            "Has tenido relaciones sexuales con \\str[120] al menos una vez",
+            "Se requiere \\dMPFCstart[Receptiveness] de al menos 10"
+        ],
+        "subtitle": [
+            "\"¿Quieres el baño primero?",
+            "¿Quieres la cena primero?",
+            "¿O prefieres... ¿a m·í?\""
+        ],
+        "ability": ""
+    },
+    "439": {
+        "name": [
+            "La triple elección de los recién casados II"
+        ],
+        "recallEventName": [
+            "Triple elección de recién casados: ¿O primero \\str[120]~?"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+            "\\str[120] está de muy buen humor",
+            "Al volver a casa al atardecer, has activado el evento de la triple elección de \\str[120] en la entrada",
+            "El \\dMPFCstart[Koufun] de \\str[121] es de al menos 40",
+            "Has tenido relaciones sexuales con \\str[120] al menos una vez",
+            "Se requiere \\dMPFCstart[Receptiveness] de al menos 10"
+        ],
+        "subtitle": [
+            "\"¿Quieres el baño primero?",
+            "¿Quieres la cena primero?",
+            "¿O prefieres... ¿a m·í?\""
+        ],
+        "ability": ""
+    },
+    "440": {
+        "name": [
+            "Maxx C"
+        ],
+        "recallEventName": [
+            "\"¡No importa cuántas veces sea, volveré del infierno! ¡▓▓▓▓▓▓▓, que se arrastra hacia ti, te saluda♪\""
+        ],
+        "unlockCondition": [
+            "Dar \\ii[30] a \\str[120] para provocarle el estado de celo",
+            "Seguir a \\str[120] cuando va al baño y espiarla",
+            "Que \\str[120] se haya encontrado con G en el baño al menos una vez"
+        ],
+        "subtitle": [
+            "¡El innombrable G, el archienemigo que siempre regresa al baño por muchas veces que lo maten!",
+            "¡Y ahora acecha en el baño, con la respiración contenida, fijando su objetivo en \\str[120], que tiene las mejillas sonrojadas!",
+            "¡\\str[121], con los puños y el pene bien duros, levántate ahora!"
+        ],
+        "ability": ""
+    },
+    "441": {
+        "name": [
+            "Irrupción en el baño"
+        ],
+        "recallEventName": [
+            "El servicio de \\str[120] en celo"
+        ],
+        "subtitle": [
+            "\\str[120] sacó la lengua juguetonamente, ",
+            "pero me di cuenta de que seguía muy avergonzada.",
+            "Normalmente nunca haría algo tan atrevido:",
+            "debe de ser el efecto de ese caramelo."
+        ],
+        "ability": ""
+    },
+    "442": {
+        "name": [
+            "Secar el pelo"
+        ],
+        "recallEventName": [
+            "Secar el pelo de \\str[120]"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]",
+            "Lograr invitar a \\str[120] a bañarse juntos"
+        ],
+        "subtitle": [
+            "\"Tu pelo se ha vuelto mucho más largo.",
+            "Recuerdo que cuando eras pequeña no era tan largo...\""
+        ],
+        "ability": ""
+    },
+    "443": {
+        "name": [
+            "Siempre juntos"
+        ],
+        "recallEventName": [
+            "Esta noche me quedaré a tu lado..."
+        ],
+        "unlockCondition": [
+            "Tener relaciones sexuales con \\str[120] en el salón por la noche"
+        ],
+        "subtitle": [
+            "\"\\str[121]... no te vayas...",
+            "Esta noche... duerme conmigo...\""
+        ],
+        "ability": ""
+    },
+    "444": {
+        "name": [
+            "B-buenos días"
+        ],
+        "recallEventName": [
+            "B-buenos días..."
+        ],
+        "unlockCondition": [
+            "Tener relaciones sexuales con \\str[120] a altas horas de la noche hasta que se agote su resistencia,",
+            "o dormir juntos después de tener relaciones en el dormitorio principal"
+        ],
+        "subtitle": [
+            "\"Eh... \\str[121]...?",
+            "¿Por qué... estás en la cama...?\""
+        ],
+        "ability": ""
+    },
+    "445": {
+        "name": [
+            "Bañarse juntos"
+        ],
+        "recallEventName": [
+            "Bañarse con \\str[120]"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]",
+            "Lograr invitar a \\str[120] a bañarse juntos",
+            "Mientras estáis sumergidos en la bañera, lograr convencer a \\str[120] de que se siente a tu lado"
+        ],
+        "subtitle": [
+            "\"Esa mirada...",
+            "Con solo mirarte, sé que \\str[121] está ",
+            "pensando otra vez en cosas pervertidas.",
+            "Qué gran pervertido eres...\""
+        ],
+        "ability": ""
+    },
+    "446": {
+        "name": [
+            "Batalla por el inodoro"
+        ],
+        "recallEventName": [
+            "Una tragedia que comenzó con una intoxicación alimentaria..."
+        ],
+        "unlockCondition": [
+            "Cocinar un plato con ingredientes venenosos",
+            "o intoxicarte por casualidad tras preparar un plato fallido"
+        ],
+        "subtitle": [
+            "\"¡Uuuuaaaah—!",
+            "¡Ya casi no aguanto, se me va a escapar...!\""
+        ],
+        "ability": ""
+    },
+    "447": {
+        "name": [
+            "Cepillarse los dientes juntos"
+        ],
+        "recallEventName": [
+            "Cepillarse los dientes con \\str[120]"
+        ],
+        "unlockCondition": [
+            "Se activa tras lograr despertar a \\str[120] por la mañana",
+            "Pueden aparecer distintos eventos según el número de veces que se haya activado y el estado de \\str[120] en ese momento"
+        ],
+        "subtitle": [
+            "\"Pa'l lao... así te quedas más limpio...\"",
+            " ",
+            "\"O-nii-cha... tú... tú eres el que—!\""
+        ],
+        "ability": ""
+    },
+    "448": {
+        "name": [
+            "Despertar a \\str[120]"
+        ],
+        "recallEventName": [
+            "Si no te despiertas, ¡\\str[121] también va a ponerse serio~!"
+        ],
+        "unlockCondition": [
+            "Lograr despertar a \\str[120] por la mañana una vez",
+            "Es necesario completar al menos un tratamiento"
+        ],
+        "subtitle": [
+            "\"¡Gira que gira, gira que gira, gira que gira~!\"",
+            " ",
+            "\"¡Guruguru, guruguru, guruguru~!\""
+        ],
+        "ability": ""
+    },
+    "449": {
+        "name": [
+            "Agitar la cola"
+        ],
+        "recallEventName": [
+            "¡Uaaah, mmmffff—!"
+        ],
+        "unlockCondition": [
+            "Elegir volver a casa temprano en un día de calor sofocante",
+            "Elegir agitar a escondidas el \\ii[35] frío antes de dárselo a \\str[120]"
+        ],
+        "subtitle": [
+            "Parece que esta es una cola especial con más gasificación,",
+            "y si la agito..."
+        ],
+        "ability": ""
+    },
+    "450": {
+        "name": [
+            "Despertar a \\str[121]"
+        ],
+        "recallEventName": [
+            "Despertar a \\str[121]"
+        ],
+        "unlockCondition": [
+            "Completar el tercer tratamiento",
+            "Por quedarse despierta hasta tarde, \\str[121] se despertó bastante tarde"
+        ],
+        "subtitle": [
+            "\"Ya es de día, ¿sabes? ¿\\str[121], sigues medio dormido~?",
+            "Si no te levantas, voy a hacerte lo mismo que tú me haces siempre a mí—\""
+        ],
+        "ability": ""
+    },
+    "451": {
+        "name": [
+            "Espiar mientras se cambia II"
+        ],
+        "recallEventName": [
+            "¡Esto es solo un chequeo de salud de \\str[120], ¿entendido?! II"
+        ],
+        "subtitle": [
+            "\"¡Bien, ya está!",
+            "\\str[121], ya has tenido suficiente chequeo de salud, ¿no?",
+            "¡Voy a bañarme, así que sal de aquí ya!\""
+        ],
+        "ability": ""
+    },
+    "452": {
+        "name": [
+            "Ayudar con el baño"
+        ],
+        "recallEventName": [
+            "Ayudar a \\str[120] con su baño"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]",
+            "Lograr invitar a \\str[120] a bañarse juntos",
+            "Se requiere \\dMPFCstart[Receptiveness] de al menos 8",
+            "Elegir ayudar a \\str[120] a bañarse"
+        ],
+        "subtitle": [
+            "El cuidado que las chicas se dedican es realmente complicado...",
+            "Mirando este pelo plateado, ahora suave como la seda, no pude evitar preguntarme:",
+            "¿debería aprender a recogérselo la próxima vez?"
+        ],
+        "ability": ""
+    },
+    "453": {
+        "name": [
+            "Resbalón"
+        ],
+        "recallEventName": [
+            "\"—¡Ñiaaah!?\""
+        ],
+        "unlockCondition": [
+            "Cuando le toca a \\str[120] bañarse sola, se ha acabado el champú",
+            "Cuando \\str[120] te pide que le repongas el champú, haces salir a \\str[120] del baño",
+            "Hay un 50% de probabilidad de que \\str[120] resbale al volver al baño"
+        ],
+        "subtitle": [
+            "\\str[120] resbaló de repente justo delante de mí,",
+            "y cayó de bruces al suelo; solo de verlo duele..."
+        ],
+        "ability": ""
+    },
+    "454": {
+        "name": [
+            "¿Fantasía?"
+        ],
+        "recallEventName": [
+            "¿\\str[120] imaginaria?"
+        ],
+        "unlockCondition": [
+            "Colarte en el lavabo mientras \\str[120] se baña",
+            "Cuando el \\dMPFCstart[Koufun] de \\str[121] supera 50, elegir «Fantasear»"
+        ],
+        "subtitle": [
+            "\\{¡Puedo hacerlo!  \\}",
+            "¡Así debería poder imaginar la figura perfecta de \\str[120]!"
+        ],
+        "ability": ""
+    },
+    "455": {
+        "name": [
+            "Pesadilla I"
+        ],
+        "recallEventName": [
+            "La pesadilla de \\str[121] I"
+        ],
+        "unlockCondition": [
+            "Arrancar el ahoge de \\str[120] un total de 5 veces"
+        ],
+        "subtitle": [
+            "Me asusté hasta morir... ",
+            "me parece que vi a una \\str[120] realmente aterradora..."
+        ],
+        "ability": ""
+    },
+    "456": {
+        "name": [
+            "Pesadilla II"
+        ],
+        "recallEventName": [
+            "La pesadilla de \\str[121] II"
+        ],
+        "unlockCondition": [
+            "Es necesario completar al menos un tratamiento",
+            "Ver \\ii[188] con \\str[120] en el salón a altas horas de la noche (después de las 22:00)"
+        ],
+        "subtitle": [
+            "Me asusté hasta morir... ",
+            "me parece que vi a una \\str[120] realmente aterradora..."
+        ],
+        "ability": ""
+    },
+    "457": {
+        "name": [
+            "Pesadilla III"
+        ],
+        "recallEventName": [
+            "La pesadilla de \\str[121] III"
+        ],
+        "unlockCondition": [
+            "Es necesario completar al menos tres tratamientos",
+            "Que \\str[120] haya despertado a \\str[121] por la mañana",
+            "Cuando se cumplen las condiciones de activación de cualquiera de las otras pesadillas, hay una probabilidad de que se sustituya por esta"
+        ],
+        "subtitle": [
+            "Me asusté hasta morir... ",
+            "me parece que vi a una \\str[120] realmente aterradora..."
+        ],
+        "ability": ""
+    },
+    "458": {
+        "name": [
+            "\\str[120]?"
+        ],
+        "recallEventName": [
+            "\"—¿Qué ha sido eso...? ¿\\str[120]?\""
+        ],
+        "subtitle": [
+            "\"\\str[121], ¿estás bien? Tienes muy mal color de cara.\""
+        ],
+        "ability": ""
+    },
+    "459": {
+        "name": [
+            "Platos de carne"
+        ],
+        "recallEventName": [
+            "¡Un plato de carne bien aromático está listo!"
+        ],
+        "unlockCondition": [
+            "Cocinar un plato de carne para \\str[120] con ingredientes cárnicos"
+        ],
+        "subtitle": [
+            "Antes de que pudiera reaccionar,",
+            "\\str[120] se había zampado toda la carne del plato a una velocidad asombrosa..."
+        ],
+        "ability": ""
+    },
+    "460": {
+        "name": [
+            "Sermón"
+        ],
+        "recallEventName": [
+            "Sermón a \\str[121]"
+        ],
+        "subtitle": [
+            "\"¡Solo piensas en cosas pervertidas de la mañana a la noche...!",
+            "¡A partir de ahora impongo oficialmente a \\str[121] la prohibición de «¡nada de cosas pervertidas!»!\""
+        ],
+        "ability": ""
+    },
+    "461": {
+        "name": [
+            "Somnolencia"
+        ],
+        "recallEventName": [
+            "\\str[120] adormilada"
+        ],
+        "unlockCondition": [
+            "Si el jugador no hace nada durante cierto tiempo, \\str[120], sentada, irá entrando poco a poco en sueño"
+        ],
+        "subtitle": [
+            "¿Eh?",
+            "¿No se despierta con esto...?",
+            "Una vez más... no pasa nada, ¿verdad...?"
+        ],
+        "ability": ""
+    },
+    "462": {
+        "name": [
+            "Comer sandía"
+        ],
+        "recallEventName": [
+            "\"¡Ohh~! ¡Sandía bien helada!\""
+        ],
+        "unlockCondition": [
+            "Comer sandía con \\str[120] en un día de calor sofocante"
+        ],
+        "subtitle": [
+            "...¡¿Qué rápido come?!",
+            "¡Si ni siquiera he probado un bocado..."
+        ],
+        "ability": ""
+    },
+    "463": {
+        "name": [
+            "¿Tratamiento?"
+        ],
+        "unlockCondition": [
+            "Realizar la reacción de rubedo en el \\ii[20] especial dentro de la Puerta Estelar para obtener \\ii[197],",
+            "y luego mezclarlo con leche y hacer que \\str[120] se lo beba."
+        ],
+        "subtitle": [
+            "Al final, ",
+            "no pareció mostrar ningún cambio especial tras beber el \\ii[197].",
+            "¿De verdad no tendrá ningún efecto?"
+        ],
+        "ability": ""
+    },
+    "464": {
+        "name": [
+            "Jugar a videojuegos"
+        ],
+        "recallEventName": [
+            "En la habitación de Imouto, usando el ordenador de Imouto, hacerle cosas indecentes a Imouto"
+        ],
+        "unlockCondition": [
+            "Ya has obtenido \\ii[15]",
+            "Mientras \\str[120] juega, sentarla en tu regazo y elegir «Observar con atención»"
+        ],
+        "subtitle": [
+            "No puedo evitar rodear a \\str[120] con los brazos y atraerla con fuerza hacia mí, ",
+            "hundiendo la cara en su pelo y frotándome contra él una y otra vez,",
+            "dejándome llevar por esta sensación de pura satisfacción."
+        ],
+        "ability": ""
+    },
+    "465": {
+        "name": [
+            "Masturbación a escondidas"
+        ],
+        "recallEventName": [
+            "Descubrí que \\str[120] está aprendiendo cosas pervertidas a escondidas..."
+        ],
+        "subtitle": [
+            "\"¡\\str[121]...!? ¿Por qué estás aquí...",
+            "¡E-espera... lo de antes... lo has visto todo...!?\""
+        ],
+        "ability": ""
+    },
+    "466": {
+        "name": [
+            "Ser observado"
+        ],
+        "recallEventName": [
+            "Hacer que \\str[120] mire mientras \\str[121] hace cosas pervertidas"
+        ],
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]",
+            "Lograr invitar a \\str[120] a bañarse juntos",
+            "Se requiere \\dMPFCstart[Receptiveness] de al menos 8",
+            "Elegir ayudar a \\str[120] a bañarse"
+        ],
+        "subtitle": [
+            "\"¡¿Eh...!?",
+            "¿S-solo vas a mirar...?",
+            "\\str[121]... siempre tienes unas peticiones tan raras...\""
+        ],
+        "ability": ""
+    },
+    "467": {
+        "name": [
+            "Corrida en la cara"
+        ],
+        "recallEventName": [
+            "¡¿A \\str[121] se le ha explotado la polla?!"
+        ],
+        "subtitle": [
+            "\"¡Hiiiiiaaaaaaah!\""
+        ],
+        "ability": ""
+    },
+    "468": {
+        "name": [
+            "Espiar mientras se cambia I"
+        ],
+        "recallEventName": [
+            "¡Esto es solo un chequeo de salud de \\str[120], ¿entendido?! I"
+        ],
+        "subtitle": [
+            "Me acerco sigilosamente...",
+            "Si voy a espiar, tengo que abrir la puerta con cuidado para que \\str[120] no me descubra—"
+        ],
+        "ability": ""
+    },
+    "469": {
+        "name": [
+            "El baño"
+        ],
+        "recallEventName": [
+            "Encontrarse por accidente con \\str[120] en el baño"
+        ],
+        "subtitle": [
+            ""
+        ],
+        "ability": ""
+    },
+    "470": {
+        "name": [
+            "Ver un vídeo para adultos"
+        ],
+        "recallEventName": [
+            "Ver un vídeo pervertido con \\str[120]"
+        ],
+        "subtitle": [
+            "\"¡E-estoy bien! Tú también siempre... juegas con mi cuerpo... ",
+            "Con algo así... ¡ya hace tiempo que... estoy preparada!!\""
+        ],
+        "ability": ""
+    },
+    "471": {
+        "name": [
+            "Exploración anal"
+        ],
+        "recallEventName": [
+            "¿De verdad... me cabe algo tan grande en el culo...?"
+        ],
+        "subtitle": [
+            "\"¡¿Eh...!? Esto... \\str[121]... ahí es...",
+            "¿No es el sitio de... cuando tengo que ir al baño...?",
+            "Siento como que... se va a ensuciar todo.",
+            "¿Por qué... quieres tocar un sitio así...?\""
+        ],
+        "ability": ""
+    },
+    "472": {
+        "name": [
+            "Cuidados matutinos"
+        ],
+        "subtitle": [
+            "\"Oye, \\str[121]…",
+            "¿De verdad te excitas incluso con tantas heridas...?\""
+        ],
+        "ability": ""
+    },
+    "473": {
+        "name": [
+            "Tratamiento pervertido I"
+        ],
+        "subtitle": [
+            ""
+        ],
+        "ability": ""
+    },
+    "474": {
+        "name": [
+            "Tratamiento pervertido II"
+        ],
+        "subtitle": [
+            ""
+        ],
+        "ability": ""
+    },
+    "475": {
+        "name": [
+            "La promesa de ver el mar"
+        ],
+        "recallEventName": [
+            "\"...¿Cómo es un mar que brilla?\""
+        ],
+        "unlockCondition": [
+            "Completar el cuarto tratamiento"
+        ],
+        "subtitle": [
+            "\\c[10]\\{«Esta promesa no debo olvidarla»"
+        ],
+        "ability": ""
+    },
+    "478": {
+        "name": [
+            "Espiar mientras se cambia III"
+        ],
+        "recallEventName": [
+            "¡Esto es solo un chequeo de salud de \\str[120], ¿entendido?! III"
+        ],
+        "subtitle": [
+            "...¡\\str[120] me ha pillado espiando!",
+            "Pero, ¿es solo mi imaginación?",
+            "Parece que \\str[120] se desviste a propósito delante de mí..."
+        ],
+        "ability": ""
+    },
+    "479": {
+        "name": [
+            "Tratamiento pervertido III"
+        ],
+        "subtitle": [
+            ""
         ],
         "ability": ""
     },
@@ -3211,6 +4165,25 @@
         "description": [
             "Fotografías que capturan la vida cotidiana de las chicas de la Fiesta del Té…",
             "¿pero quién tomó estas fotos?"
+        ],
+        "ability": ""
+    },
+    "481": {
+        "name": [
+            "Monólogo"
+        ],
+        "subtitle": [
+            ""
+        ],
+        "ability": ""
+    },
+    "482": {
+        "name": [
+            "¿Ángeles de blanco?"
+        ],
+        "subtitle": [
+            "\"Ya veo... así que los ángeles de blanco...",
+            "de verdad... existen...\""
         ],
         "ability": ""
     },

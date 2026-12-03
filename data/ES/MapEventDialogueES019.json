@@ -1,19 +1,13 @@
 {
-    "Note": [
-        "Configuración de diálogo para mapa 019",
-        "Traducción al español",
-        "Escenas de descanso y eventos de sueño de Mio",
-        "Variables: \\str[120] = Mio, \\str[121] = Protagonista",
-        "Control de códigos RPG Maker preservados"
-        ],
     "1": {
         "0": [
-            "Ya es bastante tarde...",
-            "Debería dar por terminado el día e irme a dormir."
+            "Contengo la respiración y me acerco a la cabecera de la cama de \\str[120] ",
+            "tan silenciosamente como un fantasma en la noche.",
+            "...Je, incluso yo me asombro de estas habilidades de sigilo."
         ],
         "1": [
-            "Aún es temprano...",
-            "Tal vez debería investigar un poco más antes de dormir."
+            "Muevo los pies con cuidado hacia el lado de la cama,",
+            "aterrorizado de que el leve crujido del suelo pueda despertar a \\str[120]."
         ],
         "2": [
             "No me siento con ganas de dormir todavía."
@@ -46,19 +40,27 @@
             "Poco a poco, mi mente se sumerge en el sueño."
         ],
         "10": [
-            "Buenas noches, \\str[120]..."
+            "Primero, voy a observar con calma el estado de \\str[120].",
+            "\\w[60]\\^"
         ],
         "11": [
-            "Antes de darme cuenta, caí profundamente dormido."
+            "\\str[120] duerme profundamente.",
+            "No creo que se dé cuenta aunque le acaricie todo el cuerpo un poco de forma lasciva, ¿verdad...?",
+            "\\w[60]\\^"
         ],
         "12": [
-            "De repente, me desperté en medio de la noche."
+            "Glup... no sé por qué, me estoy excitando...",
+            "\\w[60]\\^"
         ],
         "13": [
-            "Todo está en completo silencio."
+            "Por ahora lo más sensato es mantener un poco de distancia.",
+            "Si me descubren, será mi fin...",
+            "\\w[60]\\^"
         ],
         "14": [
-            "Me pregunto si \\str[120] estará durmiendo bien..."
+            "No, mejor me acerco más...",
+            "Quiero contemplar el cuerpo de hembra de esa chica desde más cerca.",
+            "\\w[60]\\^"
         ],
         "15": [
             "Ir a ver a \\str[120]",
@@ -105,107 +107,151 @@
     },
     "2": {
         "0": [
-            "El ático está en silencio."
+            "¿Qué es esto... una nueva especie de reptil adorable o algo así?",
+            "Sabía que \\str[120] a veces tiene posturas muy raras al dormir,",
+            "pero esta pose tan extraña que tengo delante ",
+            "me deja a mí también un momento desconcertado."
         ],
         "1": [
             "\\str[120] está profundamente dormida en su cama."
         ],
         "2": [
-            "Se ve tan tranquila y serena cuando duerme."
+            "\\str[120] duerme profundamente y no parece estar incómoda,",
+            "pero aun así he decidido corregirle la postura.",
+            "Pensándolo bien, es para preocuparse... ",
+            "es que, viéndola así, no puedo evitar inquietarme."
         ],
         "3": [
-            "Acercarse sigilosamente",
-            "Observarla en silencio"
+            "\"....................\""
         ],
         "4": [
-            "Me acerqué a su cama sin hacer el menor ruido."
+            "Tras mis esfuerzos, ",
+            "conseguí por fin acostar a \\str[120] en otra postura."
         ],
         "5": [
-            "La observé un momento desde la entrada y luego volví abajo."
+            "\"—¡Ah, rayos!",
+            "¡Al final acabó en una postura aún más rara...!\""
         ]
     },
     "6": {
         "0": [
-            "La postura de \\str[120] al dormir",
-            "es sorprendentemente desinhibida..."
+            "La cara de \\str[120] está roja de una forma nada normal,",
+            "y ese calor parece extenderse desde sus mejillas hasta sus orejas.",
+            "En la habitación en completo silencio se oyen con claridad sus jadeos húmedos y agitados.",
+            "Es como si cada una de esas respiraciones proclamara un deseo que no puede expresar con palabras."
         ],
         "1": [
-            "La manta se ha deslizado casi por completo."
+            "La mejilla redonda y rellenita de \\str[120], aplastada contra la almohada.",
+            "En esa cara dormida e indefensa habita una inocencia pura como la primera nieve, y solo mirarla ",
+            "me hace sentir una serenidad que limpia el alma."
         ],
         "2": [
-            "Su pijama holgada deja ver bastante piel."
+            "En el instante en que mis dedos rozan la mejilla de \\str[120], un calor fuera de lo normal recorre mi mano.",
+            "El leve sudor que brota por el calor le da a su piel una humedad fina y suave."
         ],
         "3": [
-            "Acomodarle la manta",
-            "Hacerle una travesura",
-            "Volver a la habitación"
+            "Intento pellizcar suavemente la mofletuda mejilla de \\str[120].",
+            "La textura suave, mullida y elástica es absolutamente adictiva;",
+            "la gruesa elasticidad bajo mis dedos se siente igual que ",
+            "las mejillas de una ardilla."
         ],
         "4": [
             "Le subí la manta con mucho cuidado",
             "para que no pase frío durante la noche."
         ],
         "5": [
-            "\\nl< >\"Mmm... \\str[121]...♥\""
+            "Extiendo la mano y hundo los dedos entre el cabello de \\str[120], suave como la seda,",
+            "acariciando con ternura su pequeña cabeza.",
+            "\\str[120] deja escapar un pequeño \"mmm...\" de satisfacción.",
+            "Parece que puede sentir mi tacto incluso dormida."
         ],
         "6": [
-            "Dejó escapar un tierno murmullo entre sueños."
+            "Apoyo la palma con suavidad sobre la frente de \\str[120], ligeramente sudorosa.",
+            "Al recorrer con la punta de los dedos la raíz de su cabello húmedo, se alza un aroma denso, casi empalagoso.",
+            "Aunque su cuerpo se estremece de forma refleja por la excitación, ",
+            "el ceño fruncido de sus cejas se va relajando poco a poco."
         ],
         "7": [
-            "Me quedé helado por un segundo,",
-            "pero parece que no se despertó."
+            "Al apartar los mechones plateados que le caen sobre la mejilla, quedan al descubierto sus orejas largas y puntiagudas de \\str[120].",
+            "Bajo la tenue luz, esas orejas poseen una textura casi transparente,",
+            "y su leve temblor al ritmo de la respiración era sagrado y, a la vez, de algún modo lascivo."
         ],
         "8": [
-            "Sonreí al ver su linda cara",
-            "y me retiré despacio de la habitación."
+            "Incluso en la habitación en penumbra, ",
+            "se nota que las puntas de las orejas de \\str[120] están rojas hasta casi sangrar.",
+            "El calor que escapa de ellas ",
+            "delataba en silencio el rubor indecible que guardaba dentro..."
         ],
         "9": [
-            "No puedo evitar sentir una tentación traviesa..."
+            "Extiendo la mano y recorro con la punta de los dedos el borde frío y delicado de la oreja de \\str[120].",
+            "Al acariciarla con ternura, como adorándola, ella deja escapar un suspiro de lo más agradable, como un gatito."
         ],
         "10": [
-            "Será mejor no arriesgarme a despertarla ahora."
+            "Al pellizcar con los dedos su lóbulo ardiente, un calor sorprendente se extendió desde la punta de mis dedos.",
+            "Con apenas un leve masaje, el cuerpo de \\str[120] se estremeció un poco."
         ]
     },
     "7": {
         "0": [
-            "Estiré la mano tentativamente hacia \\str[120]..."
+            "La pequeña mano de \\str[120] descansa en calma a un lado,",
+            "y sus dedos tienen una blancura delicada como el marfil."
         ],
         "1": [
-            "Tocarle la cara",
-            "Acariciarle el cabello",
-            "Ajustar su ropa",
-            "Detenerse aquí"
+            "Tomo suavemente la mano fría y suave de \\str[120] en la mía,",
+            "la yema de mis dedos recorre el contorno de sus frágiles nudillos, ",
+            "y de vez en cuando le hago cosquillas en la palma con un travieso golpecito."
         ],
         "2": [
-            "Le acaricié suavemente la mejilla.",
-            "Su piel es increíblemente suave y tibia."
+            "\\str[120] tiene las piernas encogidas, y sus dedos blancos se curvan de forma natural en su profundo sueño.",
+            "La línea delicada del empeine de sus pies despedía un brillo sedoso bajo la luz."
         ],
         "3": [
-            "Pasé mis dedos por su suave cabello blanco."
+            "Las puntas de los diez pequeños dedos de los pies de \\str[120] ",
+            "se aferran con fuerza a las sábanas, como soportando un calor desconocido.",
+            "El leve sudor que brota de sus plantas refleja la luz y brilla con un lustre resbaladizo."
         ],
         "4": [
-            "Arreglé un poco el borde de su pijama."
+            "Extiendo la mano y recorro con suavidad la planta del pie de \\str[120].",
+            "Incluso con un estímulo tan leve, ella, como si le hiciera cosquillas, ",
+            "encoge aún más sus piernas instintivamente."
         ],
         "5": [
-            "\\nl< >\"Ngh... mmm...♥\""
+            "Al sujetar sus plantas, enrojecidas por el calor intenso, un calor asombroso recorrió de inmediato mis dedos.",
+            "Cuando las amasé juguetonamente, sus diez pequeños dedos reaccionaron con hipersensibilidad y se curvaron,",
+            "y el blanco empeine se tensó dibujando una curva preciosa."
         ],
         "6": [
-            "\\str[120] se movió ligeramente,",
-            "frotando su rostro contra la almohada."
+            "Quizá por dormir de lado, ",
+            "el bajo vientre de \\str[120] dibuja una curva plana y suave.",
+            "Su subida y bajada rítmica al compás de su respiración tranquila ",
+            "desprendía una indefensión total y una belleza inmadura de hembra."
         ],
         "7": [
-            "Mi corazón dio un brinco del susto."
+            "Apoyo con suavidad la mano sobre su vientre plano y blando.",
+            "Normalmente sería el momento en que \\str[120] se quejaría con un \"¿estás pensando que estoy gorda?\".",
+            "Al pensarlo, me divirtió tanto que no dejé de acariciarlo una y otra vez."
         ],
         "8": [
-            "Afortunadamente, volvió a quedar profundamente dormida."
+            "La piel de \\str[120], iluminada por la tenue luz,",
+            "brilla con un tono marfil semitransparente.",
+            "En el aire flota un leve aroma corporal de muchacha,",
+            "y cada centímetro de su piel desprendía un aire seductor."
         ],
         "9": [
-            "Será mejor retirarme antes de que se despierte de verdad."
+            "La piel originalmente blanca de \\str[120] ahora está sonrojada de un tono melocotón sensual.",
+            "Especialmente en las articulaciones y la nuca, el rubor es más intenso y húmedo.",
+            "Con el aumento de la temperatura corporal, un aroma denso y empalagoso de muchacha llena el ambiente,",
+            "y no puedo evitar el impulso de olerlo desde más cerca."
         ],
         "10": [
-            "Decidí no hacer nada más y volver a mi habitación."
+            "Al deslizar la punta de los dedos por la piel de \\str[120],",
+            "esa sensación suave como la seda y ligeramente fresca, ",
+            "junto con la asombrosa elasticidad propia de una muchacha, me dan ganas de tocarla para siempre."
         ],
         "11": [
-            "Cerré la puerta de su habitación con delicadeza."
+            "En el instante en que toco la piel de \\str[120], la punta de mis dedos queda envuelta en un calor asombroso.",
+            "En el lugar donde presiono con los dedos queda por un rato una marca roja,",
+            "y aun en sueños, su cuerpo temblaba al compás de mis movimientos."
         ]
     },
     "8": {
@@ -224,16 +270,27 @@
             "Volver a la habitación"
         ],
         "3": [
-            "Con cuidado, bajé un poco más sus pantalones cortos."
+            "Al subirle la camiseta más de la mitad, los pechos de \\str[120] quedaron casi al descubierto.",
+            "Los pezones y las areolas son de un rosa vivo, aún sin estrenar,",
+            "y su forma es perfecta."
         ],
         "4": [
-            "La piel suave de sus muslos quedó expuesta a la vista."
+            "Los pechos de \\str[120] se exhiben ante mí sin nada que los oculte.",
+            "Desproporcionados para su cuerpo delicado,",
+            "parecen frutos pesados que cuelgan de una rama fina;",
+            "solo verlos dan ganas de hincarles el diente."
         ],
         "5": [
-            "Sus bragas de encaje blanco ajustan bien a su figura."
+            "Extiendo la mano y agarro uno por encima de la camiseta.",
+            "Mi palma se llena al instante de una suavidad suprema.",
+            "Al recorrer con los dedos su contorno puntiagudo a través de la tela, \\str[120] parece disfrutar de esa caricia profunda,",
+            "y su respiración, mezclada con palabras dormidas, se vuelve aún más dulce y derretida."
         ],
         "6": [
-            "La visión es ridículamente tentadora."
+            "Extiendo la mano y agarro uno por encima de la camiseta.",
+            "Mi palma se llena al instante de una suavidad suprema.",
+            "Esta sensación, que se hunde como un malvavisco pero rebosa vida,",
+            "es imposible de soltar una vez que la conoces."
         ],
         "8": [
             "Aunque esta vista parcial es encantadora,",
@@ -245,43 +302,62 @@
             "En un segundo podré ver la parte más privada de \\str[120]..."
         ],
         "10": [
-            "¡Es el momento, atravesaré esta última barrera!"
+            "La punta de mis dedos se hunde profundamente en esa carne blanda y abundante.",
+            "Ante esa sensación abrumadora, temblé de excitación."
         ],
         "11": [
-            "Tocar su entrepierna sobre la tela"
+            "A medida que subo más la camiseta,",
+            "la superficie que puedo tocar se va ampliando cada vez más."
         ],
         "12": [
-            "Acariciar su trasero"
+            "Agarro el pecho de \\str[120] entero y lo amaso a mi antojo,",
+            "como si fuera masa de pan tierna, ",
+            "transformándose en formas lascivas con solo la fuerza que aplico."
         ],
         "13": [
-            "Deslizar mis dedos bajo la tela"
+            "Una sensación dura y granulosa me roza la palma de vez en cuando.",
+            "Si presto atención, puedo notar claramente que la temperatura corporal de \\str[120] está subiendo."
         ],
         "14": [
-            "Quitarle la ropa interior"
+            "A través de esta capa de grasa blanda,",
+            "el latido de \\str[120] llega con nitidez a mi palma."
         ],
         "15": [
-            "Detenerse antes de ir demasiado lejos"
+            "Los pechos cálidos y abundantes de \\str[120]",
+            "por fin están ahora entre mis manos.",
+            "Ante esta textura y este calor corporal tan reales,",
+            "aquellos intentos a través de la camiseta me parecen una tontería."
         ],
         "16": [
-            "Puse mi mano sobre su entrepierna cubierta."
+            "Al pellizcar el pezón con un poco de fuerza,",
+            "un leve suspiro escapa de sus labios y su pequeño cuerpo se estremece."
         ],
         "17": [
-            "Puedo sentir un calor asombroso emitiendo desde allí."
+            "Cada vez que la amo, recibo una reacción completamente nueva y fresca.",
+            "Mi mano parece atraída por una magia llamada lujuria."
         ],
         "18": [
             "La tela ya está ligeramente húmeda por el calor."
         ],
         "19": [
-            "Mis dedos se movieron suavemente sobre la tela suave."
+            "Por estar acurrucada de lado, las piernas de \\str[120] se solapan con fuerza.",
+            "La base de sus muslos queda aplastada dibujando una curva generosa, y su piel es tan blanca que parece brillar."
         ],
         "20": [
-            "Acaricié las curvas de su trasero con ambas manos."
+            "La cara interna de los muslos de \\str[120] ahora está teñida de un rosa sensual,",
+            "y finas gotas de sudor resbalan desde la base del muslo.",
+            "En su sueño ligero, las puntas de sus pies superpuestos se frotan a veces con impaciencia."
         ],
         "21": [
-            "La carne de sus nalgas es suave y firme al mismo tiempo."
+            "Recorro esa línea flexible y hundo los dedos en la carne blanda de la base del muslo.",
+            "Incluso con una caricia tan leve, \\str[120], inconsciente en sueños, da una pequeña patada con la pierna.",
+            "Esa reacción de animalito me parece increíblemente divertida."
         ],
         "22": [
-            "Cada presión deja una sensación deliciosa en mis dedos."
+            "Cuando intento deslizar la punta de los dedos en el hueco cerrado de su entrepierna,",
+            "\\str[120] aprieta las piernas con fuerza de forma refleja.",
+            "Mis dedos quedan al instante envueltos y aprisionados por dos trozos de carne cálida y blanda.",
+            "Por el sudor que brota con el aumento de la temperatura, la fricción entre las pieles es extrañamente suave."
         ],
         "23": [
             "Incluso a través de los pantalones cortos holgados,",
@@ -292,12 +368,14 @@
             "Parece que ese será el color de la suerte de mañana~\""
         ],
         "25": [
-            "Al bajar un poco los pantalones cortos,",
-            "se asoma el borde superior de sus bragas blancas."
+            "Al bajar un poco los shorts, asoma el borde de la profunda y blanca hendidura de su trasero.",
+            "Solo mirar esa carne apretada me permite imaginar lo agradable que debe ser al tacto."
         ],
         "26": [
-            "El borde de sus bragas se hunde en la curva de sus nalgas,",
-            "resaltando la forma perfecta del trasero de \\str[120]."
+            "El borde de las braguitas se hunde profundamente en la curva de su entrepierna,",
+            "resaltando la textura pesada del trasero de \\str[120].",
+            "Esa curva generosa y aplastada, junto con las arrugas que apenas se asoman.",
+            "Es una imagen que solo verla dan ganas de extender la mano."
         ],
         "27": [
             "El trasero de \\str[120] queda al descubierto ante mí,",
@@ -313,86 +391,113 @@
             "¿Por qué la tela originalmente seca se está volviendo húmeda?"
         ],
         "30": [
-            "Al bajar un poco más sus pantalones cortos,",
-            "mi palma finalmente entra en contacto directo con su piel."
+            "Al bajar aún más los shorts, mi mano por fin supera la barrera de la tela,",
+            "y puedo tocar directamente el trasero desnudo de \\str[120].",
+            "Envuelto en una intensa sensación de plenitud, lo amasé con fuerza varias veces."
         ],
         "31": [
-            "Sin los pantalones para ocultarlo,",
-            "el trasero redondeado de \\str[120] queda totalmente expuesto."
+            "Sin los shorts que lo oculten, el trasero redondo de \\str[120] queda completamente al descubierto.",
+            "Además, las finas bragas se clavan con fuerza en lo más profundo de su hendidura,",
+            "perfilando por completo el contorno de su trasero e incluso dejando ver con claridad las arrugas tentadoras."
         ],
         "32": [
-            "Con un toque travieso, estiré los dedos",
-            "hacia la hendidura central..."
+            "Con un poco de espíritu travieso, extiendo el dedo,",
+            "y lo hundo poco a poco hacia la cavidad más profunda—",
+            "A medida que la tela es empujada por la punta de mi dedo,",
+            "el contorno ya de por sí marcado se vuelve aún más profundo y nítido."
         ],
         "33": [
-            "Lo que me emociona aún más es que la tela",
-            "se humedece al instante con su calor."
+            "Lo que me excita aún más es que ",
+            "la tela empujada se humedece al instante,",
+            "y cada vez que muevo el dedo, una humedad pegajosa y opaca se adhiere a la punta."
         ],
         "34": [
             "El trasero de \\str[120] está desnudo ante mis ojos.",
             "Presioné mi palma firmemente contra su piel suave."
         ],
         "35": [
-            "Tras amasar un poco, mi palma se manchó con un fluido transparente.",
-            "Es el jugo de amor de \\str[120] que brota desde su interior."
+            "Tras amasarla unas cuantas veces, mi palma queda de repente manchada con un brillo transparente y pegajoso.",
+            "Es el jugo de amor que sigue brotando desde el fondo de su coño,",
+            "extendiéndose una y otra vez al compás de mis movimientos,",
+            "y creando una suavidad anormalmente resbaladiza con cada amasado."
         ],
         "36": [
-            "Esta elasticidad suave y carnosa es súper reconfortante."
+            "Esta elasticidad blanda y carnosa es un auténtico bálsamo.",
+            "Casi dan ganas de usarla como almohada y quedarme dormido así."
         ],
         "37": [
-            "Los pantalones cortos aún bloquean la vista principal.",
-            "Tendré que bajarlos un poco más."
+            "Los molestos shorts todavía ocultan el lugar más importante, ",
+            "y esta sensación de estar a un paso me desespera.",
+            "Si no me los bajo más, parece que no podré contemplar el verdadero paisaje."
         ],
         "38": [
-            "Aunque los pantalones están a medio bajar,",
-            "las bragas aún cubren la parte secreta."
+            "Aunque me baje los shorts hasta la mitad,",
+            "las bragas de dentro siguen ahí como último control.",
+            "Este estado de \"dejarlo pendiente\" es el más impaciente.",
+            "En la estrecha ranura, apenas se ve un poco del borde blanco puro."
         ],
         "39": [
-            "...Mirando de cerca, hay una mancha húmeda en el centro de la tela.",
-            "Se puede sentir un calor intenso emitiendo desde allí."
+            "...Si observo con atención, ",
+            "veo que el centro ya está empapado por una mancha profunda.",
+            "Ese aspecto húmedo y semitransparente me dice, sin necesidad de tocarlo, que desprende un calor fuera de lo normal."
         ],
         "40": [
-            "Sin los pantalones estorbando, la forma de su hendidura",
-            "se marca claramente a través de la tela blanca."
+            "Sin los shorts que estorben,",
+            "se ve claramente el contorno de su hendidura, clavada por la tela blanco puro.",
+            "Aún no puedo ver lo importante, pero esta sensación de asedio que deja entrever resulta aún más excitante."
         ],
         "41": [
-            "Aunque sus bragas se bajaron un poco,",
-            "la tela amontonada aún cubre la vista más importante."
+            "Aunque me he bajado un poco las bragas,",
+            "la tela blanco puro se acumula en la base de sus muslos,",
+            "y esconde el paisaje más importante tras una guardia de hierro.",
+            "Esta sensación de verlo pero no alcanzarlo es realmente desesperante."
         ],
         "42": [
-            "Puse la palma de mi mano sobre su entrepierna",
-            "y la froté lentamente de un lado a otro."
+            "Apoyo la palma sobre la entrepierna de \\str[120] y la deslizo despacio de un lado a otro.",
+            "Incluso a través de la gruesa tela, se transmite un calor y una suavidad asombrosos.",
+            "La resistencia que ofrece la fricción de la tela no hace más que avivar mis ganas de rasgarla."
         ],
         "43": [
-            "...Pronto mi palma se llenó de una humedad pegajosa.",
-            "El cuerpo de \\str[120] ya está empapado por el calor."
+            "...Enseguida, una humedad pegajosa llega a mi palma.",
+            "Parece que el cuerpo de \\str[120] ya está hecho un desastre por el calor.",
+            "Incluso una tela tan gruesa como esta está a punto de empaparse por completo de jugo de amor."
         ],
         "44": [
-            "Estiré la mano y mis dedos se envolvieron en humedad al instante.",
-            "Los fluidos pegajosos empaparon la tela de sus bragas."
+            "Extiendo la mano, pensando que me detendrá la tela de las bragas,",
+            "pero en el instante en que la punta de mis dedos la roza, quedo envuelto en humedad.",
+            "El pegajoso jugo de amor que ha rebosado,",
+            "se filtra por los pliegues de la tela y se enreda incluso entre mis dedos."
         ],
         "45": [
-            "Intenté tocar más a fondo, pero las capas de tela amontonada",
-            "bloquean el contacto directo."
+            "Extiendo la mano y la punta de mis dedos se hunde entre las capas de tela blanco puro.",
+            "La sensación del tejido grueso oculta por completo la piel suave de debajo,",
+            "y en mi palma solo queda la textura del algodón.",
+            "Aparte de la abrumadora sensación de algodón, no puedo sentir nada más."
         ],
         "46": [
-            "Sin la barrera de los pantalones,",
-            "solo una fina capa de tela blanca cubre la entrepierna de \\str[120]."
+            "La gruesa barrera de los shorts ha desaparecido,",
+            "y la entrepierna de \\str[120] queda ahora separada solo por una fina tela blanca.",
+            "Apoyo la mano sobre ella y recorro a mi antojo sus suaves ondulaciones a través de las bragas,",
+            "percibiendo el latido de su calor corporal que se transmite desde debajo de la tela."
         ],
         "47": [
-            "Di un paso más y deslicé mis dedos entre los pliegues de sus bragas."
+            "Y dando un paso más, deslizo los dedos entre los pliegues de las bragas,",
+            "introduciéndolos con cautela en ese estrecho hueco."
         ],
         "48": [
-            "Como sus fluidos empaparon la tela,",
-            "mis dedos se hundieron con facilidad hacia su entrada."
+            "Como el jugo de amor ya había empapado la tela, la punta de mis dedos, casi sin esfuerzo,",
+            "se hundió hacia dentro como si fuera absorbida.",
+            "Cada vez que muevo los dedos, resuena un sonido húmedo y chapoteante."
         ],
         "49": [
-            "A pesar de ser una penetración superficial,",
-            "mis dedos tocaron su piel húmeda e íntima."
+            "Aunque apenas es una leve invasión,",
+            "las yemas de mis dedos tocaban sin duda su coño fresco y jugoso.",
+            "Esa sensación resbaladiza y adherente hizo crecer mis ganas de llegar aún más profundo..."
         ],
         "50": [
-            "Pensé que bajando un poco la ropa tendría acceso libre,",
-            "pero la tela amontonada dificulta el toque directo."
+            "Pensé que con bajarla un poco podría disfrutarla,",
+            "pero la molesta tela se acumuló en un solo lugar y bloqueó por completo el punto clave.",
+            "Lo único que llega a mis dedos es la textura seca del tejido, y el pecho me duele de la frustración de no alcanzar el objetivo."
         ],
         "51": [
             "Al retirar la última prenda de tela,",
@@ -403,49 +508,62 @@
             "para explorarla más a fondo."
         ],
         "53": [
-            "Empapados en sus fluidos, sus labios íntimos están tan suaves como pudín."
+            "Los labios empapados de tanto jugo de amor están tan suaves como un flan, hasta el punto de que los dedos resbalan.",
+            "Con solo pellizcarlos ligeramente, una gran cantidad de líquido pegajoso se desborda entre mis dedos."
         ],
         "54": [
-            "La sensación en la punta de mis dedos es increíblemente suave y delicada."
+            "La sensación que llega a la punta de mis dedos es tan suave, tan lisa, que parece de otro mundo.",
+            "Con paciencia, recorro esa hendidura de arriba abajo con cuidado, como adorándola.",
+            "Saboreando cada una de sus ondulaciones y pliegues."
         ],
         "55": [
-            "Aunque sus bragas no están del todo fuera,",
-            "la entrepierna de \\str[120] ha perdido toda protección."
+            "Aunque las bragas no están del todo fuera,",
+            "\\str[120] ya ha perdido lo que la cubría.",
+            "Esa hendidura fresca y firmemente cerrada queda expuesta, desprendiendo sin cesar un calor tentador."
         ]
     },
     "9": {
         "0": [
-            "Deslicé mis dedos con cuidado bajo la tela..."
+            "Primero, voy a intentar bajar un poco esta camiseta molesta..."
         ],
         "1": [
-            "La calidez de su cuerpo me envolvió los dedos al instante."
+            "Tengo que apartar con cuidado el tirante del hombro para que la ropa no se resbale.",
+            "Este es el momento más crítico... los movimientos deben ser lentos, muy cuidadosos..."
         ],
         "2": [
-            "Toqué suavemente su punto más sensible."
+            "Ya no queda nada que lo cubra.",
+            "¡Mientras \\str[120] no se despierte, voy a quitárselo todo de una vez!"
         ],
         "3": [
-            "\\nl< >\"Ngh... ah...♥ \\str[121]...\""
+            "Primero, desde el borde de los shorts, bajándolos poco a poco..."
         ],
         "4": [
-            "\\str[120] soltó un tierno gemido entre sueños."
+            "Eso es, así, despacio,",
+            "poco a poco debería irse viendo—"
         ],
         "5": [
-            "Mis dedos continuaron acariciándola en ritmo suave."
+            "Ya he llegado a la base de sus muslos.",
+            "¡De una vez, voy a quitarle estos shorts molestos!"
         ],
         "6": [
-            "La humedad entre sus piernas aumentó considerablemente."
+            "No puedo, los shorts exteriores me bloquean y no puedo llegar.",
+            "Primero tendré que bajar un poco la capa exterior."
         ],
         "7": [
-            "Su respiración se volvió más corta y agitada."
+            "Ya la he desnudado hasta aquí,",
+            "¡así que mejor me bajo también las bragas de una vez!"
         ],
         "8": [
-            "Decidí detenerme antes de que se despierte por completo."
+            "Esta sensación de asedio que deja entrever también tiene su encanto,",
+            "pero ahora mismo quiero ver la \"verdad\" que hay bajo esa tela...",
+            "¡Al final, voy a quitárselas!"
         ],
         "9": [
-            "Retiré mis dedos despacio y la cubrí bien."
+            "Un poco más de fuerza, bajándolas...",
+            "Ya casi podré contemplar el lugar más sagrado de \\str[120]..."
         ],
         "10": [
-            "Me retiré en silencio hacia mi habitación."
+            "¡Ahora, de una vez, voy a derribar también esta última línea de defensa!"
         ]
     },
     "12": {
@@ -545,7 +663,7 @@
             "bajo mis dedos curiosos."
         ],
         "20": [
-            "\\nl< >\"Ugh... mmmgh...\""
+            "\\nl< >\"Mmm... nnh, mmm...\""
         ],
         "21": [
             "\\str[120] parece notar la anomalía en su parte inferior",
@@ -564,5 +682,12 @@
             "Definitivamente estaba yendo demasiado rápido recién.",
             "Dejaré... esto hasta aquí por ahora."
         ]
-    }
+    },
+    "Note": [
+        "Configuración de diálogo para mapa 019",
+        "Traducción al español",
+        "Escenas de descanso y eventos de sueño de Mio",
+        "Variables: \\str[120] = Mio, \\str[121] = Protagonista",
+        "Control de códigos RPG Maker preservados"
+    ]
 }

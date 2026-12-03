@@ -1,4 +1,58 @@
 {
+    "MapExploration": {
+        "mapTemplate": [
+            "Entrada",
+            "Comedor",
+            "Salón",
+            "Habitación de \\str[120]",
+            "Mi habitación",
+            "Dormitorio principal",
+            "Lavabo",
+            "Baño",
+            "Aseo"
+        ],
+        "saveButton": [
+            "Cargar",
+            "Guardar"
+        ]
+    },
+    "changelogScene": {
+        "Announcements": "Anuncios",
+        "Changelog": "Historial de cambios",
+        "ReleaseDate": "Fecha de publicación",
+        "LastModified": "Última modificación",
+        "UpgradableFrom": "Actualizable desde",
+        "NotRecorded": "Sin registro",
+        "MajorUpdate": "Actualización mayor",
+        "PatchUpdate": "Actualización de parche",
+        "ReadControls": "Arrastra / usa la rueda para leer · Pasa el cursor o mantén pulsadas las flechas para desplazarte",
+        "NotProvided": "No disponible",
+        "ClickToUpdate": "Haz clic para actualizar"
+    },
+    "languageScene": {
+        "OfficialLanguages": "Idiomas oficiales",
+        "FanTranslations": "Traducciones de fans",
+        "UseLanguage": "Usar este idioma",
+        "InUse": "En uso",
+        "ContributeOnGitHub": "Contribuye en GitHub",
+        "NoLanguageFound": "¿No encuentras tu idioma?",
+        "LanguageSystemGuide": [
+            "El juego cuenta actualmente con cuatro idiomas oficiales: 简体中文, 繁體中文, 日本語 e English.",
+            "Además, jugadores apasionados de todo el mundo han traído aún más idiomas al juego.",
+            "¡Un sincero agradecimiento a todos los voluntarios por su generosa contribución!",
+            "Actualmente están disponibles las siguientes traducciones de jugadores:",
+            "{fanLanguages}"
+        ],
+        "TranslationProgress": "Progreso de traducción",
+        "EntryCount": "{done} / {total} entradas",
+        "Calculating": "Calculando…",
+        "NoStatistics": "No hay estadísticas disponibles",
+        "Volunteers": "Traductores voluntarios",
+        "NoVolunteers": "Aún no hay registros.",
+        "TranslatorNotes": "Notas de los traductores",
+        "ProgressByFile": "Progreso por archivo",
+        "ReadControls": "Elige un idioma a la izquierda · Arrastra / desplázate para leer"
+    },
     "autoUpdateReminder": {
         "0": [
             "El proceso de actualización comenzará automáticamente al despertarte al día siguiente.",
@@ -9,6 +63,177 @@
             "¡No se puede ver el registro de actualizaciones!",
             "¡Puede que la conexión de red haya fallado!",
             "\\w[120]"
+        ]
+    },
+    "rpgMapButtonDescription": {
+        "starDoor": "INICIO",
+        "option": "AJUSTES",
+        "skill": "HABILIDAD",
+        "inventory": "OBJETO",
+        "status": "ESTADO",
+        "collection": "NEXO"
+    },
+    "equipmentDescriptionKeyword": {
+        "sentouryoku": "Poder de combate",
+        "HP": "HP máx.",
+        "HPLimitBreak": "Límite de HP superado",
+        "durability": "Durabilidad",
+        "ATK": "Ataque",
+        "ATKLimitBreak": "Límite de ataque superado",
+        "DEF": "Defensa",
+        "MAT": "Poder mágico",
+        "MDF": "Resistencia mágica",
+        "LUK": "Suerte",
+        "ASP": "Velocidad de ataque",
+        "CSP": "Velocidad de lanzamiento",
+        "HRG": "Recuperación automática",
+        "SPD": "Velocidad de movimiento"
+    },
+    "EquipScene": {
+        "operationInstructions": "Haz clic o arrastra los iconos de equipo para equipar o descartar.",
+        "discardDescription": "Arrastra aquí para descartar el equipo.",
+        "unequipDescription": "Arrastra aquí para desequipar y devolverlo a la bolsa."
+    },
+    "CollectionScene": {
+        "itemCollection": "OBJETO",
+        "weaponCollection": "ARMA",
+        "gearCollection": "EQUIPO",
+        "traceCollection": "RASTRO",
+        "lockedObject": "?????",
+        "lockedNotice": [
+            "Datos incompletos—",
+            "Consigue este objeto al menos una vez para desbloquearlo."
+        ],
+        "collectionProgress": "Progreso de colección: %1 / %2",
+        "acquiredCount": "Veces obtenido",
+        "firstAcquiredTime": [
+            "Primera obtención:",
+            "Día %1, %2 h %3 min"
+        ],
+        "obtainableFrom": "Se obtiene de:",
+        "quickTipTitle": "Consejo:",
+        "allEvents": "Todos los eventos",
+        "mainEvents": "Eventos principales",
+        "sideEvents": "Eventos secundarios",
+        "eroEvents": "Eventos eróticos",
+        "readMore": "Leer más",
+        "achievementEvents": "Logros",
+        "unlockTime": "Día %1 · %2",
+        "unlockCondition": "Requisitos: ",
+        "howToObtain": "Se obtiene de: ",
+        "traceControls": "Arrastra para recorrer la línea temporal · Rueda / pellizco para ampliar o reducir",
+        "readMoreControls": "Desplázate o desliza hacia arriba/abajo para leer"
+    },
+    "magicCamera": {
+        "record": "Grabar Vídeo",
+        "stop": "Detener Grabación",
+        "screenshot": "Tomar Captura",
+        "view": "Ver Archivos",
+        "starting": "Grabando...",
+        "saving": "Guardando...",
+        "screenshotting": "Capturando pantalla...",
+        "failed": "¡Operación fallida!",
+        "duration": "Tiempo grabado {time}"
+    },
+    "gallerySystem": {
+        "startRecall": [
+            "El registro de recuerdos de este evento ha sido desbloqueado.",
+            "¿Te gustaría revivir este recuerdo?"
+        ],
+        "recallButton": [
+            "Rememorar evento",
+            "Dejarlo",
+            "Ver compendio"
+        ],
+        "lockedVariation": "¡Aún no has desbloqueado esta variación!",
+        "lockedEntry": [
+            "Esta entrada aún no está disponible.",
+            "Espera a una futura actualización."
+        ],
+        "placeholder": "Recuerdos Disponibles",
+        "takeBathWithImouto": "Bañarse junto a \\str[120]",
+        "Polaroid": "Serie Polaroid de la Fiesta del Té"
+    },
+    "AnsuzSystem": {
+        "writeNotLoggedIn": "¡El jugador no ha iniciado sesión! ¡Error al subir Ansuz!",
+        "uploadFailed": "¡No se pudo conectar al servidor! ¡Error al subir Ansuz!",
+        "writeLimitReached": "¡Has alcanzado el límite de creación de Ansuz de hoy!",
+        "writeRejected": "¡Datos anormales! ¡Error al subir Ansuz!",
+        "rateNotLoggedIn": "¡El jugador no ha iniciado sesión! ¡Error al calificar!",
+        "rateFailed": "¡No se pudo conectar al servidor! ¡Error al calificar!",
+        "rateLimitReached": "¡Has alcanzado el límite de calificaciones de hoy!",
+        "rateRejected": "¡No puedes calificar tu propio Ansuz!"
+    },
+    "cheatCodeTutorial": {
+        "0": [
+            "⬆ Mantén presionado el marco del avatar para abrir la ventana de códigos secretos.",
+            "¡Introduce el código correcto para desbloquear las funciones correspondientes!"
+        ]
+    },
+    "UnitINexus": {
+        "bossRespawnCountdown": "¡%1 reaparecerá en %2 días!",
+        "bossChallengeAvailable": "¡%1 ha reaparecido!",
+        "noBossDetected": "¡No se detectó ningún jefe con \\ii[20]!"
+    },
+    "warehouseIsFull": "¡No puedes almacenar más objetos!",
+    "cannotUseItem": "¡No puedes usar el objeto ahora!",
+    "bulkSelectButton": "Haz clic para alternar la selección múltiple",
+    "usingItem": {
+        "0": [
+            "Sacaste \\ii[\\v[90]]  ",
+            "¿qué debería hacer…?"
+        ],
+        "1": [
+            "Usarlo",
+            "Dejarlo",
+            "Descartar"
+        ],
+        "doubleConfirm": [
+            "Usar",
+            "Descartar"
+        ],
+        "cannotQuickUse": "Este objeto no se puede añadir a la rueda de uso rápido",
+        "discardDescription": "Arrastra objetos aquí para descartarlos.",
+        "operationInstructions": [
+            "Arrastra a la rueda de objetos rápidos los objetos",
+            "que admitan uso rápido para",
+            "cambiarlos y usarlos en el mapa"
+        ],
+        "operationInstructionsForPC": [
+            "(Pulsa F/G para cambiar y R para usar el objeto)"
+        ]
+    },
+    "forceGoHome": [
+        "Se está haciendo tarde... El abismo de noche es peligroso,",
+        "¡debería volver a casa lo antes posible...!"
+    ],
+    "gameAnnouncement": {
+        "0": [
+            "Echar un vistazo",
+            "Dejarlo"
+        ]
+    },
+    "skillOnCooldown": {
+        "0": [
+            "¡Habilidad en enfriamiento!"
+        ]
+    },
+    "takePhotoOfImouto": {
+        "0": [
+            "\\nl< >\"¡Ngh! ¡\\str[121]!    \\w[60]",
+            "¡¿Otra vez tomando fotos a escondidas?!\""
+        ]
+    },
+    "sealingScroll": [
+        "Aún no hay objetos sellados",
+        "Bajo Sello:"
+    ],
+    "inventoryOverweight": {
+        "weapon": [
+            "¡No puedes llevar más armas!"
+        ],
+        "gear": [
+            "¡No puedes llevar más equipo!"
         ]
     },
     "Abyss": {
@@ -56,12 +281,57 @@
             " Borrarse a uno mismo y blandir la espada por los camaradas... "
         ]
     },
+    "AbyssPillars": {
+        "0": [
+            " ▓▓▓▓ ha percibido tu existencia "
+        ]
+    },
     "unlockJackalope": {
         "0": [
             " Jackalope "
         ],
         "1": [
             " ¡ha aparecido en el abismo! "
+        ]
+    },
+    "unlockWildDragonMilk": {
+        "0": [
+            " Leche de dragón salvaje "
+        ],
+        "1": [
+            " ¡ha aparecido en la máquina expendedora! "
+        ]
+    },
+    "unlockMystletainn": {
+        "0": [
+            " ¡Mistilteinn "
+        ],
+        "1": [
+            " ha aparecido en el Abismo! "
+        ]
+    },
+    "unlockTraumaRescueTeam": {
+        "0": [
+            " El Equipo de Rescate de Traumas "
+        ],
+        "1": [
+            " ¡ha aparecido en el Abismo! "
+        ]
+    },
+    "unlockAppleFairy": {
+        "0": [
+            " ¡Hada Manzana "
+        ],
+        "1": [
+            " ha aparecido en el Abismo! "
+        ]
+    },
+    "unlockStrangeTentacle": {
+        "0": [
+            " ¡Tentáculo Extraño "
+        ],
+        "1": [
+            " ha aparecido en el Abismo! "
         ]
     },
     "maidBunnyBoss": {
@@ -99,6 +369,25 @@
             "¡Pescar con bombas está estrictamente prohibido!",
             "¡Hazlo bajo tu propio riesgo!"
         ]
+    },
+    "minecartTutorial": [
+        "Si la vagoneta no funciona,",
+        "prueba a golpearla con un poco más de fuerza."
+    ],
+    "nekoTruck": {
+        "0": [
+            "¿Quieres comprar \\v[84]?",
+            "¡Cuesta \\c[6]\\v[85]\\c[0] yenes!"
+        ],
+        "1": [
+            "¡Comprarlo!",
+            "Dejarlo…",
+            "Tomarlo a escondidas…"
+        ],
+        "10": "¡No hay un carril lo suficientemente ancho!",
+        "11": "¡Hay obstáculos en el carril!",
+        "12": "¡El Carro ha sido invocado con éxito!",
+        "13": "¡El Carro no se puede invocar en esta zona!"
     },
     "sela": {
         "1": [
@@ -258,6 +547,16 @@
         "title": [
             "Fragmento del Filósofo"
         ],
+        "description12": [
+            "Un fragmento especial obtenido del Gobernante",
+            "Si se recolectan varios fragmentos,",
+            "podría ayudar a mejorar la condición de ${}"
+        ],
+        "description48": [
+            "Un fragmento especial obtenido de la Espada Demoníaca Mistilteinn",
+            "Si reúnes muchos fragmentos distintos",
+            "quizá ayuden a mejorar la condición de ${}"
+        ],
         "description50": [
             "Un fragmento especial obtenido de la Bestia Roja",
             "Si se pueden recolectar varios fragmentos",
@@ -268,10 +567,10 @@
             "Si se pueden recolectar varios fragmentos",
             "podría ayudar a mejorar la condición de ${}"
         ],
-        "description12": [
-            "Un fragmento especial obtenido del Gobernante",
-            "Si se recolectan varios fragmentos,",
-            "podría ayudar a mejorar la condición de ${}"
+        "description73": [
+            "Un fragmento especial obtenido del Gólem Guardián",
+            "Si reúnes muchos fragmentos distintos",
+            "quizá ayuden a mejorar la condición de ${}"
         ]
     },
     "imoutoAhoge": {
@@ -312,6 +611,9 @@
         ],
         "2": [
             "¡¡Sigo eligiendo ingredientes!!"
+        ],
+        "3": [
+            "Al menos tengo que elegir un ingrediente..."
         ]
     },
     "inventoryExpansion": {
@@ -611,140 +913,534 @@
             "ya nada importa realmente…"
         ]
     },
-    "unlockStrangeTentacle": {
-        "0": [
-            " ¡Tentáculo Extraño "
+    "TraumaRescueTeam": {
+        "FirstRescue": {
+            "0": [
+                "………………?",
+                "Un techo que no conozco…"
+            ],
+            "1": [
+                "¡Hermana mayor!",
+                "¡Creo que se acaba de mover!"
+            ],
+            "2": [
+                "Tranquila.",
+                "Puede que solo no esté del todo muerto todavía."
+            ],
+            "3": [
+                "¡Parece que sigue vivo!",
+                "—Entonces, ¿lo ayudamos?"
+            ],
+            "4": [
+                "Claro que sí.",
+                "Por fin hemos encontrado un paciente."
+            ],
+            "5": [
+                "¡Bien—!",
+                "¡Esta vez sí que vamos a impresionar a la Jefa de Enfermería!"
+            ],
+            "6": [
+                "¿Me oyes?",
+                "Estás en la enfermería."
+            ],
+            "7": [
+                "Estabas muy herido,",
+                "pero no te preocupes."
+            ],
+            "8": [
+                "Ahora que estás bajo nuestro cuidado,",
+                "llegaremos hasta el final."
+            ],
+            "9": [
+                "¡Eso es! ¡Te trataremos hasta tu último aliento!",
+                "¡Eso son cuidados paliativos!"
+            ],
+            "10": [
+                "Ooh, está hablando~",
+                "Pero no se le entiende nada~"
+            ],
+            "11": [
+                "Parece que también tiene dañada la función del habla.",
+                "Qué paciente tan digno de lástima—"
+            ],
+            "12": [
+                "(E-es que…",
+                "solo estoy demasiado débil para hablar…)"
+            ],
+            "13": [
+                "No hay tiempo que perder,",
+                "¡empecemos el tratamiento ahora mismo!"
+            ],
+            "14": [
+                "Pero la Jefa de Enfermería dijo que no usáramos el desfibrilador,",
+                "¿cómo se supone que lo tratamos ahora?"
+            ],
+            "15": [
+                "Jeje~ Antes de que se fuera la Jefa de Enfermería,",
+                "me aseguré de esconder esto—"
+            ],
+            "16": [
+                "¡Esa es mi hermana mayor~!",
+                "¡Ni siquiera la Jefa de Enfermería se enteró!"
+            ],
+            "17": [
+                "—Atrapa.",
+                "Prepara la operación."
+            ],
+            "18": [
+                "(N-no puede ser…",
+                "¿Van a—?)"
+            ],
+            "19": [
+                "—¡Entendido~!",
+                "¡Comienza la operación~!"
+            ],
+            "20": [
+                "¡GAAAAAAAH!",
+                "¡AAAAAAAH~!"
+            ],
+            "21": [
+                "¡Se movió, se movió—!",
+                "¡Hermana mayor, la operación fue todo un éxito!"
+            ],
+            "22": [
+                "Sí, sí.",
+                "Parece que su habla también ha vuelto a la normalidad."
+            ],
+            "23": [
+                "Enhorabuena, querido invitado~",
+                "Parece que \\iw[40] no te tomó por una mala persona."
+            ],
+            "24": [
+                "Si hubieras sido una mala persona, ese último golpe",
+                "probablemente te habría matado de verdad."
+            ],
+            "25": [
+                "A los niños buenos les ahuyentamos el dolor~",
+                "¡A los niños malos les damos un buen golpe!"
+            ],
+            "26": [
+                "Salvar a ese conejo fue todo un acierto.",
+                "¡Llevaba un montón de cosas divertidas~!"
+            ],
+            "27": [
+                "Ejem, no digas cosas de más—",
+                "Todavía estamos delante del invitado."
+            ],
+            "28": [
+                "Hmph~",
+                "Fuiste tú quien escondió el martillo, hermana mayor…"
+            ],
+            "29": [
+                "Mientras la Jefa de Enfermería no está,",
+                "haces lo que diga tu hermana mayor, ¿recuerdas?"
+            ],
+            "30": [
+                "Ejem, disculpa la escena—",
+                "Somos el Equipo de Rescate de Traumas."
+            ],
+            "31": [
+                "Puede que este sea un espacio separado del mundo exterior,",
+                "pero seguimos ofreciendo servicios de rescate a nuestros clientes con contrato—"
+            ],
+            "32": [
+                "La Jefa de Enfermería, que normalmente se encarga de todo, está fuera por asuntos.",
+                "Así que si tienes cualquier duda, pregúntame sin reparos."
+            ],
+            "9.1": [
+                "Eso no es lo que significa \"cuidados paliativos\",",
+                "eso es para pacientes que se están muriendo—"
+            ]
+        },
+        "SecondVisit": {
+            "1": [
+                "¿No podías haber esperado antes de tirarlo?",
+                "¡Ni siquiera tuve tiempo de preguntarle si quería un contrato!"
+            ],
+            "2": [
+                "¡Fuiste tú la que dijo primero que tenía que volver a su mundo!",
+                "¡Entonces, por qué es mi culpa haberlo devuelto!?"
+            ],
+            "3": [
+                "¡La idea era que el invitado saltara por su cuenta!",
+                "¡Puede caminar! ¿De verdad hacía falta tirarlo?"
+            ],
+            "4": [
+                "¡Entonces tenías que habérselo preguntado antes, hermana mayor!",
+                "¡Onii-san no podía caminar cuando estaba en la cama!"
+            ],
+            "5": [
+                "Intervenir",
+                "No intervenir"
+            ],
+            "6": [
+                "…¡Por favor, váyase, querido invitado!",
+                "¡Ahora estamos cerrados!"
+            ],
+            "7": [
+                "¡Eso es!",
+                "¡Ahora es nuestro horario privado de trabajo, entre mi hermana y yo!"
+            ],
+            "8": [
+                "…¿Eh? ¿Onii-san?",
+                "¡Hermana mayor! ¡Ha vuelto el Onii-san al que tiré!"
+            ],
+            "9": [
+                "…Ahora que lo miro bien, es verdad.",
+                "Invitado, ¿cómo has conseguido volver hasta aquí?"
+            ],
+            "10": [
+                "…Qué extraño.",
+                "¿Cómo has podido volver sin un contrato?"
+            ],
+            "11": [
+                "¿A quién le importa ese detalle?",
+                "Onii-san ha vuelto, así que eso significa que gano yo, ¿no?"
+            ],
+            "12": [
+                "¡Eso es una cosa completamente distinta!",
+                "¡Tu hermana mayor sigue enfadada contigo por actuar por tu cuenta!"
+            ],
+            "13": [
+                "¡De todos modos, solo querías aprovechar la ocasión para reclutar al invitado y firmar un contrato!",
+                "¡Si Onii-san firma ahora, todos contentos!"
+            ],
+            "14": [
+                "¿¡Q-qué forma de decirlo es esa!?",
+                "¡Así parecemos una empresa sospechosa!"
+            ],
+            "15": [
+                "Hmph~",
+                "¡Le das demasiada importancia a esas pequeñeces, hermana mayor!"
+            ],
+            "16": [
+                "Oye, oye~, Onii-san~",
+                "Tú también piensas que mi hermana mayor es linda, ¿verdad~?"
+            ],
+            "17": [
+                "¡Pues yo soy aún más linda que ella!",
+                "¡Así que firma un contrato conmigo, Onii-san~!"
+            ],
+            "18": [
+                "Si alguna vez estás en peligro,",
+                "¡iré corriendo a salvarte~!"
+            ],
+            "19": [
+                "¡U-un momento! ¿¡Qué estás diciendo!?",
+                "¡No reclutes clientes de una forma tan rara!"
+            ],
+            "20": [
+                "¿Ehh~? Pero la Jefa de Enfermería dijo",
+                "¡que hay que ser amables con los invitados~!"
+            ],
+            "21": [
+                "¡Ser amable y engañar a la gente son cosas distintas!",
+                "¡Y ni siquiera has explicado el contenido del contrato!"
+            ],
+            "22": [
+                "Eso te lo dejo a ti, hermana mayor~",
+                "Eres la mejor hablando de cosas complicadas, ¿no?"
+            ],
+            "23": [
+                "…Ejem.",
+                "Entonces, tu hermana mayor lo explicará como es debido."
+            ],
+            "24": [
+                "Como seguramente ya sabrás, querido invitado,",
+                "somos el Equipo de Rescate de Traumas y nos encargamos de los rescates de emergencia."
+            ],
+            "25": [
+                "Una vez que firmes un contrato con nosotros,",
+                "podrás pedirnos ayuda siempre que tu vida corra peligro."
+            ],
+            "26": [
+                "Aunque no somos todopoderosos.",
+                "Que el rescate tenga éxito depende de las circunstancias."
+            ],
+            "27": [
+                "La teleportación interdimensional no es del todo fiable,",
+                "así que a veces puede que no lleguemos a tiempo."
+            ],
+            "28": [
+                "En otras palabras~",
+                "¡No te desplomes en sitios raros, Onii-san!"
+            ],
+            "29": [
+                "…¿Por qué lo dices como si",
+                "nuestro invitado fuera a matarse a propósito?"
+            ],
+            "30": [
+                "¡Pues la última vez llegó aquí tras ser atropellado!",
+                "¡Quizá le guste esa sensación~!"
+            ],
+            "31": [
+                "…Dudo que a nadie le guste eso.",
+                "Al menos, a ninguna persona normal."
+            ],
+            "32": [
+                "¡E-en fin!",
+                "Una vez firmado el contrato, tendrás nuestra protección."
+            ],
+            "33": [
+                "Así que, querido invitado~",
+                "¿Te gustaría firmar un contrato conmigo?"
+            ],
+            "34": [
+                "¡Ah! ¡Hermana mayor, otra vez intentas adelantarte!",
+                "¡Si yo fui la primera en invitar a Onii-san!"
+            ],
+            "35": [
+                "¡Onii-san~!",
+                "¡Elige a mí! ¡Elígeme a mí~!"
+            ],
+            "36": [
+                "…¡Deja de acosar al invitado!",
+                "¡Esto es algo que él mismo debe decidir!"
+            ],
+            "37": [
+                "¡Hmph! ¡Siempre dices lo mismo!",
+                "¡Solo quieres que la Jefa de Enfermería te elogie!"
+            ],
+            "38": [
+                "¡Qué cara tienes! ¿De verdad creías que no sabía",
+                "que abriste el armario a escondidas anoche?",
+                "¡Querías jugar otra vez con el desfibrilador,",
+                "verdad!?"
+            ],
+            "39": [
+                "NNNNNNNNN",
+                "NNNNNN—!!"
+            ],
+            "40": [
+                "¡A la hermana mayor!",
+                "¡A la hermana pequeña!"
+            ],
+            "41": [
+                "Qué elección tan sabia~",
+                "¡Tienes buen ojo para la gente, querido invitado~!"
+            ],
+            "42": [
+                "¡¿Quéee—?!",
+                "¡¿Por qué la hermana mayor?! ¡Si yo soy más linda!"
+            ],
+            "43": [
+                "Jeje~",
+                "¡Parece que el invitado prefiere a una hermana mayor de confianza~!"
+            ],
+            "44": [
+                "¡No es verdad!",
+                "¡Seguro que le has tendido una trampa a Onii-san, hermana mayor!"
+            ],
+            "46": [
+                "¡Bien—!",
+                "¡Sabía que me querías más a mí, Onii-san~!"
+            ],
+            "47": [
+                "Jeje~ ¿Lo has visto, hermana mayor?",
+                "¡Ese es el poder de ser linda~!"
+            ],
+            "48": [
+                "…Querido invitado.",
+                "¿De verdad lo has pensado bien?"
+            ],
+            "49": [
+                "Esta niña usa el desfibrilador como juguete,",
+                "¿sabes? Da muchísimo trabajo."
+            ],
+            "50": [
+                "¡Ah—! ¡Qué injusta eres, hermana mayor!",
+                "¡Hablar mal de mí!"
+            ],
+            "51": [
+                "Tú, que me dices que no hable mal de ti,",
+                "¿no eres la peor de todas, hermana mayor?"
+            ],
+            "38.1": [
+                "(V-vaya, por cómo va esto…",
+                "¿Estoy a punto de…?)"
+            ],
+            "40.1": [
+                "¡Un contrato! ¡Firmaré un contrato—!",
+                "¡Así que deja de tirar de mí, GUOOOOOAAAAAH—!"
+            ]
+        },
+        "NurseMio": {
+            "1": [
+                "Hola, querido invitado.",
+                "¿Hay algo que quieras preguntar?"
+            ],
+            "2": [
+                "Este es un lugar al que llegan los fragmentos de innumerables mundos paralelos.",
+                "Nuestra enfermería es uno de ellos."
+            ],
+            "3": [
+                "Si el contrato con nosotros sigue vigente,",
+                "su guía puede traerte hasta aquí."
+            ],
+            "4": [
+                "Te encontramos inconsciente fuera y te trajimos.",
+                "Pensé que el contrato te había guiado hasta aquí."
+            ],
+            "5": [
+                "…¿Un contrato?",
+                "Solo recuerdo que me atropelló un vehículo."
+            ],
+            "6": [
+                "¿¡Q-qué…!?",
+                "¿Me estás diciendo que nunca firmaste un contrato, querido invitado?"
+            ],
+            "7": [
+                "…Quizá algún otro cliente con contrato de tu mundo",
+                "haya interferido de algún modo."
+            ],
+            "8": [
+                "Justo íbamos a salir a rescatar a ese cliente,",
+                "pero de repente perdimos el contacto."
+            ],
+            "9": [
+                "La Jefa de Enfermería ha salido",
+                "para investigar qué ocurrió."
+            ],
+            "10": [
+                "Suena complicado…",
+                "Entonces, ¿cómo salgo de aquí?"
+            ],
+            "11": [
+                "Ah, sí. Ahora que estás despierto,",
+                "es hora de que vuelvas a tu mundo."
+            ],
+            "12": [
+                "Salir de aquí es muy sencillo.",
+                "Por favor, ven por aquí—"
+            ],
+            "13": [
+                "—¿Ves qué fácil?",
+                "Solo tienes que saltar desde aquí."
+            ],
+            "14": [
+                "Hermana mayor…",
+                "Creo que Onii-san no ha escuchado ni una palabra de lo que dijimos."
+            ],
+            "15": [
+                "¡El idiota que llama idiota a otro es el verdadero idiota!",
+                "¡Tonto! ¡Tonto!"
+            ],
+            "16": [
+                "Si quieres saber más sobre este mundo,",
+                "espera a que vuelva la Jefa de Enfermería."
+            ],
+            "17": [
+                "Ahora que hemos hecho un contrato,",
+                "te mantendremos a salvo."
+            ],
+            "1.1": [
+                "¿Dónde estoy?",
+                "¿Por qué estoy aquí?"
+            ]
+        },
+        "NurseAsaba": {
+            "1": [
+                "La hermana mayor es una tonta…",
+                "Si la que no hace caso es ella…"
+            ],
+            "2": [
+                "…Ah, Onii-san.",
+                "¿También lo viste, verdad? ¡Fue la hermana mayor quien escondió el martillo!"
+            ],
+            "3": [
+                "Ella no hace caso a la Jefa de Enfermería, pero yo tengo que hacer todo lo que dice…",
+                "Tú también crees que la hermana mayor es injusta, ¿verdad, Onii-san?"
+            ],
+            "4": [
+                "Sí",
+                "No"
+            ],
+            "5": [
+                "¡Exacto! Cuando vuelva la Jefa de Enfermería,",
+                "¡se lo voy a contar todo!"
+            ],
+            "6": [
+                "Hmph… Así que tú también te pones del lado de la hermana mayor, Onii-san.",
+                "Ya no os hablo a ninguno de los dos."
+            ],
+            "7": [
+                "¡Hermana mayor, tonta…!",
+                "¡Si lo hubieras explicado antes, esto no habría pasado!"
+            ],
+            "8": [
+                "No le cuentes a la Jefa de Enfermería",
+                "que me llevé el desfibrilador a escondidas, ¿vale?"
+            ],
+            "9": [
+                "Si me traes algo divertido,",
+                "puede que te cuente los secretos de la hermana mayor…"
+            ]
+        },
+        "anatomicalModel": [
+            "………………Un modelo de esqueleto humano",
+            "Pero parece que lleva un rato mirándome"
         ],
-        "1": [
-            " ha aparecido en el Abismo! "
-        ]
-    },
-    "nekoTruck": {
-        "0": [
-            "¿Quieres comprar \\v[84]?",
-            "¡Cuesta \\c[6]\\v[85]\\c[0] yenes!"
+        "storageCabinet": [
+            "………………No se abre",
+            "Está bien cerrado con llave"
         ],
-        "1": [
-            "¡Comprarlo!",
-            "Dejarlo…",
-            "Tomarlo a escondidas…"
+        "headNurseDoodle": [
+            "¿Esta será la Jefa de Enfermería de la que hablaban?",
+            "Cuidar de estas dos pequeñas debe de ser agotador…"
         ],
-        "10": "¡No hay un carril lo suficientemente ancho!",
-        "11": "¡Hay obstáculos en el carril!",
-        "12": "¡El Carro ha sido invocado con éxito!",
-        "13": "¡El Carro no se puede invocar en esta zona!"
-    },
-    "sealingScroll": [
-        "Aún no hay objetos sellados",
-        "Bajo Sello:"
-    ],
-    "gameAnnouncement": {
-        "0": [
-            "Echar un vistazo",
-            "Dejarlo"
-        ]
-    },
-    "skillOnCooldown": {
-        "0": [
-            "¡Habilidad en enfriamiento!"
-        ]
-    },
-    "cheatCodeTutorial": {
-        "0": [
-            "⬆ Mantén presionado el marco del avatar para abrir la ventana de códigos secretos.",
-            "¡Introduce el código correcto para desbloquear las funciones correspondientes!"
-        ]
-    },
-    "forceGoHome": [
-        "Se está haciendo tarde... El abismo de noche es peligroso,",
-        "¡debería volver a casa lo antes posible...!"
-    ],
-    "AnsuzSystem": {
-        "writeNotLoggedIn": "¡El jugador no ha iniciado sesión! ¡Error al subir Ansuz!",
-        "uploadFailed": "¡No se pudo conectar al servidor! ¡Error al subir Ansuz!",
-        "writeLimitReached": "¡Has alcanzado el límite de creación de Ansuz de hoy!",
-        "writeRejected": "¡Datos anormales! ¡Error al subir Ansuz!",
-        "rateNotLoggedIn": "¡El jugador no ha iniciado sesión! ¡Error al calificar!",
-        "rateFailed": "¡No se pudo conectar al servidor! ¡Error al calificar!",
-        "rateLimitReached": "¡Has alcanzado el límite de calificaciones de hoy!",
-        "rateRejected": "¡No puedes calificar tu propio Ansuz!"
-    },
-    "cannotUseItem": "¡No puedes usar el objeto ahora!",
-    "gallerySystem": {
-        "startRecall": [
-            "El registro de recuerdos de este evento ha sido desbloqueado.",
-            "¿Te gustaría revivir este recuerdo?"
-        ],
-        "recallButton": [
-            "Rememorar Evento",
-            "Dejarlo"
-        ],
-        "placeholder": "Recuerdos Disponibles",
-        "takeBathWithImouto": "Bañarse junto a \\str[120]",
-        "Polaroid": "Serie Polaroid de la Fiesta del Té"
-    },
-    "bulkSelectButton": "Haz clic para alternar la selección múltiple",
-    "magicCamera": {
-        "record": "Grabar Vídeo",
-        "stop": "Detener Grabación",
-        "screenshot": "Tomar Captura",
-        "view": "Ver Archivos",
-        "starting": "Grabando...",
-        "saving": "Guardando...",
-        "screenshotting": "Capturando pantalla...",
-        "failed": "¡Operación fallida!",
-        "duration": "Tiempo grabado {time}"
-    },
-    "takePhotoOfImouto": {
-        "0": [
-            "\\nl< >\"¡Ngh! ¡\\str[121]!    \\w[60]",
-            "¡¿Otra vez tomando fotos a escondidas?!\""
-        ]
-    },
-    "usingItem": {
-        "0": [
-            "Sacaste \\ii[\\v[90]]  ",
-            "¿qué debería hacer…?"
-        ],
-        "1": [
-            "Usarlo",
-            "Dejarlo",
-            "Descartar"
-        ]
-    },
-    "warehouseIsFull": "¡No puedes almacenar más objetos!",
-    "inventoryOverweight": {
-        "weapon": [
-            "¡No puedes llevar más armas!"
-        ],
-        "gear": [
-            "¡No puedes llevar más equipo!"
-        ]
-    },
-    "unlockMystletainn": {
-        "0": [
-            " ¡Mistilteinn "
-        ],
-        "1": [
-            " ha aparecido en el Abismo! "
-        ]
-    },
-    "unlockAppleFairy": {
-        "0": [
-            " ¡Hada Manzana "
-        ],
-        "1": [
-            " ha aparecido en el Abismo! "
-        ]
-    },
-    "UnitINexus": {
-        "bossRespawnCountdown": "¡%1 reaparecerá en %2 días!",
-        "bossChallengeAvailable": "¡%1 ha reaparecido!",
-        "noBossDetected": "¡No se detectó ningún jefe con \\ii[20]!"
-    },
-    "AbyssPillars": {
-        "0": [
-            " ▓▓▓▓ ha percibido tu existencia "
+        "messageLetter": [
+            "Para vosotras dos:",
+            "",
+            "Solo estaré fuera unos días.",
+            "No pongáis la enfermería patas arriba mientras no estoy.",
+            "",
+            "Vuestras tareas son sencillas:",
+            "Cambiad las sábanas, ordenad los armarios y regad las flores.",
+            "Ya os he enseñado cómo se hace todo eso.",
+            "Recordad: se riegan las flores, no las sábanas.",
+            "",
+            "No abráis el armario de los medicamentos.",
+            "No toquéis mi equipo médico.",
+            "Especialmente el desfibrilador.",
+            "",
+            "Que quede perfectamente claro.",
+            "NO sirve para despertar a la gente.",
+            "Tampoco es un juguete para comprobar quién tiene más energía.",
+            "",
+            "Si vuelve a llegar algo extraño de fuera,",
+            "dejadlo en paz hasta que yo vuelva.",
+            "Si es un humano, dejadle descansar tranquilamente.",
+            "",
+            "Que no responda NO significa que debáis subir el voltaje.",
+            "Y desde luego no significa que debáis intentarlo otra vez.",
+            "",
+            "Ah, y sobre el uniforme de enfermera que está en la silla.",
+            "",
+            "Sé que lo comprasteis para sustituir el que rompisteis.",
+            "De verdad, agradezco el detalle.",
+            "",
+            "Pero… ¿no comprasteis una talla demasiado grande?",
+            "La cintura queda perfecta, pero esa parte…",
+            "…¡D-da igual! ¡Seguro que es culpa del diseño!",
+            "",
+            "…¡N-no es que me importe tanto!",
+            "¡Es solo que este diseño es demasiado raro!",
+            "",
+            "¡E-en fin!",
+            "¡Me niego rotundamente a trabajar con una ropa así!",
+            "",
+            "¡Deshaceos de ella antes de que vuelva!",
+            "",
+            "¡Y ni se os ocurra rellenar el pecho con almohadillas sin mi permiso!",
+            "",
+            "En fin, portaos bien mientras estoy fuera.",
+            "Si sois buenas, os traeré golosinas.",
+            "",
+            "— Vuestra querida Jefa de Enfermería",
+            "\\py[300]",
+            "PD:",
+            "El esqueleto del pasillo lo compramos en una tienda.",
+            "Dejad de asustar a la gente diciendo que fue el último paciente que se portó mal."
         ]
     }
 }

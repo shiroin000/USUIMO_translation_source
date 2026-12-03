@@ -88,7 +88,8 @@
             "puede hacer que explote y envuelva al usuario"
         ],
         "ability": [
-            "Mantén pulsado el botón derecho del ratón para lanzar \\c[27]Meteoro de Loto Carmesí\\c[0]"
+            "Puede disparar bolas de fuego que incendian a los enemigos",
+            "Mantén pulsado el botón derecho para lanzar \\is[98]"
         ]
     },
     "7": {
@@ -101,7 +102,9 @@
             "Muy difícil de controlar. Siento como si me congelara la mano"
         ],
         "ability": [
-            "Mantén pulsado el botón derecho del ratón para lanzar \\c[27]Hechizo Congelado\\c[0]"
+            "Puede liberar frío que congela a los enemigos",
+            "El frío inflige más daño a los enemigos ya congelados",
+            "Mantén pulsado el botón derecho para lanzar \\is[66]"
         ]
     },
     "8": {
@@ -319,21 +322,6 @@
             "Desequipar este martillo también disipa el yunque invocado"
         ]
     },
-    "25": {
-        "name": [
-            "Canción del sierpe de marea"
-        ],
-        "subtitle": "",
-        "description": [
-            "Un bastón hecho de cristales mágicos húmedos, siempre Empapada",
-            "Solo revela su verdadero poder al usar agua como medio",
-            "¡bastante inconveniente!"
-        ],
-        "ability": [
-            "Lanzar hechizos cerca del agua potencia la magia",
-            "Mantén pulsado el botón derecho del ratón para lanzar Ondulación"
-        ]
-    },
     "24": {
         "name": [
             "Hacha de orco de tormenta"
@@ -346,6 +334,22 @@
         "ability": [
             "Tiene la posibilidad de desatar una ráfaga de viento al atacar",
             "Cuando los PS caen por debajo de \\c[29]400\\c[0], ¡el potencial completo del arma es limitado!"
+        ]
+    },
+    "25": {
+        "name": [
+            "Canción del sierpe de marea"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un bastón hecho de cristales mágicos húmedos, siempre Empapada",
+            "Solo revela su verdadero poder al usar agua como medio",
+            "¡bastante inconveniente!"
+        ],
+        "ability": [
+            "Puede disparar bolas de agua. Si hay agua cerca, dispara otras más grandes",
+            "Las bolas de agua crean charcos al estallar en tierra",
+            "Mantén pulsado el botón derecho para lanzar \\is[96]"
         ]
     },
     "26": {
@@ -451,8 +455,10 @@
             "Pero espera, ¿y si no hay nada de agua alrededor...?!"
         ],
         "ability": [
-            "Mantén pulsado el botón derecho del ratón para lanzar Sepultura Torrencial",
-            "Requiere una fuente de agua cercana para lanzarse"
+            "Puede disparar bolas de agua; si hay agua cerca, dispara más",
+            "Las bolas de agua ralentizan a los enemigos cuando alcanzan objetivos en tierra",
+            "Las bolas de agua crean charcos al estallar en tierra",
+            "Mantén pulsado el botón derecho para lanzar \\is[97]"
         ]
     },
     "35": {
@@ -463,11 +469,14 @@
             "\"¿Eh? ¡No veo nada! ¿¡Esto no es la empuñadura de una espada!?\""
         ],
         "description": [
-            "Bendecida por la luz, la hoja dobla la luz, convirtiéndose en una espada invisible",
-            "Esto la hace extremadamente afilada y, cuando es necesario, desata su resplandor"
+            "Una espada mágica bendecida por la luz; su hoja atrae constantemente la luz que la rodea y oculta su forma",
+            "Esto también hace que su filo sea aún más afilado",
+            "Cuando de verdad se necesita, la bendición puede liberarse y dejar que su resplandor oculto fluya"
         ],
         "ability": [
-            "Los ataques ignoran completamente la defensa del objetivo"
+            "Mientras la bendición de la luz esté activa, los ataques con esta arma ignoran por completo las defensas del objetivo",
+            "Puede liberar al instante la bendición de la luz para desatar su forma completa y ejecutar un tajo de \\is[55]",
+            "Tras liberar su forma completa, la espada pierde la bendición de la luz durante el resto del día"
         ]
     },
     "36": {
@@ -495,10 +504,11 @@
             "pero si no la alimentas, tendrá una rabieta y se negará a funcionar..."
         ],
         "ability": [
-            "Atacar consume un \\ii[20] para despertar a Mistilteinn",
-            "El estado activado dura 10 minutos",
-            "Mientras esté activa, aumenta el daño y otorga penetración de defensa",
-            "Los ataques mientras está activada tienen probabilidad de desatar una onda de espada"
+            "Consume un \\ii[20] para despertar a Mistilteinn y activarlo durante 10 minutos",
+            "Mientras está despierto, aumenta el daño infligido y otorga algo de penetración de defensa",
+            "Mientras está despierto, todos los ataques desatan ondas de espada que dejan marcas ardientes al impactar",
+            "Mientras está despierto, otras \\ia[81] equipadas pero no despertadas resonarán",
+            "Cuando termina el estado activo, Mistilteinn ejecuta automáticamente un tajo giratorio antes de volver a dormir"
         ]
     },
     "38": {
@@ -519,6 +529,22 @@
             "Mantén pulsado el botón izquierdo del ratón para lanzar \\is[93]"
         ]
     },
+    "39": {
+        "name": [
+            "Voluntad de Mammon"
+        ],
+        "subtitle": "",
+        "description": [
+            "Un bastón ornamentado fundido por completo en oro, coronado por una mano dorada con el índice alzado",
+            "Dicen que era el gesto favorito del Demonio de la Codicia",
+            "Si sigues hacia donde apunta el dedo, hasta el monstruo más insignificante parece valer un poco más"
+        ],
+        "ability": [
+            "Dispara monedas o billetes gastando tu propio dinero",
+            "El daño varía según el valor nominal de lo que dispares",
+            "Mantén pulsado el botón derecho para lanzar \\is[105]"
+        ]
+    },
     "40": {
         "name": [
             "Martillo antibullying"
@@ -527,8 +553,9 @@
             "\"¡NO AL BULLYING!\""
         ],
         "description": [
-            "Un arma nacida para castigar a los aventureros malvados.",
-            "Aunque solo es un martillo de juguete, recibir un golpe duele."
+            "Uno de los tres tesoros de las Maid Bunny",
+            "Un arma creada específicamente para castigar a los aventureros malvados",
+            "Puede parecer un martillo de juguete, pero ¡recibir un golpe con él sigue doliendo!"
         ],
         "ability": [
             "Inflige daño de retroceso cuando se usa para malas acciones",
@@ -730,7 +757,8 @@
             "Gloria Antigua"
         ],
         "subtitle": [
-            "\"Desata el Poder Dorado ⬆⬆⬇⬇⬅⮕⬅⮕\""
+            "——¡Desata el Poder Dorado! ",
+            "\\{⬆⬆⬇⬇⬅⮕⬅⮕"
         ],
         "coolDown": "¡La habilidad está en enfriamiento! ¡Quedan ${} minutos!",
         "description": [
@@ -739,7 +767,8 @@
             "luchando en el Abismo durante tres días y noches sin descanso"
         ],
         "ability": [
-            "Desata su poder al dar una orden secreta"
+            "Desata su poder al introducir un comando secreto",
+            "Mientras dura el Aura de Invencibilidad, otorga inmunidad al daño y aumenta todas las estadísticas"
         ]
     },
     "80": {
@@ -812,8 +841,9 @@
             "Menos daño, pero fuego rápido más fácil"
         ],
         "ability": [
-            "+Velocidad de Ataque, -20% Daño, -20% Pérdida de Durabilidad",
-            "Mantén pulsado el botón derecho para cargar y lanzar una \\c[27]Flecha Perforante\\c[0]"
+            "El consumo de durabilidad del arma se reduce un 20%",
+            "Mantén pulsado el botón derecho para cargar y lanzar una \\c[27]Flecha Perforante\\c[0]",
+            "Las Flechas Perforantes infligen menos daño por cada unidad que atraviesan"
         ]
     },
     "103": {
@@ -826,8 +856,9 @@
             "No solo quema a los enemigos, sino que también dispara flechas explosivas"
         ],
         "ability": [
+            "Las flechas tienen un 40% de probabilidad de infligir Quemadura",
             "Mantén pulsado el botón derecho para cargar y lanzar una \\c[27]Flecha Explosiva\\c[0]",
-            "Flecha Explosiva explota al impactar"
+            "Las Flechas Explosivas provocan una explosión al impactar"
         ]
     },
     "104": {
@@ -840,8 +871,9 @@
             "y puede congelar un área amplia con un disparo cargado"
         ],
         "ability": [
-            "Mantén pulsado el clic derecho para cargar y lanzar una \\c[27]Flecha Hielo\\c[0]",
-            "La Flecha Hielo congela a los objetivos al impactar"
+            "Las flechas tienen un 30% de probabilidad de infligir Congelación",
+            "Mantén pulsado el botón derecho para cargar y lanzar una \\c[27]Flecha Helada\\c[0]",
+            "Las Flechas Heladas congelan la zona donde impactan"
         ]
     },
     "105": {
@@ -855,7 +887,10 @@
             "Sin embargo, ten cuidado, es altamente conductor"
         ],
         "ability": [
-            "Mantén pulsado el botón derecho para cargar y lanzar una \\c[27]Flecha de Trueno\\c[0]"
+            "Las flechas tienen un 30% de probabilidad de infligir Rayo",
+            "Mientras está equipado, hace al portador más conductor",
+            "Mantén pulsado el botón derecho para cargar y disparar una \\c[27]Flecha de Trueno\\c[0]",
+            "Los rayos tienen una probabilidad de dejar un campo eléctrico persistente donde impactan"
         ]
     },
     "106": {
@@ -869,7 +904,9 @@
             "este inquietante arco mágico permanece sellado, con su verdadero poder inexplorado"
         ],
         "ability": [
-            "Mantén pulsado el botón derecho para cargar y lanzar una \\c[27]Flecha Perforante\\c[0]"
+            "Dispara tres flechas a la vez",
+            "Las flechas tienen un 33% de probabilidad de infligir Veneno",
+            "Mantén pulsado el botón derecho para cargar y disparar una \\c[27]Flecha Perforante\\c[0]"
         ]
     },
     "107": {
@@ -883,8 +920,10 @@
             "hasta que la flecha regresa con una ofrenda más dulce"
         ],
         "ability": [
-            "Mantén pulsado el botón derecho para cargar y lanzar una \\c[27]Flecha Perforadora de Sangre\\c[0]",
-            "Consume PS para potenciar los disparos. Las flechas letales drenan sangre"
+            "Las flechas tienen un 30% de probabilidad de infligir Sangrado",
+            "Mientras se tensa el arco, absorbe continuamente la sangre del portador para potenciar el disparo actual",
+            "Mantén pulsado el botón derecho para cargar y disparar una \\c[27]Flecha Perforadora de Sangre\\c[0]",
+            "Las \\c[27]Flechas Perforadoras de Sangre\\c[0] atraviesan al instante a todas las unidades en su trayectoria"
         ]
     },
     "250": {

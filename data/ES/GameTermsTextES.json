@@ -1,0 +1,38 @@
+{
+    "Receptiveness": {
+        "name": "Receptividad de \\str[120]",
+        "description": [
+            "Indica cuánto puede aceptar \\str[120] las peticiones obscenas de \\str[121].",
+            "La puntuación base se calcula según los distintos «corazones» que \\str[120] posee actualmente:",
+            "\\dimg[15] = 1    \\dimg[16] = 2",
+            "\\dimg[17] = 1    \\dimg[18] = 2",
+            "\\dimg[19] = 2    \\dimg[20] = 3",
+            "\\dimg[21] = 3",
+            "En estado de celo, se añaden 2 puntos más.",
+            "Si está de buen humor, se añaden aleatoriamente de 0 a 2 puntos.",
+            "Si está de mal humor, se restan aleatoriamente de 0 a 2 puntos.",
+            "Receptividad actual de \\str[120]: ${QJ.MPMZ.tl.canImoutoAcceptHentaiRequest({ predictedScore: true })}"
+        ]
+    },
+    "Koufun": {
+        "name": "Excitación",
+        "description": [
+            "Indicador del nivel de deseo sexual de \\str[121].",
+            "Aparece una notificación en la barra de estado al superar 20.",
+            "Aumenta al realizar actos obscenos o al dormir cada día.",
+            "Algunos eventos requieren una cantidad concreta de Excitación.",
+            "La eyaculación reinicia al instante toda la Excitación y entra en Modo Sabio.",
+            "Todas las estadísticas aumentan mientras dura el Modo Sabio."
+        ]
+    },
+    "TraumaRescueTeam": {
+        "name": "Equipo de Rescate de Traumas",
+        "description": [
+            "\"¡Pues si nos pedís ayuda con insistencia!\"",
+            "\"¡Os responderemos por pura compasión!\"",
+            "Enfermeras gemelas que vagan entre mundos. Si firmas un contrato con ellas, podrás recibir sus servicios de rescate.",
+            "Cuando tu HP llega a cero y comienza la secuencia de muerte, el equipo de rescate aparece automáticamente e intenta reanimarte de urgencia.",
+            "Al parecer, no tienen ninguna titulación médica."
+        ]
+    }
+}

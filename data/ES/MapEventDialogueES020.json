@@ -1,4 +1,104 @@
 {
+    "2": {
+        "0": [
+            "—Ya no puedo hacer esto.",
+            "No puedo seguir imaginando cosas.",
+            "Me quedé completamente sin inspiración..."
+        ],
+        "1": [
+            "Continuar con las ilusiones",
+            "Detener las ilusiones"
+        ],
+        "2": [
+            "Mientras estoy sentado en el inodoro, pensamientos",
+            "que normalmente jamás notaría comienzan a pasar por mi mente."
+        ],
+        "3": [
+            "Pensándolo bien,",
+            "incluso los Grandes Sabios empezaron siendo humanos ordinarios.",
+            "Tal vez ellos también, mientras estaban en el inodoro justo como yo,",
+            "alcanzaron un nivel de concentración sin precedentes—"
+        ],
+        "4": [
+            "\\{En otras palabras, ¡muchas de las verdades del mundo",
+            "realmente se concibieron en el inodoro!"
+        ],
+        "5": [
+            "Uff, todo son solo ilusiones.",
+            "¿Cómo podría un Gran Sabio ser una persona tan vulgar...?"
+        ],
+        "6": [
+            "Pasé un rato matando el tiempo",
+            "con estos pensamientos ociosos en el inodoro..."
+        ],
+        "7": [
+            "El universo nació de la nada al mismísimo principio,",
+            "pero ¿cuál es el propósito de su existencia?"
+        ],
+        "8": [
+            "¿Cuál es el significado de nuestra existencia como humanos?"
+        ],
+        "9": [
+            "¿Cuál es el sentido de la vida?"
+        ],
+        "10": [
+            "——Siento como si mi conciencia estuviera trascendiendo."
+        ],
+        "11": [
+            "Oh, universo, por favor dame una señal.",
+            "¿Cuál es la respuesta definitiva a la vida, el universo y todo lo demás?"
+        ],
+        "12": [
+            "(Cierro los ojos y acepto las revelaciones del cosmos—)"
+        ],
+        "13": [
+            "Un pensamiento aparece de repente en mi mente.",
+            "Pero ¿qué demonios significa esto...?"
+        ],
+        "14": [
+            "Dios dijo: \"Hágase una hermana menor\".",
+            "Y así, hubo una hermana menor en este mundo."
+        ],
+        "15": [
+            "En otras palabras...",
+            "Ella existe, por lo tanto yo existo..."
+        ],
+        "16": [
+            "Me conmuevo hasta las lágrimas de alegría por haber",
+            "comprendido el significado definitivo de la vida."
+        ],
+        "17": [
+            "Mmm... la vida con \\str[120] últimamente al fin",
+            "me ha hecho darme cuenta de algunas cosas que había estado ignorando..."
+        ],
+        "18": [
+            "Ha sido un viaje lleno de nerviosismo,",
+            "pero afortunadamente, ella ha crecido sana y salva,",
+            "y su constitución finalmente se ha estabilizado..."
+        ],
+        "19": [
+            "Como familia, realmente se siente bastante gratificante."
+        ],
+        "20": [
+            "\\{¡Pero...!        \\}\\w[40]",
+            "\\str[120] es una chica después de todo,",
+            "y su cuerpo se está desarrollando gradualmente.",
+            "\\w[10]",
+            "Como el único hombre en la casa ahora,",
+            "estos cambios son... un poco demasiado estimulantes."
+        ],
+        "21": [
+            "Y además, camina todos los días con esas pijamas holgadas",
+            "y enormes, totalmente indefensa.",
+            "Aunque no haya extraños,",
+            "¿no está poniendo a prueba mi autocontrol un poco demasiado?—"
+        ],
+        "22": [
+            "¡Sí, eso es exactamente!",
+            "Me alegra que confíe tanto en mí, por supuesto...",
+            "¡Pero como su familia, tengo que mantener la línea y protegerla adecuadamente!"
+        ]
+    },
     "3": {
         "0": [
             "\"Ufff... eso se siente mucho mejor...\""
@@ -109,6 +209,282 @@
             "pero simplemente no lograba que la forma quedara bien..."
         ]
     },
+    "4": {
+        "0": [
+            "\"...¿Eh? ¿Por qué están encendidas las luces del pasillo...?",
+            "¿Y por qué está tan tenue aquí...?\""
+        ],
+        "1": [
+            "Creo que escuché una clase de sonido extraño.",
+            "Vino de—"
+        ],
+        "2": [
+            "\"¿La puerta del baño... está abierta?\""
+        ],
+        "3": [
+            "Ahí está de nuevo.",
+            "¿Acaso me está llamando...?"
+        ],
+        "4": [
+            "Echar un vistazo",
+            "Dar la vuelta e irse"
+        ],
+        "5": [
+            "\"No puedo ver nada adentro...",
+            "¿Hay alguien ahí...?\""
+        ]
+    },
+    "5": {
+        "1": [
+            "Ya he llegado a la puerta del baño...",
+            "¿Debería hacer algo...?"
+        ],
+        "2": [
+            "Asomarme",
+            "Llamar",
+            "Irme"
+        ],
+        "3": [
+            "Dentro se ha vuelto a hacer el silencio...",
+            "¿Qué hago ahora?"
+        ],
+        "4": [
+            "\\nl< >\"¡¿Eh?! ¡A-aquí hay alguien!\""
+        ],
+        "5": [
+            "\\nl< >\"...¡Y-ya te he dicho que está ocupado! ",
+            "¡Deja de llamar!\""
+        ],
+        "6": [
+            "\\nl< >\"\\str[121]... ",
+            "¡¿Lo estás haciendo a propósito, seguro?!",
+            "¡Ay, no me tomes el pelo en un momento así!\""
+        ],
+        "7": [
+            "\\nl< >\"Hum... ",
+            "Ya sabía que eras tú quien llamaba, \\str[121]...\""
+        ],
+        "8": [
+            "\\nl< >\"¡Ay, no vengas hasta aquí solo para hacer bromas tan tontas!\""
+        ],
+        "9": [
+            "...S-solo un vistazo rapidito.",
+            "Conteniendo la respiración, empujé la puerta con cuidado para abrir solo una rendija."
+        ],
+        "10": [
+            "\\nl< >\"...¿Eh?\""
+        ],
+        "11": [
+            "\\nl< >\"\\str[121]...?!",
+            "¡¿Q-qué estás mirando?! ",
+            "¡Sal de aquí ahora mismo!\""
+        ],
+        "12": [
+            "Cerró la puerta de golpe y me expulsó sin piedad...",
+            "Al final, espiar es demasiado arriesgado..."
+        ]
+    },
+    "6": {
+        "0": [
+            "\\nl< >\"————————¡?!\""
+        ],
+        "1": [
+            "¡Ese fue el grito de \\str[120]...! ¡¿No me digas que...?!"
+        ],
+        "2": [
+            "\\{\"¡¿Qué pasó?!\""
+        ],
+        "3": [
+            "\\nl< >\"¡Waaaaaahhhhhh—!?\""
+        ],
+        "4": [
+            "\\{¡¿Tan rápido!?     \\w[25]",
+            "¡Eh...! ¡¿Qué demonios está pasando?!"
+        ],
+        "5": [
+            "\"No hay nada aquí...\""
+        ],
+        "6": [
+            "\\nl< >\"Snif, snif... \\str[121]...\""
+        ],
+        "7": [
+            "¡El sonido viene de adentro del baño...!",
+            "No hay tiempo para dudar—abrí la puerta de golpe."
+        ],
+        "8": [
+            "\\str[120] está temblando encima del inodoro.",
+            "Naturalmente, no lleva nada puesto de la cintura para abajo...",
+            "Ni siquiera sé a dónde mirar..."
+        ],
+        "9": [
+            "Hm... así que \\str[120] ni siquiera ha empezado",
+            "a tener vello ahí abajo todavía...  \\w[25]\\^"
+        ],
+        "10": [
+            "¡No, no, ahora no es momento para estos delirios!"
+        ],
+        "11": [
+            "\"...¿Qué pasó aquí?\""
+        ],
+        "12": [
+            "\\nl< >\"Hay una C en el inodoro...\""
+        ],
+        "13": [
+            "¡¿Una C...?!",
+            "¡Esa cosa otra vez!",
+            "¡Cómo se atreve a asustar a mi preciosa \\str[120] hasta hacerla llorar!"
+        ],
+        "14": [
+            "Busqué minuciosamente en el baño después de eso,",
+            "pero al final, no pude encontrar ni un solo rastro de la C."
+        ],
+        "15": [
+            "Después de que \\str[120] entró al baño,",
+            "me acerqué sigilosamente a la puerta del baño."
+        ],
+        "16": [
+            "Abriendo suavemente la puerta...",
+            "No puedo dejar que \\str[120] me note..."
+        ],
+        "17": [
+            "\\nl< >\"Mnya—\""
+        ],
+        "18": [
+            "Oho, ¡puedo verlo todo perfectamente...!",
+            "Así que \\str[120] tiene esa mirada adormilada incluso cuando está en el inodoro."
+        ],
+        "19": [
+            "\\nl< >\"..................?\"",
+            "\\w[60]\\^"
+        ],
+        "20": [
+            "\\nl< >\"...¿Hay algo ahí?\""
+        ],
+        "21": [
+            "\\nl< >\"..........................\"",
+            "\\w[60]\\^"
+        ],
+        "22": [
+            "————¡¡Oh no!!",
+            "¡Estaba tan fijado en \\str[120] que olvidé lo más importante...!",
+            "Lo que acaba de aparecer ahí es—      \\w[70]\\^"
+        ],
+        "23": [
+            "\\nl< >\"¡Waaaaaahhhhhh—!?\""
+        ],
+        "24": [
+            "\\{¡Como lo pensé, apareció la C—!"
+        ],
+        "25": [
+            "Esta vez irrumpí en el baño sin pensarlo dos veces,",
+            "mis ojos fijándose al instante en la escurridiza C."
+        ],
+        "26": [
+            "\\{\"¡¿Así que tú eres la que hizo llorar a mi \\str[120]?!\""
+        ],
+        "27": [
+            "La zapatilla le dio justo entre los ojos.",
+            "La C cayó muerta en el acto."
+        ],
+        "28": [
+            "\"Uff... finalmente acabé con esa cosa...\""
+        ],
+        "29": [
+            "\\nl< >\"Snif, snif... \\str[121]...\""
+        ],
+        "30": [
+            "\"Ya está todo bien.",
+            "\\str[121] se encargó del chico malo.\""
+        ],
+        "31": [
+            "\\nl< >\"Ugh... \\str[121], no te vayas,",
+            "todavía tengo miedo...\""
+        ],
+        "32": [
+            "\".......Entonces me quedaré aquí dándote la espalda.\""
+        ],
+        "33": [
+            "\"....¿Hm? Uh...",
+            "entonces me quedaré haciendo guardia en la puerta.\""
+        ],
+        "34": [
+            "Para tranquilizar a \\str[120],",
+            "me quedé haciendo guardia en la puerta del baño con",
+            "un rostro serio, como un centinela."
+        ],
+        "35": [
+            "Esperar a que \\str[120] terminara se sintió sorprendentemente largo.",
+            "Una vez que me tranquilicé, imágenes de su entrepierna que acabo de",
+            "vislumbrar comenzaron a pasar por mi mente."
+        ],
+        "36": [
+            "Todavía... no había nada de vello.",
+            "De repente, me da curiosidad ver cómo \\str[120] está",
+            "usando el inodoro en este momento—",
+            "\\w[30]\\^"
+        ],
+        "37": [
+            "¡No, no! ¡No puedo tener estos pensamientos",
+            "en un momento como este...!"
+        ],
+        "38": [
+            "............¿Tal vez solo una miradita diminuta?"
+        ],
+        "39": [
+            "Solo una miradita",
+            "Olvidarlo"
+        ],
+        "40": [
+            "Sí... ¡sería malo si hubiera otra C alrededor!",
+            "Esto es strictly por la seguridad de \\str[120]—"
+        ],
+        "41": [
+            "Supongo que sigue sin ser una buena idea...",
+            "Necesito respetar la privacidad de \\str[120]..."
+        ],
+        "42": [
+            "\\nl< >\"................¡?!\""
+        ],
+        "43": [
+            "Ah, me atraparon."
+        ],
+        "44": [
+            "\\nl< >\"\\str[121], ¿qué estás haciendo?\""
+        ],
+        "45": [
+            "\"Uh, pensé que había escuchado otra C, así que————\""
+        ],
+        "46": [
+            "\\nl< >\"¡Ya no tengo miedo!",
+            "\\str[121], ¡sal de aquí!\""
+        ],
+        "47": [
+            "Y me echaron del baño..."
+        ],
+        "48": [
+            "\\str[120] aún estaba temblando por el susto,",
+            "y por eso, no pareció notarlo",
+            "cuando incliné la cabeza para robar una mirada..."
+        ],
+        "49": [
+            "Ooooohhhh... Así que así es como orina \\str[120]...",
+            "\\w[45]\\^"
+        ],
+        "50": [
+            "\\>Espera, ¡¿acaso no veía esto todo el tiempo",
+            "cuando éramos niños?!     \\w[30]"
+        ],
+        "51": [
+            "Con la imagen de la entrepierna suave y rellenita de \\str[120]",
+            "grabada en mi mente, giré la cabeza en silencio."
+        ],
+        "52": [
+            "\\nl< >\"Uff... por fin terminé...\""
+        ],
+        "53": [
+            "\\nl< >\"...\\str[121], ya puedes salir.\""
+        ]
+    },
     "9": {
         "0": [
             "\\nl< >\"\\str[121]! ¿Sigues en el baño?\""
@@ -139,7 +515,7 @@
             "¡¡Podría desmayarse por el susto!!"
         ],
         "5": [
-            "\\{\"……!\""
+            "\\{\"……！\""
         ],
         "6": [
             "Antes de que pudiera siquiera pensar, mi cuerpo se movió por sí solo",
@@ -375,7 +751,7 @@
             "Decidí entrar al baño con valentía."
         ],
         "1": [
-            "\\nl< >\\{\"…O-\\str[121]!?\""
+            "\\nl< >\\{\"…¿O-\\str[121]!?\""
         ],
         "2": [
             "\\nl< >\"…\\str[121],",
@@ -422,332 +798,6 @@
             "Después, limpiamos el baño juntos",
             "Y cuando volvimos al dormitorio, ",
             "Ambos fingimos que nada había pasado."
-        ]
-    },
-    "2": {
-        "0": [
-            "—Ya no puedo hacer esto.",
-            "No puedo seguir imaginando cosas.",
-            "Me quedé completamente sin inspiración..."
-        ],
-        "1": [
-            "Continuar con las ilusiones",
-            "Detener las ilusiones"
-        ],
-        "2": [
-            "Mientras estoy sentado en el inodoro, pensamientos",
-            "que normalmente jamás notaría comienzan a pasar por mi mente."
-        ],
-        "3": [
-            "Pensándolo bien,",
-            "incluso los Grandes Sabios empezaron siendo humanos ordinarios.",
-            "Tal vez ellos también, mientras estaban en el inodoro justo como yo,",
-            "alcanzaron un nivel de concentración sin precedentes—"
-        ],
-        "4": [
-            "\\{En otras palabras, ¡muchas de las verdades del mundo",
-            "realmente se concibieron en el inodoro!"
-        ],
-        "5": [
-            "Uff, todo son solo ilusiones.",
-            "¿Cómo podría un Gran Sabio ser una persona tan vulgar...?"
-        ],
-        "6": [
-            "Pasé un rato matando el tiempo",
-            "con estos pensamientos ociosos en el inodoro..."
-        ],
-        "7": [
-            "El universo nació de la nada al mismísimo principio,",
-            "pero ¿cuál es el propósito de su existencia?"
-        ],
-        "8": [
-            "¿Cuál es el significado de nuestra existencia como humanos?"
-        ],
-        "9": [
-            "¿Cuál es el sentido de la vida?"
-        ],
-        "10": [
-            "——Siento como si mi conciencia estuviera trascendiendo."
-        ],
-        "11": [
-            "Oh, universo, por favor dame una señal.",
-            "¿Cuál es la respuesta definitiva a la vida, el universo y todo lo demás?"
-        ],
-        "12": [
-            "(Cierro los ojos y acepto las revelaciones del cosmos—)"
-        ],
-        "13": [
-            "Un pensamiento aparece de repente en mi mente.",
-            "Pero ¿qué demonios significa esto...?"
-        ],
-        "14": [
-            "Dios dijo: \"Hágase una hermana menor\".",
-            "Y así, hubo una hermana menor en este mundo."
-        ],
-        "15": [
-            "En otras palabras...",
-            "Ella existe, por lo tanto yo existo..."
-        ],
-        "16": [
-            "Me conmuevo hasta las lágrimas de alegría por haber",
-            "comprendido el significado definitivo de la vida."
-        ],
-        "17": [
-            "Mmm... la vida con \\str[120] últimamente al fin",
-            "me ha hecho darme cuenta de algunas cosas que había estado ignorando..."
-        ],
-        "18": [
-            "Ha sido un viaje lleno de nerviosismo,",
-            "pero afortunadamente, ella ha crecido sana y salva,",
-            "y su constitución finalmente se ha estabilizado..."
-        ],
-        "19": [
-            "Como familia, realmente se siente bastante gratificante."
-        ],
-        "20": [
-            "\\{¡Pero...!        \\}\\w[40]",
-            "\\str[120] es una chica después de todo,",
-            "y su cuerpo se está desarrollando gradualmente.",
-            "\\w[10]",
-            "Como el único hombre en la casa ahora,",
-            "estos cambios son... un poco demasiado estimulantes."
-        ],
-        "21": [
-            "Y además, camina todos los días con esas pijamas holgadas",
-            "y enormes, totalmente indefensa.",
-            "Aunque no haya extraños,",
-            "¿no está poniendo a prueba mi autocontrol un poco demasiado?—"
-        ],
-        "22": [
-            "¡Sí, eso es exactamente!",
-            "Me alegra que confíe tanto en mí, por supuesto...",
-            "¡Pero como su familia, tengo que mantener la línea y protegerla adecuadamente!"
-        ]
-    },
-    "4": {
-        "0": [
-            "\"...¿Eh? ¿Por qué están encendidas las luces del pasillo...?",
-            "¿Y por qué está tan tenue aquí...?\""
-        ],
-        "1": [
-            "Creo que escuché una clase de sonido extraño.",
-            "Vino de—"
-        ],
-        "2": [
-            "\"¿La puerta del baño... está abierta?\""
-        ],
-        "3": [
-            "Ahí está de nuevo.",
-            "¿Acaso me está llamando...?"
-        ],
-        "4": [
-            "Echar un vistazo",
-            "Dar la vuelta e irse"
-        ],
-        "5": [
-            "\"No puedo ver nada adentro...",
-            "¿Hay alguien ahí...?\""
-        ]
-    },
-    "6": {
-        "0": [
-            "\\nl< >\"————————¡?!\""
-        ],
-        "1": [
-            "¡Ese fue el grito de \\str[120]...! ¡¿No me digas que...?!"
-        ],
-        "2": [
-            "\\{\"¡¿Qué pasó?!\""
-        ],
-        "3": [
-            "\\nl< >\"¡Waaaaaahhhhhh—!?\""
-        ],
-        "4": [
-            "\\{¡¿Tan rápido!?     \\w[25]",
-            "¡Eh...! ¡¿Qué demonios está pasando?!"
-        ],
-        "5": [
-            "\"No hay nada aquí...\""
-        ],
-        "6": [
-            "\\nl< >\"Snif, snif... \\str[121]...\""
-        ],
-        "7": [
-            "¡El sonido viene de adentro del baño...!",
-            "No hay tiempo para dudar—abrí la puerta de golpe."
-        ],
-        "8": [
-            "\\str[120] está temblando encima del inodoro.",
-            "Naturalmente, no lleva nada puesto de la cintura para abajo...",
-            "Ni siquiera sé a dónde mirar..."
-        ],
-        "9": [
-            "Hm... así que \\str[120] ni siquiera ha empezado",
-            "a tener vello ahí abajo todavía...  \\w[25]\\^"
-        ],
-        "10": [
-            "¡No, no, ahora no es momento para estos delirios!"
-        ],
-        "11": [
-            "\"...¿Qué pasó aquí?\""
-        ],
-        "12": [
-            "\\nl< >\"Hay una C en el inodoro...\""
-        ],
-        "13": [
-            "¡¿Una C...?!",
-            "¡Esa cosa otra vez!",
-            "¡Cómo se atreve a asustar a mi preciosa \\str[120] hasta hacerla llorar!"
-        ],
-        "14": [
-            "Busqué minuciosamente en el baño después de eso,",
-            "pero al final, no pude encontrar ni un solo rastro de la C."
-        ],
-        "15": [
-            "Después de que \\str[120] entró al baño,",
-            "me acerqué sigilosamente a la puerta del baño."
-        ],
-        "16": [
-            "Abriendo suavemente la puerta...",
-            "No puedo dejar que \\str[120] me note..."
-        ],
-        "17": [
-            "\\nl< >\"Mnya—\""
-        ],
-        "18": [
-            "Oho, ¡puedo verlo todo perfectamente...!",
-            "Así que \\str[120] tiene esa mirada adormilada incluso cuando está en el inodoro."
-        ],
-        "19": [
-            "\\nl< >\"..................?\"",
-            "\\w[60]\\^"
-        ],
-        "20": [
-            "\\nl< >\"...¿Hay algo ahí?\""
-        ],
-        "21": [
-            "\\nl< >\"..........................\"",
-            "\\w[60]\\^"
-        ],
-        "22": [
-            "————¡¡Oh no!!",
-            "¡Estaba tan fijado en \\str[120] que olvidé lo más importante...!",
-            "Lo que acaba de aparecer ahí es—      \\w[70]\\^"
-        ],
-        "23": [
-            "\\nl< >\"¡Waaaaaahhhhhh—!?\""
-        ],
-        "24": [
-            "\\{¡Como lo pensé, apareció la C—!"
-        ],
-        "25": [
-            "Esta vez irrumpí en el baño sin pensarlo dos veces,",
-            "mis ojos fijándose al instante en la escurridiza C."
-        ],
-        "26": [
-            "\\{\"¡¿Así que tú eres la que hizo llorar a mi \\str[120]?!\""
-        ],
-        "27": [
-            "La zapatilla le dio justo entre los ojos.",
-            "La C cayó muerta en el acto."
-        ],
-        "28": [
-            "\"Uff... finalmente acabé con esa cosa...\""
-        ],
-        "29": [
-            "\\nl< >\"Snif, snif... \\str[121]...\""
-        ],
-        "30": [
-            "\"Ya está todo bien.",
-            "\\str[121] se encargó del chico malo.\""
-        ],
-        "31": [
-            "\\nl< >\"Ugh... \\str[121], no te vayas,",
-            "todavía tengo miedo...\""
-        ],
-        "32": [
-            "\".......Entonces me quedaré aquí dándote la espalda.\""
-        ],
-        "33": [
-            "\"....¿Hm? Uh...",
-            "entonces me quedaré haciendo guardia en la puerta.\""
-        ],
-        "34": [
-            "Para tranquilizar a \\str[120],",
-            "me quedé haciendo guardia en la puerta del baño con",
-            "un rostro serio, como un centinela."
-        ],
-        "35": [
-            "Esperar a que \\str[120] terminara se sintió sorprendentemente largo.",
-            "Una vez que me tranquilicé, imágenes de su entrepierna que acabo de",
-            "vislumbrar comenzaron a pasar por mi mente."
-        ],
-        "36": [
-            "Todavía... no había nada de vello.",
-            "De repente, me da curiosidad ver cómo \\str[120] está",
-            "usando el inodoro en este momento—",
-            "\\w[30]\\^"
-        ],
-        "37": [
-            "¡No, no! ¡No puedo tener estos pensamientos",
-            "en un momento como este...!"
-        ],
-        "38": [
-            "............¿Tal vez solo una miradita diminuta?"
-        ],
-        "39": [
-            "Solo una miradita",
-            "Olvidarlo"
-        ],
-        "40": [
-            "Sí... ¡sería malo si hubiera otra C alrededor!",
-            "Esto es strictly por la seguridad de \\str[120]—"
-        ],
-        "41": [
-            "Supongo que sigue sin ser una buena idea...",
-            "Necesito respetar la privacidad de \\str[120]..."
-        ],
-        "42": [
-            "\\nl< >\"................¡?!\""
-        ],
-        "43": [
-            "Ah, me atraparon."
-        ],
-        "44": [
-            "\\nl< >\"\\str[121], ¿qué estás haciendo?\""
-        ],
-        "45": [
-            "\"Uh, pensé que había escuchado otra C, así que————\""
-        ],
-        "46": [
-            "\\nl< >\"¡Ya no tengo miedo!",
-            "\\str[121], ¡sal de aquí!\""
-        ],
-        "47": [
-            "Y me echaron del baño..."
-        ],
-        "48": [
-            "\\str[120] aún estaba temblando por el susto,",
-            "y por eso, no pareció notarlo",
-            "cuando incliné la cabeza para robar una mirada..."
-        ],
-        "49": [
-            "Ooooohhhh... Así que así es como orina \\str[120]...",
-            "\\w[45]\\^"
-        ],
-        "50": [
-            "\\>Espera, ¡¿acaso no veía esto todo el tiempo",
-            "cuando éramos niños?!     \\w[30]"
-        ],
-        "51": [
-            "Con la imagen de la entrepierna suave y rellenita de \\str[120]",
-            "grabada en mi mente, giré la cabeza en silencio."
-        ],
-        "52": [
-            "\\nl< >\"Uff... por fin terminé...\""
-        ],
-        "53": [
-            "\\nl< >\"...\\str[121], ya puedes salir.\""
         ]
     }
 }
