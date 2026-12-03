@@ -280,30 +280,8 @@
       "——정말 그걸로 강해질 수 있을까!? 일단 해보자……"
     ],
     "ability": [
-      "맨손 휘두르기 연습 횟수: ${QJ.MPMZ.tl.playerSwordsmanshipTraining(1)}",
-      "근접 무기를 사용하면, 물리 공격력이 기준치의 ${QJ.MPMZ.tl.playerSwordsmanshipTraining(2)}까지 상승한다"
-    ]
-  },
-  "53": {
-    "name": [
-      "생명 흡수"
-    ],
-    "description": [
-      ""
-    ],
-    "ability": [
-      "무기로 생물을 쓰러뜨리면, 자동으로 그 피를 흡수해 자신의 HP를 회복한다"
-    ]
-  },
-  "55": {
-    "name": [
-      "빛의 태도"
-    ],
-    "description": [
-      ""
-    ],
-    "ability": [
-      "빛의 태도로 벤 대상을 일시적으로 구속하고, 그 몸에 깃든 빛의 입자를 폭발시킨다"
+      "맨손 휘두르기 연습 횟수: \\{\\c[6]${QJ.MPMZ.tl.playerSwordsmanshipTraining(1)}\\c[0]",
+      "근접 무기 기본 공격이 \\c[6]${QJ.MPMZ.tl.playerSwordsmanshipTraining(2)}%\\c[0] 데미지 증가"
     ]
   },
   "66": {
@@ -431,21 +409,6 @@
     "ability": [
       "대미지를 받았을 때, 충격파를 방출해 주위의 적에게 보복한다",
       "회복을 했을 때, 치유파를 방출해 주위의 적을 치료한다"
-    ]
-  },
-  "105": {
-    "name": [
-      "황금화의 술법"
-    ],
-    "subtitle": [
-      ""
-    ],
-    "description": [
-      ""
-    ],
-    "ability": [
-      "효과 범위 내의 모든 유닛을 일시적으로 황금으로 바꾸고, 황금화된 동안 행동 불능으로 만든다",
-      "황금화가 풀리기 전에 적을 쓰러뜨리면, 그 적이 대량의 돈을 떨어뜨린다"
     ]
   },
   "skillToggle": [

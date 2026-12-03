@@ -84,6 +84,9 @@
   "Language": [
     "Game Language"
   ],
+  "KeyConfig": [
+    "Key Bindings"
+  ],
   "loadConfirm": [
     "Would you like",
     "to load?"

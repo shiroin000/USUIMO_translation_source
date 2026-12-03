@@ -87,7 +87,7 @@
             "\"...Hablando de eso, ya recogí esa cosa antes.\""
         ],
         "21": [
-            "\"...¿Qué pasa, \\str[121]?\""
+            "\"...Ah, cierto, yo la elegí Lo de antes.\""
         ],
         "22": [
             "Lavé con cuidado el patito de goma y lo puse con cuidado en la bañera.",
@@ -731,9 +731,9 @@
             "Aprieta el patito"
         ],
         "55": [
-            "\\nl< >\"Ja... jaa... \\w[60]",
-            "Yo... no puedo... más... \\w[60]",
-            "\\str[121], quítatela tú..."
+            "\\nl< >\"Ja... jaa... \\[60]",
+            "Yo... no puedo... más... \\[60]",
+            "\\str[121], quítatela tú...\""
         ],
         "56": [
             "\\str[120] se apoyó suavemente contra mi pecho, ",
@@ -1120,8 +1120,9 @@
         ],
         "19": [
             "Tener sexo con ella",
-            "Sobornarla",
-            "Suplicarle"
+            "Pedírselo con dulzura",
+            "Sobornar con regalos",
+            "Coaccionar con objetos"
         ],
         "20": [
             "\"¡¡Te daré una botella de \\ii[\\v[90]]!!\""

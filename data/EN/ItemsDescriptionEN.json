@@ -4194,6 +4194,33 @@
     ],
     "ability": ""
   },
+  "483": {
+    "name": [
+      "Too Hot?"
+    ],
+    "recallEventName": [
+      "Wouldn't it feel cooler if you took it off?"
+    ],
+    "subtitle": [
+      "That's what I suggested to \\str[120]…",
+      "There's nothing weird about that, right?!"
+    ],
+    "ability": ""
+  },
+  "485": {
+    "name": [
+      "By the Fan"
+    ],
+    "recallEventName": [
+      "Well, it is summer after all!"
+    ],
+    "subtitle": [
+      "That was a little too unguarded for a girl.",
+      "I meant to say something to \\str[120],",
+      "but the glimpse she gave me without realizing it was a little distracting."
+    ],
+    "ability": ""
+  },
   "500": {
     "name": [
       "Hidden Quest Guide"

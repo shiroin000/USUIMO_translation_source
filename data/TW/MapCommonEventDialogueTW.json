@@ -1425,5 +1425,35 @@
       "走廊裡的骨骼模型是買來的。",
       "不要再嚇唬別人說那是上一位不聽話的病人。"
     ]
+  },
+  "keyConfigScene": {
+    "title": "按鍵設置",
+    "hint": "點擊功能後按下新的按鍵即可修改；Z、X、Esc、F7 不可修改",
+    "capture": "請按下「%1」要使用的按鍵（Esc 取消）",
+    "reserved": "這個按鍵不能設置",
+    "swapped": "已與「%1」互換按鍵",
+    "reset": "恢復預設",
+    "resetDone": "已恢復預設按鍵",
+    "actions": {
+      "moveUp": "向上移動",
+      "moveLeft": "向左移動",
+      "moveDown": "向下移動",
+      "moveRight": "向右移動",
+      "senpo": "閃步",
+      "runToggle": "走路／奔跑切換",
+      "weaponSkill": "武器技能",
+      "useItem": "使用道具",
+      "prevItem": "上一個道具",
+      "nextItem": "下一個道具",
+      "inventory": "揹包",
+      "skills": "技能",
+      "settings": "設置",
+      "goHome": "回家",
+      "textBox": "文字框黑底",
+      "confirm": "確定／調查",
+      "cancel": "取消",
+      "escape": "設置／返回",
+      "screenshot": "截圖"
+    }
   }
 }

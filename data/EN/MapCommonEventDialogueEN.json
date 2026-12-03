@@ -1436,5 +1436,35 @@
       "The skeleton model in the hallway was store-bought.",
       "Stop scaring people by telling them it was the last patient who misbehaved."
     ]
+  },
+  "keyConfigScene": {
+    "title": "Key Bindings",
+    "hint": "Click an action, then press the new key. Z, X, Esc and F7 cannot be changed.",
+    "capture": "Press a key for \"%1\" (Esc to cancel)",
+    "reserved": "This key cannot be assigned.",
+    "swapped": "Swapped keys with \"%1\".",
+    "reset": "Restore Defaults",
+    "resetDone": "Default keys restored.",
+    "actions": {
+      "moveUp": "Move Up",
+      "moveLeft": "Move Left",
+      "moveDown": "Move Down",
+      "moveRight": "Move Right",
+      "senpo": "Senpo",
+      "runToggle": "Walk / Run",
+      "weaponSkill": "Weapon Skill",
+      "useItem": "Use Item",
+      "prevItem": "Previous Item",
+      "nextItem": "Next Item",
+      "inventory": "Items",
+      "skills": "Skills",
+      "settings": "Config",
+      "goHome": "Go Home",
+      "textBox": "Dark Text Box",
+      "confirm": "Confirm / Check",
+      "cancel": "Cancel",
+      "escape": "Config / Back",
+      "screenshot": "Screenshot"
+    }
   }
 }

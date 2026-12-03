@@ -437,29 +437,29 @@
         "73": "Zona en desarrollo: ruinas abandonadas"
     },
     "AdventurersPathway": {
-        "mapName": "Sendero del Aventurero"
+        "mapName": " -Sendero del Aventurero- "
     },
     "ShallowRuinsLabyrinth": {
-        "mapName": "Laberinto de Ruinas Superficiales",
+        "mapName": " -Laberinto de Ruinas Superficiales- ",
         "mapDescription": "Un vasto laberinto lleno de innumerables misterios"
     },
     "ForgottenCatacombe": {
-        "mapName": "Catacumba Olvidada"
+        "mapName": " -Catacumba Olvidada- "
     },
     "MakaFushigiWonderland": {
         "mapName": "El País de las Maravillas"
     },
     "ForestofRuins": {
-        "mapName": "Bosque de Ruinas"
+        "mapName": " -Bosque de Ruinas- "
     },
     "AbandonedForest": {
-        "mapName": "Bosque Abandonado"
+        "mapName": " -Bosque Abandonado- "
     },
     "ExcavationSite": {
-        "mapName": "Sitio de Excavación"
+        "mapName": " -Sitio de Excavación- "
     },
     "TheFallenChurch": {
-        "mapName": "La Iglesia Caída",
+        "mapName": " -La Iglesia Caída- ",
         "mapDescription": "¡Mi amada oveja! ¿Por qué me has abandonado?"
     },
     "ThePureChurch": {
@@ -467,14 +467,14 @@
         "mapDescription": "Bienaventurados los limpios de corazón, porque ellos verán a Dios."
     },
     "DoorofStar": {
-        "mapName": "Puerta de la Estrella"
+        "mapName": " -Puerta de la Estrella- "
     },
     "ScorchingLavaZone": {
-        "mapName": "Zona de Lava Abrasadora",
+        "mapName": " -Zona de Lava Abrasadora- ",
         "mapDescription": "Una tierra abrasadora tejida por el fuego, donde las pruebas arden eternamente"
     },
     "Nibelungen": {
-        "mapName": "Nibelungos"
+        "mapName": " -Nibelungos- "
     },
     "completionScanning": [
         "Comprobando los archivos locales del juego..."
@@ -502,6 +502,18 @@
         "- Cambia a otra red (otra Wi-Fi o el punto de acceso de tu móvil), o usa una VPN, y vuelve a intentarlo",
         "- La conexión al servidor de actualizaciones (nlch.io) puede ir lenta o caerse en horas punta; vuelve a intentarlo más tarde",
         "Si sigue fallando, también puedes descargar la última versión manualmente desde la plataforma donde compraste el juego."
+    ],
+    "DisableAutoUpdate": [
+        "Deshabilitar actualización automática"
+    ],
+    "SwitchLanguage": [
+        "¡Cambio de idioma del juego detectado!",
+        "¡Reiniciando ahora para aplicar la nueva configuración de idioma!"
+    ],
+    "ErrorReport": [
+        "Se ha producido un error. Por favor, informe del error en el servidor de Discord de NLCH.",
+        "(Haga clic en <Aceptar> para abrir el enlace de invitación)",
+        "(Adjunte una captura de pantalla del error)"
     ],
     "translationNotes": [
         "Traducción al español completada y revisada por la comunidad.",

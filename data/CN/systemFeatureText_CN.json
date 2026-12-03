@@ -74,6 +74,9 @@
   "Language": [
     "游戏语言"
   ],
+  "KeyConfig": [
+    "按键设置"
+  ],
   "loadConfirm": [
     "现在要读档吗？"
   ],

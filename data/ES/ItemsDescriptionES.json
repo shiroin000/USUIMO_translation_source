@@ -387,7 +387,7 @@
             "No importa el sabor, ¿por qué hay una máquina expendedora?"
         ],
         "ability": [
-            "HP+120. Otorga Regeneración temporalmente"
+            "HP+120, ¡obtuve el estatus Delicioso!"
         ]
     },
     "24": {
@@ -417,7 +417,7 @@
             "No importa el sabor, ¿por qué hay una máquina expendedora?"
         ],
         "ability": [
-            "HP+75. Aumenta temporalmente el ataque físico un 50%"
+            "HP+75, Ataque+50% por un tiempo"
         ]
     },
     "26": {
@@ -447,7 +447,7 @@
             "No importa el sabor, ¿por qué hay una máquina expendedora?"
         ],
         "ability": [
-            "HP+75. Aumenta temporalmente la velocidad de ataque y de movimiento"
+            "HP+75, Acelera un poco"
         ]
     },
     "28": {
@@ -494,7 +494,7 @@
             "Desprende un aroma a melocotón que te marea con solo olerlo..."
         ],
         "ability": [
-            "Otorga el estado de Celo si se le da a \\str[120]"
+            "¡Hace que todo tu cuerpo se sienta caliente después de comer!"
         ]
     },
     "31": {
@@ -509,7 +509,7 @@
             "Desprende un aroma parecido al del arándano que aporta calma con solo olerlo.."
         ],
         "ability": [
-            "Otorga el estado Somnolencia si se le da a \\str[120]"
+            "Trae una sensación de calma después de comer..."
         ]
     },
     "32": {
@@ -524,7 +524,7 @@
             "Desprende un aroma a melón que te eleva con solo olerlo..."
         ],
         "ability": [
-            "Otorga el estado Alegría si se le da a \\str[120]"
+            "Efecto no implementado"
         ]
     },
     "33": {
@@ -571,7 +571,7 @@
             "No importa el sabor, ¿por qué hay una máquina expendedora?"
         ],
         "ability": [
-            "Agítalo con fuerza y lánzalo para provocar una gran explosión"
+            "Una sacudida violenta podría provocar una potente explosión"
         ],
         "quickTip": {
             "1": [
@@ -623,8 +623,8 @@
             "Ningún conocimiento de magia puede activar fácilmente su efecto"
         ],
         "ability": [
-            "Inscribe un signo rúnico a tus pies que otros jugadores pueden leer",
-            "Se puede usar infinitas veces, pero solo se pueden inscribir hasta 24 al día"
+            "Deja un cartel con texto marcado en la ubicación cuando se usa",
+            "Después de la actualización, el cartel se vuelve visible para otros jugadores"
         ]
     },
     "44": {
@@ -675,8 +675,8 @@
             "\"La infinita curiosidad de un aventurero insensato\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Usado te teletransporta forzosamente a un mapa aleatorio"
@@ -690,8 +690,8 @@
             "\"Que recibas su favor...\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Cuando se usa, invoca una puerta que conduce a la Iglesia Caída"
@@ -705,8 +705,8 @@
             "\"La majestad del dragón, inviolable\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Usé Rugido de Dragón para aturdir a todos los enemigos en pantalla"
@@ -735,8 +735,8 @@
             "\"El persistente aroma de la bruja\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Cuando se usa, invoca monstruos y los vuelve locos brevemente"
@@ -750,8 +750,8 @@
             "\"¡A su servicio! ¡Expreso del Infierno!\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Cuando se usa, un camión NLCH se estrella contra el jugador"
@@ -771,8 +771,8 @@
             "\"Desata el poder del Soldado Dios Gigante\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Las armas cuerpo a cuerpo se amplían temporalmente y aumentan el ataque"
@@ -786,8 +786,8 @@
             "\"La ruleta del juego del alma\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Cuando se usa, otorga una mejora o desventaja aleatoria"
@@ -801,8 +801,8 @@
             "\"Cenizas a las cenizas, polvo al polvo\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Cuando se usa, elimina todos los estados del jugador"
@@ -816,8 +816,8 @@
             "\"El objetivo de toda vida es la muerte\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Cuando se usa, el poder del Diablo de la Muerte se manifiesta aquí"
@@ -839,8 +839,8 @@
             "\"La caja de Pandora del abismo\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Cuando se usa, invoca una máquina gacha"
@@ -901,8 +901,8 @@
             "\"Renacimiento de las cenizas\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Otorga la Bendición del Pájaro de Fuego al usarlo"
@@ -916,8 +916,8 @@
             " \"Te invita al misterioso mundo del jardín en miniatura...\""
         ],
         "description": [
-            "Una carta mágica imbuida de hechizos",
-            "Diseñada para que incluso los novatos puedan activar sus efectos fácilmente"
+            "Una carta mágica imbuida de hechizos. Diseñada así",
+            "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
             "Reinicia la cuenta regresiva para eventos relacionados con caídas al usar el dispositivo"
@@ -1908,7 +1908,7 @@
     },
     "200": {
         "name": [
-            "Polaroid NLCH #1"
+            "Polaroid#1"
         ],
         "subtitle": [
             "\"¡¿Qué haces, mirando hacia aquí de esa manera…?!\""
@@ -1921,7 +1921,7 @@
     },
     "201": {
         "name": [
-            "Polaroid NLCH #2"
+            "Polaroid#2"
         ],
         "subtitle": [
             "\"Así es como los conejos demuestran afecto~\""
@@ -1934,7 +1934,7 @@
     },
     "202": {
         "name": [
-            "Polaroid NLCH #3"
+            "Polaroid#3"
         ],
         "subtitle": [
             "\"…Ya está bastante limpio, ¿verdad?\""
@@ -1947,7 +1947,7 @@
     },
     "203": {
         "name": [
-            "Polaroid NLCH #4"
+            "Polaroid#4"
         ],
         "subtitle": [
             "\"N-No, esto es malo... ¡la medicina es demasiado fuerte!\""
@@ -1960,7 +1960,7 @@
     },
     "204": {
         "name": [
-            "Polaroid NLCH #5"
+            "Polaroid#5"
         ],
         "subtitle": [
             "\"Oh, Señor, perdóname por dejarme tentar por el dinero...\""
@@ -1973,7 +1973,7 @@
     },
     "205": {
         "name": [
-            "Polaroid NLCH #6"
+            "Polaroid#6"
         ],
         "subtitle": [
             "\"Guau... ¿No es suficiente ya...?\""
@@ -1986,7 +1986,7 @@
     },
     "206": {
         "name": [
-            "Polaroid NLCH #7"
+            "Polaroid#7"
         ],
         "subtitle": [
             "\"Jeje~♥ No viste nada, ¿verdad?\""
@@ -1999,7 +1999,7 @@
     },
     "207": {
         "name": [
-            "Polaroid NLCH #8"
+            "Polaroid#8"
         ],
         "subtitle": [
             "\"Vamos, esta pose debería estar bien, ¿verdad?\""
@@ -2012,7 +2012,7 @@
     },
     "208": {
         "name": [
-            "Polaroid NLCH #9"
+            "Polaroid#9"
         ],
         "subtitle": [
             "\"¿Qué pasa con esa mirada divertida en tu cara...?\""
@@ -2025,7 +2025,7 @@
     },
     "209": {
         "name": [
-            "Polaroid NLCH #10"
+            "Polaroid#10"
         ],
         "subtitle": [
             "\"¡No puedo... seguir cantando más...!\""
@@ -2038,7 +2038,7 @@
     },
     "210": {
         "name": [
-            "Polaroid NLCH #11"
+            "Polaroid#11"
         ],
         "subtitle": [
             "\"Entonces, ¿este es tu deseo de Año Nuevo?\""
@@ -2051,7 +2051,7 @@
     },
     "211": {
         "name": [
-            "Polaroid NLCH #12"
+            "Polaroid#12"
         ],
         "subtitle": [
             "\"¡Ah, incluso el té está empezando a saber más dulce!\""
@@ -2064,7 +2064,7 @@
     },
     "212": {
         "name": [
-            "Polaroid NLCH #13"
+            "Polaroid#13"
         ],
         "subtitle": [
             "\"Bueno, es un trabajo a tiempo parcial, así que no puedo evitarlo...\""
@@ -2077,7 +2077,7 @@
     },
     "213": {
         "name": [
-            "Polaroid NLCH #14"
+            "Polaroid#14"
         ],
         "subtitle": [
             "\"Oh Dios, entraste sin llamar~\""
@@ -2090,7 +2090,7 @@
     },
     "214": {
         "name": [
-            "Polaroid NLCH #15"
+            "Polaroid#15"
         ],
         "subtitle": [
             "\"¿De verdad...? Un estilo de confesión del que nunca había oído hablar...\""
@@ -2103,7 +2103,7 @@
     },
     "215": {
         "name": [
-            "Polaroid NLCH #16"
+            "Polaroid#16"
         ],
         "subtitle": [
             "\"¡Jajajaja!... ¡Mi cuerpo no lo soporta más...!\""
@@ -2116,7 +2116,7 @@
     },
     "216": {
         "name": [
-            "Polaroid NLCH #17"
+            "Polaroid#17"
         ],
         "subtitle": [
             "\"Oh, Señor... por favor perdóname...\""
@@ -2129,7 +2129,7 @@
     },
     "217": {
         "name": [
-            "Polaroid NLCH #18"
+            "Polaroid#18"
         ],
         "subtitle": [
             "\"Guau... ¿No es suficiente ya...?\""
@@ -2142,7 +2142,7 @@
     },
     "218": {
         "name": [
-            "Polaroid NLCH #19"
+            "Polaroid#19"
         ],
         "subtitle": [
             "\"...¿Maullido?\""
@@ -2155,7 +2155,7 @@
     },
     "219": {
         "name": [
-            "Polaroid NLCH #20"
+            "Polaroid#20"
         ],
         "subtitle": [
             "\"...¿Eh? ¿Todavía no has limpiado?\""
@@ -2168,7 +2168,7 @@
     },
     "220": {
         "name": [
-            "Polaroid NLCH #21"
+            "Polaroid#21"
         ],
         "subtitle": [
             "\"Haa... Esta es la undécima canción... ¿No es suficiente?\""
@@ -2181,7 +2181,7 @@
     },
     "221": {
         "name": [
-            "Polaroid NLCH #22"
+            "Polaroid#22"
         ],
         "subtitle": [
             "\"¿Por qué la mirada se siente más caliente...?\""
@@ -2194,7 +2194,7 @@
     },
     "222": {
         "name": [
-            "Polaroid NLCH #23"
+            "Polaroid#23"
         ],
         "subtitle": [
             "\"Tu deseo de Año Nuevo se hizo realidad de inmediato, ¿feliz?\""
@@ -2207,7 +2207,7 @@
     },
     "223": {
         "name": [
-            "Polaroid NLCH #24"
+            "Polaroid#24"
         ],
         "subtitle": [
             "\"¿Sentiste el amor del conejito~♥\""
@@ -2220,7 +2220,7 @@
     },
     "224": {
         "name": [
-            "Polaroid NLCH #25"
+            "Polaroid#25"
         ],
         "subtitle": [
             "\"Un extraño conejito ha sido abandonado...\""
@@ -2233,7 +2233,7 @@
     },
     "225": {
         "name": [
-            "Polaroid NLCH #26"
+            "Polaroid#26"
         ],
         "subtitle": [
             "\"Casi me atrapan...\""
@@ -2246,7 +2246,7 @@
     },
     "226": {
         "name": [
-            "Polaroid NLCH #27"
+            "Polaroid#27"
         ],
         "subtitle": [
             "\"Entrando sin llamar... ¿qué estás haciendo~♥\""
@@ -2259,7 +2259,7 @@
     },
     "227": {
         "name": [
-            "Polaroid NLCH #28"
+            "Polaroid#28"
         ],
         "subtitle": [
             "\"Qué extraño... No logro abrocharlo...\""
@@ -2272,7 +2272,7 @@
     },
     "228": {
         "name": [
-            "Polaroid NLCH #29"
+            "Polaroid#29"
         ],
         "subtitle": [
             "\"...Nadie está vigilando aquí, ¿verdad?\""
@@ -2285,7 +2285,7 @@
     },
     "229": {
         "name": [
-            "Polaroid NLCH #30"
+            "Polaroid#30"
         ],
         "subtitle": [
             "\"Jeje~♥ No pasó nada, ¿de acuerdo?\""
@@ -2298,7 +2298,7 @@
     },
     "230": {
         "name": [
-            "Polaroid NLCH #31"
+            "Polaroid#31"
         ],
         "subtitle": [
             "\"Mmm... ¡El té sabe aún más dulce ahora...!\""
@@ -2311,7 +2311,7 @@
     },
     "231": {
         "name": [
-            "Polaroid NLCH #32"
+            "Polaroid#32"
         ],
         "subtitle": [
             "\"Sé que es parte del trabajo, pero solo por esta vez, ¿de acuerdo?\""
@@ -2324,7 +2324,7 @@
     },
     "232": {
         "name": [
-            "Polaroid NLCH #33"
+            "Polaroid#33"
         ],
         "subtitle": [
             "\"¡P-Por favor, no toques la mercancía sin cuidado!\""
@@ -2337,7 +2337,7 @@
     },
     "233": {
         "name": [
-            "Polaroid NLCH #34"
+            "Polaroid#34"
         ],
         "subtitle": [
             "\"Mastica, mastica... Está más o menos, supongo...\""
@@ -2350,7 +2350,7 @@
     },
     "234": {
         "name": [
-            "Polaroid NLCH #35"
+            "Polaroid#35"
         ],
         "subtitle": [
             "\"¿Maestro? Por favor, no me molestes en un momento como este...\""

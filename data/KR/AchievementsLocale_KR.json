@@ -169,19 +169,6 @@
       "Description": "초고속으로 계속해서 달리기",
       "Pop Up Desc": "멈추지 말라고..."
     },
-    "DefenseMaxedOut": {
-      "Name": "아픈 건 싫으니까 방어력에 올인했습니다",
-      "Description": "방어력을 최대치까지 올렸다",
-      "Pop Up Desc": [
-        "\\fs[24]아픈 건 싫으니까",
-        "방어력에 올인했습니다"
-      ]
-    },
-    "MakeItBig": {
-      "Name": "착실하게 버는 건 귀찮잖아?",
-      "Description": "한 번에 큰돈을 벌었다!",
-      "Pop Up Desc": "착실하게 버는 건 귀찮잖아?"
-    },
     "YouAreBeingSummoned": {
       "Name": "부르고 있어요, ◉▽◉ 씨",
       "Description": "고대 생물을 발견!",

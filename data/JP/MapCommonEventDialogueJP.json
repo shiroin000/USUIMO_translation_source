@@ -1432,5 +1432,35 @@
       "廊下にある骨格模型は、お店で買ったものです。",
       "言うことを聞かなかった前の患者だなんて言って、人を怖がらせるのはやめなさい。"
     ]
+  },
+  "keyConfigScene": {
+    "title": "キー設定",
+    "hint": "項目をクリックしてから新しいキーを押すと変更できます。Z・X・Esc・F7 は変更できません",
+    "capture": "「%1」に割り当てるキーを押してください（Esc でキャンセル）",
+    "reserved": "このキーは設定できません",
+    "swapped": "「%1」とキーを入れ替えました",
+    "reset": "初期設定に戻す",
+    "resetDone": "キー設定を初期状態に戻しました",
+    "actions": {
+      "moveUp": "上に移動",
+      "moveLeft": "左に移動",
+      "moveDown": "下に移動",
+      "moveRight": "右に移動",
+      "senpo": "閃歩",
+      "runToggle": "歩き／走り切替",
+      "weaponSkill": "武器スキル",
+      "useItem": "アイテム使用",
+      "prevItem": "前のアイテム",
+      "nextItem": "次のアイテム",
+      "inventory": "アイテム",
+      "skills": "スキル",
+      "settings": "設定",
+      "goHome": "帰宅",
+      "textBox": "テキスト枠の黒背景",
+      "confirm": "決定／調べる",
+      "cancel": "キャンセル",
+      "escape": "設定／戻る",
+      "screenshot": "スクリーンショット"
+    }
   }
 }

@@ -217,14 +217,6 @@
     "정품 인증을 할 수 없는 경우, 게임을 구매한 플랫폼에서 최신 버전을 다시 다운로드해 설치해 주세요.",
     "업데이트 후에는 세이브 데이터를 직접 옮기거나, 게임의 클라우드 세이브 기능으로 진행 상황을 이어 갈 수 있습니다."
   ],
-  "outdatedVersionWarningForJapanPlatform": [
-    "게임의 메이저 버전이 업데이트되었습니다. 최신 버전은 ${}입니다.",
-    "메이저 버전 자동 업데이트 기능은 정품 인증을 완료한 로그인 사용자만 이용할 수 있습니다.",
-    "현재 사용 중인 게임은 DLsite 또는 FANZA에서 구매한 버전입니다.",
-    "이 플랫폼들은 현재 정품 인증을 지원하지 않기 때문에, 메이저 버전 자동 업데이트 기능을 이용할 수 없습니다.",
-    "구매한 플랫폼에서 최신 버전을 다시 다운로드해 설치해 주세요.",
-    "업데이트 후에는 세이브 데이터를 직접 옮기거나, 게임의 클라우드 세이브 기능으로 진행 상황을 이어 갈 수 있습니다."
-  ],
   "renameCharacter": [
     "방금 기억났다—",
     "그녀의 이름은..."
@@ -244,9 +236,6 @@
   "underwaterTreasuresCount": [
     "수중 유물 탐지"
   ],
-  "grassTreasuresCount": [
-    "풀숲 유물 탐지"
-  ],
   "guideHint": [
     "Ctrl+F로 검색창을 열 수 있습니다. 하단 버튼으로 문서 내용을 전환할 수 있습니다."
   ],
@@ -264,9 +253,6 @@
   },
   "ForgottenCatacombe": {
     "mapName": "망각의 카타콤베"
-  },
-  "MakaFushigiWonderland": {
-    "mapName": "마하불가사의의 나라"
   },
   "ForestofRuins": {
     "mapName": "유적의 숲"
@@ -295,25 +281,6 @@
   "Nibelungen": {
     "mapName": "니벨룽겐"
   },
-  "completionScanning": [
-    "로컬 파일을 확인하고 있습니다……"
-  ],
-  "completionDownloadPlan": [
-    "${}개의 파일(${})을 다운로드합니다."
-  ],
-  "completionNothingToDownload": [
-    "필요한 파일이 모두 갖춰져 있습니다. 업데이트를 마무리하고 있습니다……"
-  ],
-  "completionInstalling": [
-    "업데이트를 설치하고 있습니다……"
-  ],
-  "completionUpdateUnavailable": [
-    "현재 업데이트를 할 수 없습니다. 잠시 후 다시 시도해 주세요."
-  ],
-  "completionUpdateFailed": [
-    "업데이트를 완료하지 못했습니다: ${}",
-    "다시 업데이트하면, 부족한 부분부터 이어서 다운로드합니다."
-  ],
   "nonHardwareAccelerated": [
     "현재 게임이 내장 그래픽으로 실행 중입니다!",
     "전용 GPU가 있는 경우, 그래픽 설정에서 Game.exe를 지정하여",
@@ -344,76 +311,21 @@
   ],
   "memberMenu": {
     "firstTimeNotice": [
-      "여기서는 게임의 정품 인증을 할 수 있습니다.",
-      "로그인 버튼을 클릭하고,",
-      "게임을 구매한 플랫폼을 선택해 인증해 주세요.",
-      "인증이 완료되면, 메이저 업데이트 자동 업데이트 등의 기능을 이용할 수 있습니다.",
+      "이 소유권 인증 기능은 현재 실험 단계입니다.",
+      "여기서 Patreon 계정으로 로그인하거나,",
+      "Itch 계정을 연동하여 소유권을 인증할 수 있습니다.",
+      "유효한 구독 상태이거나 Itch에서 게임을 구매한 경우,",
+      "대규모 업데이트 자동 패치 등의 기능을 사용할 수 있습니다.",
       "",
-      "정품 인증은 오프라인 플레이에 영향을 주지 않습니다.",
-      "일반 패치 업데이트에도 로그인이나 인증은 필요하지 않습니다."
-    ],
-    "patreonVerificationInfo": [
-      "Patreon API의 기능상 제한으로 인해,",
-      "현재는 유효한 유료 멤버십을 가진 분만 인증할 수 있습니다.",
-      "Patreon Shop에서 이 게임을 구매하신 분은,",
-      "Patreon 개인 메시지로 연락해 itch.io 버전 교환 키를 받아 주세요.",
-      "키를 교환해 게임을 itch.io 계정에 추가하면,",
-      "itch.io를 통해 정품 인증을 할 수 있게 됩니다."
-    ],
-    "discordVerificationInfo": [
-      "Discord 정품 인증은 공식 서버에서",
-      "지정된 특별 역할을 가진 분만 이용할 수 있습니다.",
-      "인증이 완료되면, 정품을 소유한 플레이어 전용 표식으로",
-      "「onii-chan」 역할이 추가로 부여됩니다.",
-      "",
-      "현재 인증 대상인 특별 역할:"
+      "주의:",
+      "현재 인증은 Itch 또는 Patreon 구매자,",
+      "또는 유료 Patreon 구독자에게만 제공됩니다."
     ],
     "shortHint": " 클라우드 저장 및 대규모 업데이트 사용 가능",
     "waitingLogin": "로그인 완료 대기 중...",
-    "loginCanceled": "로그인을 취소했습니다.",
     "notLoggedIn": "로그인되지 않음",
     "RequestingLogin": "로그인 링크 요청 중...",
     "openingWindow": "Patreon 로그인 창 여는 중...",
-    "saikeyVerify": "Saikey로 구매 여부 확인",
-    "saikeyVerified": "Saikey 구매가 확인되었습니다. 메이저 업데이트를 이용할 수 있습니다.",
-    "saikeyNotOwned": "이 Saikey 계정은 게임을 소유하고 있지 않습니다.",
-    "saikeySessionInvalid": "원래 플랫폼으로 다시 로그인한 뒤 Saikey를 연동해 주세요.",
-    "saikeyConflict": "연동된 플랫폼 계정이 서로 달라 통합할 수 없습니다.",
-    "saikeySaveConflict": "클라우드 세이브 슬롯이 겹칩니다. 두 계정과 세이브 모두 보존되었습니다.",
-    "saikeyRetry": "Saikey를 선택해 구매 여부를 다시 확인해 주세요.",
-    "saikeyUnavailable": "Saikey 구매 여부를 확인하지 못했습니다. 다시 시도해 주세요.",
-    "saikeyWaiting": "브라우저에서 Saikey 인증을 완료해 주세요.",
-    "fansaikoVerify": "Fansaiko로 구매 여부 확인",
-    "buyGame": "게임 구매하기",
-    "itchVerify": "itch.io로 구매 여부 확인",
-    "fansaikoNotOwned": "이 Fansaiko 계정은 아직 게임을 구매하지 않았습니다.",
-    "fansaikoSessionInvalid": "원래 플랫폼으로 다시 로그인한 뒤 Fansaiko를 연동해 주세요.",
-    "fansaikoConflict": "연동된 플랫폼 계정이 서로 달라 통합할 수 없습니다.",
-    "fansaikoSaveConflict": "클라우드 세이브 슬롯이 겹칩니다. 두 계정과 세이브 모두 보존되었습니다.",
-    "fansaikoRetry": "Fansaiko를 선택해 구매 여부를 다시 확인해 주세요.",
-    "fansaikoUnavailable": "Fansaiko 구매 여부를 확인하지 못했습니다. 다시 시도해 주세요.",
-    "fansaikoWaiting": "브라우저에서 Fansaiko 인증을 완료해 주세요.",
-    "saveConflict": {
-      "title": "남길 클라우드 세이브 선택",
-      "intro": "이 두 계정은 하나로 통합되지만, 양쪽 모두 클라우드 세이브가 있어 한쪽만 남길 수 있습니다.\n다른 한쪽의 클라우드 세이브는 클라우드에서 삭제됩니다. 이 기기의 세이브 데이터에는 영향이 없습니다.",
-      "currentAccount": "현재 계정(%1)",
-      "otherAccount": "%1 계정",
-      "saveCount": "세이브 %1개",
-      "noSaves": "세이브 없음",
-      "day": "%1일째",
-      "playtime": "플레이 시간 %1",
-      "uploaded": "%1에 업로드",
-      "keepCurrent": "현재 계정의 세이브 남기기",
-      "keepOther": "%1 계정의 세이브 남기기",
-      "cancel": "취소",
-      "confirm": "「%1」의 클라우드 세이브를 남기시겠습니까?\n「%2」의 클라우드 세이브는 클라우드에서 삭제됩니다.",
-      "ok": "남기기",
-      "back": "돌아가기",
-      "done": "계정을 통합했습니다. 「%1」의 클라우드 세이브를 남겼습니다.",
-      "cancelled": "취소했습니다. 두 계정 모두 변경되지 않았습니다.",
-      "expired": "시간이 너무 많이 지났습니다. 다시 연동해 주세요.",
-      "failed": "통합을 완료하지 못했습니다. 다시 시도해 주세요."
-    },
     "chooseLoginMethod": "로그인할 플랫폼을 선택해 주세요",
     "openingWindowItch": "itch.io 로그인 창을 여는 중……",
     "cloudSave": "클라우드 저장 사용",
@@ -503,7 +415,6 @@
     "28": "망각의 카타콤베 상층",
     "37": "얕은 층 유적 미궁",
     "40": "개발 중 지역",
-    "44": "버려진 숲",
     "46": "개발 중 지역",
     "47": "유적의 숲",
     "48": "모험의 길: 기념비",
@@ -518,8 +429,6 @@
     "59": "개발 중 지역",
     "60": "개발 중 지역",
     "61": "개발 중 지역",
-    "62": "모험의 길: 숲속",
-    "67": "마하불가사의의 나라",
-    "73": "개발 중 지역: 폐허"
+    "62": "모험의 길: 숲속"
   }
 }

@@ -363,7 +363,7 @@
             "atrayendo a los intrusos a las profundidades de la oscuridad"
         ],
         "ability": [
-            "Mantén pulsado el botón derecho del ratón para lanzar \\is[95]"
+            "Mantén pulsado el botón derecho del ratón para lanzar Agujero Negro"
         ]
     },
     "27": {
@@ -391,7 +391,7 @@
             "y se dice que también desodoriza y desinfecta"
         ],
         "ability": [
-            "Mantén pulsado el botón izquierdo del ratón para lanzar \\is[82]"
+            "Mantén pulsado el botón izquierdo del ratón para lanzar Magia de Exterminio"
         ]
     },
     "30": {
@@ -558,8 +558,8 @@
             "Puede parecer un martillo de juguete, pero ¡recibir un golpe con él sigue doliendo!"
         ],
         "ability": [
-            "Cuanto menor sea tu Karma, más daño infligen tus ataques",
-            "Usarla para actos malignos provoca daño de retroceso al portador"
+            "Inflige daño de retroceso cuando se usa para malas acciones",
+            "Cuanto menor sea tu valor de Pecado, mayor será su daño"
         ]
     },
     "42": {
@@ -570,12 +570,13 @@
             "\"¡Recuerda esto, el Corte Torbellino se usa así! \""
         ],
         "description": [
-            "Una guadaña de mango corto, portada por un forastero, con un diseño temible y ",
-            "una voluntad interior. Usarla durante demasiado tiempo puede hacer que voces extrañas resuenen en tu mente"
+            "Una guadaña de mango corto, portada por un forastero,",
+            "con un diseño temible y una voluntad interior.",
+            "Si la usas demasiado tiempo, puede causar que voces extrañas resuenen en tu mente"
         ],
         "ability": [
-            "Tajo Vendaval rastrea automáticamente a los enemigos y regresa a la mano al lanzarlo",
-            "Atrapar el arma que regresa permite volver a lanzarla al instante con más daño"
+            "Regresa automáticamente a la mano tras ser lanzada y golpear",
+            "Al atrapar el arma que regresa, puedes lanzarla de nuevo"
         ]
     },
     "51": {
@@ -717,11 +718,8 @@
             "dura pero rebosante de vitalidad y aún en crecimiento"
         ],
         "ability": [
-            "Absorbe automáticamente la energía vital de los enemigos derrotados para restaurar la durabilidad del arma e impulsar su crecimiento",
-            "La durabilidad del arma puede superar el 100%, y el exceso contribuye a su crecimiento",
-            "Cada 1% de durabilidad excedente otorga 1 punto adicional de ataque físico",
-            "Cada 100% de durabilidad excedente aumenta la velocidad de ataque un 2%",
-            "Cada 100% de durabilidad excedente aumenta la velocidad de movimiento un 1%"
+            "Derrotar enemigos repara automáticamente la durabilidad del arma",
+            "El exceso de durabilidad otorga +1 ATK por cada 1% por encima del máximo"
         ]
     },
     "63": {
@@ -869,8 +867,8 @@
         ],
         "subtitle": "",
         "description": [
-            "Un arco mágico cubierto de hielo",
-            "También dispara flechas hechas de hielo"
+            "Un arco mágico cubierto de hielo. Dispara flechas de hielo",
+            "y puede congelar un área amplia con un disparo cargado"
         ],
         "ability": [
             "Las flechas tienen un 30% de probabilidad de infligir Congelación",
