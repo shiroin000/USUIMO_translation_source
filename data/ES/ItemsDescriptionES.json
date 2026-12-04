@@ -63,7 +63,7 @@
         "subtitle": "",
         "beIndependent": true,
         "description": [
-            "Sólo una moneda que vale 10 yenes",
+            "Solo una moneda que vale 10 yenes",
             "Pero... ¡no se puede comprar nada en absoluto!"
         ],
         "ability": ""
@@ -75,7 +75,7 @@
         "subtitle": "",
         "beIndependent": true,
         "description": [
-            "Sólo una moneda que vale 50 yenes",
+            "Solo una moneda que vale 50 yenes",
             "Aún parece que no sirve de nada... pero perderlo dolería igualmente"
         ],
         "ability": ""
@@ -87,7 +87,7 @@
         "subtitle": "",
         "beIndependent": true,
         "description": [
-            "Sólo una moneda que vale 100 yenes",
+            "Solo una moneda que vale 100 yenes",
             "Con un poco de suerte, podría ser suficiente para comprar ",
             "La leche de fresa favorita de \\str[120]"
         ],
@@ -100,7 +100,7 @@
         "subtitle": "",
         "beIndependent": true,
         "description": [
-            "Sólo una moneda que vale 500 yenes",
+            "Solo una moneda que vale 500 yenes",
             "Si entra en el gacha... tal vez, solo tal vez...",
             "¡Golpeará un objeto legendario...!"
         ],
@@ -154,7 +154,7 @@
             "Una gruesa pila de billetes de 5000 yenes",
             "A medida que las doncellas Bunny expanden rápidamente su comercio",
             "Los monstruos también han comenzado a robarles las carteras a los aventureros",
-            "sólo para experimentar eso que se llama 'compras' "
+            "solo para experimentar eso que se llama 'compras' "
         ],
         "ability": ""
     },
@@ -1000,7 +1000,7 @@
         "subtitle": "",
         "description": [
             "Un alimento extraño de origen desconocido, del que se dice que sabe sorprendentemente bueno",
-            "¡Su aroma atrae no sólo a los animales sino incluso a los monstruos!",
+            "¡Su aroma atrae no solo a los animales sino incluso a los monstruos!",
             "Manéjelo con cuidado: el aroma se desvanece rápidamente si no se almacena bien"
         ],
         "ability": [
@@ -1549,7 +1549,7 @@
     },
     "134": {
         "name": [
-            "Papardo del Pacífico"
+            "Paparda del Pacífico"
         ],
         "subtitle": "",
         "description": [
@@ -1809,7 +1809,7 @@
         ],
         "beIndependent": true,
         "subtitle": [
-            "\"Maestro... nya~ ¿Puedo conseguir algunas palmaditas en la cabeza??\""
+            "\"Maestro... nya~ ¿Puedo conseguir algunas palmaditas en la cabeza?\""
         ],
         "description": [
             "Un doujinshi que huele ligeramente a hierba gatera.",
@@ -2210,7 +2210,7 @@
             "Polaroid NLCH #24"
         ],
         "subtitle": [
-            "\"¿Sentiste el amor del conejito~♥\""
+            "\"¿Sentiste el amor del conejito~♥?\""
         ],
         "description": [
             "Fotografías que capturan la vida cotidiana de las niñas",
@@ -2249,7 +2249,7 @@
             "Polaroid NLCH #27"
         ],
         "subtitle": [
-            "\"Entrando sin llamar... ¿qué estás haciendo~♥\""
+            "\"Entrando sin llamar... ¿qué estás haciendo~♥?\""
         ],
         "description": [
             "Fotografías que capturan la vida cotidiana de las niñas",
@@ -4211,6 +4211,32 @@
             "Para ser una chica, estaba un poco demasiado desprevenida,",
             "quería decirle algo a \\str[120],",
             "pero la imagen que me ofreció sin darse cuenta me distrajo un poco."
+        ],
+        "ability": ""
+    },
+    "486": {
+        "name": [
+            "La maldición del demonio"
+        ],
+        "recallEventName": [
+            "¡Ah, de verdad mis bolas están brillando…!"
+        ],
+        "subtitle": [
+            "\\{\\c[2]《Ritual del contrato demoníaco: maldición absoluta al humano de corazón puro =",
+            "Desde hoy, tu vida es modo infierno》!!",
+            "Ya estás maldito— (Ciallo～(∠・ω< )⌒☆)"
+        ],
+        "ability": ""
+    },
+    "487": {
+        "name": [
+            "La comida casera de \\str[120]"
+        ],
+        "recallEventName": [
+            "¡La cena de esta noche déjamela a mí!"
+        ],
+        "subtitle": [
+            "\\{\"\\str[121], siéntate bien en la mesa y espera a que la comida esté lista\""
         ],
         "ability": ""
     },

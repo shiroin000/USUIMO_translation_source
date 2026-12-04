@@ -138,7 +138,7 @@
         ],
         "ability": [
             "Presiona Shift mientras está activo para entrar en sigilo",
-            "Reduce el rango de detección del monstruo en \\c[17]${1+$gameParty.leader().skillMasteryLevel(10)}\\c[108] tile",
+            "Reduce el rango de detección del monstruo en \\c[17]${1+$gameParty.leader().skillMasteryLevel(10)}\\c[108] casilla",
             "Reduce la tasa de aumento de alerta de \\str[120] durante el espionaje en \\c[17]${15+15*$gameParty.leader().skillMasteryLevel(10)}%\\c[0]"
         ]
     },

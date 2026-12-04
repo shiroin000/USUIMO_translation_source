@@ -77,12 +77,6 @@
         ],
         "description": [
             "¡Aplica quemaduras continuas a todas las unidades en el área!"
-        ],
-        "subtítulo": [
-            "\"¡Caliente, caliente, caliente, caliente!\""
-        ],
-        "descripción": [
-            "¡Aplica quema continua a todas las unidades dentro del alcance!"
         ]
     },
     "9": {
@@ -385,11 +379,6 @@
         "description": [
             "✦Satisfecha después de comer,",
             "¡\\str[120] se siente feliz!"
-        ],
-        "subtítulo": [],
-        "descripción": [
-            "✦Satisfecho después de comer",
-            "\\str[120] ¡se siente feliz!"
         ]
     },
     "42": {
@@ -411,26 +400,6 @@
                 "description": [
                     "Se apretó contra mí, ",
                     "como abrazar una almohada cálida."
-                ]
-            }
-        },
-        "subtítulo": [
-            "\\str[120] viendo la televisión"
-        ],
-        "descripción": [
-            ""
-        ],
-        "variantes": {
-            "0": {
-                "description": [
-                    "\\str[120] se acurruca como un gatito, ",
-                    "me mira furtivamente."
-                ]
-            },
-            "1": {
-                "description": [
-                    "Se apretó contra la mía, ",
-                    "como si estuviera sosteniendo una almohada cálida."
                 ]
             }
         }
