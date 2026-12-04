@@ -509,5 +509,9 @@
   "majorUpdateReloginHint": [
     "This update attempt has used up your login credentials, so you have been logged out automatically.",
     "Please log in and verify again before retrying the update."
+  ],
+  "majorUpdateLoginSpent": [
+    "The previous major update did not finish (for example, the game was closed during the download). That attempt used up your login credentials, so you have been logged out automatically.",
+    "Please log in and verify again, then start the update. Your save data is not affected."
   ]
 }

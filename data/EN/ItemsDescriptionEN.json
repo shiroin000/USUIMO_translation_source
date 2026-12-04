@@ -3739,11 +3739,12 @@
     ],
     "unlockCondition": [
       "Choose to go home early during hot weather",
-      "Choose to secretly shake the chilled \\ii[35] before giving it to \\str[120]"
+      "Choose to secretly shake the chilled \\ii[35] before giving it to \\str[120]",
+      "From the second time onward, this event has a 75% chance to trigger"
     ],
     "subtitle": [
-      "This seems to be a special cola with extra carbonation,",
-      "if I shake it a little…"
+      "As expected, the cola sprayed \\str[120] right in the face.",
+      "To get even, a fuming \\str[120] made me chug the rest—more than half the bottle."
     ],
     "ability": ""
   },
@@ -4103,14 +4104,27 @@
       "\"Um, \\str[121]…",
       "Can you really get excited even when you're this hurt...?\""
     ],
+    "unlockCondition": [
+      "Already obtained \\ia[149]",
+      "Triggers automatically when a serious injury forces you to return home"
+    ],
     "ability": ""
   },
   "473": {
     "name": [
       "Lewd Treatment I"
     ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "Unlocked the side event \\ii[472]",
+      "A serious injury forced you to return home the previous day",
+      "\\str[120] has experience with oral sex",
+      "Requires \\dMPFCstart[Receptiveness] of at least 10"
+    ],
     "subtitle": [
-      ""
+      "\"You still look like you're in pain, \\str[121].",
+      "Bandages alone won't heal you fast enough…",
+      "You'd rather have some 'special treatment,' wouldn't you, \\str[121]?♥\""
     ],
     "ability": ""
   },
@@ -4228,10 +4242,13 @@
     "recallEventName": [
       "Ah— it really is my balls that are glowing—"
     ],
+    "unlockCondition": [
+      "AKI cursed you for refusing to hand over \\ii[142]",
+      "The curse takes effect when you take a bath with \\str[120]"
+    ],
     "subtitle": [
-      "\\{\\c[2]《Demonic Contract Ritual: Purehearted Human’s Absolute Curse =",
-      "From Today, Your Life Is Hell Mode》!!",
-      "You’ve been cursed— (Ciallo～(∠・ω< )⌒☆)"
+      "\\{\"Ahwa, ahwahwahwahwah!",
+      "\\str[121]’s balls are getting even brighter!!?\""
     ],
     "ability": ""
   },
@@ -4244,6 +4261,20 @@
     ],
     "subtitle": [
       "\\{\"\\str[121], just sit nicely at the table and wait for the food to be ready!\""
+    ],
+    "ability": ""
+  },
+  "488": {
+    "name": [
+      "Drink Cola"
+    ],
+    "recallEventName": [
+      "Cold cola!? I want it! I want it!"
+    ],
+    "subtitle": [
+      "\\str[120] gulped down almost the whole big bottle of cola in one go…",
+      "I could see her belly swelling up.",
+      "I-is she really okay!?"
     ],
     "ability": ""
   },

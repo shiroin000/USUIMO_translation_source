@@ -133,6 +133,24 @@
       "Certified as a ZAKO for cheating!"
     ]
   },
+  "17": {
+    "name": [],
+    "subtitle": [
+      "\"Everything's gone dark...!\""
+    ],
+    "description": [
+      "Vision shrouded in darkness—you can only see your immediate surroundings!"
+    ]
+  },
+  "20": {
+    "name": [],
+    "subtitle": [
+      "\"The wounds that haven't healed yet still ache...\""
+    ],
+    "description": [
+      "Max HP reduced"
+    ]
+  },
   "28": {
     "name": [],
     "subtitle": [
@@ -673,6 +691,15 @@
       "You’ve been mercilessly taunted! Defense and luck greatly decreased!"
     ]
   },
+  "89": {
+    "name": [],
+    "subtitle": [
+      "\"Dragon power... flowing through my body...\""
+    ],
+    "description": [
+      "Defense and M.Defense greatly increased!"
+    ]
+  },
   "90": {
     "name": [],
     "subtitle": [
@@ -680,6 +707,16 @@
     ],
     "description": [
       "Being in the bush feels safe… HP auto-regenerates"
+    ]
+  },
+  "92": {
+    "name": [],
+    "subtitle": [
+      "\"It is watching you—\""
+    ],
+    "description": [
+      "Attack and movement speed increased!",
+      "Monsters notice you more easily, but may be terrified"
     ]
   },
   "93": {
@@ -690,6 +727,15 @@
     "description": [
       "Afflicted with ${$gameParty.leader().getStateCounter(93)} stacks of Waterlogged! ",
       "Movement Speed decreases with each stack! Instantly drowns at over 10 stacks!"
+    ]
+  },
+  "94": {
+    "name": [],
+    "subtitle": [
+      "\"Taking aim...\""
+    ],
+    "description": [
+      "Movement speed reduced while drawing the bow"
     ]
   },
   "96": {
@@ -792,6 +838,16 @@
       ""
     ]
   },
+  "119": {
+    "name": [],
+    "subtitle": [
+      "\"The core's mana crystal protects you\""
+    ],
+    "description": [
+      "Physical Defense increased",
+      "Reduced chance of being afflicted with Poison, Bleed, Lightning, Burning, or Frozen"
+    ]
+  },
   "122": {
     "name": [],
     "subtitle": [
@@ -808,6 +864,46 @@
     ],
     "description": [
       "All Hunter series equipment has been enhanced!"
+    ]
+  },
+  "126": {
+    "name": [],
+    "subtitle": [
+      "\"Crimson flames blaze along the blade\""
+    ],
+    "description": [
+      "Attacks have a chance to inflict Burning and deal additional magic damage",
+      "Slightly increases weapon durability consumption"
+    ]
+  },
+  "127": {
+    "name": [],
+    "subtitle": [
+      "\"Biting frost clings to the blade\""
+    ],
+    "description": [
+      "Attacks have a chance to inflict Freeze and deal additional magic damage",
+      "Slightly increases weapon durability consumption"
+    ]
+  },
+  "128": {
+    "name": [],
+    "subtitle": [
+      "\"Dancing lightning coils around the blade\""
+    ],
+    "description": [
+      "Attacks have a chance to inflict Lightning and deal additional magic damage",
+      "Slightly increases weapon durability consumption"
+    ]
+  },
+  "129": {
+    "name": [],
+    "subtitle": [
+      "\"Deadly venom seeps from the blade\""
+    ],
+    "description": [
+      "Attacks have a chance to inflict Poison and deal additional magic damage",
+      "Slightly increases weapon durability consumption"
     ]
   },
   "150": {
