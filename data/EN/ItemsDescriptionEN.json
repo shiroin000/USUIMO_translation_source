@@ -4278,6 +4278,19 @@
     ],
     "ability": ""
   },
+  "489": {
+    "name": [
+      "In Heat"
+    ],
+    "recallEventName": [
+      "Could it be the effect of the candy I gave \\str[120] earlier!?"
+    ],
+    "subtitle": [
+      "I'm starting to feel a little excited too...",
+      "Should I join \\str[120]...?"
+    ],
+    "ability": ""
+  },
   "500": {
     "name": [
       "Hidden Quest Guide"

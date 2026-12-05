@@ -289,6 +289,13 @@
       "",
       "Special roles currently eligible for verification:"
     ],
+    "discordNeedsOwnershipFirst": [
+      "Before linking your Discord account, you need to verify your ownership on another platform.",
+      "This account has no verification record yet.",
+      "",
+      "Please connect the platform where you purchased the game and complete verification,",
+      "then come back to link your Discord account."
+    ],
     "shortHint": " Can now enable cloud saves & major updates",
     "waitingLogin": "Waiting for login completion...",
     "loginCanceled": "Login canceled.",
