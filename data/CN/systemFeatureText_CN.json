@@ -224,9 +224,6 @@
   "grassTreasuresCount": [
     "侦查到草丛的遗物"
   ],
-  "guideHint": [
-    "按Ctrl+F可打开搜索栏、通过顶部的导航栏可切换页面与显示语言。"
-  ],
   "steamWishlist": [
     "我们的 Steam 商店页面已经上线啦！",
     "欢迎添加到心愿单支持我们！  (*´∀`)~♥",
@@ -269,6 +266,13 @@
       "",
       "请先关联购买游戏的平台并完成验证，",
       "之后再来绑定 Discord 账号。"
+    ],
+    "discordLoginNeedsOwnershipFirst": [
+      "Discord 本身不提供购买游戏的功能，",
+      "因此登录或绑定 Discord 账号，需要以其他平台的正版身份为前提。",
+      "",
+      "请先用购买游戏的平台账号登录并完成正版验证，",
+      "之后再绑定 Discord 账号。"
     ],
     "shortHint": "可启用云存档与大版本自动更新功能",
     "waitingLogin": "等待登录验证流程完成……",
@@ -460,7 +464,8 @@
     "mapName": "尼伯龍根"
   },
   "completionScanning": [
-    "正在校验本地文件……"
+    "正在逐个校验本地游戏文件，找出需要更新的部分。",
+    "文件较多，可能需要一些时间，请不要关闭游戏！"
   ],
   "completionDownloadPlan": [
     "需要下载 ${} 个文件，共 ${}。"
@@ -469,7 +474,22 @@
     "本地文件已经齐全，正在完成更新……"
   ],
   "completionInstalling": [
-    "正在安装更新……"
+    "正在安装更新，请不要关闭游戏……"
+  ],
+  "completionConnecting": [
+    "正在连接更新服务器……"
+  ],
+  "completionFetchingManifest": [
+    "正在获取新版本的文件清单……"
+  ],
+  "completionScanProgress": [
+    "正在校验本地文件 ${} / ${}"
+  ],
+  "completionInstallProgress": [
+    "正在安装更新 ${} / ${}"
+  ],
+  "completionRetrying": [
+    "网络不稳定，${} 秒后重试……"
   ],
   "completionUpdateUnavailable": [
     "暂时无法完成更新，请稍后再试。"

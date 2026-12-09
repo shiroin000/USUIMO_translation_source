@@ -224,9 +224,6 @@
   "grassTreasuresCount": [
     "偵查到草叢的遺物"
   ],
-  "guideHint": [
-    "按Ctrl+F可打開搜索欄、通過頂部的導航欄可切換頁面與顯示語言。"
-  ],
   "steamWishlist": [
     "我們的 Steam 商店頁面已經上線啦！",
     "歡迎添加到心願單支持我們！  (*´∀`)~♥",
@@ -269,6 +266,13 @@
       "",
       "請先關聯購買遊戲的平臺並完成驗證，",
       "之後再來綁定 Discord 賬號。"
+    ],
+    "discordLoginNeedsOwnershipFirst": [
+      "Discord 本身不提供購買遊戲的功能，",
+      "因此登錄或綁定 Discord 賬號，需要以其他平臺的正版身份為前提。",
+      "",
+      "請先用購買遊戲的平臺賬號登錄並完成正版驗證，",
+      "之後再綁定 Discord 賬號。"
     ],
     "shortHint": "可啟用雲存檔與大版本自動更新功能",
     "waitingLogin": "等待登錄驗證流程完成……",
@@ -460,7 +464,8 @@
     "mapName": "尼伯龍根"
   },
   "completionScanning": [
-    "正在校驗本機檔案……"
+    "正在逐一校驗本機遊戲檔案，找出需要更新的部分。",
+    "檔案較多，可能需要一些時間，請不要關閉遊戲！"
   ],
   "completionDownloadPlan": [
     "需要下載 ${} 個檔案，共 ${}。"
@@ -469,7 +474,22 @@
     "本機檔案已經齊全，正在完成更新……"
   ],
   "completionInstalling": [
-    "正在安裝更新……"
+    "正在安裝更新，請不要關閉遊戲……"
+  ],
+  "completionConnecting": [
+    "正在連線更新伺服器……"
+  ],
+  "completionFetchingManifest": [
+    "正在取得新版本的檔案清單……"
+  ],
+  "completionScanProgress": [
+    "正在校驗本機檔案 ${} / ${}"
+  ],
+  "completionInstallProgress": [
+    "正在安裝更新 ${} / ${}"
+  ],
+  "completionRetrying": [
+    "網路不穩定，${} 秒後重試……"
   ],
   "completionUpdateUnavailable": [
     "暫時無法完成更新，請稍後再試。"

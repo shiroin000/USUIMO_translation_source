@@ -3452,7 +3452,7 @@
   },
   "434": {
     "name": [
-      "Watching a Horror Movie"
+      "Comforting Each Other"
     ],
     "recallEventName": [
       "Watching a Horror Movie with \\str[120]"
@@ -4064,7 +4064,12 @@
       "Accidentally Walking in on \\str[120] Using the Toilet"
     ],
     "subtitle": [
-      ""
+      "\\{\"\\str[121]...?!",
+      "W-What are you peeking at—?! ",
+      "Get out right now!!\""
+    ],
+    "unlockCondition": [
+      "Tail \\str[120] and peep on her when she goes to the toilet"
     ],
     "ability": ""
   },
@@ -4132,8 +4137,16 @@
     "name": [
       "Lewd Treatment II"
     ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "Unlocked the lewd event \\ii[473]",
+      "Have enough stamina left after triggering \\ii[473]",
+      "\\str[120] has had sex before",
+      "Requires \\dMPFCstart[Receptiveness] of at least 12"
+    ],
     "subtitle": [
-      ""
+      "\"Since you like them so much, \\str[121],",
+      "this time I'll heal you properly with my chest first♪\""
     ],
     "ability": ""
   },
@@ -4149,6 +4162,21 @@
     ],
     "subtitle": [
       "\\c[10]\\{\"This promise must never be forgotten\""
+    ],
+    "ability": ""
+  },
+  "477": {
+    "name": [
+      "Midnight Visit II"
+    ],
+    "unlockCondition": [
+      "Have \\str[120] eat \\ii[31]",
+      "When you wake up in the middle of the night, choose to visit \\str[120]’s room",
+      "Remove everything \\str[120] is wearing from the waist down before she wakes up"
+    ],
+    "subtitle": [
+      "When she wakes up the next morning,",
+      "I wonder if \\str[120] will remember what was done to her…"
     ],
     "ability": ""
   },
@@ -4171,7 +4199,9 @@
       "Lewd Treatment III"
     ],
     "subtitle": [
-      ""
+      "\"You got hard so fast~ ",
+      "You really love this, don't you, \\str[121]♥",
+      "So~ top or bottom... which side does \\str[121] like better~?\""
     ],
     "ability": ""
   },
@@ -4285,9 +4315,41 @@
     "recallEventName": [
       "Could it be the effect of the candy I gave \\str[120] earlier!?"
     ],
+    "unlockCondition": [
+      "Have \\str[120] eat \\ii[30]",
+      "Imouto's urge to pee must reach a certain level"
+    ],
     "subtitle": [
       "I'm starting to feel a little excited too...",
       "Should I join \\str[120]...?"
+    ],
+    "ability": ""
+  },
+  "490": {
+    "name": [
+      "Midnight Visit I"
+    ],
+    "unlockCondition": [
+      "When you wake up in the middle of the night, choose to visit \\str[120]’s room"
+    ],
+    "subtitle": [
+      "\\str[120] is still fast asleep, with no sign of waking up...",
+      "Maybe I could do a little more while I have the chance?"
+    ],
+    "ability": ""
+  },
+  "491": {
+    "name": [
+      "Horror Videotape"
+    ],
+    "unlockCondition": [
+      "Requires completing at least one treatment",
+      "Watch TV with \\str[120] in the living room at least twice",
+      "Watch \\ii[188] with \\str[120] in the living room late at night (after 22:00)"
+    ],
+    "subtitle": [
+      "\\{\"Eeeeaaaaahhhhh",
+      "aaaaahhh—————————\""
     ],
     "ability": ""
   },

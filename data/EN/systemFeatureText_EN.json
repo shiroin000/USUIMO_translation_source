@@ -255,9 +255,6 @@
   "grassTreasuresCount": [
     "Detected treasures in the grass"
   ],
-  "guideHint": [
-    "Press Ctrl+F to open the search bar. Use the navigation bar at the top to switch pages and the display language."
-  ],
   "steamWishlist": [
     "Our Steam store page is finally live!",
     "Please add us to your wishlist and support us! (*´∀`)~♥",
@@ -295,6 +292,13 @@
       "",
       "Please connect the platform where you purchased the game and complete verification,",
       "then come back to link your Discord account."
+    ],
+    "discordLoginNeedsOwnershipFirst": [
+      "Discord itself does not sell the game,",
+      "so logging in with or linking a Discord account requires verified ownership on another platform.",
+      "",
+      "Please first log in with the account of the platform where you purchased the game and complete verification,",
+      "then link your Discord account."
     ],
     "shortHint": " Can now enable cloud saves & major updates",
     "waitingLogin": "Waiting for login completion...",
@@ -487,7 +491,8 @@
     "mapName": "Nibelungen"
   },
   "completionScanning": [
-    "Checking local game files..."
+    "Checking each local game file to find what needs updating.",
+    "With this many files it may take a while. Please don't close the game!"
   ],
   "completionDownloadPlan": [
     "${} files (${}) need to be downloaded."
@@ -496,7 +501,22 @@
     "All game files are already in place. Finishing the update..."
   ],
   "completionInstalling": [
-    "Installing the update..."
+    "Installing the update. Please don't close the game..."
+  ],
+  "completionConnecting": [
+    "Connecting to the update server..."
+  ],
+  "completionFetchingManifest": [
+    "Getting the file list for the new version..."
+  ],
+  "completionScanProgress": [
+    "Checking local files ${} / ${}"
+  ],
+  "completionInstallProgress": [
+    "Installing update ${} / ${}"
+  ],
+  "completionRetrying": [
+    "Connection unstable, retrying in ${} seconds..."
   ],
   "completionUpdateUnavailable": [
     "The update is not available right now. Please try again later."
