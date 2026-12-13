@@ -1,31 +1,4 @@
 {
-  "categories": {
-    "SLG": {
-      "Category Name": "和妹妹一起的回忆",
-      "New Scene Name": "",
-      "Trophy Description": "妹妹永远是最重要之人"
-    },
-    "RPG": {
-      "Category Name": "在深渊战斗的回忆",
-      "New Scene Name": "",
-      "Trophy Description": "战斗吧…战斗吧！"
-    },
-    "Gacha": {
-      "Category Name": "各种收集物的回忆",
-      "New Scene Name": "",
-      "Trophy Description": "听说集齐了所有的物品就能召唤——"
-    },
-    "Ryouri": {
-      "Category Name": "料理的回忆",
-      "New Scene Name": "",
-      "Trophy Description": "料理是带给人们幸福的东西"
-    },
-    "Hentai": {
-      "Category Name": "色色的回忆",
-      "New Scene Name": "",
-      "Trophy Description": "女孩子是由砂糖、香辛料和某些美好东西组成的"
-    }
-  },
   "achievements": {
     "WhereIsImouto": {
       "Name": "妹妹在哪里？",

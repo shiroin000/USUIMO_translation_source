@@ -912,14 +912,16 @@
       "The Devil"
     ],
     "subtitle": [
-      "\"Api kutukan yang tak pernah padam\""
+      "\"♫～Devil Beam, sinar panas membara～♫\""
     ],
     "description": [
       "Kartu sihir yang diisi dengan mantra",
       "Dirancang agar bahkan pemula pun mudah mengaktifkan efeknya"
     ],
     "ability": [
-      "Saat dipakai, menyalakan api neraka di lokasi yang ditentukan"
+      "Saat dipakai, menembakkan Devil Beam ke arah yang ditentukan",
+      "Devil Beam mengabaikan 85% ketahanan sihir target",
+      "Semakin lama sinar mengenai target, semakin besar damage yang dihasilkan"
     ]
   },
   "62": {

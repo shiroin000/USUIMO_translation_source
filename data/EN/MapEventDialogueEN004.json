@@ -374,6 +374,42 @@
       "\\nl< >\\{\"Geez— \\str[121],",
       "you went too far with the touching!\"",
       "\\w[150]\\^"
+    ],
+    "8": [
+      "A-Are you done yet...? This is so embarrassing..."
+    ],
+    "9": [
+      "Eek!? D-Don't just poke me out of nowhere..."
+    ],
+    "10": [
+      "Ugh... S-Stop flicking it with your finger..."
+    ],
+    "11": [
+      "Mmh...! Don't squeeze... so hard..."
+    ],
+    "12": [
+      "Uu... Being groped like this by \\str[121]... my head's spinning..."
+    ],
+    "13": [
+      "Whoa...! Stop pulling it down, it's gonna fall off...!"
+    ],
+    "14": [
+      "Wh-What...!? What are you doing all of a sudden..."
+    ],
+    "14.5": [
+      "Uwahh... \\str[121] even took my pants off..."
+    ],
+    "15": [
+      "W-Wait a second—! Not that, no way!"
+    ],
+    "16": [
+      "Uu... N-Not my panties..."
+    ],
+    "17": [
+      "Even my panties... ugh, stop staring at them like that..."
+    ],
+    "18": [
+      "No, no, no!! Definitely not my panties!"
     ]
   },
   "5": {
@@ -458,6 +494,26 @@
     "22": [
       "\\nl< >\"Uweh-eh-eh… \\str[121], \\w[150]",
       "you're getting way too into this…!?\"    \\w[180]\\^"
+    ],
+    "23": [
+      "\\nl< >\"Uuu… \\str[121]… \\w[60]",
+      "P-Please stop teasing me already…\""
+    ],
+    "24": [
+      "Take It Off",
+      "Stop"
+    ],
+    "25": [
+      "\"…Please, \\str[120].",
+      "Could you take your top off?\""
+    ],
+    "26": [
+      "\\nl< >\"Eh, ehh…!?  \\w[60]",
+      "…G-Geez, \\str[121]… Just the top, okay…?\"    \\w[120]\\^"
+    ],
+    "27": [
+      "\\nl< >\"…T-There. Happy now…?  \\w[90]",
+      "D-Don't stare so much…\"    \\w[150]\\^"
     ]
   },
   "6": {
@@ -2330,30 +2386,6 @@
     ],
     "28": [
       "\\str[120] looked a little flustered."
-    ]
-  },
-  "30": {
-    "0": [
-      "Mmm…not now…don't touch…"
-    ],
-    "1": [
-      "\\nl< >\"Jeez, don't touch me when my hair's still wet…\"",
-      "\\w[180]\\^"
-    ],
-    "2": [
-      "My hair got all messy again...",
-      "Hmm... what a strange feeling..",
-      "Ehehe...",
-      "Your hand's so warm, \\str[121]…",
-      null,
-      "\\str[121]…",
-      null,
-      "Meow..."
-    ],
-    "3": [
-      "\\nl< >\\{\"Geez— \\str[121],",
-      "you went too far with the touching!\"",
-      "\\w[150]\\^"
     ]
   },
   "34": {

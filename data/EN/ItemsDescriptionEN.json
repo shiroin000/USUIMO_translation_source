@@ -847,6 +847,23 @@
       "When used, summons a gacha machine"
     ]
   },
+  "61": {
+    "name": [
+      "The Devil"
+    ],
+    "subtitle": [
+      "\"♫～The Devil Beam's a scorching ray～♫\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, fires a Devil Beam in the chosen direction",
+      "The beam ignores 85% of the target's magic resistance",
+      "The longer the beam stays on target, the more damage it deals"
+    ]
+  },
   "62": {
     "name": [
       "The Tower"

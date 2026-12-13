@@ -1,31 +1,4 @@
 {
-  "categories": {
-    "SLG": {
-      "Category Name": "Memories with \\str[120]",
-      "New Scene Name": "",
-      "Trophy Description": "\\str[120] will always be the most important person"
-    },
-    "RPG": {
-      "Category Name": "Memories of Fighting in the Abyss",
-      "New Scene Name": "",
-      "Trophy Description": "Fight... keep fighting!"
-    },
-    "Gacha": {
-      "Category Name": "Memories of Various Collections",
-      "New Scene Name": "",
-      "Trophy Description": "It is said that if you collect everything, you can summon—"
-    },
-    "Ryouri": {
-      "Category Name": "Memories of Cooking",
-      "New Scene Name": "",
-      "Trophy Description": "Cooking is something that brings happiness to people"
-    },
-    "Hentai": {
-      "Category Name": "Memories of Hentai",
-      "New Scene Name": "",
-      "Trophy Description": "Sugar and spice~And everything nice~"
-    }
-  },
   "achievements": {
     "WhereIsImouto": {
       "Name": "Where Is Imouto",

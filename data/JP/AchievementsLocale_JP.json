@@ -1,31 +1,4 @@
 {
-  "categories": {
-    "SLG": {
-      "Category Name": "妹との思い出",
-      "New Scene Name": "",
-      "Trophy Description": "妹はいつだって一番大切な存在"
-    },
-    "RPG": {
-      "Category Name": "アビスで戦った思い出",
-      "New Scene Name": "",
-      "Trophy Description": "戦え…戦え！"
-    },
-    "Gacha": {
-      "Category Name": "さまざまな収集物の思い出",
-      "New Scene Name": "",
-      "Trophy Description": "すべてのアイテムを集めると召喚できるらしい——"
-    },
-    "Ryouri": {
-      "Category Name": "料理の思い出",
-      "New Scene Name": "",
-      "Trophy Description": "料理は人に幸せをもたらすもの"
-    },
-    "Hentai": {
-      "Category Name": "えっちな思い出",
-      "New Scene Name": "",
-      "Trophy Description": "女の子は砂糖とスパイスと素敵なものでできている"
-    }
-  },
   "achievements": {
     "WhereIsImouto": {
       "Name": "妹はどこだ？",
