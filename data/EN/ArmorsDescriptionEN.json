@@ -869,7 +869,8 @@
     ],
     "ability": [
       "Afterimages created by Senpo linger longer",
-      "Objects touched by them are frozen in place"
+      "Objects touched by them are frozen in place",
+      "When released, they take a hit of magic damage"
     ]
   },
   "62": {

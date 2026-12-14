@@ -1,4 +1,30 @@
 {
+  "beginnersGuide": {
+    "0": [
+      "\\str[120] is sound asleep",
+      "Try watching or gently touching her to check how she's doing"
+    ],
+    "1": [
+      "To switch actions, just right-click"
+    ],
+    "2": [
+      "But be careful not to wake \\str[120] up",
+      "When this wakefulness gauge is nearly full, she's about to wake up..."
+    ]
+  },
+  "AndroidBeginnersGuide": {
+    "0": [
+      "\\str[120] is sound asleep",
+      "Try watching or gently touching her to check how she's doing"
+    ],
+    "1": [
+      "To switch actions, just tap the Back button in the top-left corner"
+    ],
+    "2": [
+      "But be careful not to wake \\str[120] up",
+      "When this wakefulness gauge is nearly full, she's about to wake up..."
+    ]
+  },
   "Note": [
       "(This note is for the translator only and does not need to be translated.)", 
       "If you notice strange gaps appearing in each line of text, those are placeholders.",
@@ -115,6 +141,15 @@
     "5": [
       "\"...Ah, crap!",
       "It ended up being a weird sleeping pose after all...!\""
+    ]
+  },
+  "3": {
+    "0": [
+      "\\nl< >\"Nngh... mmh…\""
+    ],
+    "1": [
+      "\\str[120] seems to find this position uncomfortable...",
+      "Still half-asleep, she rolls over on her own."
     ]
   },
   "6": {
