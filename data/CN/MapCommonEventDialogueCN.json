@@ -124,7 +124,27 @@
     "traceControls": "拖拽浏览时间线 · 滚轮 / 双指捏合缩放时间线视图",
     "readMoreControls": "滚轮 / 上下滑动进行阅读",
     "viewEffectDescription": "查看效果描述",
-    "viewCompendiumDescription": "查看图鉴描述"
+    "viewCompendiumDescription": "查看图鉴描述",
+    "enemyCollection": "遭遇",
+    "enemyProgress": "已经登记：%1 / %2",
+    "enemyFilterMonster": "魔物",
+    "enemyFilterElite": "精英",
+    "enemyFilterBoss": "首领",
+    "enemyFilterNeutral": "中立",
+    "enemyEliteBadge": "精英",
+    "enemyBossBadge": "首领",
+    "enemyNeutralBadge": "中立",
+    "enemyKillCount": "已击败 %1 次",
+    "enemyLockedNotice": [
+      "数据缺失——",
+      "击败或遇见一次后即可解锁"
+    ],
+    "enemyActionIdle": "待机",
+    "enemyActionMove": "移动",
+    "enemyActionAttack": "攻击",
+    "enemyActionDeath": "死亡",
+    "enemyDrops": "可能掉落",
+    "enemyNoDrops": "无"
   },
   "magicCamera": {
     "record": "录制视频",
@@ -145,7 +165,8 @@
     "recallButton": [
       "事件回想",
       "还是算了",
-      "查看图鉴"
+      "查看图鉴",
+      "音乐鉴赏"
     ],
     "lockedVariation": "还没有解锁这个差分！",
     "lockedEntry": "该项目尚未实装，请等待后续更新",
@@ -1457,5 +1478,19 @@
       "escape": "设置／返回",
       "screenshot": "截屏"
     }
+  },
+  "musicRoomScene": {
+    "title": "音乐鉴赏",
+    "home": "家里",
+    "abyss": "深渊",
+    "collected": "已收集",
+    "idle": "没有在播放",
+    "idleHint": "选一张唱片放进唱机",
+    "firstHeard": "第一次听到：第%1天 %2:%3",
+    "timeUnknown": "第一次听到：未记录",
+    "modeSingle": "单曲循环",
+    "modeSequence": "顺序播放",
+    "modeShuffle": "随机播放",
+    "original": "本作原创"
   }
 }

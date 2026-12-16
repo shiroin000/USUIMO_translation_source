@@ -2,6 +2,17 @@
   "possibleDrops": [
     "Possible Drops"
   ],
+  "6": {
+    "objectName": [
+      "Sister of The Pure Church"
+    ],
+    "sentouryoku": [
+      "?????"
+    ],
+    "description": [
+      ""
+    ]
+  },
   "7": {
     "objectName": [
       "Bonfire"
@@ -731,10 +742,13 @@
   },
   "13": {
     "objectName": [
-      "Shione"
+      "Demonic Sister of The Fallen Church"
     ],
     "subtitle": [
       "Demonic Sister of The Fallen Church"
+    ],
+    "sentouryoku": [
+      "?????"
     ],
     "bossName": [
       "The Pride Demon"
@@ -881,6 +895,22 @@
       "it will flee the moment it senses danger..."
     ]
   },
+  "26": {
+    "objectName": [
+      "Sacabambaspis"
+    ],
+    "sentouryoku": [
+      "99"
+    ],
+    "description": [
+      "An ancient species that can't swim.",
+      "All it could do was drift aimlessly along ",
+      "the riverbed, at the mercy of the current.",
+      "Then one day, a blinding flash of fire ",
+      "erupted underwater. A moment later, it was ",
+      "on dry land, just as it had always dreamed."
+    ]
+  },
   "28": {
     "objectName": [
       "Giant Sacabambaspis"
@@ -895,7 +925,11 @@
       "999"
     ],
     "description": [
-      ""
+      "A crowned member of an ancient species.",
+      "It dwarfs the average Sacabambaspis.",
+      "Its sheer size once made it the mightiest ",
+      "River Lord of all time.",
+      "…Of course, it still can't swim."
     ]
   },
   "29": {
@@ -1003,7 +1037,13 @@
       "8600"
     ],
     "description": [
-      ""
+      "The mightiest River Lord of this age.",
+      "They say it was once much smaller. No one ",
+      "knows what made it grow to such a size.",
+      "Its eight tentacles mercilessly strangle ",
+      "any adventurer who strays into its domain.",
+      "Luckily, it sleeps on the riverbed by day, ",
+      "so most encounters pass without incident."
     ]
   },
   "41": {
@@ -1056,7 +1096,11 @@
       "6000"
     ],
     "description": [
-      ""
+      "No one knows when this demon sword first ",
+      "appeared on the Stone Monument.",
+      "It never stirs, as if sealed in the stone.",
+      "The moment the monument shatters, ",
+      "the sword awakens and goes berserk."
     ]
   },
   "47": {
@@ -1116,7 +1160,14 @@
       "???"
     ],
     "description": [
-      ""
+      "One day, a Maid Bunny turned up deep in ",
+      "the Forest of Ruins. She chanced upon a ",
+      "patch of rich soil and started growing ",
+      "carrots there in secret. Afraid someone ",
+      "would find out, she rigged the whole area ",
+      "with traps and contraptions.",
+      "Of course, that gave her away. One look ",
+      "and you knew she was hiding something."
     ]
   },
   "61": {
@@ -1321,7 +1372,14 @@
       "1600"
     ],
     "description": [
-      ""
+      "A Red Cub warped by the corrupting power ",
+      "of the Philosopher's Stone.",
+      "Hard to believe this grotesquely swollen ",
+      "creature is just a cub born too soon.",
+      "Brimming with more life than its body ",
+      "could hold, it grew layer upon layer of ",
+      "flesh until its skin split open.",
+      "The unending agony finally drove it mad."
     ]
   },
   "84": {
@@ -2099,7 +2157,13 @@
       "6000"
     ],
     "description": [
-      ""
+      "A creation of alchemy that lay dormant ",
+      "deep within the Excavation Site.",
+      "At first, the dig team took it for a ",
+      "simple pile of rocks. The moment they ",
+      "broke through to the passage beyond, ",
+      "it awoke and lunged at the adventurers ",
+      "as if guarding something precious…"
     ]
   }
 }

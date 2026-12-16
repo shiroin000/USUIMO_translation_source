@@ -78,13 +78,13 @@
     ],
     "subtitle": "",
     "description": [
-      "Parasitized by a Philosopher Stone, a weak creature was forcibly",
-      "infused with endless vitality, endlessly cycling between life and",
-      "death until madness took over. Even removed, this power remains"
+      "A frail creature, perhaps host to the Philosopher's Stone,",
+      "was forcibly infused with boundless vitality.",
+      "The endless cycle of death and regeneration drove it mad.",
+      "Even now, that crushing power lingers in this severed piece…"
     ],
     "ability": [
-      "Increases HP. Enhances HP recovery effects by 25%",
-      "Grants automatic regeneration when equipped"
+      "Boosts all HP recovery effects by 25%"
     ]
   },
   "7": {
@@ -98,7 +98,7 @@
       "vitality can even influence its bearer"
     ],
     "ability": [
-      "Increases HP. Enhances HP recovery effects by 20%"
+      "Boosts all HP recovery effects by 20%"
     ]
   },
   "8": {

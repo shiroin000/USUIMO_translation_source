@@ -124,7 +124,27 @@
     "traceControls": "ドラッグでタイムラインを移動 · ホイール / ピンチ操作でタイムラインを拡大・縮小",
     "readMoreControls": "ホイール / 上下スワイプで閲覧",
     "viewEffectDescription": "効果説明を見る",
-    "viewCompendiumDescription": "図鑑説明を見る"
+    "viewCompendiumDescription": "図鑑説明を見る",
+    "enemyCollection": "遭遇録",
+    "enemyProgress": "登録済み：%1 / %2",
+    "enemyFilterMonster": "魔物",
+    "enemyFilterElite": "エリート",
+    "enemyFilterBoss": "ボス",
+    "enemyFilterNeutral": "中立",
+    "enemyEliteBadge": "エリート",
+    "enemyBossBadge": "ボス",
+    "enemyNeutralBadge": "中立",
+    "enemyKillCount": "討伐数 %1",
+    "enemyLockedNotice": [
+      "データ欠損——",
+      "一度倒すか出会うと解放されます"
+    ],
+    "enemyActionIdle": "待機",
+    "enemyActionMove": "移動",
+    "enemyActionAttack": "攻撃",
+    "enemyActionDeath": "死亡",
+    "enemyDrops": "ドロップ",
+    "enemyNoDrops": "なし"
   },
   "magicCamera": {
     "record": "動画撮影",
@@ -145,7 +165,8 @@
     "recallButton": [
       "イベント回想",
       "やめておく",
-      "図鑑を見る"
+      "図鑑を見る",
+      "音楽鑑賞"
     ],
     "lockedVariation": "この差分はまだ解放されていません！",
     "lockedEntry": [
@@ -1464,5 +1485,19 @@
       "escape": "設定／戻る",
       "screenshot": "スクリーンショット"
     }
+  },
+  "musicRoomScene": {
+    "title": "音楽鑑賞",
+    "home": "家",
+    "abyss": "深淵",
+    "collected": "収集済み",
+    "idle": "再生していません",
+    "idleHint": "レコードを選んでください",
+    "firstHeard": "初めて聴いた日：%1日目 %2:%3",
+    "timeUnknown": "初めて聴いた日：記録なし",
+    "modeSingle": "1曲リピート",
+    "modeSequence": "順番に再生",
+    "modeShuffle": "シャッフル再生",
+    "original": "本作オリジナル"
   }
 }

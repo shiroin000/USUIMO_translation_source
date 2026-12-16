@@ -124,7 +124,27 @@
     "traceControls": "Drag to browse the timeline · Scroll / Pinch to zoom the timeline",
     "readMoreControls": "Scroll / Swipe up or down to read",
     "viewEffectDescription": "View Description",
-    "viewCompendiumDescription": "View Compendium Info"
+    "viewCompendiumDescription": "View Compendium Info",
+    "enemyCollection": "ENCOUNTER",
+    "enemyProgress": "Registered: %1 / %2",
+    "enemyFilterMonster": "Monsters",
+    "enemyFilterElite": "Elites",
+    "enemyFilterBoss": "Bosses",
+    "enemyFilterNeutral": "Neutral",
+    "enemyEliteBadge": "ELITE",
+    "enemyBossBadge": "BOSS",
+    "enemyNeutralBadge": "NEUTRAL",
+    "enemyKillCount": "Defeated ×%1",
+    "enemyLockedNotice": [
+      "Data Missing—",
+      "Defeat or encounter it once to unlock."
+    ],
+    "enemyActionIdle": "Idle",
+    "enemyActionMove": "Move",
+    "enemyActionAttack": "Attack",
+    "enemyActionDeath": "Death",
+    "enemyDrops": "Drops",
+    "enemyNoDrops": "None"
   },
   "magicCamera": {
     "record": "Record Video",
@@ -145,7 +165,8 @@
     "recallButton": [
       "Recall Event",
       "Never Mind",
-      "View Compendium"
+      "View Compendium",
+      "Music Room"
     ],
     "lockedVariation": "Haven't unlocked this variation yet!",
     "lockedEntry": [
@@ -1468,5 +1489,19 @@
       "escape": "Config / Back",
       "screenshot": "Screenshot"
     }
+  },
+  "musicRoomScene": {
+    "title": "Music Room",
+    "home": "Home",
+    "abyss": "Abyss",
+    "collected": "Collected",
+    "idle": "No record playing",
+    "idleHint": "Pick a record to play",
+    "firstHeard": "First heard: Day %1, %2:%3",
+    "timeUnknown": "First heard: not recorded",
+    "modeSingle": "Repeat One",
+    "modeSequence": "Play in Order",
+    "modeShuffle": "Shuffle",
+    "original": "Original Soundtrack"
   }
 }
