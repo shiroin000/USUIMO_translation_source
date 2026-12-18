@@ -44,7 +44,7 @@
     ]
   },
   "5": {
-    "name": [],
+    "name": "Poison",
     "subtitle": [
       "\"Poison has infected your body\""
     ],
@@ -53,7 +53,7 @@
     ]
   },
   "6": {
-    "name": [],
+    "name": "Bleed",
     "subtitle": [
       "\"The bleeding won't stop\""
     ],
@@ -62,7 +62,7 @@
     ]
   },
   "7": {
-    "name": [],
+    "name": "Lightning",
     "subtitle": [
       "\"Look, he got struck by lightning!\""
     ],
@@ -71,7 +71,7 @@
     ]
   },
   "8": {
-    "name": [],
+    "name": "Burning",
     "subtitle": [
       "\"Hot, hot, hot, hot—!\""
     ],
@@ -80,7 +80,7 @@
     ]
   },
   "9": {
-    "name": [],
+    "name": "Frozen",
     "subtitle": [
       "\"Turn into an ice pop!\""
     ],
@@ -88,14 +88,24 @@
       "Frozen solid!"
     ]
   },
+  "10": {
+    "name": "Fullness",
+    "subtitle": [],
+    "description": []
+  },
   "11": {
-    "name": [],
+    "name": "Stun",
     "subtitle": [
       "\"Dizzy and disoriented!\""
     ],
     "description": [
       "Unable to act!"
     ]
+  },
+  "12": {
+    "name": "Wet",
+    "subtitle": [],
+    "description": []
   },
   "13": {
     "name": [],
@@ -134,7 +144,7 @@
     ]
   },
   "17": {
-    "name": [],
+    "name": "Blind",
     "subtitle": [
       "\"Everything's gone dark...!\""
     ],

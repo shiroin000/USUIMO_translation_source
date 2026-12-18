@@ -144,7 +144,9 @@
     "enemyActionAttack": "攻击",
     "enemyActionDeath": "死亡",
     "enemyDrops": "可能掉落",
-    "enemyNoDrops": "无"
+    "enemyNoDrops": "无",
+    "enemyStateRate": "%1状态有效率 %2",
+    "enemyStateImmune": "免疫%1状态"
   },
   "magicCamera": {
     "record": "录制视频",

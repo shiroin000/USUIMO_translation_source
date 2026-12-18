@@ -144,7 +144,9 @@
     "enemyActionAttack": "Attack",
     "enemyActionDeath": "Death",
     "enemyDrops": "Drops",
-    "enemyNoDrops": "None"
+    "enemyNoDrops": "None",
+    "enemyStateRate": "%1 Rate %2",
+    "enemyStateImmune": "Immune to %1"
   },
   "magicCamera": {
     "record": "Record Video",

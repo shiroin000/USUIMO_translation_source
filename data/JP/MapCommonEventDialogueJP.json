@@ -144,7 +144,9 @@
     "enemyActionAttack": "攻撃",
     "enemyActionDeath": "死亡",
     "enemyDrops": "ドロップ",
-    "enemyNoDrops": "なし"
+    "enemyNoDrops": "なし",
+    "enemyStateRate": "%1有効度 %2",
+    "enemyStateImmune": "%1無効"
   },
   "magicCamera": {
     "record": "動画撮影",
