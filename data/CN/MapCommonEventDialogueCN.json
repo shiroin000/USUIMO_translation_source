@@ -39,7 +39,12 @@
     "PatchUpdate": "补丁版本更新",
     "ReadControls": "拖拽 / 滚轮阅读 · 悬停或按住箭头滚动",
     "NotProvided": "未提供",
-    "ClickToUpdate": "点击进行更新"
+    "ClickToUpdate": "点击进行更新",
+    "Collapsed": "已折叠",
+    "UncategorizedLog": "旧日志未分类，按原文逐条显示",
+    "CategoryNew": "新增内容",
+    "CategoryChanges": "修改优化",
+    "CategoryFixes": "BUG修复"
   },
   "languageScene": {
     "OfficialLanguages": "官方语言",
@@ -1459,6 +1464,14 @@
     "swapped": "已与「%1」互换按键",
     "reset": "恢复默认",
     "resetDone": "已恢复默认按键",
+    "tabKeyboard": "键盘",
+    "tabGamepad": "手柄",
+    "padHint": "选中按键后用左右键选择功能；%1、%2、%3、菜单键和两个摇杆不可修改",
+    "padEditing": "用左右键选择「%1」的功能，确定保存，取消放弃",
+    "padWillSwap": "（将与「%1」互换）",
+    "padNote": "%1／%2",
+    "cursorSpeed": "虚拟光标速度",
+    "cursorSpeedHint": "左右键或拖动滑条调整虚拟光标的移动速度",
     "actions": {
       "moveUp": "向上移动",
       "moveLeft": "向左移动",
@@ -1478,7 +1491,14 @@
       "confirm": "确定／调查",
       "cancel": "取消",
       "escape": "设置／返回",
-      "screenshot": "截屏"
+      "screenshot": "截屏",
+      "openConfig": "设置",
+      "move": "移动",
+      "attack": "攻击（推动方向）",
+      "specialAttack": "特殊攻击（按住）",
+      "virtualCursor": "虚拟光标",
+      "cursorClick": "光标点击",
+      "fastForward": "消息快进"
     }
   },
   "musicRoomScene": {
@@ -1494,5 +1514,100 @@
     "modeSequence": "顺序播放",
     "modeShuffle": "随机播放",
     "original": "本作原创"
+  },
+  "inputTutorial": {
+    "steps": {
+      "move": {
+        "keyboard": "按 {move} 移动",
+        "gamepad": "推动 {move} 移动",
+        "touch": "拖动 {move} 移动",
+        "sub": "按 {runToggle} 切换行走／奔跑",
+        "subTouch": "点击 {runToggle} 切换行走／奔跑"
+      },
+      "senpo": {
+        "text": "按 {senpo} 发动闪步",
+        "touch": "点击 {senpo} 发动闪步",
+        "sub": "闪步的冲刺效果会让你短暂处于无敌状态，可以用来躲避攻击",
+        "nudge": "按住 {move} 移动的同时按 {senpo} 才会冲出去",
+        "nudgeGamepad": "推着 {move} 移动的同时按 {senpo} 才会冲出去",
+        "nudgeTouch": "拖着 {move} 移动的同时点 {senpo} 才会冲出去"
+      },
+      "attack": {
+        "keyboard": "点击 {attack} 普通攻击",
+        "gamepad": "推动 {attack} 普通攻击",
+        "touch": "点击 {attack} 普通攻击",
+        "sub": "长按 {chargeAttack} 发动蓄力攻击",
+        "subGamepad": "按住 {specialAttack} 再推 {attack} 发动蓄力攻击"
+      },
+      "weapon": {
+        "text": "点击发光的栏位更换武器或装备",
+        "touch": "长按发光的栏位更换武器或装备",
+        "gamepad": "按 {virtualCursor} 呼出光标，移到栏位上按 {cursorClick}",
+        "sub": [
+          "\\str[121]可以同时装备最多1件武器和5件装备",
+          "合适的配装将会大大提升\\str[121]的战斗力！",
+          "鼠标悬停在装备上时也会显示对应的描述窗口",
+          "武器额外具有耐久度限制，当你使用武器造成伤害时会损耗耐久度",
+          "耐久度归零武器将自动破损消失"
+        ],
+        "subGamepad": [
+          "\\str[121]可以同时装备最多1件武器和5件装备",
+          "合适的配装将会大大提升\\str[121]的战斗力！",
+          "光标停在装备上时也会显示对应的描述窗口",
+          "武器额外具有耐久度限制，当你使用武器造成伤害时会损耗耐久度",
+          "耐久度归零武器将自动破损消失"
+        ],
+        "subTouch": [
+          "\\str[121]可以同时装备最多1件武器和5件装备",
+          "合适的配装将会大大提升\\str[121]的战斗力！",
+          "点一下装备也会显示对应的描述窗口",
+          "武器额外具有耐久度限制，当你使用武器造成伤害时会损耗耐久度",
+          "耐久度归零武器将自动破损消失"
+        ]
+      },
+      "items": {
+        "text": "按 {prevItem} {nextItem} 可以切换选择快捷道具轮盘中的道具",
+        "touch": "点击道具栏两侧的箭头可以切换选择快捷道具轮盘中的道具",
+        "sub": [
+          "按 {useItem} 立即使用选择的道具",
+          "你可以按 {inventory} 来打开物品栏来检查或使用道具",
+          "或者将道具登记进快捷道具轮盘中"
+        ],
+        "subTouch": [
+          "点击道具栏立即使用选择的道具",
+          "你可以点击左上角发光的「背包」按钮来打开物品栏检查或使用道具",
+          "或者将道具登记进快捷道具轮盘中"
+        ]
+      },
+      "home": {
+        "keyboard": "按 {goHome} 或点击发光的按钮召唤星之门",
+        "gamepad": "按 {goHome} 召唤星之门",
+        "touch": "点击发光的按钮召唤星之门",
+        "sub": [
+          "走进门里就能通过星之门内的法阵传送回家里",
+          "你也可以沿途返回直接走回家，不同时段回家将会触发不同的事件",
+          "被卡在墙里时也可以用星之门脱身"
+        ]
+      },
+      "goal": {
+        "text": "以找到制作\\ii[197]的材料为目标，自由地探索吧！",
+        "sub": "但为了不让\\str[120]担心，你最多只能活动到17:00"
+      }
+    },
+    "skip": {
+      "text": "长按跳过教程",
+      "keyboard": "长按 {skip} 跳过教程",
+      "gamepad": "长按 {skip} 跳过教程"
+    },
+    "unbound": "未分配"
+  },
+  "optionsScene": {
+    "general": "通用设置",
+    "sound": "系统音量",
+    "on": "开",
+    "off": "关",
+    "empty": "暂无设置项",
+    "hint": "拖动滑条快速调节 · 方向键选择与调节 · Q / E 切换分类",
+    "hintTouch": "拖动滑条快速调节 · 点击左侧按钮切换分类"
   }
 }

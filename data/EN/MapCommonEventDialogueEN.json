@@ -27,7 +27,12 @@
     "PatchUpdate": "Patch Update",
     "ReadControls": "Drag / Scroll Wheel to Read · Hover Over or Hold Arrows to Scroll",
     "NotProvided": "Not provided",
-    "ClickToUpdate": "Click to update"
+    "ClickToUpdate": "Click to update",
+    "Collapsed": "Collapsed",
+    "UncategorizedLog": "Older log (not categorized)",
+    "CategoryNew": "New Content",
+    "CategoryChanges": "Changes & Improvements",
+    "CategoryFixes": "Bug Fixes"
   },
   "languageScene": {
     "OfficialLanguages": "Official Languages",
@@ -1470,6 +1475,14 @@
     "swapped": "Swapped keys with \"%1\".",
     "reset": "Restore Defaults",
     "resetDone": "Default keys restored.",
+    "tabKeyboard": "Keyboard",
+    "tabGamepad": "Gamepad",
+    "padHint": "Select a button, then use Left/Right to choose its action. %1, %2, %3, Menu and both sticks cannot be changed.",
+    "padEditing": "Left/Right: choose the action for \"%1\"; Confirm to save, Cancel to discard",
+    "padWillSwap": " (swaps with \"%1\")",
+    "padNote": "%1 / %2",
+    "cursorSpeed": "Virtual Cursor Speed",
+    "cursorSpeedHint": "Left/Right or drag the slider to adjust how fast the virtual cursor moves.",
     "actions": {
       "moveUp": "Move Up",
       "moveLeft": "Move Left",
@@ -1489,7 +1502,14 @@
       "confirm": "Confirm / Check",
       "cancel": "Cancel",
       "escape": "Config / Back",
-      "screenshot": "Screenshot"
+      "screenshot": "Screenshot",
+      "openConfig": "Config",
+      "move": "Move",
+      "attack": "Attack (tilt)",
+      "specialAttack": "Special Attack (hold)",
+      "virtualCursor": "Virtual Cursor",
+      "cursorClick": "Cursor Click",
+      "fastForward": "Fast-Forward Text"
     }
   },
   "musicRoomScene": {
@@ -1505,5 +1525,101 @@
     "modeSequence": "Play in Order",
     "modeShuffle": "Shuffle",
     "original": "Original Soundtrack"
+  },
+  "inputTutorial": {
+    "steps": {
+      "move": {
+        "keyboard": "Press {move} to move",
+        "gamepad": "Tilt {move} to move",
+        "touch": "Drag {move} to move",
+        "sub": "Press {runToggle} to switch between walking and running",
+        "subTouch": "Tap {runToggle} to switch between walking and running"
+      },
+      "senpo": {
+        "text": "Press {senpo} to use Senpo",
+        "touch": "Tap {senpo} to use Senpo",
+        "sub": "The Senpo dash makes you briefly invincible, so you can use it to dodge attacks.",
+        "nudge": "Press {senpo} while moving with {move} to dash forward",
+        "nudgeGamepad": "Press {senpo} while tilting {move} to dash forward",
+        "nudgeTouch": "Tap {senpo} while dragging {move} to dash forward"
+      },
+      "attack": {
+        "keyboard": "Click {attack} for a normal attack",
+        "gamepad": "Tilt {attack} for a normal attack",
+        "touch": "Tap {attack} for a normal attack",
+        "sub": "Hold {chargeAttack} for a charged attack",
+        "subGamepad": "Hold {specialAttack} and tilt {attack} for a charged attack"
+      },
+      "weapon": {
+        "text": "Click a glowing slot to change your weapon or equipment",
+        "touch": "Press and hold a glowing slot to change your weapon or equipment",
+        "gamepad": "Press {virtualCursor} for the cursor, then {cursorClick} on a slot",
+        "sub": [
+          "\\str[121] can equip 1 weapon and up to 5 pieces of equipment at once",
+          "A good loadout will greatly boost \\str[121]'s combat power!",
+          "Hover the mouse over a piece of equipment to see its description",
+          "Weapons also have durability, which wears down whenever they deal damage",
+          "When durability reaches zero, the weapon breaks and disappears"
+        ],
+        "subGamepad": [
+          "\\str[121] can equip 1 weapon and up to 5 pieces of equipment at once",
+          "A good loadout will greatly boost \\str[121]'s combat power!",
+          "Move the cursor over a piece of equipment to see its description",
+          "Weapons also have durability, which wears down whenever they deal damage",
+          "When durability reaches zero, the weapon breaks and disappears"
+        ],
+        "subTouch": [
+          "\\str[121] can equip 1 weapon and up to 5 pieces of equipment at once",
+          "A good loadout will greatly boost \\str[121]'s combat power!",
+          "Tap a piece of equipment to see its description",
+          "Weapons also have durability, which wears down whenever they deal damage",
+          "When durability reaches zero, the weapon breaks and disappears"
+        ]
+      },
+      "items": {
+        "text": "Press {prevItem} {nextItem} to switch items in the quick item wheel",
+        "touch": "Tap the arrows beside the item bar to switch items in the quick item wheel",
+        "sub": [
+          "Press {useItem} to use the selected item right away",
+          "You can press {inventory} to open your inventory to check or use items",
+          "or to register items to the quick item wheel"
+        ],
+        "subTouch": [
+          "Tap the item bar to use the selected item right away",
+          "You can tap the glowing ITEM button at the top left to open your inventory to check or use items",
+          "or to register items to the quick item wheel"
+        ]
+      },
+      "home": {
+        "keyboard": "Press {goHome} or click the glowing button to summon the Star Door",
+        "gamepad": "Press {goHome} to summon the Star Door",
+        "touch": "Tap the glowing button to summon the Star Door",
+        "sub": [
+          "Walk through the door and the magic circle inside the Star Door will teleport you home",
+          "You can also walk back home the way you came.",
+          "Coming home at different times of day triggers different events",
+          "The Star Door can also free you if you get stuck in a wall"
+        ]
+      },
+      "goal": {
+        "text": "Explore freely and find the materials to make \\ii[197]!",
+        "sub": "But so that \\str[120] won't worry, you can only stay out until 17:00"
+      }
+    },
+    "skip": {
+      "text": "Hold to skip the tutorial",
+      "keyboard": "Hold {skip} to skip the tutorial",
+      "gamepad": "Hold {skip} to skip the tutorial"
+    },
+    "unbound": "Unassigned"
+  },
+  "optionsScene": {
+    "general": "General",
+    "sound": "Audio",
+    "on": "On",
+    "off": "Off",
+    "empty": "No settings here yet",
+    "hint": "Drag a slider to adjust · Arrow keys select and adjust · Q / E switch category",
+    "hintTouch": "Drag a slider to adjust · Tap the buttons on the left to switch category"
   }
 }
