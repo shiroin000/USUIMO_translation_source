@@ -52,7 +52,7 @@
         "subtitle": "",
         "description": [
             "Varios restos, inútiles",
-            "¿Por qué habré cogido esto?"
+            "¿Por qué habré tomado esto?"
         ],
         "ability": ""
     },
@@ -575,7 +575,7 @@
         ],
         "quickTip": {
             "1": [
-                "Si lo metes en la nevera o se lo das a beber a \\str[120], puede que te lleves una pequeña sorpresa"
+                "Si lo metes en el refrigerador o se lo das a beber a \\str[120], puede que te lleves una pequeña sorpresa"
             ]
         }
     },
@@ -2426,7 +2426,7 @@
     },
     "241": {
         "name": [
-            "Tarta de manzana"
+            "Pastel de manzana"
         ],
         "subtitle": [
             ""
@@ -3995,7 +3995,7 @@
             "Jugar a videojuegos"
         ],
         "recallEventName": [
-            "En la habitación de Imouto, usando el ordenador de Imouto, hacerle cosas indecentes a Imouto"
+            "En la habitación de Imouto, usando la computadora de Imouto, hacerle cosas indecentes a Imouto"
         ],
         "unlockCondition": [
             "Ya has obtenido \\ii[15]",

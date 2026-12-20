@@ -11,7 +11,7 @@
             "Pop Up Desc": "¡Es mi querida Imouto!"
         },
         "JoyStation V": {
-            "Name": "¡He conseguido una consola!",
+            "Name": "¡He conseguido una consola de videojuegos!",
             "Description": "¡Ahora puedo jugar a videojuegos con \\str[120]!",
             "Pop Up Desc": [
                 "\\fs[18]Esto puede ser un juego,",
@@ -38,7 +38,7 @@
         },
         "CanYouSendMe50K": {
             "Name": "¿Me puedes enviar 50.000?",
-            "Description": "¡Le di a Imouto más de 50.000 de paga de una vez!",
+            "Description": "¡Le diste a Imouto más de 50.000 de mesada de una vez!",
             "Pop Up Desc": "¿Me puedes enviar 50.000?"
         },
         "ShinkonSantaku": {
@@ -68,7 +68,7 @@
             ]
         },
         "TransportedToIsekai": {
-            "Name": "¿Transportado a otro mundo?",
+            "Name": "¿Transportado a un Isekai?",
             "Description": "Me atropelló sin piedad un camión...",
             "Pop Up Desc": "\\fs[20]¿¡Magia de reencarnación isekai!?"
         },
@@ -162,7 +162,7 @@
             ]
         },
         "YouAreBeingSummoned": {
-            "Name": "Te están invocando, ◉▽◉",
+            "Name": "¡Te están invocando, ◉▽◉!",
             "Description": "¡Criatura antigua descubierta!",
             "Pop Up Desc": "\\fs[18]¡Te están invocando, ◉▽◉!"
         },
@@ -178,7 +178,7 @@
         },
         "ErogameWithImouto": {
             "Name": "Siscon sin remedio",
-            "Description": "En la habitación de Imouto, usando su ordenador, hacerle cosas indecentes a Imouto",
+            "Description": "En la habitación de Imouto, usando su computadora, hacerle cosas indecentes a Imouto",
             "Pop Up Desc": "¿Jugar a juegos con Imouto?"
         },
         "Milkeddry": {
