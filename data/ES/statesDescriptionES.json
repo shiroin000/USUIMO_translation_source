@@ -44,7 +44,7 @@
         ]
     },
     "5": {
-        "name": [],
+        "name": "Veneno",
         "subtitle": [
             "\"El veneno ha infectado tu cuerpo\""
         ],
@@ -53,7 +53,7 @@
         ]
     },
     "6": {
-        "name": [],
+        "name": "Sangrado",
         "subtitle": [
             "\"El sangrado no se detiene\""
         ],
@@ -62,7 +62,7 @@
         ]
     },
     "7": {
-        "name": [],
+        "name": "Rayo",
         "subtitle": [
             "\"¡Mira, le cayó un rayo!\""
         ],
@@ -71,7 +71,7 @@
         ]
     },
     "8": {
-        "name": [],
+        "name": "Quemadura",
         "subtitle": [
             "«¡Arde, arde, arde, arde—!»"
         ],
@@ -80,7 +80,7 @@
         ]
     },
     "9": {
-        "name": [],
+        "name": "Congelación",
         "subtitle": [
             "\"¡Conviértete en una paleta de hielo!\""
         ],
@@ -88,14 +88,24 @@
             "¡Congelado!"
         ]
     },
+    "10": {
+        "name": "Saciedad",
+        "subtitle": [],
+        "description": []
+    },
     "11": {
-        "name": [],
+        "name": "Aturdimiento",
         "subtitle": [
             "\"¡Mareado y desorientado!\""
         ],
         "description": [
             "¡Incapaz de actuar!"
         ]
+    },
+    "12": {
+        "name": "Mojado",
+        "subtitle": [],
+        "description": []
     },
     "13": {
         "name": [],
@@ -131,6 +141,24 @@
         ],
         "description": [
             "¡Certificada como ZAKO por hacer trampa!"
+        ]
+    },
+    "17": {
+        "name": "Ceguera",
+        "subtitle": [
+            "\"¡Todo se ha vuelto oscuro...!\""
+        ],
+        "description": [
+            "¡La visión envuelta en oscuridad: solo puedes ver lo que te rodea de inmediato!"
+        ]
+    },
+    "20": {
+        "name": [],
+        "subtitle": [
+            "\"Las heridas que aún no se han curado todavía duelen...\""
+        ],
+        "description": [
+            "HP máximo reducido"
         ]
     },
     "28": {
@@ -673,6 +701,15 @@
             "¡Te han provocado sin piedad! ¡Tu defensa y suerte han disminuido considerablemente!"
         ]
     },
+    "89": {
+        "name": [],
+        "subtitle": [
+            "\"El poder del dragón... fluye por mi cuerpo...\""
+        ],
+        "description": [
+            "¡Defensa y Defensa Mágica aumentadas enormemente!"
+        ]
+    },
     "90": {
         "name": [],
         "subtitle": [
@@ -680,6 +717,16 @@
         ],
         "description": [
             "Estar en el arbusto se siente seguro... Los puntos de vida se regeneran automáticamente"
+        ]
+    },
+    "92": {
+        "name": [],
+        "subtitle": [
+            "\"Te está observando—\""
+        ],
+        "description": [
+            "¡Ataque y velocidad de movimiento aumentados!",
+            "Los monstruos te detectan con más facilidad, pero pueden quedar aterrorizados"
         ]
     },
     "93": {
@@ -690,6 +737,15 @@
         "description": [
             "¡Afectado por ${$gameParty.leader().getStateCounter(93)} acumulaciones de Empapado! ",
             "¡La velocidad de movimiento disminuye con cada acumulación! ¡Se ahoga al superar 10 acumulaciones!"
+        ]
+    },
+    "94": {
+        "name": [],
+        "subtitle": [
+            "\"Apuntando...\""
+        ],
+        "description": [
+            "Velocidad de movimiento reducida mientras tiendes el arco"
         ]
     },
     "96": {
@@ -828,6 +884,16 @@
             ""
         ]
     },
+    "119": {
+        "name": [],
+        "subtitle": [
+            "\"El cristal de maná del núcleo te protege\""
+        ],
+        "description": [
+            "Aumenta la Defensa física",
+            "Reduce la probabilidad de sufrir Veneno, Sangrado, Rayo, Quemadura o Congelación"
+        ]
+    },
     "122": {
         "name": [],
         "subtitle": [
@@ -844,6 +910,46 @@
         ],
         "description": [
             "¡Se ha mejorado todo el equipo de la serie Cazador!"
+        ]
+    },
+    "126": {
+        "name": [],
+        "subtitle": [
+            "\"Llamas carmesí arden a lo largo de la hoja\""
+        ],
+        "description": [
+            "Los ataques tienen una probabilidad de infligir Quemadura y causar daño mágico adicional",
+            "Aumenta ligeramente el consumo de durabilidad del arma"
+        ]
+    },
+    "127": {
+        "name": [],
+        "subtitle": [
+            "\"Una escarcha mordaz se aferra a la hoja\""
+        ],
+        "description": [
+            "Los ataques tienen una probabilidad de infligir Congelación y causar daño mágico adicional",
+            "Aumenta ligeramente el consumo de durabilidad del arma"
+        ]
+    },
+    "128": {
+        "name": [],
+        "subtitle": [
+            "\"Un rayo danzante serpentea alrededor de la hoja\""
+        ],
+        "description": [
+            "Los ataques tienen una probabilidad de infligir Rayo y causar daño mágico adicional",
+            "Aumenta ligeramente el consumo de durabilidad del arma"
+        ]
+    },
+    "129": {
+        "name": [],
+        "subtitle": [
+            "\"Un veneno mortal se filtra de la hoja\""
+        ],
+        "description": [
+            "Los ataques tienen una probabilidad de infligir Veneno y causar daño mágico adicional",
+            "Aumenta ligeramente el consumo de durabilidad del arma"
         ]
     },
     "150": {

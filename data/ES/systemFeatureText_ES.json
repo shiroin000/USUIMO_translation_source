@@ -252,9 +252,6 @@
     "grassTreasuresCount": [
         "Tesoros detectados en la hierba"
     ],
-    "guideHint": [
-        "Pulsa Ctrl+F para abrir la barra de búsqueda. Usa la barra de navegación de arriba para cambiar de página y el idioma de visualización."
-    ],
     "steamWishlist": [
         "¡Nuestra página de la tienda de Steam finalmente está activa!",
         "¡Por favor, agréganos a tu lista de deseos y apóyanos! (*´∀`)~♥",
@@ -354,6 +351,20 @@
             "Código de error: ${}",
             "Cierra la sesión en la pantalla de inicio de sesión (omite este paso si ya aparece como desconectado), vuelve a iniciar sesión para verificarte y ejecuta la actualización.",
             "Si sigue fallando, envía esta captura a nuestro servidor de Discord para recibir ayuda."
+        ],
+        "discordLoginNeedsOwnershipFirst": [
+            "Discord no vende el juego en sí,",
+            "así que iniciar sesión o vincular una cuenta de Discord requiere haber verificado antes la propiedad en otra plataforma.",
+            "",
+            "Primero inicia sesión con la cuenta de la plataforma donde compraste el juego y completa la verificación;",
+            "después, vincula tu cuenta de Discord."
+        ],
+        "discordNeedsOwnershipFirst": [
+            "Antes de vincular tu cuenta de Discord, debes verificar tu propiedad en otra plataforma.",
+            "Esta cuenta aún no tiene ningún registro de verificación.",
+            "",
+            "Conecta la plataforma donde compraste el juego y completa la verificación;",
+            "luego vuelve para vincular tu cuenta de Discord."
         ]
     },
     "cloudSave": {
@@ -477,7 +488,8 @@
         "mapName": "Nibelungos"
     },
     "completionScanning": [
-        "Comprobando los archivos locales del juego..."
+        "Comprobando cada archivo local del juego para ver qué necesita actualizarse.",
+        "¡Con tantos archivos puede tardar un poco! Procura no cerrar el juego."
     ],
     "completionDownloadPlan": [
         "Es necesario descargar ${} archivos (${})."
@@ -486,7 +498,7 @@
         "Todos los archivos del juego ya están en su sitio. Finalizando la actualización..."
     ],
     "completionInstalling": [
-        "Instalando la actualización..."
+        "Instalando la actualización. No cierres el juego..."
     ],
     "completionUpdateUnavailable": [
         "La actualización no está disponible ahora mismo. Inténtalo de nuevo más tarde."
@@ -515,5 +527,24 @@
     "majorUpdateReloginHint": [
         "Este intento de actualización ha consumido tus credenciales de inicio de sesión, así que se ha cerrado la sesión automáticamente.",
         "Vuelve a iniciar sesión y verifícate antes de reintentar la actualización."
+    ],
+    "completionConnecting": [
+        "Conectando con el servidor de actualizaciones..."
+    ],
+    "completionFetchingManifest": [
+        "Obteniendo la lista de archivos de la nueva versión..."
+    ],
+    "completionInstallProgress": [
+        "Instalando actualización ${} / ${}"
+    ],
+    "completionRetrying": [
+        "Conexión inestable; reintentando en ${} segundos..."
+    ],
+    "completionScanProgress": [
+        "Comprobando archivos locales ${} / ${}"
+    ],
+    "majorUpdateLoginSpent": [
+        "La actualización mayor anterior no llegó a completarse (por ejemplo, el juego se cerró durante la descarga). Ese intento consumió tus credenciales de inicio de sesión, así que se ha cerrado la sesión automáticamente.",
+        "Vuelve a iniciar sesión y verifícate de nuevo; después, inicia la actualización. Tus datos de guardado no se verán afectados."
     ]
 }

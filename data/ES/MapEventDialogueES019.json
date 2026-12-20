@@ -133,6 +133,15 @@
             "¡Al final acabó en una postura aún más rara...!\""
         ]
     },
+    "3": {
+        "0": [
+            "\\nl< >\"Nngh... mmh…\""
+        ],
+        "1": [
+            "\\str[120] parece estar incómoda en esta postura...",
+            "Aún medio dormida, se da la vuelta por su cuenta."
+        ]
+    },
     "6": {
         "0": [
             "La cara de \\str[120] está roja de una forma nada normal,",
@@ -683,6 +692,32 @@
             "mi mente acalorada finalmente se enfría.",
             "Definitivamente estaba yendo demasiado rápido recién.",
             "Dejaré... esto hasta aquí por ahora."
+        ]
+    },
+    "beginnersGuide": {
+        "0": [
+            "\\str[120] está profundamente dormida",
+            "Intenta observarla o tocarla suavemente para ver cómo está"
+        ],
+        "1": [
+            "Para cambiar de acción, solo haz clic derecho"
+        ],
+        "2": [
+            "Pero ten cuidado de no despertar a \\str[120]",
+            "Cuando este medidor de vigilia esté casi lleno, estará a punto de despertarse..."
+        ]
+    },
+    "AndroidBeginnersGuide": {
+        "0": [
+            "\\str[120] está profundamente dormida",
+            "Intenta observarla o tocarla suavemente para ver cómo está"
+        ],
+        "1": [
+            "Para cambiar de acción, solo toca el botón Atrás de la esquina superior izquierda"
+        ],
+        "2": [
+            "Pero ten cuidado de no despertar a \\str[120]",
+            "Cuando este medidor de vigilia esté casi lleno, estará a punto de despertarse..."
         ]
     },
     "Note": [

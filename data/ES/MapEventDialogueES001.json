@@ -1,4 +1,15 @@
 {
+    "6": {
+        "objectName": [
+            "Hermana de la Iglesia Inmaculada"
+        ],
+        "sentouryoku": [
+            "?????"
+        ],
+        "description": [
+            ""
+        ]
+    },
     "7": {
         "1": [
             "Encontré una hoguera...",
@@ -728,7 +739,7 @@
     },
     "13": {
         "objectName": [
-            "Shione"
+            "Hermana Demoníaca de la Iglesia Caída"
         ],
         "subtitle": [
             "Hermana Demoníaca de la Iglesia Caída"
@@ -736,7 +747,10 @@
         "bossName": [
             "El Demonio del Orgullo"
         ],
-        "garble": true
+        "garble": true,
+        "sentouryoku": [
+            "?????"
+        ]
     },
     "14": {
         "objectName": [
@@ -803,8 +817,8 @@
             "400"
         ],
         "description": [
-            "Un gato negro congelado a partir de la sombra. ",
-            "Siempre camina con una pata levantada en alto. ",
+            "Una criatura de sombra cuyo nombre no puede ",
+            "pronunciarse. Camina contoneándose, con las patas en alto. ",
             "Parece un poco ridículo, pero si llega a mirarte ",
             "fijamente, apártate: en cuanto esos ojos se abren ",
             "de par en par, un rayo abrasador te alcanza."
@@ -878,6 +892,22 @@
             "huirá en el momento en que sienta peligro..."
         ]
     },
+    "26": {
+        "objectName": [
+            "Sacabambaspis"
+        ],
+        "sentouryoku": [
+            "99"
+        ],
+        "description": [
+            "Una especie antigua que no sabe nadar.",
+            "Todo lo que podía hacer era dejarse llevar sin rumbo ",
+            "por el lecho del río, a merced de la corriente.",
+            "Entonces, un día, un deslumbrante destello de fuego ",
+            "estalló bajo el agua. Un instante después, estaba ",
+            "en tierra firme, tal como siempre había soñado."
+        ]
+    },
     "28": {
         "objectName": [
             "Sacabambaspis gigante"
@@ -892,7 +922,11 @@
             "999"
         ],
         "description": [
-            ""
+            "Un miembro coronado de una especie antigua.",
+            "Supera con creces al Sacabambaspis promedio.",
+            "Su enorme tamaño lo convirtió en el más poderoso ",
+            "Señor del Río de todos los tiempos.",
+            "…Por supuesto, sigue sin saber nadar."
         ]
     },
     "29": {
@@ -1000,7 +1034,13 @@
             "8600"
         ],
         "description": [
-            ""
+            "El Señor del Río más poderoso de esta era.",
+            "Dicen que antes era mucho más pequeño. Nadie ",
+            "sabe qué lo hizo crecer hasta ese tamaño.",
+            "Sus ocho tentáculos estrangulan sin piedad ",
+            "a cualquier aventurero que se adentra en su dominio.",
+            "Por suerte, duerme en el lecho del río de día, ",
+            "así que la mayoría de los encuentros pasan sin incidentes."
         ]
     },
     "41": {
@@ -1053,7 +1093,11 @@
             "6000"
         ],
         "description": [
-            ""
+            "Nadie sabe cuándo esta espada demoníaca apareció ",
+            "por primera vez en el Monumento de Piedra.",
+            "Nunca se mueve, como si estuviera sellada en la piedra.",
+            "En el instante en que el monumento se hace añicos, ",
+            "la espada despierta y enloquece."
         ]
     },
     "47": {
@@ -1113,7 +1157,14 @@
             "???"
         ],
         "description": [
-            ""
+            "Un día, una Conejita Maid apareció en lo más profundo ",
+            "del Bosque de las Ruinas. Encontró por casualidad un ",
+            "trozo de tierra fértil y empezó a cultivar ",
+            "zanahorias allí en secreto. Por miedo a que alguien ",
+            "la descubriera, llenó toda la zona ",
+            "de trampas y artilugios.",
+            "Por supuesto, eso la delató. Con solo mirarla ",
+            "se notaba que escondía algo."
         ]
     },
     "61": {
@@ -1318,7 +1369,14 @@
             "1600"
         ],
         "description": [
-            ""
+            "Un Cachorro Rojo deformado por el poder corruptor ",
+            "de la Piedra Filosofal.",
+            "Cuesta creer que esta criatura grotescamente hinchada ",
+            "sea solo un cachorro nacido antes de tiempo.",
+            "Rebosante de más vida de la que su cuerpo ",
+            "podía contener, le crecieron capa tras capa de ",
+            "carne hasta que su piel se rasgó.",
+            "La agonía sin fin terminó por volverlo loco."
         ]
     },
     "84": {
@@ -2093,7 +2151,13 @@
             "6000"
         ],
         "description": [
-            ""
+            "Una creación de la alquimia que yacía inerte ",
+            "en lo más profundo del Sitio de Excavación.",
+            "Al principio, el equipo de excavación lo tomó por ",
+            "un simple montón de rocas. En el instante en que ",
+            "abrieron paso a la galería del otro lado, ",
+            "despertó y se abalanzó sobre los aventureros ",
+            "como si custodiara algo muy valioso…"
         ]
     },
     "possibleDrops": [

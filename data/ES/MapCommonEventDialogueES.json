@@ -27,7 +27,12 @@
         "PatchUpdate": "Actualización de parche",
         "ReadControls": "Arrastra / usa la rueda para leer · Pasa el cursor o mantén pulsadas las flechas para desplazarte",
         "NotProvided": "No disponible",
-        "ClickToUpdate": "Haz clic para actualizar"
+        "ClickToUpdate": "Haz clic para actualizar",
+        "CategoryChanges": "Cambios y mejoras",
+        "CategoryFixes": "Corrección de errores",
+        "CategoryNew": "Contenido nuevo",
+        "Collapsed": "Contraído",
+        "UncategorizedLog": "Registro antiguo (sin categorizar)"
     },
     "languageScene": {
         "OfficialLanguages": "Idiomas oficiales",
@@ -124,7 +129,29 @@
         "traceControls": "Arrastra para recorrer la línea temporal · Rueda / pellizco para ampliar o reducir",
         "readMoreControls": "Desplázate o desliza hacia arriba/abajo para leer",
         "viewEffectDescription": "Ver descripción del efecto",
-        "viewCompendiumDescription": "Ver información del compendio"
+        "viewCompendiumDescription": "Ver información del compendio",
+        "enemyActionAttack": "Ataque",
+        "enemyActionDeath": "Muerte",
+        "enemyActionIdle": "Reposo",
+        "enemyActionMove": "Moverse",
+        "enemyBossBadge": "JEFE",
+        "enemyCollection": "ENCUENTRO",
+        "enemyDrops": "Botín",
+        "enemyEliteBadge": "ÉLITE",
+        "enemyFilterBoss": "Jefes",
+        "enemyFilterElite": "Élites",
+        "enemyFilterMonster": "Monstruos",
+        "enemyFilterNeutral": "Neutral",
+        "enemyKillCount": "Derrotados ×%1",
+        "enemyLockedNotice": [
+            "Datos incompletos—",
+            "Derrótalo o encuéntralo una vez para desbloquearlo."
+        ],
+        "enemyNeutralBadge": "NEUTRAL",
+        "enemyNoDrops": "Ninguno",
+        "enemyProgress": "Registrados: %1 / %2",
+        "enemyStateImmune": "Inmune a %1",
+        "enemyStateRate": "%1: tasa %2"
     },
     "magicCamera": {
         "record": "Grabar Vídeo",
@@ -145,7 +172,8 @@
         "recallButton": [
             "Rememorar evento",
             "Dejarlo",
-            "Ver compendio"
+            "Ver compendio",
+            "Sala de música"
         ],
         "lockedVariation": "¡Aún no has desbloqueado esta variación!",
         "lockedEntry": [
@@ -1472,7 +1500,132 @@
             "confirm": "Confirmar / Examinar",
             "cancel": "Cancelar",
             "escape": "Ajustes / Volver",
-            "screenshot": "Captura de pantalla"
-        }
+            "screenshot": "Captura de pantalla",
+            "attack": "Ataque (inclinar)",
+            "cursorClick": "Clic de cursor",
+            "fastForward": "Avanzar texto",
+            "move": "Moverse",
+            "openConfig": "Ajustes",
+            "specialAttack": "Ataque especial (mantener)",
+            "virtualCursor": "Cursor virtual"
+        },
+        "cursorSpeed": "Velocidad del cursor virtual",
+        "cursorSpeedHint": "Usa Izquierda/Derecha o arrastra el deslizador para ajustar la velocidad a la que se mueve el cursor virtual.",
+        "padEditing": "Izquierda/Derecha: elige la acción para «%1»; Confirmar para guardar, Cancelar para descartar",
+        "padHint": "Selecciona un botón y usa Izquierda/Derecha para elegir su acción. %1, %2, %3, Menú y ambos sticks no se pueden cambiar.",
+        "padNote": "%1 / %2",
+        "padWillSwap": " (se intercambia con «%1»)",
+        "tabGamepad": "Mando",
+        "tabKeyboard": "Teclado"
+    },
+    "inputTutorial": {
+        "steps": {
+            "move": {
+                "keyboard": "Pulsa {move} para moverte",
+                "gamepad": "Inclina {move} para moverte",
+                "touch": "Arrastra {move} para moverte",
+                "sub": "Pulsa {runToggle} para alternar entre caminar y correr",
+                "subTouch": "Toca {runToggle} para alternar entre caminar y correr"
+            },
+            "senpo": {
+                "text": "Pulsa {senpo} para usar Senpo",
+                "touch": "Toca {senpo} para usar Senpo",
+                "sub": "El impulso Senpo te vuelve brevemente invencible, así que puedes usarlo para esquivar ataques.",
+                "nudge": "Pulsa {senpo} mientras te mueves con {move} para avanzar de un impulso",
+                "nudgeGamepad": "Pulsa {senpo} mientras inclinas {move} para avanzar de un impulso",
+                "nudgeTouch": "Toca {senpo} mientras arrastras {move} para avanzar de un impulso"
+            },
+            "attack": {
+                "keyboard": "Haz clic en {attack} para un ataque normal",
+                "gamepad": "Inclina {attack} para un ataque normal",
+                "touch": "Toca {attack} para un ataque normal",
+                "sub": "Mantén {chargeAttack} para un ataque cargado",
+                "subGamepad": "Mantén {specialAttack} e inclina {attack} para un ataque cargado"
+            },
+            "weapon": {
+                "text": "Haz clic en una ranura resaltada para cambiar de arma o equipo",
+                "touch": "Mantén pulsada una ranura resaltada para cambiar de arma o equipo",
+                "gamepad": "Pulsa {virtualCursor} para mostrar el cursor y luego {cursorClick} en una ranura",
+                "sub": [
+                    "\\str[121] puede equipar 1 arma y hasta 5 piezas de equipo a la vez",
+                    "¡Un buen equipamiento aumentará enormemente el poder de combate de \\str[121]!",
+                    "Pasa el ratón por encima de una pieza de equipo para ver su descripción",
+                    "Las armas también tienen durabilidad, que disminuye cada vez que infligen daño",
+                    "Cuando la durabilidad llega a cero, el arma se rompe y desaparece"
+                ],
+                "subGamepad": [
+                    "\\str[121] puede equipar 1 arma y hasta 5 piezas de equipo a la vez",
+                    "¡Un buen equipamiento aumentará enormemente el poder de combate de \\str[121]!",
+                    "Mueve el cursor por encima de una pieza de equipo para ver su descripción",
+                    "Las armas también tienen durabilidad, que disminuye cada vez que infligen daño",
+                    "Cuando la durabilidad llega a cero, el arma se rompe y desaparece"
+                ],
+                "subTouch": [
+                    "\\str[121] puede equipar 1 arma y hasta 5 piezas de equipo a la vez",
+                    "¡Un buen equipamiento aumentará enormemente el poder de combate de \\str[121]!",
+                    "Toca una pieza de equipo para ver su descripción",
+                    "Las armas también tienen durabilidad, que disminuye cada vez que infligen daño",
+                    "Cuando la durabilidad llega a cero, el arma se rompe y desaparece"
+                ]
+            },
+            "items": {
+                "text": "Pulsa {prevItem} {nextItem} para cambiar de objeto en la rueda de objetos rápidos",
+                "touch": "Toca las flechas junto a la barra de objetos para cambiar de objeto en la rueda de objetos rápidos",
+                "sub": [
+                    "Pulsa {useItem} para usar el objeto seleccionado al instante",
+                    "Puedes pulsar {inventory} para abrir el inventario y revisar o usar objetos",
+                    "o para registrar objetos en la rueda de objetos rápidos"
+                ],
+                "subTouch": [
+                    "Toca la barra de objetos para usar el objeto seleccionado al instante",
+                    "Puedes tocar el botón OBJETO resaltado de arriba a la izquierda para abrir el inventario y revisar o usar objetos",
+                    "o para registrar objetos en la rueda de objetos rápidos"
+                ]
+            },
+            "home": {
+                "keyboard": "Pulsa {goHome} o haz clic en el botón resaltado para invocar la Puerta Estelar",
+                "gamepad": "Pulsa {goHome} para invocar la Puerta Estelar",
+                "touch": "Toca el botón resaltado para invocar la Puerta Estelar",
+                "sub": [
+                    "Atraviesa la puerta y el círculo mágico del interior de la Puerta Estelar te teletransportará a casa",
+                    "También puedes volver a casa caminando por donde viniste.",
+                    "Volver a casa a distintas horas del día activa eventos diferentes",
+                    "La Puerta Estelar también puede liberarte si te quedas atascado en una pared"
+                ]
+            },
+            "goal": {
+                "text": "Explora libremente y encuentra los materiales para fabricar \\ii[197]!",
+                "sub": "Pero para que \\str[120] no se preocupe, solo puedes estar fuera hasta las 17:00"
+            }
+        },
+        "skip": {
+            "text": "Mantén pulsado para saltar el tutorial",
+            "keyboard": "Mantén pulsado {skip} para saltar el tutorial",
+            "gamepad": "Mantén pulsado {skip} para saltar el tutorial"
+        },
+        "unbound": "Sin asignar"
+    },
+    "musicRoomScene": {
+        "title": "Sala de música",
+        "home": "Hogar",
+        "abyss": "Abismo",
+        "collected": "Recopiladas",
+        "idle": "No hay ningún disco sonando",
+        "idleHint": "Elige un disco para reproducir",
+        "firstHeard": "Primera escucha: Día %1, %2:%3",
+        "timeUnknown": "Primera escucha: sin registro",
+        "modeSingle": "Repetir uno",
+        "modeSequence": "Reproducir en orden",
+        "modeShuffle": "Aleatorio",
+        "original": "Banda sonora original"
+    },
+    "optionsScene": {
+        "general": "General",
+        "sound": "Sonido",
+        "on": "Activado",
+        "off": "Desactivado",
+        "empty": "Aún no hay ajustes aquí",
+        "hint": "Arrastra un deslizador para ajustar · Flechas para seleccionar y ajustar · Q / E para cambiar de categoría",
+        "hintTouch": "Arrastra un deslizador para ajustar · Toca los botones de la izquierda para cambiar de categoría"
     }
 }

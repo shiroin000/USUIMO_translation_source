@@ -303,6 +303,42 @@
             "\\nl< >\\{\"Caray... \\str[121]",
             "¡te pasaste con lo de tocar!\"",
             "\\w[150]\\^"
+        ],
+        "8": [
+            "¿Y-Ya terminaste...? Esto es tan vergonzoso..."
+        ],
+        "9": [
+            "¡¿Iik!? N-No me pinches así de la nada..."
+        ],
+        "10": [
+            "Uf... D-Deja de golpearlo con el dedo..."
+        ],
+        "11": [
+            "¡Mmh...! No aprietes... tan fuerte..."
+        ],
+        "12": [
+            "Uu... Que \\str[121] me manosee así... me da vueltas la cabeza..."
+        ],
+        "13": [
+            "¡Guau...! ¡Deja de bajarlo, que se va a caer...!"
+        ],
+        "14": [
+            "¿Q-Qué...!? ¿Qué estás haciendo de repente..."
+        ],
+        "15": [
+            "¡E-Espera un momento—! ¡Eso no, ni hablar!"
+        ],
+        "16": [
+            "Uu... N-No son mis bragas..."
+        ],
+        "17": [
+            "Hasta mis bragas... uf, deja de mirarlas así..."
+        ],
+        "18": [
+            "¡No, no, no! ¡Definitivamente no son mis bragas!"
+        ],
+        "14.5": [
+            "Uuahh... \\str[121] incluso me quitó los pantalones..."
         ]
     },
     "5": {
@@ -387,6 +423,26 @@
         "22": [
             "\\nl< >\"Uweh-eh-eh… \\str[121], \\w[150]",
             "¿¡Te estás metiendo demasiado en esto…!?\" \\w[180]\\^"
+        ],
+        "23": [
+            "\\nl< >\"Uuu… \\str[121]… \\w[60]",
+            "P-Por favor, deja ya de provocarme…\""
+        ],
+        "24": [
+            "Quitártelo",
+            "Parar"
+        ],
+        "25": [
+            "\"…Por favor, \\str[120].",
+            "¿Podrías quitarte la parte de arriba?\""
+        ],
+        "26": [
+            "\\nl< >\"¿Eh, ehh…!?  \\w[60]",
+            "…D-Dios, \\str[121]… Solo la parte de arriba, ¿vale…?\"    \\w[120]\\^"
+        ],
+        "27": [
+            "\\nl< >\"…Y-Ya está. ¿Contento…?  \\w[90]",
+            "N-No mires tanto…\"    \\w[150]\\^"
         ]
     },
     "6": {
@@ -2255,30 +2311,6 @@
         ],
         "28": [
             "\\str[120] parecía un poco nervioso."
-        ]
-    },
-    "30": {
-        "0": [
-            "Mmm… ahora no… no toques…"
-        ],
-        "1": [
-            "\\nl< >\"Dios, no me toques cuando mi cabello aún está mojado…\"",
-            "\\w[180]\\^"
-        ],
-        "2": [
-            "Mi cabello se volvió a desordenar...",
-            "Hmm... qué sensación tan extraña..",
-            "Jeje…",
-            "Tu mano está tan caliente, \\str[121]…",
-            null,
-            "\\str[121]…",
-            null,
-            "Miau..."
-        ],
-        "3": [
-            "\\nl< >\\{\"Caray— \\str[121],",
-            "¡Fuiste demasiado lejos con el contacto!\"",
-            "\\w[150]\\^"
         ]
     },
     "34": {

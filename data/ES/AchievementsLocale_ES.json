@@ -1,31 +1,4 @@
 {
-    "categories": {
-        "SLG": {
-            "Category Name": "Recuerdos con \\str[120]",
-            "New Scene Name": "",
-            "Trophy Description": "\\str[120] siempre será la persona más importante"
-        },
-        "RPG": {
-            "Category Name": "Recuerdos de lucha en el Abismo",
-            "New Scene Name": "",
-            "Trophy Description": "Lucha... ¡sigue luchando!"
-        },
-        "Gacha": {
-            "Category Name": "Recuerdos de diversas colecciones",
-            "New Scene Name": "",
-            "Trophy Description": "Dicen que si lo coleccionas todo, podrás invocar—"
-        },
-        "Ryouri": {
-            "Category Name": "Recuerdos de cocina",
-            "New Scene Name": "",
-            "Trophy Description": "Cocinar es algo que trae felicidad a la gente"
-        },
-        "Hentai": {
-            "Category Name": "Recuerdos pervertidos",
-            "New Scene Name": "",
-            "Trophy Description": "Azúcar, especias y todo lo bonito"
-        }
-    },
     "achievements": {
         "WhereIsImouto": {
             "Name": "¿Dónde está Imouto?",

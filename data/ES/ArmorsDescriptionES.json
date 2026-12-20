@@ -78,13 +78,13 @@
         ],
         "subtitle": "",
         "description": [
-            "Parasitado por una Piedra Filosofal, una criatura débil fue forzada",
-            "infundido con una vitalidad infinita, en un ciclo interminable entre la vida y",
-            "Muerte hasta que la locura se apoderó de mí. Incluso eliminado, este poder permaneces"
+            "Una criatura frágil, quizá huésped de la Piedra Filosofal,",
+            "fue infundida a la fuerza con una vitalidad sin límites.",
+            "El ciclo interminable de muerte y regeneración la volvió loca.",
+            "Incluso ahora, ese poder abrumador persiste en este fragmento cercenado…"
         ],
         "ability": [
-            "Aumenta los HP. Mejora los efectos de recuperación de HP en un 25%",
-            "Otorga regeneración automática cuando está equipado"
+            "Potencia todos los efectos de recuperación de HP en un 25 %"
         ]
     },
     "7": {
@@ -98,7 +98,7 @@
             "La vitalidad puede incluso influir en su portador"
         ],
         "ability": [
-            "Aumenta los HP. Mejora los efectos de recuperación de HP en un 20 %"
+            "Potencia todos los efectos de recuperación de HP en un 20 %"
         ]
     },
     "8": {
@@ -869,7 +869,8 @@
         ],
         "ability": [
             "Las imágenes residuales creadas por Senpo perduran por más tiempo",
-            "Los objetos que tocan quedan congelados en su lugar"
+            "Los objetos que tocan quedan congelados en su lugar",
+            "Al liberarse, reciben un impacto de daño mágico"
         ]
     },
     "62": {
