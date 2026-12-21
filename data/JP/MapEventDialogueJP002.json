@@ -1,4 +1,18 @@
 {
+  "beginnersGuide": {
+    "0": [
+      "{fastForward}このボタンか{messageSkip}キー、またはマウスの左ボタン{mouseHold}を長押しすると、テキストを早送りできます",
+      "{hideText}このボタンをクリックするとテキストを隠せます。画面のどこかをクリックすると元に戻ります"
+    ],
+    "0Mobile": [
+      "{fastForward}このボタンを長押しすると、テキストを早送りできます",
+      "{hideText}このボタンをタップするとテキストを隠せます。画面のどこかをタップすると元に戻ります"
+    ],
+    "0Pad": [
+      "{fastForward}{messageSkip}を長押しすると、テキストを早送りできます",
+      "{hideText}{virtualCursor}でカーソルを出し、{cursorClick}でこのボタンを押すとテキストを隠せます。もう一度押すと元に戻ります"
+    ]
+  },
   "father": [	              
             "男の人"
     ],

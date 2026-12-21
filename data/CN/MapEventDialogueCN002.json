@@ -1,4 +1,18 @@
 {
+  "beginnersGuide": {
+    "0": [
+      "{fastForward}按住此按钮、按住{messageSkip}键，或长按鼠标左键{mouseHold}，都可以快进文本",
+      "{hideText}点击此按钮可以隐藏文本，再点击画面任意处即可恢复"
+    ],
+    "0Mobile": [
+      "{fastForward}按住此按钮可以快进文本",
+      "{hideText}点击此按钮可以隐藏文本，再点击画面任意处即可恢复"
+    ],
+    "0Pad": [
+      "{fastForward}按住{messageSkip}可以快进文本",
+      "{hideText}按{virtualCursor}呼出光标，用{cursorClick}点击此按钮可以隐藏文本，再点一次即可恢复"
+    ]
+  },
   "father": [	              
             "男人"
     ],

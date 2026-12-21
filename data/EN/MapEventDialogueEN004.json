@@ -8,38 +8,70 @@
       "Hold down the mouse on the background to call \\str[120] to you"
     ],
     "2": [
-      "Touch and slide on \\str[120] to engage in intimate interaction"
+      "Click or hold on \\str[120] to engage in intimate interaction"
     ],
     "3": [
-      "Right-click or long-press the right mouse",
-      "button to exit the skinShip mode"
-    ]
-  },
-  "AndroidBeginnersGuide": {
-    "0": [
-      "Tap on \\str[120] to check her status",
-      "Hold on \\str[120] to interact with her"
+      "Right-click or hold the right mouse button",
+      "to exit intimate interaction mode"
     ],
-    "1": [
+    "0Mobile": [
+      "Tap \\str[120] to check her status",
+      "Press and hold \\str[120] to interact with her"
+    ],
+    "0Pad": [
+      "Move the cursor onto \\str[120] with {move} to check her status",
+      "Press {cursorClick} to interact with her"
+    ],
+    "1Mobile": [
       "Press and hold on the background to call \\str[120] to you"
     ],
-    "2": [
+    "1Pad": [
+      "Move the cursor to the background and hold {cursorClick} to call \\str[120] to you"
+    ],
+    "2Mobile": [
       "Touch and slide on \\str[120] to engage in intimate interaction"
     ],
-    "3": [
-      "Tap the back button or",
-      "double-tap to exit"
+    "2Pad": [
+      "Move the cursor onto \\str[120] and press or hold {cursorClick} to engage in intimate interaction"
     ],
-    "4": [
-      "Game save files will be stored in \\TC[#fff94e]Documents/sister_save\\TC[#ffffff] ",
-      "on your device. Feel free to back them up or replace them ",
-      "with new save files! Saves from other devices are also supported ",
-      "PC and Android saves are fully compatible!"
+    "3Mobile": [
+      "Tap the back button at the top left, or tap the screen with two fingers",
+      "to exit intimate interaction mode"
     ],
-    "5": [
+    "3Pad": [
+      "Press or hold {cancel}",
+      "to exit intimate interaction mode"
+    ],
+    "4Mobile": [
+      "Your save files are stored in \\TC[#fff94e]Documents/sister_save\\TC[#ffffff] on your device.",
+      "Feel free to back them up, or replace them with other save files!",
+      "Saves from other devices work too: PC and Android saves are fully compatible!"
+    ],
+    "5Mobile": [
       "Note: You can only overwrite existing save files!",
       "If you transfer a new save file without a matching record",
       "the game won't recognize it!"
+    ],
+    "6": [
+      "Keep interacting with \\str[120] to raise her affection!",
+      "Every time the gauge fills up, it turns into a \\dimg[15]",
+      "The more \\dimg[15] you have, the more \\str[120] trusts you and the closer she feels to you!"
+    ],
+    "7": [
+      "Doing naughty things with \\str[120]... will build up her desire",
+      "When her desire gets too high, a \\dimg[15] you've earned turns into a \\dimg[16]",
+      "The number of \\dimg[16] affects how accepting \\str[120] is of that kind of thing"
+    ],
+    "8": [
+      "Other actions and special events can also give \\str[120] other kinds of hearts",
+      "Each kind of heart changes how \\str[120] feels and acts",
+      "Collect them and see how she changes!"
+    ],
+    "9": [
+      "This shows the days passed since the game began and the current time",
+      "Time moves forward whenever you interact with \\str[120]",
+      "Keep in mind that some events only happen at certain times",
+      "\\str[120] gets sleepy easily, so she always goes to bed at 22:00"
     ]
   },
   "exitGame": {

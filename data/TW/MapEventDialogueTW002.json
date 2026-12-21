@@ -1,4 +1,18 @@
 {
+  "beginnersGuide": {
+    "0": [
+      "{fastForward}按住此按鈕、按住{messageSkip}鍵，或長按滑鼠左鍵{mouseHold}，都可以快轉文字",
+      "{hideText}點擊此按鈕可以隱藏文字，再點擊畫面任意處即可恢復"
+    ],
+    "0Mobile": [
+      "{fastForward}按住此按鈕可以快轉文字",
+      "{hideText}點擊此按鈕可以隱藏文字，再點擊畫面任意處即可恢復"
+    ],
+    "0Pad": [
+      "{fastForward}按住{messageSkip}可以快轉文字",
+      "{hideText}按{virtualCursor}呼出游標，用{cursorClick}點擊此按鈕可以隱藏文字，再點一次即可恢復"
+    ]
+  },
   "2": {
     "0": [
       "昏暗的房間中，瀰漫著一股令人喘不過氣的沉悶。"

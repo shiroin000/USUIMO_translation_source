@@ -1,4 +1,18 @@
 {
+  "beginnersGuide": {
+    "0": [
+      "{fastForward}Hold this button, hold {messageSkip}, or hold the left mouse button {mouseHold} to fast-forward the text",
+      "{hideText}Click this button to hide the text, then click anywhere to bring it back"
+    ],
+    "0Mobile": [
+      "{fastForward}Hold this button to fast-forward the text",
+      "{hideText}Tap this button to hide the text, then tap anywhere to bring it back"
+    ],
+    "0Pad": [
+      "{fastForward}Hold {messageSkip} to fast-forward the text",
+      "{hideText}Press {virtualCursor} for the cursor, then {cursorClick} on this button to hide the text, and again to bring it back"
+    ]
+  },
   "father": [	              
             "Man"
     ],
