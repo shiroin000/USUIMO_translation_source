@@ -78,13 +78,13 @@
         ],
         "subtitle": "",
         "description": [
-            "Parasitado por una Piedra Filosofal, una criatura débil fue forzada",
-            "infundido con una vitalidad infinita, en un ciclo interminable entre la vida y",
-            "Muerte hasta que la locura se apoderó de mí. Incluso eliminado, este poder permaneces"
+            "Una criatura frágil, quizá huésped de la Piedra Filosofal,",
+            "fue infundida a la fuerza con una vitalidad sin límites.",
+            "El ciclo interminable de muerte y regeneración la volvió loca.",
+            "Incluso ahora, ese poder abrumador persiste en este fragmento cercenado…"
         ],
         "ability": [
-            "Aumenta los HP. Mejora los efectos de recuperación de HP en un 25%",
-            "Otorga regeneración automática cuando está equipado"
+            "Potencia todos los efectos de recuperación de HP en un 25 %"
         ]
     },
     "7": {
@@ -98,7 +98,7 @@
             "La vitalidad puede incluso influir en su portador"
         ],
         "ability": [
-            "Aumenta los HP. Mejora los efectos de recuperación de HP en un 20 %"
+            "Potencia todos los efectos de recuperación de HP en un 20 %"
         ]
     },
     "8": {
@@ -163,7 +163,7 @@
             "Garras de Neko prestadas"
         ],
         "subtitle": [
-            "«...¿Miau~?»"
+            "«...¿Nya~?»"
         ],
         "description": [
             "Garras de Neko ocultas dentro de un Slime de Neko, aparentemente infundidas",
@@ -179,7 +179,7 @@
             "Patas de Neko prestadas"
         ],
         "subtitle": [
-            "«...¿Miau~?»"
+            "«...¿Nya~?»"
         ],
         "description": [
             "Patas de Neko ocultas dentro de un Slime de Neko, aparentemente infundidas",
@@ -450,7 +450,7 @@
             "Puñetazo Neko"
         ],
         "subtitle": [
-            "«¡Hyaa—!! ¡No te metas conmigo, miau!»"
+            "«¡Hyaa—!! ¡No te metas conmigo, nya!»"
         ],
         "description": [
             "Guantes de pata de gato con acolchado suave, el arma preciada de cierta chica gato",
@@ -589,7 +589,7 @@
             "El alma del demonio de las bombas"
         ],
         "subtitle": [
-            "\"¡¡Explosión!!\""
+            "\"Explo————sión!!\""
         ],
         "description": [
             "Una voluntad que lo sacrificó todo por las explosiones",
@@ -720,7 +720,7 @@
             "Aroma sabroso. ¡Cuidado con las gaviotas!"
         ],
         "ability": [
-            "Atrae a las gaviotas que te roban las patatas fritas"
+            "Atrae a las gaviotas que te roban las papas fritas"
         ]
     },
     "51": {
@@ -869,7 +869,8 @@
         ],
         "ability": [
             "Las imágenes residuales creadas por Senpo perduran por más tiempo",
-            "Los objetos que tocan quedan congelados en su lugar"
+            "Los objetos que tocan quedan congelados en su lugar",
+            "Al liberarse, reciben un impacto de daño mágico"
         ]
     },
     "62": {
@@ -1178,7 +1179,7 @@
             "¡Ya casi es la hora!"
         ],
         "subtitle": [
-            "«Luguanluguanlulushijiandaole»"
+            "\"Luguanluguanlulushijiandaole(噜管噜管噜噜时间到了)\""
         ],
         "description": [
             "Un reloj de bolsillo que el Demonio de la Lujuria lleva siempre consigo",

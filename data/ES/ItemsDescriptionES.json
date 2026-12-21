@@ -52,7 +52,7 @@
         "subtitle": "",
         "description": [
             "Varios restos, inútiles",
-            "¿Por qué habré cogido esto?"
+            "¿Por qué habré tomado esto?"
         ],
         "ability": ""
     },
@@ -575,7 +575,7 @@
         ],
         "quickTip": {
             "1": [
-                "Si lo metes en la nevera o se lo das a beber a \\str[120], puede que te lleves una pequeña sorpresa"
+                "Si lo metes en el refrigerador o se lo das a beber a \\str[120], puede que te lleves una pequeña sorpresa"
             ]
         }
     },
@@ -846,6 +846,23 @@
             "Cuando se usa, invoca una máquina gacha"
         ]
     },
+    "61": {
+        "name": [
+            "El Demonio"
+        ],
+        "subtitle": [
+            "\"♫～El Rayo del Demonio es un rayo abrasador～♫\""
+        ],
+        "description": [
+            "Una carta mágica imbuida de hechizos",
+            "Diseñada para que hasta los novatos puedan activar sus efectos fácilmente"
+        ],
+        "ability": [
+            "Al usarse, dispara un Rayo del Demonio en la dirección elegida",
+            "El rayo ignora el 85 % de la resistencia mágica del objetivo",
+            "Cuanto más tiempo permanece el rayo sobre el objetivo, más daño inflige"
+        ]
+    },
     "62": {
         "name": [
             "La Torre"
@@ -881,7 +898,7 @@
             "Incluso los novatos pueden activar fácilmente sus efectos"
         ],
         "ability": [
-            "Invoca una Puerta Estelar cerca del jugador para regresar al inicio"
+            "Al usarse, te teletransporta cerca de la última Hoguera que hayas usado"
         ],
         "quickTip": {
             "1": [
@@ -2409,7 +2426,7 @@
     },
     "241": {
         "name": [
-            "Tarta de manzana"
+            "Pastel de manzana"
         ],
         "subtitle": [
             ""
@@ -3451,7 +3468,7 @@
     },
     "434": {
         "name": [
-            "Viendo una película de terror con \\str[120]"
+            "Consolarse mutuamente"
         ],
         "recallEventName": [
             "Ver una película de terror con \\str[120]"
@@ -3738,11 +3755,12 @@
         ],
         "unlockCondition": [
             "Elegir volver a casa temprano en un día de calor sofocante",
-            "Elegir agitar a escondidas el \\ii[35] frío antes de dárselo a \\str[120]"
+            "Elegir agitar a escondidas el \\ii[35] frío antes de dárselo a \\str[120]",
+            "A partir de la segunda vez, este evento tiene un 75 % de probabilidad de activarse"
         ],
         "subtitle": [
-            "Parece que esta es una cola especial con más gasificación,",
-            "y si la agito..."
+            "Como era de esperar, la cola le salpicó a \\str[120] directamente en la cara.",
+            "Para vengarse, \\str[120] hecha una furia me hizo beberme el resto: más de media botella."
         ],
         "ability": ""
     },
@@ -3977,7 +3995,7 @@
             "Jugar a videojuegos"
         ],
         "recallEventName": [
-            "En la habitación de Imouto, usando el ordenador de Imouto, hacerle cosas indecentes a Imouto"
+            "En la habitación de Imouto, usando la computadora de Imouto, hacerle cosas indecentes a Imouto"
         ],
         "unlockCondition": [
             "Ya has obtenido \\ii[15]",
@@ -4056,9 +4074,14 @@
             "Encontrarse por accidente con \\str[120] en el baño"
         ],
         "subtitle": [
-            ""
+            "\\{\"\\str[121]...?!",
+            "¡¿Q-Qué estás mirando—?! ",
+            "¡¡Sal de aquí ahora mismo!!\""
         ],
-        "ability": ""
+        "ability": "",
+        "unlockCondition": [
+            "Sigue a \\str[120] a escondidas y espía cuando vaya al baño"
+        ]
     },
     "470": {
         "name": [
@@ -4096,25 +4119,46 @@
             "\"Oye, \\str[121]…",
             "¿De verdad te excitas incluso con tantas heridas...?\""
         ],
-        "ability": ""
+        "ability": "",
+        "unlockCondition": [
+            "Ya obtenido \\ia[149]",
+            "Se activa automáticamente cuando una herida grave te obliga a volver a casa"
+        ]
     },
     "473": {
         "name": [
             "Tratamiento pervertido I"
         ],
         "subtitle": [
-            ""
+            "\"Todavía pareces estar adolorido, \\str[121].",
+            "Las vendas por sí solas no te curarán lo bastante rápido…",
+            "Preferirías recibir un 'tratamiento especial', ¿verdad, \\str[121]?♥\""
         ],
-        "ability": ""
+        "ability": "",
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+            "Desbloqueado el evento secundario \\ii[472]",
+            "Una herida grave te obligó a volver a casa el día anterior",
+            "\\str[120] tiene experiencia con sexo oral",
+            "Requiere \\dMPFCstart[Receptiveness] de al menos 10"
+        ]
     },
     "474": {
         "name": [
             "Tratamiento pervertido II"
         ],
         "subtitle": [
-            ""
+            "\"Ya que te gustan tanto, \\str[121],",
+            "esta vez primero te curaré como es debido con mi pecho♪\""
         ],
-        "ability": ""
+        "ability": "",
+        "unlockCondition": [
+            "Se requiere al menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+            "Desbloqueado el evento pervertido \\ii[473]",
+            "Te queda suficiente resistencia tras activar \\ii[473]",
+            "\\str[120] ya ha tenido relaciones sexuales antes",
+            "Requiere \\dMPFCstart[Receptiveness] de al menos 12"
+        ]
     },
     "475": {
         "name": [
@@ -4128,6 +4172,21 @@
         ],
         "subtitle": [
             "\\c[10]\\{«Esta promesa no debo olvidarla»"
+        ],
+        "ability": ""
+    },
+    "477": {
+        "name": [
+            "Visita a medianoche II"
+        ],
+        "unlockCondition": [
+            "Haz que \\str[120] coma \\ii[31]",
+            "Cuando te despiertes en mitad de la noche, elige visitar la habitación de \\str[120]",
+            "Quítale todo lo que \\str[120] lleve de la cintura para abajo antes de que se despierte"
+        ],
+        "subtitle": [
+            "Cuando ella despierte a la mañana siguiente,",
+            "me pregunto si \\str[120] recordará lo que se le hizo…"
         ],
         "ability": ""
     },
@@ -4150,7 +4209,9 @@
             "Tratamiento pervertido III"
         ],
         "subtitle": [
-            ""
+            "\"Te has puesto duro tan rápido~ ",
+            "De verdad te encanta esto, ¿verdad, \\str[121]♥",
+            "Entonces~ arriba o abajo... ¿cuál le gusta más a \\str[121]~?\""
         ],
         "ability": ""
     },
@@ -4225,7 +4286,11 @@
             "\\{\"¡Ahwa, ahwahwahwahwah!",
             "¿¡Las bolas de \\str[121] se están volviendo aún más brillantes!?\""
         ],
-        "ability": ""
+        "ability": "",
+        "unlockCondition": [
+            "AKI te maldijo por negarte a entregarle \\ii[142]",
+            "La maldición surte efecto cuando te bañas con \\str[120]"
+        ]
     },
     "487": {
         "name": [
@@ -4236,6 +4301,65 @@
         ],
         "subtitle": [
             "\\{\"\\str[121], siéntate bien en la mesa y espera a que la comida esté lista\""
+        ],
+        "ability": ""
+    },
+    "488": {
+        "name": [
+            "Beber cola"
+        ],
+        "recallEventName": [
+            "¿¡Cola fría!? ¡Quiero, quiero!"
+        ],
+        "subtitle": [
+            "\\str[120] se bebió casi toda la botella grande de cola de un trago…",
+            "Podía ver cómo se le hinchaba la barriga.",
+            "¿E-Está bien de verdad!?"
+        ],
+        "ability": ""
+    },
+    "489": {
+        "name": [
+            "En celo"
+        ],
+        "recallEventName": [
+            "¡¿Podría ser el efecto del caramelo que le di a \\str[120] antes?!"
+        ],
+        "unlockCondition": [
+            "Haz que \\str[120] coma \\ii[30]",
+            "Las ganas de orinar de Imouto deben alcanzar cierto nivel"
+        ],
+        "subtitle": [
+            "Yo también estoy empezando a excitarme un poco...",
+            "¿Debería unirme a \\str[120]...?"
+        ],
+        "ability": ""
+    },
+    "490": {
+        "name": [
+            "Visita a medianoche I"
+        ],
+        "unlockCondition": [
+            "Cuando te despiertes en mitad de la noche, elige visitar la habitación de \\str[120]"
+        ],
+        "subtitle": [
+            "\\str[120] sigue profundamente dormida, sin señales de despertar...",
+            "¿Tal vez podría hacer un poco más mientras tengo la oportunidad?"
+        ],
+        "ability": ""
+    },
+    "491": {
+        "name": [
+            "Cinta de vídeo de terror"
+        ],
+        "unlockCondition": [
+            "Se requiere completar al menos un tratamiento",
+            "Ver la televisión con \\str[120] en el salón al menos dos veces",
+            "Ver \\ii[188] con \\str[120] en el salón a altas horas de la noche (después de las 22:00)"
+        ],
+        "subtitle": [
+            "\\{\"Eeeeaaaaahhhhh",
+            "aaaaahhh—————————\""
         ],
         "ability": ""
     },
