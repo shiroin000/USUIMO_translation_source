@@ -2,6 +2,17 @@
   "possibleDrops": [
     "Possíveis Drops"
   ],
+  "6": {
+    "objectName": [
+      "Freira da Igreja Pura"
+    ],
+    "sentouryoku": [
+      "?????"
+    ],
+    "description": [
+      ""
+    ]
+  },
   "7": {
     "objectName": [
       "Fogueira"
@@ -10,7 +21,9 @@
       "???"
     ],
     "description": [
-      "  "
+      "Neste abismo cheio de perigos, este é o único ",
+      "refúgio que oferece um momento de descanso ",
+      "tranquilo a viajantes e aventureiros exaustos"
     ],
     "1": [
       "Encontrei uma fogueira...",
@@ -18,8 +31,17 @@
     ],
     "2": [
       "Descansar",
-      "Não Fazer Nada"
-    ]
+      "Não Fazer Nada",
+      "Viagem rápida (Protótipo)"
+    ],
+    "warp": {
+      "prompt": [
+        "Para qual fogueira devo viajar?"
+      ],
+      "none": [
+        "Ainda não há outras fogueiras acesas..."
+      ]
+    }
   },
   "8": {
     "objectName": [
@@ -82,6 +104,10 @@
     "11": [
       "………………!",
       "Agora ASABA guarda rancor de mim…"
+    ],
+    "12": [
+      ".................?!  \\w[45]",
+      "ASABA acabou de... morrer?!"
     ]
   },
   "9": {
@@ -572,6 +598,108 @@
     "89": [
       "Como sempre, espero ",
       "que você continue apoiando meu negócio…!"
+    ],
+    "90": [
+      "...Hã? Não é aquele cavaleiro?",
+      "Parado aqui fora num calor desses...?"
+    ],
+    "91": [
+      "(Tem algo meio estranho...",
+      "A armadura do cavaleiro sempre foi tão vermelha assim...?)"
+    ],
+    "92": [
+      "Eeei~~~ Cavaleiro-san?",
+      "Por que você parece tão aéreo——      \\w[20]\\^"
+    ],
+    "93": [
+      "—Q-quente?!",
+      "Está pelando de quente——!!"
+    ],
+    "94": [
+      "D-depois de jogar um pouco de água, finalmente esfriou...",
+      "Essa pessoa... realmente desmaiou em pé..."
+    ],
+    "95": [
+      "(Sério, com a armadura quente desse jeito...",
+      "será que o cavaleiro está mesmo bem...?)"
+    ],
+    "96": [
+      "D-desculpe, Cavaleiro-san...",
+      "Isso é claramente insolação! Preciso tirar esse elmo!"
+    ],
+    "97": [
+      "————Hã?",
+      "Cabelos dourados longos...? U-uma garota...?"
+    ],
+    "98": [
+      "...Hm... ngh?",
+      "O quê...?"
+    ],
+    "99": [
+      "(A-ai não!?",
+      "Ela está acordando!)"
+    ],
+    "100": [
+      "Hm... tem alguém aí...?  \\w[40]",
+      "...Ah? É você, meu caro?"
+    ],
+    "101": [
+      "O sol estava impiedoso, e o calor deveras opressivo.",
+      "Até mesmo eu não pude evitar sentir certa fadiga..."
+    ],
+    "102": [
+      "Pensar que eu simplesmente adormeceria de pé.",
+      "Que vergonhoso deixar que me testemunhasse em tal estado...",
+      "...Hm?",
+      "Por que está tudo tão molhado ao meu redor...?"
+    ],
+    "103": [
+      "Entendo! Temeu que eu tivesse sucumbido",
+      "ao calor e veio em meu auxílio!"
+    ],
+    "104": [
+      "Esta minha armadura é de fato bastante abafada,",
+      "mas não tema! Uso um maiô por baixo dela!"
+    ],
+    "105": [
+      "(Como é que usar um maiô resolve alguma coisa——!?  \\w[40]",
+      "Espera... se ela está usando um maiô...)"
+    ],
+    "106": [
+      "(Isso não quer dizer que não tem praticamente",
+      "nada por baixo da armadura——!?)"
+    ],
+    "107": [
+      "...Meu caro?",
+      "Por que ficou tão vermelho e agitado de repente?"
+    ],
+    "108": [
+      "Será que o calor o afetou também?",
+      "Está se sentindo indisposto?"
+    ],
+    "109": [
+      "—Pensando bem,",
+      "veio até aqui após ver os novos produtos que coloquei em exposição?"
+    ],
+    "110": [
+      "Com um clima tão quente assim,",
+      "pensei ser a oportunidade perfeita para promovê-los!"
+    ],
+    "111": [
+      "Contemple esta piscina inflável estampada!",
+      "E este maiô modelado à imagem da própria heroína!"
+    ],
+    "112": [
+      "Como um dos meus leais apoiadores,",
+      "certamente pretende fazer uma compra!"
+    ],
+    "113": [
+      "(Sobre o cavaleiro ser uma garota por baixo daquela armadura...",
+      "talvez eu pergunte sobre isso outra hora...)"
+    ],
+    "114": [
+      "Veio de bem longe sob este calor!",
+      "Parece que até você acha difícil suportar o clima escaldante de hoje!"
     ]
   },
   "12": {
@@ -618,6 +746,9 @@
     ],
     "subtitle": [
       "A Irmã Demoníaca da Igreja Caída"
+    ],
+    "sentouryoku": [
+      "?????"
     ],
     "bossName": [
       "O Demônio do Orgulho"
@@ -681,6 +812,21 @@
       "carrega uma aura que inspira um silencioso respeito."
     ]
   },
+  "20": {
+    "objectName": [
+      "O Inominável M"
+    ],
+    "sentouryoku": [
+      "400"
+    ],
+    "description": [
+      "Um gato preto formado por sombras. Ele ",
+      "sempre anda com uma pata bem erguida. ",
+      "Parece meio bobo, mas se ele te encarar, ",
+      "saia do caminho—assim que arregalar os ",
+      "olhos, um feixe escaldante vem logo atrás."
+    ]
+  },
   "22": {
     "objectName": [
       "\\c[116]Zelote da Torre"
@@ -694,6 +840,21 @@
       "Eles acreditam que este poder indomável trará ",
       "o renascimento do mundo, mesmo que seja construído sobre ",
       "o sofrimento de todos—"
+    ]
+  },
+  "23": {
+    "objectName": [
+      "O Inominável M³"
+    ],
+    "sentouryoku": [
+      "500"
+    ],
+    "description": [
+      "Uma criatura das sombras cujo nome ",
+      "não pode ser dito. Costuma espreitar ",
+      "em cantos escuros. Ninguém sabe quantos ",
+      "olhos ou mãos ela tem. Se a sua sombra ",
+      "ficar estranha, saia daí imediatamente…"
     ]
   },
   "24": {
@@ -734,6 +895,22 @@
       "fugirá no instante em que perceber perigo..."
     ]
   },
+  "26": {
+    "objectName": [
+      "Sacabambaspis"
+    ],
+    "sentouryoku": [
+      "99"
+    ],
+    "description": [
+      "Uma espécie antiga que não sabe nadar.",
+      "Tudo o que podia fazer era boiar sem rumo ",
+      "pelo leito do rio, à mercê da correnteza.",
+      "Até que um dia, um clarão de fogo irrompeu ",
+      "debaixo d'água. Um instante depois, estava ",
+      "em terra firme, bem como sempre sonhou."
+    ]
+  },
   "28": {
     "objectName": [
       "Sacabambaspis Gigante"
@@ -748,7 +925,11 @@
       "999"
     ],
     "description": [
-      "  "
+      "Um membro coroado de uma espécie antiga.",
+      "Ele faz um Sacabambaspis comum parecer minúsculo.",
+      "Seu tamanho colossal já o tornou o mais ",
+      "poderoso Senhor do Rio de todos os tempos.",
+      "…Claro, ele ainda não sabe nadar."
     ]
   },
   "29": {
@@ -772,6 +953,21 @@
       "um demônio do seu tipo. No entanto, uma vez atiçado, ",
       "seu instrumento massivo de ritual vai deixar",
       "seus oponentes com profundas cicatrizes psicológicas."
+    ]
+  },
+  "30": {
+    "objectName": [
+      "\\c[115]Piromante"
+    ],
+    "sentouryoku": [
+      "820"
+    ],
+    "description": [
+      "Um mago fanático que dedica a vida inteira ",
+      "a dominar uma única magia: 'Magia de Explosão'.",
+      "Anos de treino permitem que dispare explosões ",
+      "devastadoras à vontade. Para ele, o próprio ",
+      "momento da detonação é a arte suprema—"
     ]
   },
   "32": {
@@ -812,6 +1008,44 @@
       "Não"
     ]
   },
+  "39": {
+    "objectName": [
+      "Tentáculo Grosso"
+    ],
+    "sentouryoku": [
+      "300"
+    ],
+    "description": [
+      "Um tentáculo de polvo excepcionalmente grosso e enorme.",
+      "Sua verdadeira forma adormece nas profundezas da água, ",
+      "o Senhor incontestável do Rio.",
+      "Não era tão grande antes; sofreu mutação por alguma força desconhecida.",
+      "Agora apenas flutua em silêncio; melhor não perturbá-lo..."
+    ]
+  },
+  "40": {
+    "objectName": [
+      "Soberano dos Octo-Braços"
+    ],
+    "subtitle": [
+      "Habitante das Águas"
+    ],
+    "bossName": [
+      "Soberano dos Octo-Braços"
+    ],
+    "sentouryoku": [
+      "8600"
+    ],
+    "description": [
+      "O mais poderoso Senhor do Rio desta era.",
+      "Dizem que já foi bem menor. Ninguém sabe ",
+      "o que o fez crescer até esse tamanho.",
+      "Seus oito tentáculos estrangulam sem dó ",
+      "qualquer aventureiro que invada seu domínio.",
+      "Por sorte, ele dorme no fundo do rio de dia, ",
+      "então quase todo encontro passa sem problemas."
+    ]
+  },
   "41": {
     "objectName": [
       "\\c[114]Entrega da NLCH!"
@@ -846,6 +1080,27 @@
       "Ele é agressivo e pode andar livremente com suas pernas.",
       "Porém, é delicioso, fazendo dele um dos ",
       "alvos favoritos de aventureiros e chefes de cozinha."
+    ]
+  },
+  "46": {
+    "objectName": [
+      "Espada Demoníaca Mystletainn"
+    ],
+    "subtitle": [
+      "Selada no Monumento de Pedra"
+    ],
+    "bossName": [
+      "Espada Demoníaca Mystletainn"
+    ],
+    "sentouryoku": [
+      "6000"
+    ],
+    "description": [
+      "Ninguém sabe quando esta espada demoníaca ",
+      "surgiu pela primeira vez no Monumento de Pedra.",
+      "Ela nunca se move, como se selada na pedra.",
+      "No instante em que o monumento se estilhaça, ",
+      "a espada desperta e entra em fúria."
     ]
   },
   "47": {
@@ -905,7 +1160,30 @@
       "???"
     ],
     "description": [
-      "  "
+      "Um dia, uma Coelha Maid apareceu no fundo ",
+      "da Floresta das Ruínas. Ela achou um trecho ",
+      "de solo fértil e começou a plantar cenouras ",
+      "ali em segredo. Com medo de descobrirem, ",
+      "encheu a área inteira de armadilhas.",
+      "Claro que isso entregou o segredo. Só de ",
+      "olhar dava pra ver que escondia algo.",
+      "Mas ela ainda acha que disfarçou bem."
+    ]
+  },
+  "61": {
+    "objectName": [
+      "Fada Melancia"
+    ],
+    "sentouryoku": [
+      "770"
+    ],
+    "description": [
+      "A Fada Melancia é a mais sensata",
+      "entre todas as fadas. Embora ",
+      "não compreenda o propósito do próprio nascimento,",
+      "seu corpo desajeitado, porém sólido, dá mais coragem para explorar,",
+      "apenas para perceber, com uma boa dose de dúvida,",
+      "que não consegue correr rápido de jeito nenhum..."
     ]
   },
   "65": {
@@ -932,8 +1210,7 @@
       "Uma gosma que sofreu uma mutação após comer ",
       "acidentalmente um adorável gatinho,",
       "tornando-se fofa como resultado.",
-      "Ele perdeu seu instinto de atacar,",
-      "mas ficará eriçado como um gato se ameaçado..."
+      "Ele perdeu seu instinto de atacar,"
     ],
     "1": [
       "Parece que o Gato Geleca ",
@@ -951,8 +1228,7 @@
       "Uma gosma que sofreu uma mutação após comer ",
       "acidentalmente um adorável gatinho,",
       "tornando-se fofa como resultado.",
-      "Ele perdeu seu instinto de atacar,",
-      "mas ficará eriçada como um gato se ameaçada..."
+      "Ele perdeu seu instinto de atacar,"
     ],
     "1": [
       "Parece que o Gato Slime ",
@@ -970,8 +1246,7 @@
       "Uma gosma que sofreu uma mutação após comer ",
       "acidentalmente um adorável gatinho,",
       "tornando-se fofa como resultado.",
-      "Ela perdeu seu instinto de atacar,",
-      "mas ficará eriçada como um gato se ameaçada..."
+      "Ela perdeu seu instinto de atacar,"
     ],
     "1": [
       "O Gato Slime ",
@@ -1005,11 +1280,12 @@
       "?10"
     ],
     "description": [
-      "Uma criatura…? com formato de banana.",
-      "Uma fada nascida pela influência da aura Abissal, ",
-      "apresenta pouco perigo para os aventureiros.",
-      "Contudo, há rumores que ela pode ",
-      "arremessar pessoas pro ar facilmente…"
+      "Como bananas não crescem nesta região, ",
+      "parece que ela vagou de longe até aqui.",
+      "Apesar de ser inofensiva para aventureiros, ",
+      "é extremamente sensível e tímida—",
+      "O menor susto a faz cair no choro, ",
+      "mandando longe quem chegar perto..."
     ]
   },
   "71": {
@@ -1096,7 +1372,29 @@
       "1600"
     ],
     "description": [
-      " "
+      "Um Filhote Vermelho distorcido pelo poder ",
+      "corruptor da Pedra Filosofal.",
+      "Difícil acreditar que essa criatura inchada ",
+      "e grotesca é só um filhote prematuro.",
+      "Transbordando mais vida do que seu corpo ",
+      "suportava, cresceu camadas e mais camadas ",
+      "de carne até sua pele se rasgar.",
+      "A agonia sem fim acabou levando-o à loucura."
+    ]
+  },
+  "84": {
+    "objectName": [
+      "Árvore Frutífera"
+    ],
+    "sentouryoku": [
+      "1"
+    ],
+    "description": [
+      "Uma árvore frutífera estranha que cresce com nutrientes do Abismo.",
+      "Por algum motivo, a chuva sempre a faz dar frutos.",
+      "Rumores do acampamento dizem que mudas crescem sobre aventureiros mortos.",
+      "Por isso, as pessoas acreditam que derrubá-las",
+      "renderá tesouros deixados por predecessores."
     ]
   },
   "87": {
@@ -1245,6 +1543,21 @@
     ],
     "7": [
       "\\fr${itemIcon}\\fr e ${itemLength} equipamentos no total."
+    ]
+  },
+  "104": {
+    "objectName": [
+      "\\c[114]Portão do Demônio"
+    ],
+    "sentouryoku": [
+      "???"
+    ],
+    "description": [
+      "Um portal sinistro que aparece para desafiar campeões.",
+      "O ar gélido que vaza de dentro é um convite malicioso.",
+      "Rumores dizem que uma irmã demoníaca sedutora aguarda lá dentro.",
+      "Aventureiros confiantes e ansiosos a desafiam,",
+      "mas saem rastejando, pálidos e completamente exaustos..."
     ]
   },
   "106": {
@@ -1405,6 +1718,10 @@
     "6": [
       "Esses itens são…",
       "Quem é você, afinal…?"
+    ],
+    "6.5": [
+      "Conversar",
+      "Negociar"
     ],
     "7": [
       "Aha♥ A~pi~men~ta~do~ Só para adul~tos~",
@@ -1581,6 +1898,12 @@
       "Sem dinheiro, sem salmão—que onii-san fraco e patético~",
       "Não é à toa que você é solteiro e ainda é virgem~"
     ],
+    "50.1": [
+      "Sem dinheiro, sem salmão—que onii-san fraco e patético~",
+      "Mesmo depois de perder a virgindade~ ",
+      "você continua sendo um completo lixo-zako, ",
+      "né♥ Coitadinho♥ Nyahaha♥"
+    ],
     "51": [
       "Se mudar de ideia algum dia, volte e compre~",
       "Não que eu me importe ou algo assim♥"
@@ -1686,6 +2009,73 @@
     "76": [
       "Mesmo com a minha ajuda~",
       "onii-san, você é tão patético~"
+    ],
+    "77": [
+      "Então decidiu levar este aqui~?",
+      "Então, por favor, ofereça \\v[86] \\ii[142], onii-san~"
+    ],
+    "78": [
+      "Quer comprar este aqui, miau? Ufufu♥",
+      "A parte divertida vem depois que você comprar~"
+    ],
+    "79": [
+      "Dar \\si[142]",
+      "Dar \\si[143]",
+      "Deixa pra lá"
+    ],
+    "80": [
+      "Eh... Não está planejando comprar nada?",
+      "Só olhando sem comprar, que onii-san inútil~"
+    ],
+    "81": [
+      "Ora, ora, será que... onii-san, ",
+      "você nem consegue pagar por isso? Que sem graça♥ Zako~~~♥"
+    ],
+    "82": [
+      "Bem-vindo, miau~♥ O onii-san vai oferecer ",
+      "bastante salmão gostoso hoje também, né~?"
+    ],
+    "83": [
+      "Nos encontramos de novo, onii-san~♥ Você está pensando",
+      "em fazer algo pervertido de novo, não é~ Ufufu♥"
+    ],
+    "84": [
+      "Ora, se não é o onii-san zako~",
+      "Ah, foi mal♥ Quis dizer onii-san inútil~"
+    ],
+    "85": [
+      "Mesmo sendo você, onii-san...",
+      "Ficar me provocando toda hora—eu vou acabar ficando brava, sabia?"
+    ],
+    "86": [
+      "O onii-san não acordou direito hoje?",
+      "Essa quantia não é nem de longe suficiente~?"
+    ],
+    "87": [
+      "Como esperado, o onii-san continua sendo só um zako~",
+      "Ver você tentando tanto se exibir é hilário♥"
+    ],
+    "88": [
+      "Nossa, o onii-san quer comprar isso?♥",
+      "Você com certeza~ está planejando fazer algo safadi~nho~"
+    ],
+    "89": [
+      "Você precisa mesmo de um brinquedinho desses para dar conta~?",
+      "O onii-san é tão fracote~"
+    ],
+    "90": [
+      "Mas esses brinquedos são todos feitos sob medida, ",
+      "sabia~?",
+      "O onii-san também não ia querer manchado com o ",
+      "cheiro de outra pessoa, né?♥"
+    ],
+    "91": [
+      "Então~ para fazer um brinquedo criado só para o onii-san~",
+      "vou precisar que você mesmo me traga um material de tentáculo~♪"
+    ],
+    "92": [
+      "Tem que ser um tentáculo bem grande e grosso, tá bom?♥",
+      "Isso não deve ser tão difícil para você, né, onii-san~?"
     ]
   },
   "98": {
@@ -1751,6 +2141,29 @@
       "é superar a fraqueza do seu próprio passado...",
       "Certo? Você não é igual, não é?",
       "Ó aventureiro, você que busca a verdade—"
+    ]
+  },
+  "126": {
+    "objectName": [
+      "Golem Guardião Desperto"
+    ],
+    "subtitle": [
+      "Sepultado nas Profundezas do Subsolo"
+    ],
+    "bossName": [
+      "Golem Guardião Desperto"
+    ],
+    "sentouryoku": [
+      "6000"
+    ],
+    "description": [
+      "Uma criação da alquimia que dormia no ",
+      "fundo do Local de Escavação.",
+      "A princípio, a equipe achou que fosse só ",
+      "uma pilha de pedras. No instante em que ",
+      "abriram a passagem adiante, ela despertou ",
+      "e atacou os aventureiros como se guardasse ",
+      "algo precioso…"
     ]
   }
 }

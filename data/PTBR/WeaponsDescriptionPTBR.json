@@ -13,7 +13,7 @@
       "Um presente recebido por ajudar os moradores da vila de forma altruísta.",
       "Embora seja apenas uma espada de madeira, é incrivelmente resistente."
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Dizem que o herói também começou sua",
       "jornada na vila inicial com uma espada de madeira",
@@ -27,7 +27,7 @@
     "name": [
       "Bastão de Madeira Nobre"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um bastão de madeira robusto de ótimo formato ",
       "perfeito para crianças; também serve como arma"
@@ -40,7 +40,7 @@
     "name": [
       "Machado de Lenhador"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um companheiro confiável para aventureiros ou pioneiros que",
       "florestas. Porém, por não ter sido feito para combate,",
@@ -54,7 +54,7 @@
     "name": [
       "Punho Cerrado"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Sem arma equipada? Então descarregue uma saraivada de socos!",
       "Pode ser um quebra-galho, mas um punho cheio dá um senhor impacto",
@@ -68,7 +68,7 @@
     "name": [
       "Espada de Cavaleiro"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma arma usada por meu pai na juventude,",
       "bem cuidada e aparentemente fornecida aos cavaleiros da corte"
@@ -81,34 +81,37 @@
     "name": [
       "Cajado de Lava"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma varinha feita de minerais vulcânicos, que",
       "concentra facilmente elementos de fogo. Um pequeno erro",
       "pode fazê-la explodir, engolindo quem a usa"
     ],
     "ability": [
-      "Segure o botão direito: conjura \\c[27]Meteoro do Lótus Carmesim\\c[0]"
+      "Pode disparar bolas de fogo que incendeiam inimigos",
+      "Segure o botão direito do mouse para conjurar \\is[98]"
     ]
   },
   "7": {
     "name": [
       "Cajado de Gelo"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Varinha de cristais mágicos que libera geada em larga escala",
       "Muito difícil de controlar. Parece que está congelando minha mão"
     ],
     "ability": [
-      "Segure o botão direito: conjura \\c[27]Feitiço Congelante\\c[0]"
+      "Pode liberar gelo que congela inimigos",
+      "O gelo causa dano aumentado a inimigos já congelados",
+      "Segure o botão direito do mouse para conjurar \\is[66]"
     ]
   },
   "8": {
     "name": [
       "Pena Estranha"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma pena de um pássaro estranho. Extremamente leve e capaz",
       "de gerar força suficiente para arremessar alguém para longe"
@@ -122,7 +125,7 @@
     "name": [
       "Espada de Cavaleiro"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Armas atribuídas aos cavaleiros do palácio",
       "Simbolizam o caminho da proteção dos cavaleiros"
@@ -135,7 +138,7 @@
     "name": [
       "Espadão de Prata"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um espadão aparentemente forjado em prata, irradiando",
       "um brilho deslumbrante. Sua superfície brilha fria e dura,",
@@ -149,7 +152,7 @@
     "name": [
       "Marreta Pesada"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um martelo de madeira parrudo",
       "Levar uma no topo da cabeça vai te deixar zonzo!"
@@ -163,7 +166,7 @@
     "name": [
       "Taco de Beisebol"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um bastão de metal. Dizem que é usado para esportes, ",
       "mas também é ótimo para dar umas tacadas nos outros."
@@ -193,7 +196,7 @@
     "name": [
       "Garra de Caranguejo Gigante"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma garra gigantesca de caranguejo que prende firme e não solta",
       "Depois que agarra algo, boa sorte para tirar"
@@ -223,7 +226,7 @@
       "Espada Elétrica com Vazamento"
     ],
     "subtitle": [
-      "\"Zap... zap...!\""
+      "\"Zzzap... zzzap...!\""
     ],
     "description": [
       "Uma espada amaldiçoada com energia selvagem, mas defeituosa",
@@ -252,7 +255,7 @@
     "name": [
       "Machado de Osso de Orc"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um grande machado feito dos ossos de inimigos derrotados.",
       "Não é muito afiado, e orcs costumam preferir arremessá-lo",
@@ -266,7 +269,7 @@
     "name": [
       "Nichirin"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma réplica forjada em imitação da proibida espada demoníaca",
       "flamejante dos mitos. Naturalmente, não pode invocar as ",
@@ -280,7 +283,7 @@
     "name": [
       "Espada de Ferro Enferrujada"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma spada de ferro velha e enferrujada, há muito desamolada",
       "Por outro lado, a própria corrosão é perigosamente letal..."
@@ -319,26 +322,11 @@
       "Desequipar este martelo também desfaz a bigorna invocada"
     ]
   },
-  "25": {
-    "name": [
-      "Canção de Tidewyrm"
-    ],
-    "subtitle": "  ",
-    "description": [
-      "Um cajado criado a partir de cristais mágicos úmido, sempre pingando de tão úmido",
-      "Ele só revela o seu poder verdadeiro quando usado em um meio aquático",
-      "muito inconveniente!"
-    ],
-    "ability": [
-      "Caso usado próximo a água, a magia é amplificada",
-      "Segure o botão direito do mouse para lançar Ripple Thrust"
-    ]
-  },
   "24": {
     "name": [
       "Machado Orc da Tempestade"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Machado grande empunhado por orc sintonizado com a natureza.",
       "Cada golpe rasga a terra e faz uivar rajadas junto à lâmina"
@@ -348,11 +336,26 @@
       "Quando o PV é menor que \\c[29]400\\c[0], o potencial da arma é limitado!"
     ]
   },
+  "25": {
+    "name": [
+      "Canção de Tidewyrm"
+    ],
+    "subtitle": "",
+    "description": [
+      "Um cajado criado a partir de cristais mágicos úmido, sempre pingando de tão úmido",
+      "Ele só revela o seu poder verdadeiro quando usado em um meio aquático"
+    ],
+    "ability": [
+      "Pode disparar esferas de água; se houver água por perto, dispara maiores",
+      "As esferas de água criam poças ao estourar em terra",
+      "Segure o botão direito do mouse para conjurar \\is[96]"
+    ]
+  },
   "26": {
     "name": [
       "Noite Estrelada"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um cajado adornado com gemas que brilham como a Via",
       "Láctea. Tem o poder de criar um forte campo gravitacional,",
@@ -366,7 +369,7 @@
     "name": [
       "Lâmina de Esporos Tóxicos"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma espada fina derrubada por Cogumelos Andantes. Sua lâmina cega",
       "é revestida de esporos tóxicos, garantindo veneno a cada golpe",
@@ -380,7 +383,7 @@
     "name": [
       "Cajado Exterminador de Insetos"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um cajado especial modificado por um alquimista há muito atormentado",
       "por pragas. Pode gerar instantaneamente um gás tóxico para matar",
@@ -394,7 +397,7 @@
     "name": [
       "Kanesada"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma Katana querida que acompanhou uma garota na busca pelo",
       "ápice da esgrima — nunca saiu de suas mãos, nem ao dormir",
@@ -402,6 +405,59 @@
     ],
     "ability": [
       "Aumenta muito os efeitos de todas as habilidades aprendidas"
+    ]
+  },
+  "31": {
+    "name": [
+      "Vestígio da Ruína"
+    ],
+    "subtitle": [
+      "\"Não importa... ███... vou... encontrar... ███...\""
+    ],
+    "description": [
+      "Uma espada de pedra quebrada encontrada em um monumento destruído... Seria um objeto funerário?",
+      "Inscrições manchadas permanecem na lateral da lâmina, ",
+      "mas o significado está fragmentado e ilegível..."
+    ],
+    "ability": [
+      "Causa dano extra quando a arma está prestes a quebrar"
+    ]
+  },
+  "32": {
+    "name": [
+      "Cajado de Yggdrasil"
+    ],
+    "subtitle": [
+      "——Como um mago deve distribuir os pontos de habilidade? Aguardando online, urgente!",
+      "——Coloque todos os atributos em Vigor e Força.",
+      "Maximize Investida e Redemoinho nas habilidades.",
+      "De magia, pegue só Luz Sagrada e já era.",
+      "——Valeu, mano."
+    ],
+    "description": [
+      "Um cajado forjado com os galhos de Yggdrasil",
+      "Devido ao seu peso absurdo, é apreciado apenas por um punhado de magos de batalha"
+    ],
+    "ability": [
+      "50% de chance de infligir o estado Atordoamento ao atacar",
+      "Quando o HP cai abaixo de \\c[29]400\\c[0], o potencial total da arma fica limitado!"
+    ]
+  },
+  "34": {
+    "name": [
+      "Rugido do Soberano"
+    ],
+    "subtitle": "",
+    "description": [
+      "Um cajado peculiar refinado puramente a partir de elementos de água. Dizem que concede",
+      "controle absoluto sobre a pressão da água, assim como um certo lorde submarino aterrorizante—",
+      "Mas espera, e se não tiver água nenhuma por perto...?!"
+    ],
+    "ability": [
+      "Pode disparar esferas de água. Se houver água por perto, dispara mais delas",
+      "As esferas de água desaceleram inimigos ao atingir alvos em terra",
+      "As esferas de água criam poças ao estourar em terra",
+      "Segure o botão direito do mouse para conjurar \\is[97]"
     ]
   },
   "35": {
@@ -412,18 +468,21 @@
       "\"Hã? Não vejo nada! Isso não é um punho de espada!?\""
     ],
     "description": [
-      "A luz a abençoa; dobra a luz e vira uma espada invisível",
-      "Isso a torna afiadíssima e, quando preciso, sua radiância é liberada"
+      "Uma espada mágica abençoada pela luz; sua lâmina atrai a luz ao redor, ocultando sua forma",
+      "Isso também torna seu fio ainda mais afiado",
+      "Quando realmente preciso, a bênção pode ser liberada, deixando seu brilho oculto jorrar"
     ],
     "ability": [
-      "Ataques ignoram completamente a defesa do alvo"
+      "Enquanto a bênção da luz estiver ativa, os ataques desta arma ignoram completamente as defesas do alvo",
+      "Pode liberar a bênção imediatamente para revelar sua forma completa e desferir um corte \\is[55]",
+      "Após liberar sua forma completa, a espada perde a bênção da luz pelo resto do dia"
     ]
   },
   "36": {
     "name": [
       "Tyrfing"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Espada mágica feita pelo homem com lâmina de cristais de mana",
       "Cada corte solta onda tangível. Para espadachins habilidosos,",
@@ -431,6 +490,58 @@
     ],
     "ability": [
       "Ataques geram ondas de espada que causam dano"
+    ]
+  },
+  "37": {
+    "name": [
+      "Espada Demoníaca Mistilteinn"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma espada de luz envolta em ondas carmesim, parecendo possuir vontade própria",
+      "Ela ficou bem mais dócil depois de levar uma surra e se render, ",
+      "mas se você não alimentá-la, ela faz birra e se recusa a trabalhar..."
+    ],
+    "ability": [
+      "Consome um \\ii[20] para despertar a Mistilteinn, ativando-a por 10 minutos",
+      "Enquanto desperta, aumenta o dano causado e concede um pouco de Penetração de Defesa",
+      "Enquanto desperta, todos os ataques liberam ondas de espada que deixam marcas de espada escaldantes ao acertar",
+      "Enquanto desperta, outros \\ia[81] equipados mas não despertos entrarão em ressonância",
+      "Quando o estado ativo terminar, a Mistilteinn executará automaticamente um corte giratório antes de voltar a adormecer"
+    ]
+  },
+  "38": {
+    "name": [
+      "Kamui"
+    ],
+    "subtitle": [
+      "\"Ó Chuva! Lave tudo e varra todas as coisas diante de ti!\""
+    ],
+    "description": [
+      "Um cajado tão leve que parece quase sem peso, ",
+      "com sua haste entrelaçada por nuvens suaves em fluxo contínuo",
+      "Basta canalizar magia nele para invocar trovões e chuvas torrenciais, ",
+      "ocultando poder suficiente para desencadear um desastre natural"
+    ],
+    "ability": [
+      "Dispara raios de plasma que se conectam a inimigos próximos, criando correntes elétricas",
+      "Segure o botão esquerdo do mouse para conjurar \\is[93]"
+    ]
+  },
+  "39": {
+    "name": [
+      "Vontade de Mammon"
+    ],
+    "subtitle": "",
+    "description": [
+      "Um cajado ornamentado fundido inteiramente em ouro, coroado por uma mão dourada com o dedo indicador erguido",
+      "Dizem que este era o gesto favorito do Demônio da Ganância",
+      "Siga para onde o dedo aponta, e até o monstro mais comum parece valer um pouco mais"
+    ],
+    "ability": [
+      "Dispara moedas ou cédulas dos seus próprios fundos",
+      "O dano varia conforme o valor da moeda ou cédula disparada",
+      "Segure o botão direito do mouse para conjurar \\is[105]"
     ]
   },
   "40": {
@@ -441,8 +552,9 @@
       "\"SEM BULLYING!\""
     ],
     "description": [
-      "Uma arma nascida para punir aventureiros malvados. ",
-      "Mesmo sendo de brinquedo, uma marretada ainda dói."
+      "Um dos três tesouros das Coelhas Maid",
+      "Uma arma criada especificamente para punir aventureiros malvados",
+      "Pode parecer um martelo de brinquedo, mas levar uma martelada dele ainda dói!"
     ],
     "ability": [
       "Causa dano de recuo quando usado para más ações",
@@ -458,8 +570,7 @@
     ],
     "description": [
       "Foice curta trazida por um forasteiro comum aspecto temível",
-      "e com uma vontade que habita dentro. Empunhá-la por muito tempo",
-      "pode fazer vozes estranhas ecoarem na sua mente"
+      "e com uma vontade que habita dentro. Empunhá-la por muito tempo"
     ],
     "ability": [
       "Retorna automaticamente à mão após ser arremessada e acertar",
@@ -470,7 +581,7 @@
     "name": [
       "Picolé de Sabores Mistos"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Arma comestível feita com carinho pela Garota‑Propaganda da NLCH",
       "Um picolé de três sabores combinando chocolate, creme e morango",
@@ -485,7 +596,7 @@
     "name": [
       "Unidade 2"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Dispositivo de comunicação comprado em uma loja suspeita",
       "Grite \"Fogo!\" e receba suporte de franco‑atirador",
@@ -500,7 +611,7 @@
     "name": [
       "Espadão de Cone"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Arma comestível feita com carinho pela Garota‑Propaganda da NLCH",
       "Sem perder o desempenho como arma, também é deliciosa!"
@@ -514,7 +625,7 @@
     "name": [
       "Espadão de Cenoura"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma cenoura de altíssima qualidade cultivada secretamente pela Coelhinha Empregada",
       "Imbuído com o poder da pedra, ele cresceu em excesso e acabou se tornando uma iguaria ",
@@ -529,7 +640,7 @@
     "name": [
       "Espadão de Cenoura"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma cenoura de altíssima qualidade cultivada secretamente pela Coelhinha Empregada",
       "Após congelada, fica dura como pedra, impossível de morder ",
@@ -544,7 +655,7 @@
     "name": [
       "Espadão de Cenoura Mofada"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma cenoura de altíssima qualidade cultivada secretamente pela Coelhinha Empregada",
       "Armazenada por muito tempo, agora está mofado e estragado...",
@@ -559,7 +670,7 @@
     "name": [
       "Cenoura?"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma cenoura de altíssima...",
       "Hã? Isto é realmente... uma cenoura!?"
@@ -586,7 +697,7 @@
     "name": [
       "Aspirador de Caracol Gigante"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um aspirador feito com a concha de um caracol gigante",
       "Fluxo de ar modificado para uma sucção poderosa"
@@ -599,21 +710,24 @@
     "name": [
       "Remanescente de Árvore Ancestral"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma arma em forma de galho bizarro, obtida do tronco de uma",
       "árvore ancestral, dura, transbordando vitalidade e ainda crescendo"
     ],
     "ability": [
-      "Derrotar inimigos repara automaticamente a durabilidade da arma",
-      "Durabilidade excedente concede +1 ATQ por 1% acima do máximo"
+      "Absorve automaticamente energia vital de inimigos derrotados para restaurar a durabilidade e fazê-la crescer",
+      "A durabilidade da arma pode passar de 100%, e o excesso contribui para seu crescimento",
+      "Cada 1% de durabilidade excedente concede +1 de poder de ataque físico adicional",
+      "Cada 100% de durabilidade excedente aumenta a velocidade de ataque em 2%",
+      "Cada 100% de durabilidade excedente aumenta a velocidade de movimento em 1%"
     ]
   },
   "63": {
     "name": [
       "Lâmina Parasítica"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma espada consumida por uma árvore ao longo de séculos,",
       "onde metal e vida se fundiram em uma harmonia misteriosa.",
@@ -633,8 +747,7 @@
     "description": [
       "Uma arma usualmente utilizada pelo demônio lascivo, é dito ter ",
       "sido usado originalmente para algum tipo de item ritualístico.",
-      "Seu material e magia interna ainda são impossíveis de serem analisadas.",
-      "Ele também funciona muito bem como um despertador...!"
+      "Seu material e magia interna ainda são impossíveis de serem analisadas."
     ],
     "ability": [
       "Quando se completa uma hora, ocorre um aumento de todos os status"
@@ -645,22 +758,25 @@
       "Glória Ancestral"
     ],
     "subtitle": [
-      "\"Liberte o Poder Dourado ⬆⬆⬇⬇⬅⮕⬅⮕\""
+      "——Liberte o Poder Dourado! ",
+      "\\{⬆⬆⬇⬇⬅⮕⬅⮕"
     ],
+    "coolDown": "A habilidade está em recarga! Faltam ${} minutos!",
     "description": [
       "Uma deslumbrante espada demoníaca dourada, um dos tesouros do ",
       "Administrador do Mundo. Aquele homem já a empunhou, ",
       "lutando no Abismo por três dias e três noites sem descanso"
     ],
     "ability": [
-      "Libera seu poder quando um comando secreto é inserido"
+      "Libera seu poder quando um comando secreto é inserido",
+      "Sob a Aura de Invencibilidade, concede imunidade a dano e aumenta todos os atributos"
     ]
   },
   "80": {
     "name": [
       "Espadão Folha-de-Salgueiro"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "\"Arranque folhas, espalhe flores, fira seus inimigos\"",
       "Um espadão muito afiado em formato de folhas de salgueiro"
@@ -690,7 +806,7 @@
       "Chifre Quebrado de Besouro-Hércules"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "Uma espada forjada de um chifre resistente de um besouro rinoceronte",
@@ -706,7 +822,7 @@
     "name": [
       "Arco de Madeira Nobre"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um arco longo feito de madeira nobre",
       "Consegue disparar flechas, mas seu desempenho é bem mediano"
@@ -720,92 +836,102 @@
     "name": [
       "Arco do Caçador"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um arco longo composto que reduz a força de puxada",
       "Menos dano, mas mais fácil para tiros rápidos"
     ],
     "ability": [
-      "+Velocidade de Ataque, -20% Dano, -20% Perda de Durabilidade",
-      "Segure e solte o botão direito: dispara \\c[27]Flecha Perfurante\\c[0]"
+      "Reduz o consumo de durabilidade da arma em 20%",
+      "Segure e solte o botão direito para disparar uma \\c[27]Flecha Perfurante\\c[0]",
+      "Flechas Perfurantes causam menos dano a cada alvo que atravessam"
     ]
   },
   "103": {
     "name": [
       "Nuvem do Entardecer"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um arco mágico cheio de energia de fogo",
       "Não só queima inimigos, como também dispara flechas explosivas"
     ],
     "ability": [
-      "Segure e solte o botão direito: dispara \\c[27]Flecha Explosiva\\c[0]",
-      "A Flecha Explosiva explode ao atingir"
+      "Flechas têm 40% de chance de infligir Queimadura",
+      "Segure e solte o botão direito para disparar uma \\c[27]Flecha Explosiva\\c[0]",
+      "Flechas Explosivas causam uma explosão ao acertar"
     ]
   },
   "104": {
     "name": [
       "Vigia da Neve"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um arco mágico coberto de gelo. Dispara flechas de gelo",
       "e pode congelar uma ampla área com um tiro carregado"
     ],
     "ability": [
-      "Segure e solte o botão direito: dispara \\c[27]Flecha Gélida\\c[0]",
-      "A Flecha Gélida congela os alvos ao atingir"
+      "Flechas têm 30% de chance de infligir Congelamento",
+      "Segure e solte o botão direito para disparar uma \\c[27]Flecha Gélida\\c[0]",
+      "Flechas Gélidas congelam a área onde atingem"
     ]
   },
   "105": {
     "name": [
       "Chidori"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um arco dourado capaz de invocar trovões,",
       "batizado pelo zumbido que lembra relâmpagos",
       "Mas cuidado — é altamente condutivo"
     ],
     "ability": [
-      "Segure e solte o botão direito: dispara \\c[27]Flecha do Trovão\\c[0]"
+      "Flechas têm 30% de chance de infligir Raio",
+      "Torna o usuário mais condutivo enquanto equipada",
+      "Segure e solte o botão direito para disparar uma \\c[27]Flecha do Trovão\\c[0]",
+      "Raios têm chance de deixar um campo elétrico persistente onde atingem"
     ]
   },
   "106": {
     "name": [
       "Arco Amaldiçoado Cão-do-Inferno"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um produto do Abismo, este arco de formato estranho pode",
       "disparar várias flechas simultaneamente. Contudo, este arco mágico",
       "sinistro permanece selado, com seu verdadeiro poder contido"
     ],
     "ability": [
-      "Segure e solte o botão direito: dispara \\c[27]Flecha Perfurante\\c[0]"
+      "Dispara três flechas de uma vez",
+      "Flechas têm 33% de chance de infligir Veneno",
+      "Segure e solte o botão direito para disparar uma \\c[27]Flecha Perfurante\\c[0]"
     ]
   },
   "107": {
     "name": [
       "Caçada de Sangue"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um arco longo manchado de sangue.",
       "Cada puxada deixa a corda úmida com o próprio sangue do usuário,",
       "até que a flecha retorne com uma oferta mais doce"
     ],
     "ability": [
-      "Segure e solte o botão direito: dispara \\c[27]Flecha Perfurante de Sangue\\c[0]",
-      "Consome PV; flechas que matam drenam sangue"
+      "Flechas têm 30% de chance de infligir Sangramento",
+      "Drena continuamente o sangue do usuário enquanto puxada para fortalecer o disparo",
+      "Segure e solte o botão direito para disparar uma \\c[27]Flecha Perfurante de Sangue\\c[0]",
+      "\\c[27]Flechas Perfurantes de Sangue\\c[0] perfuram instantaneamente todos os alvos no caminho"
     ]
   },
   "250": {
     "name": [
       "Picareta de Pedra Infernal"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Uma picareta exótica processada e forjada de Lingotes de Pedra Infernal",
       "Com sua espantosa dureza e a mana entrelaçado em torno dela,",
@@ -819,7 +945,7 @@
     "name": [
       "Pá da Pedra Infernal"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma pá exótica processada e forjada de Lingotes de Pedra Infernal",
       "Com sua espantosa dureza e a mana entrelaçado em torno dela,",

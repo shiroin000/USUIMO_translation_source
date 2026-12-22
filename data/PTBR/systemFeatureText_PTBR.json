@@ -2,11 +2,38 @@
   "gameTitle": [
     "Uma Vida Simples com Minha Imouto Discreta "
   ],
+  "versionAnnotation": {
+    "majorTitle": "Versão Principal ${}",
+    "majorBody": [
+      "A versão principal muda quando novos eventos e mecânicas são adicionados",
+      "Entre com uma conta verificada para obter a nova versão",
+      "Ou baixe manualmente a versão mais recente na loja"
+    ],
+    "patchTitle": "Patch Menor ${}",
+    "patchBody": [
+      "Correções regulares de bugs e melhorias na jogabilidade",
+      "Alguns conteúdos experimentais também podem ser adicionados por meio de patches",
+      "Você receberá um aviso no jogo quando um patch for lançado"
+    ],
+    "revisionTitle": "Revisão ${}",
+    "revisionBody": [
+      "Avisos frequentes de atualização não são muito elegantes",
+      "Correções urgentes e pequenas alterações serão aplicadas silenciosamente",
+      "Reinicie o jogo após uma atualização silenciosa para carregar os dados mais recentes"
+    ]
+  },
   "goldHeld": [
     "Ouro"
   ],
   "numberDays": [
     "DIA"
+  ],
+  "tipSaveMobile": [
+    "A versão para Android ainda não oferece suporte ao acesso rápido à pasta de saves",
+    "devido a questões de permissões sensíveis.",
+    "Por favor, acesse manualmente o caminho '/storage/emulated/0/Documents/sister_save'",
+    "para conferir os arquivos de save! Você pode transferir saves de outros dispositivos ou",
+    "da versão de PC para manter seu progresso."
   ],
   "quantityHeld": [
     "\\fs[16]•Quantidade Possuída:\\c[17] ${} \\c[0]\\py[-8]"
@@ -42,11 +69,14 @@
   "ShowWeaponDurability": [
     "Mostrar Durabilidade da Arma"
   ],
-  "DisableAutoUpdate": [
-    "Desativar Atualização Automática"
+  "fullUIMode": [
+    "Botão Sempre Destacado"
   ],
   "LockedFPS": [
     "Travar a 60 FPS"
+  ],
+  "FPSDisplay": [
+    "Exibir Monitor de FPS"
   ],
   "ZakoMode": [
     "Modo ZAKO"
@@ -54,14 +84,20 @@
   "Language": [
     "Idioma do Jogo"
   ],
-  "SwitchLanguage": [
-    "Mudança de idioma do jogo detectado!",
-    "Reiniciando agora para aplicar as novas configurações de idioma!"
+  "KeyConfig": [
+    "Atalhos de Teclas"
   ],
-  "ErrorReport": [
-    "Um erro ocorreu. Pedimos que relate o bug no servidor do Discord do NLCH.",
-    "(Clique em \"OK\" para abrir o link de convite)",
-    "(Anexe uma captura de tela do erro)"
+  "loadConfirm": [
+    "Gostaria de",
+    "carregar?"
+  ],
+  "OverwriteConfirmed": [
+    "Gostaria de",
+    "salvar?"
+  ],
+  "SVConfirmText": [
+    "Sim",
+    "Não"
   ],
   "EnterCheatCode": [
     "FRACOTE~♥ FRACOTE~♥",
@@ -70,6 +106,30 @@
   "AnnouncementMenu": [
     "Anúncios",
     "Registro de Alterações"
+  ],
+  "mvSaveToMzConvertConfirmText": [
+    "Foram detectados ${} arquivo(s) de save de uma versão anterior (versão MV).",
+    "Gostaria de converter esses arquivos de save para o formato atual da versão MZ ",
+    "para que possam continuar sendo carregados e usados?"
+  ],
+  "mvSaveToMzConvertTipsText": [
+    "Quando você coloca arquivos de save da versão MV na pasta de saves, ",
+    "o processo de conversão de saves será iniciado automaticamente.",
+    "Após a conversão bem-sucedida, os arquivos de save serão convertidos em ",
+    "um formato legível pela versão atual do MZ e aparecerão na tela de Carregar.",
+    " ",
+    "Este processo não excluirá os arquivos de save originais da versão MV. ",
+    "No entanto, se já existir um arquivo de save da versão MZ com o mesmo número de slot, ",
+    "a conversão não será iniciada novamente.",
+    " ",
+    "Este recurso ainda está em desenvolvimento e fase de testes. ",
+    "Se você achar que algum dado foi perdido após a conversão,",
+    "mantenha seus arquivos de save originais da versão MV e relate o problema em nosso servidor do Discord."
+  ],
+  "mvSaveToMzFailed": "Nenhum dado de save que precise de conversão foi encontrado.",
+  "mvSaveToMzSuccess": [
+    "${} slot(s) de dados de save convertidos com sucesso.",
+    "Novos registros de slots foram adicionados à tela de Carregar Jogo:"
   ],
   "UpdateComplete1": [
     "Atualização do jogo concluída!",
@@ -119,9 +179,18 @@
     "Novo patch de conteúdo para ${} foi instalado com sucesso e entrará em vigor na próxima reinicialização."
   ],
   "outdatedVersionWarning": [
-    "Sua atual versão do jogo está desatualizada. A versão mais recente é ${}.",
-    "Atualizações de versão principal não suportam atualizações automáticas. ",
-    "Por favor, baixe o jogo novamente de uma fonte oficial."
+    "Uma atualização principal do jogo está disponível. A versão mais recente é ${}.",
+    "Atualizações automáticas de versão principal estão disponíveis apenas para usuários logados com compra verificada.",
+    "Se não conseguir verificar a compra, baixe e instale a versão mais recente manualmente na plataforma onde comprou o jogo.",
+    "Após atualizar, você pode transferir seus saves manualmente ou usar o save na nuvem do jogo para manter seu progresso."
+  ],
+  "outdatedVersionWarningForJapanPlatform": [
+    "Uma atualização principal do jogo está disponível. A versão mais recente é ${}.",
+    "Atualizações automáticas para versões principais estão disponíveis apenas para usuários conectados que concluíram a verificação de compra.",
+    "Sua cópia atual do jogo é da DLsite ou FANZA.",
+    "Essas plataformas atualmente não oferecem suporte à verificação de compra, portanto, atualizações automáticas para versões principais não estão disponíveis.",
+    "Por favor, baixe e instale a versão mais recente na plataforma onde você comprou o jogo originalmente.",
+    "Após atualizar, você pode transferir seus arquivos de save manualmente ou usar o recurso de save na nuvem do jogo para manter seu progresso."
   ],
   "renameCharacter": [
     "Lembrei agora—",
@@ -160,12 +229,15 @@
     "Você pode desabilitar essa função a qualquer momento para restaurar imediatamente a resolução da imagem."
   ],
   "cloudSaveServiceWarning": [
-    "Como o banco de dados de save da nuvem ainda está em construção,",
-    "este recurso temporariamente solicitará acesso ao seu Google Drive",
-    "para poder armazenar os arquivos de salvamento do jogo na pasta NLCH/save.",
-    "Arquivos de save enviados serão usados somente para futura sincronização e ",
-    "restaurá-los de volta ao jogo e não serão usados para quaisquer outros fins.",
-    "Você concorda em conceder ao jogo acesso ao Google Drive?"
+    "Este é o antigo recurso de save na nuvem via Google Drive.",
+    "Agora que o sistema oficial de save na nuvem está pronto,",
+    "este recurso será descontinuado e removido em uma atualização futura.",
+    " ",
+    "Este recurso de save na nuvem se conectará ao seu Google Drive",
+    "e salvará seus arquivos de save na pasta NLCH/save.",
+    "Os arquivos enviados serão usados apenas para sincronização futura e download de volta ",
+    "para o jogo. Não serão usados para nenhum outro fim.",
+    "Você concorda em conceder ao jogo acesso ao seu Google Drive?"
   ],
   "uploadSaveFile": [
     "Baixar um arquivo de salvamento do Google Drive substituirá os dados de salvamento locais atuais!",
@@ -180,6 +252,9 @@
   "underwaterTreasuresCount": [
     "Tesouro submerso detectado nas proximidades"
   ],
+  "grassTreasuresCount": [
+    "Tesouros detectados na grama"
+  ],
   "steamWishlist": [
     "Nossa página na loja da Steam finalmente está ativa!",
     "Por favor, adicione-nos a sua lista de desejos e apoie-nos! (*´∀`)~♥",
@@ -191,42 +266,189 @@
       "Você pode entrar com o Patreon aqui, ",
       "ou vincular sua conta do Itch para verificação de propriedade.",
       "Se você tiver uma assinatura ativa",
-      "ou já possuir o jogo no Itch,",
-      "poderá usar recursos como atualização automática de grandes atualizações.",
       "",
-      "Observação:",
-      "No momento, a verificação está disponível apenas para jogadores ",
-      "que compraram o jogo no Itch ou no Patreon, ",
-      "ou para jogadores com uma assinatura paga no Patreon."
+      "poderá usar recursos como atualização automática de grandes atualizações.",
+      "and regular patch updates do not require login or verification."
+    ],
+    "patreonVerificationInfo": [
+      "Devido a limitações na API do Patreon,",
+      "a verificação atualmente oferece suporte apenas a assinantes com uma assinatura paga ativa.",
+      "Se você comprou o jogo pela Patreon Shop,",
+      "envie-nos uma mensagem privada no Patreon para solicitar uma chave do jogo no itch.io.",
+      "Após resgatar a chave e adicionar o jogo à sua conta do itch.io,",
+      "você poderá verificar sua posse pelo itch.io."
+    ],
+    "discordVerificationInfo": [
+      "A verificação de posse pelo Discord está disponível apenas para jogadores",
+      "com cargos especiais designados no servidor oficial.",
+      "Após a verificação, você também receberá o cargo \"onii-chan\"",
+      "como um emblema exclusivo identificando você como proprietário verificado.",
+      "",
+      "Cargos especiais atualmente elegíveis para verificação:"
+    ],
+    "discordNeedsOwnershipFirst": [
+      "Antes de vincular sua conta do Discord, você precisa verificar sua posse em outra plataforma.",
+      "Esta conta ainda não tem registro de verificação.",
+      "",
+      "Conecte a plataforma onde comprou o jogo e conclua a verificação,",
+      "depois volte para vincular sua conta do Discord."
+    ],
+    "discordLoginNeedsOwnershipFirst": [
+      "O Discord em si não vende o jogo,",
+      "então entrar ou vincular uma conta Discord exige posse verificada em outra plataforma.",
+      "",
+      "Primeiro entre com a conta da plataforma onde comprou o jogo e conclua a verificação,",
+      "depois vincule sua conta do Discord."
     ],
     "shortHint": " Agora é possível ativar salvamentos na nuvem e grandes atualizações",
     "waitingLogin": "Aguardando a conclusão do login...",
+    "loginCanceled": "Login cancelado.",
     "notLoggedIn": "Não está logado",
     "RequestingLogin": "Solicitando link de login...",
     "openingWindow": "Abrindo janela de login no Patreon...",
+    "saikeyVerify": "Verificar compra com a Saikey",
+    "saikeyVerified": "Compra na Saikey verificada. Atualizações principais estão disponíveis.",
+    "saikeyNotOwned": "Esta conta Saikey não possui o jogo.",
+    "saikeySessionInvalid": "Entre novamente com sua plataforma original antes de vincular a Saikey.",
+    "saikeyConflict": "Estas contas de jogador têm identidades de plataforma conflitantes.",
+    "saikeySaveConflict": "Ambas as contas têm saves no mesmo slot na nuvem. Ambas as contas e seus saves foram mantidos.",
+    "saikeyRetry": "Selecione a Saikey para verificar sua compra novamente.",
+    "saikeyUnavailable": "A verificação da Saikey está indisponível. Por favor, tente novamente.",
+    "saikeyWaiting": "Conclua a verificação da Saikey no seu navegador.",
+    "fansaikoVerify": "Verificar compra com a Fansaiko",
+    "buyGame": "Comprar o jogo",
+    "itchVerify": "Verificar compra com o itch.io",
+    "fansaikoNotOwned": "Esta conta Fansaiko ainda não comprou o jogo.",
+    "fansaikoSessionInvalid": "Entre novamente com sua plataforma original antes de vincular a Fansaiko.",
+    "fansaikoConflict": "Estas contas de jogador têm identidades de plataforma conflitantes.",
+    "fansaikoSaveConflict": "Ambas as contas têm saves no mesmo slot na nuvem. Ambas as contas e seus saves foram mantidos.",
+    "fansaikoRetry": "Selecione a Fansaiko para verificar sua compra novamente.",
+    "fansaikoUnavailable": "A verificação da Fansaiko está indisponível. Por favor, tente novamente.",
+    "fansaikoWaiting": "Conclua o login da Fansaiko no seu navegador.",
+    "saveConflict": {
+      "title": "Escolha quais saves na nuvem manter",
+      "intro": "Estas duas contas estão prestes a se tornar uma só, mas ambas possuem saves na nuvem e apenas um lado pode ser mantido.\nOs saves na nuvem do outro lado serão removidos da nuvem. Os saves neste dispositivo não serão afetados.",
+      "currentAccount": "Esta conta (%1)",
+      "otherAccount": "Conta %1",
+      "saveCount": "Saves: %1",
+      "noSaves": "Sem saves",
+      "day": "Dia %1",
+      "playtime": "Tempo de jogo %1",
+      "uploaded": "Enviado: %1",
+      "keepCurrent": "Manter os desta conta",
+      "keepOther": "Manter os da conta %1",
+      "cancel": "Cancelar",
+      "confirm": "Manter os saves na nuvem de “%1”?\nOs saves na nuvem de “%2” serão removidos da nuvem.",
+      "ok": "Manter",
+      "back": "Voltar",
+      "done": "Contas mescladas. Os saves na nuvem de “%1” foram mantidos.",
+      "cancelled": "Cancelado. Ambas as contas permanecem inalteradas.",
+      "expired": "Isso demorou demais. Por favor, vincule a conta novamente.",
+      "failed": "Não foi possível concluir a mesclagem. Por favor, tente novamente."
+    },
     "chooseLoginMethod": "Escolha uma plataforma para fazer login",
     "openingWindowItch": "Abrindo a janela de login do itch.io...",
     "cloudSave": "Usar Salvamento na Nuvem",
     "logInFirst": "Por favor, clique neste botão para entrar primeiro",
     "CheckUpdates": "Atualize para a versão mais recente",
     "Subscribed": "Assinatura confirmada!",
-    "subscribedAndItchUser": "Assinatura confirmada! (Propriedade no Itch verificada)",
     "NotSubscribed": "Nenhuma assinatura ativa detectada. Alguns recursos estão indisponíveis.",
     "lastCheck": "Última verificação: ",
     "checkLatestVersion": "Procurando versão mais recente, por favor aguarde...",
     "isLatestVersion": "Você já está na versão mais recente!",
     "notSponsor": "Usuários não verificados devem se inscrever primeiro!",
     "ImoutoFavorite": "O(A) Favorito(a) da Imouto",
-    "itchUser": "Usuário do Itch confirmado!",
     "nonItchUser": "Este jogo não foi encontrado na sua biblioteca do Itch!",
-    "itchVerifyNotice": "Você pode verificar a propriedade da versão do Itch aqui",
-    "itchVerifyAlert": "Por favor, faça login antes de verificar a versão do Itch!",
+    "additionalPlatformVerifyNotice": [
+      "Você também pode vincular contas de outras plataformas ",
+      "para compartilhar os mesmos dados de playerId!"
+    ],
     "majorUpdateFailed": [
       "Falha na atualização da versão principal!",
       "Código de erro: ${}",
       "Tente fazer o login para verificação e iniciar a atualização novamente,",
       "ou envie esta print em nosso servidor do Discord para assistência!"
     ]
+  },
+  "cloudSave": {
+    "title": "Save na Nuvem",
+    "lastSync": "Última Sincronização: ",
+    "neverSynced": "Nunca Sincronizado",
+    "nextUploadIn": "(O próximo envio poderá ser feito em %1 h %2 min)",
+    "nextSaveWillUpload": "(Seu save na nuvem será enviado automaticamente na próxima vez que você salvar)",
+    "loading": "Carregando saves na nuvem...",
+    "hint": "Baixe um save da nuvem ou use o botão superior para sincronizar tudo (sobrescreve os slots locais correspondentes)",
+    "empty": "Nenhum save encontrado na nuvem!",
+    "notLoggedIn": "Por favor, faça login primeiro para usar o recurso de save na nuvem!",
+    "listFailed": "Falha ao obter a lista de saves na nuvem!",
+    "desktopOnly": "A restauração pela nuvem está disponível apenas para computador por enquanto",
+    "downloading": "Baixando...",
+    "downloadDone": "Restaurado para save local",
+    "downloadFailed": "Falha ao baixar o save da nuvem!",
+    "uploading": "Enviando save local...",
+    "uploadDone": "Envio concluído: %1 com sucesso, %2 falha(s)",
+    "uploadSkipped": "Nenhum conteúdo precisa ser enviado",
+    "confirmDownload": "Baixar e sobrescrever o save local: ",
+    "syncAll": "Sincronizar Todos os Saves da Nuvem",
+    "confirmSyncAll": [
+      "Baixar %1 saves da nuvem não sincronizados?",
+      "Sobrescrever os slots locais correspondentes."
+    ],
+    "confirmSyncAllLocalNewer": "Aviso: %1 saves locais são mais recentes.",
+    "syncAllProgress": "Sincronizando saves da nuvem... %1/%2",
+    "syncAllDone": "Saves da nuvem sincronizados: %1 restaurado(s)",
+    "syncAllPartial": "Sincronização concluída: %1 restaurado(s), %2 falha(s)",
+    "reconcileChecking": "Comparando saves locais e da nuvem...",
+    "confirmReconcileOverlap": [
+      "[Sincronização Automática de Save na Nuvem]",
+      "Baixando %2 saves exclusivos da nuvem para o diretório local...",
+      " ",
+      "Foram detectados %1 arquivos de save em conflito entre o local e a nuvem!",
+      "Selecione [OK] para sobrescrever os saves locais com as versões da nuvem (os dados locais serão perdidos).",
+      "Selecione [Cancelar] para manter os saves locais e enviá-los ao servidor na próxima sincronização."
+    ],
+    "reconcileProgress": "Restaurando saves da nuvem... %1/%2",
+    "reconcileDone": "Comparação concluída: %1 baixado(s), %2 sobrescrito(s), %3 mantido(s) localmente.",
+    "reconcilePartial": "Comparação concluída: %1 restaurado(s), %2 falha(s).",
+    "reconcileFailed": "A comparação automática de saves na nuvem falhou. Entre novamente para tentar de novo.",
+    "reconcileNothing": "Nenhum save na nuvem foi encontrado; os saves locais serão sincronizados normalmente.",
+    "slotAuto": "Save Automático",
+    "slotN": "Slot %1",
+    "statusNoLocal": "Apenas na Nuvem",
+    "statusCloudNewer": "Versão da Nuvem Mais Recente",
+    "statusLocalNewer": "Versão Local Mais Recente",
+    "statusSynced": "Sincronizado"
+  },
+  "minimapName": {
+    "5": "Catacumba Esquecida: Camada Inferior",
+    "9": "Terra do Sono…",
+    "10": "Floresta das Ruínas",
+    "13": "Floresta das Ruínas",
+    "16": "Floresta das Ruínas",
+    "18": "Caminho do Aventureiro: Ponto de Encontro",
+    "26": "Floresta das Ruínas",
+    "27": "Floresta das Ruínas",
+    "28": "Catacumba Esquecida: Camada Superior",
+    "37": "Labirinto das Ruínas Rasas",
+    "40": "Local de Escavação",
+    "44": "Floresta Abandonada",
+    "46": "Local de Escavação",
+    "47": "Floresta das Ruínas",
+    "48": "Caminho do Aventureiro: Monumento",
+    "49": "Caminho do Aventureiro: Bosque",
+    "50": "Tumba ???",
+    "51": "Porta das Estrelas",
+    "52": "Catacumba Esquecida: Esconderijo",
+    "53": "A Igreja Caída",
+    "55": "Zona de Lava Escaldante",
+    "56": "Floresta das Ruínas: O Jardim Oculto",
+    "58": "Caminho do Aventureiro: Bosque",
+    "59": "Local de Escavação",
+    "60": "Local de Escavação",
+    "61": "Local de Escavação",
+    "62": "Caminho do Aventureiro: Bosque",
+    "67": "País das Maravilhas Maka Fushigi",
+    "73": "Local de Escavação: Ruínas Abandonadas"
   },
   "AdventurersPathway": {
     "mapName": "Caminho do Aventureiro"
@@ -237,6 +459,9 @@
   },
   "ForgottenCatacombe": {
     "mapName": "Catacumba Esquecida"
+  },
+  "MakaFushigiWonderland": {
+    "mapName": "País das Maravilhas Maka Fushigi"
   },
   "ForestofRuins": {
     "mapName": "Floresta das Ruínas"
@@ -251,6 +476,10 @@
     "mapName": "A Igreja Caída",
     "mapDescription": "meu adorável cordeiro! Por que me abandonaste?"
   },
+  "ThePureChurch": {
+    "mapName": "A Igreja Pura",
+    "mapDescription": "Bem-aventurados os puros de coração, pois eles verão a Deus."
+  },
   "DoorofStar": {
     "mapName": "Porta da Estrela"
   },
@@ -260,5 +489,56 @@
   },
   "Nibelungen": {
     "mapName": "Nibelungen"
-  }
+  },
+  "completionScanning": [
+    "Verificando cada arquivo local do jogo para saber o que precisa atualizar.",
+    "Com tantos arquivos, pode demorar um pouco. Não feche o jogo!"
+  ],
+  "completionDownloadPlan": [
+    "${} arquivos (${}) precisam ser baixados."
+  ],
+  "completionNothingToDownload": [
+    "Todos os arquivos do jogo já estão no lugar. Concluindo a atualização..."
+  ],
+  "completionInstalling": [
+    "Instalando a atualização..."
+  ],
+  "completionConnecting": [
+    "Conectando ao servidor de atualização..."
+  ],
+  "completionFetchingManifest": [
+    "Obtendo a lista de arquivos da nova versão..."
+  ],
+  "completionScanProgress": [
+    "Verificando arquivos locais ${} / ${}"
+  ],
+  "completionInstallProgress": [
+    "Instalando atualização ${} / ${}"
+  ],
+  "completionRetrying": [
+    "Conexão instável, tentando novamente em ${} segundos..."
+  ],
+  "completionUpdateUnavailable": [
+    "A atualização não está disponível no momento. Por favor, tente novamente mais tarde."
+  ],
+  "completionUpdateFailed": [
+    "Não foi possível concluir a atualização: ${}",
+    "Atualizar novamente retomará a partir dos arquivos que ainda estão faltando."
+  ],
+  "majorUpdateNetworkFailed": [
+    "Falha na conexão de rede! A atualização principal não foi concluída.",
+    "Código de erro: ${}",
+    "Seus dados de save não foram afetados, então basta tentar novamente:",
+    "- Troque para outra rede (outro Wi-Fi ou roteador do celular) ou use uma VPN e tente de novo",
+    "- A conexão com o servidor de atualização (nlch.io) pode ficar lenta ou cair em horários de pico; tente mais tarde",
+    "Se continuar falhando, você também pode baixar a versão mais recente manualmente na plataforma onde comprou o jogo."
+  ],
+  "majorUpdateReloginHint": [
+    "Esta tentativa de atualização consumiu suas credenciais de login, então você foi desconectado automaticamente.",
+    "Faça login e verifique novamente antes de tentar atualizar de novo."
+  ],
+  "majorUpdateLoginSpent": [
+    "A atualização principal anterior não terminou (por exemplo, o jogo foi fechado durante o download). Essa tentativa consumiu suas credenciais de login, então você foi desconectado automaticamente.",
+    "Faça login e verifique novamente, depois inicie a atualização. Seus dados de save não foram afetados."
+  ]
 }

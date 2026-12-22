@@ -209,6 +209,83 @@
       "mas não consegui fazer a forma ficar certa..."
     ]
   },
+  "4": {
+    "0": [
+      "\"...Hã? Por que as luzes do corredor ainda estão acesas...?",
+      "E por que está tão escuro aqui dentro...?\""
+    ],
+    "1": [
+      "Acho que ouvi algum tipo de som estranho.",
+      "Veio de—"
+    ],
+    "2": [
+      "\"A porta do banheiro... está aberta?\""
+    ],
+    "3": [
+      "Lá está de novo.",
+      "Está me chamando até lá...?"
+    ],
+    "4": [
+      "Dar uma olhada",
+      "Dar meia-volta e sair"
+    ],
+    "5": [
+      "\"Não consigo ver nada lá dentro...",
+      "Tem alguém aí...?\""
+    ]
+  },
+  "5": {
+    "1": [
+      "Cheguei até a porta do banheiro...",
+      "Será que eu faço alguma coisa...?"
+    ],
+    "2": [
+      "Espiar",
+      "Bater na porta",
+      "Sair"
+    ],
+    "3": [
+      "Ficou tudo quieto lá dentro de novo...",
+      "O que eu faço agora?"
+    ],
+    "4": [
+      "\\nl< >\"Ai!? T-Tem gente aqui dentro!!\""
+    ],
+    "5": [
+      "\\nl< >\"...E-Eu já disse que tá ocupado! ",
+      "Para de bater!\""
+    ],
+    "6": [
+      "\\nl< >\"\\str[121]... ",
+      "Você tá fazendo isso de propósito, né!?",
+      "Nossa, para de me provocar numa hora dessas!\""
+    ],
+    "7": [
+      "\\nl< >\"Hmph... ",
+      "Eu sabia que era você batendo aí fora, \\str[121]...\""
+    ],
+    "8": [
+      "\\nl< >\"Francamente, ",
+      "para de vir até aqui só pra fazer pegadinha boba!\""
+    ],
+    "9": [
+      "...S-Só uma espiadinha rápida.",
+      "Prendendo a respiração, abri a porta bem devagar só uma frestinha."
+    ],
+    "10": [
+      "\\nl< >\"...Hã?\""
+    ],
+    "11": [
+      "\\nl< >\"\\str[121]...?!",
+      "O-O que você tá espiando—?! ",
+      "Sai daqui agora!!\""
+    ],
+    "12": [
+      "Com uma batida forte na porta, ",
+      "fui expulso sem piedade...",
+      "É, espiar realmente é arriscado demais..."
+    ]
+  },
   "6": {
     "0": [
       "\\nl< >\"————————！？\""
@@ -220,7 +297,7 @@
       "\\{\"O que aconteceu!?\""
     ],
     "3": [
-      "\\nl< >\"Waaaaaahhhhhh—!?\""
+      "\\nl< >\"Uaaaaaahhhhhh—!?\""
     ],
     "4": [
       "\\{Tão rápido!?     \\w[25]",
@@ -230,7 +307,7 @@
       "\"Não tem nada aqui...\""
     ],
     "6": [
-      "\\nl< >\"Sob, sob... \\str[121]...\""
+      "\\nl< >\"Snif, snif... \\str[121]...\""
     ],
     "7": [
       "O som está vindo de dentro do banheiro...!",
@@ -295,7 +372,7 @@
       "O que acabou de aparecer aí é—      \\w[70]\\^"
     ],
     "23": [
-      "\\nl< >\"Waaaaaahhhhhh—!?\""
+      "\\nl< >\"Uaaaaaahhhhhh—!?\""
     ],
     "24": [
       "\\{Como eu imaginava, a B apareceu—!"
@@ -315,7 +392,7 @@
       "\"Ufa... finalmente acabei com essa coisa...\""
     ],
     "29": [
-      "\\nl< >\"Sob, sob... \\str[121]...\""
+      "\\nl< >\"Snif, snif... \\str[121]...\""
     ],
     "30": [
       "\"Está tudo bem agora. ",
@@ -429,7 +506,7 @@
       "\\{Espera...\\w[45] esse som — é uma B!"
     ],
     "2": [
-      "\\nl< >\\{\"…………Huh?\""
+      "\\nl< >\\{\"…………Hã?\""
     ],
     "3": [
       "\\nl< >\\{\"Aaaaahhhh—!\""

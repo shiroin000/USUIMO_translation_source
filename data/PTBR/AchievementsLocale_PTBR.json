@@ -1,31 +1,4 @@
 {
-  "categories": {
-    "SLG": {
-      "Category Name": "Memórias com a \\str[120]",
-      "New Scene Name": "  ",
-      "Trophy Description": "\\str[120] sempre será a pessoa mais importante"
-    },
-    "RPG": {
-      "Category Name": "Memórias de Lutas no Abismo",
-      "New Scene Name": "  ",
-      "Trophy Description": "Lute... continue lutando!"
-    },
-    "Gacha": {
-      "Category Name": "Memórias de Várias Coleções",
-      "New Scene Name": "  ",
-      "Trophy Description": "Dizem que se você coletar tudo, pode invocar—"
-    },
-    "Ryouri": {
-      "Category Name": "Memórias de Cozinhar",
-      "New Scene Name": " ",
-      "Trophy Description": "Cozinhar é algo que traz felicidade às pessoas"
-    },
-    "Hentai": {
-      "Category Name": "Memórias de Hentai",
-      "New Scene Name": " ",
-      "Trophy Description": "Açúcar e tempero~E tudo que há de bom~"
-    }
-  },
   "achievements": {
     "WhereIsImouto": {
       "Name": "Onde Está a Imouto",
@@ -67,6 +40,16 @@
       "Name": "Pode Me Mandar 50K~?",
       "Description": "Deu mais de 50.000 de mesada para a Imouto de uma vez!",
       "Pop Up Desc": "Pode Me Mandar 50K~?"
+    },
+    "ShinkonSantaku": {
+      "Name": "As Três Escolhas de Recém-Casados!",
+      "Description": "Fez a Imouto encenar as três escolhas de recém-casados!",
+      "Pop Up Desc": "Três Escolhas de Recém-Casados!"
+    },
+    "ToBeContinued": {
+      "Name": "Continua",
+      "Description": "Capturou um momento milagroso!",
+      "Pop Up Desc": "Continua"
     },
     "PeopleDieIfTheyAreKilled": {
       "Name": "Pessoas Morrem Se Forem Mortas?",
@@ -131,6 +114,19 @@
         "suficientes em estoque?\""
       ]
     },
+    "IJustWitnessedAPricelessPieceOfFootage": {
+      "Name": "Acabei de presenciar uma gravação impagável.",
+      "Description": "Testemunhou o nascimento da Fada da Maçã",
+      "Pop Up Desc": [
+        "\\fs[21]Acabei de presenciar uma",
+        "gravação impagável."
+      ]
+    },
+    "WhoNeedsAFishingRod": {
+      "Name": "Quem precisa de vara de pescar?",
+      "Description": "Exploda itens para fora da água com bombas 10 vezes",
+      "Pop Up Desc": "\\fs[22]Quem precisa de vara de pescar?"
+    },
     "TheSwordSaintOfTheSticks": {
       "Name": "O Santo da Espada dos Gravetos",
       "Description": "O resultado de um treinamento diário persistente com espada",
@@ -148,6 +144,22 @@
       "Name": "Você Nunca Para!",
       "Description": "Continue correndo em altíssima velocidade",
       "Pop Up Desc": "Você Nunca Para!"
+    },
+    "DefenseMaxedOut": {
+      "Name": "Não Quero Me Machucar, Então Maximizei Minha Defesa",
+      "Description": "Elevou a Defesa ao valor máximo",
+      "Pop Up Desc": [
+        "\\fs[24]Odeio me machucar…",
+        "então maximizei a Defesa!"
+      ]
+    },
+    "MakeItBig": {
+      "Name": "Ganhar Dinheiro Honestamente é Sem Graça, Não é?",
+      "Description": "Fez fortuna de uma só vez!",
+      "Pop Up Desc": [
+        "\\fs[22]Ganhar dinheiro honestamente",
+        "é sem graça, não é?"
+      ]
     },
     "YouAreBeingSummoned": {
       "Name": "Você Está Sendo Invocado, ◉▽◉!",

@@ -3,7 +3,7 @@
     "name": [
       "Cupom de Chá"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Cupom emitido pela NLCH, usado para resgatar lanches deliciosos",
       "Mas... onde fica a loja da NLCH, afinal?"
@@ -11,6 +11,20 @@
     "ability": [
       "Pode ser usado para alimentar uma máquina de gacha sem danos para puxar um prêmio",
       "Sempre puxe 11 prêmios com, pelo menos, uma bola de ouro"
+    ],
+    "relatedTags": {
+      "keyItem": true,
+      "nonConsumableItem": true,
+      "relatedDropPool": [
+        189
+      ],
+      "firstAppearanceVersion": 0.77
+    },
+    "obtainSource": [
+      "Quando a máquina de gacha explode quando sua durabilidade está prestes a acabar, ",
+      "qualquer valor restante que ainda não tenha sido convertido em cápsulas ",
+      "será convertido na taxa de queda deste item. ",
+      "Quanto maior o valor restante, maior a taxa de queda"
     ]
   },
   "2": {
@@ -35,134 +49,134 @@
     "name": [
       "Sucata"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Vários restos, inúteis",
       "Por que eu peguei isso mesmo?"
     ],
-    "ability": "  "
+    "ability": ""
   },
   "4": {
     "name": [
       "10 ienes"
     ],
-    "subtitle": " ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
       "Apenas uma moeda que vale 10 ienes.",
       "Mas… não dá para comprar absolutamente nada com ela!"
     ],
-    "ability": " "
+    "ability": ""
   },
   "5": {
     "name": [
       "50 ienes"
     ],
-    "subtitle": "  ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
-      "Just a coin worth 50 Yen",
+      "Apenas uma moeda de 50 Ienes",
       "Parece que ainda não dá para comprar nada... mas perder esse troco ainda doeria"
     ],
-    "ability": " "
+    "ability": ""
   },
   "6": {
     "name": [
       "100 ienes"
     ],
-    "subtitle": "  ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
-      "Just a coin worth 100 Yen",
+      "Apenas uma moeda de 100 Ienes",
       "Com um pouco de sorte, ele pode ser o suficiente para comprar ",
       "o leite de morango favorito da \\str[120]"
     ],
-    "ability": " "
+    "ability": ""
   },
   "7": {
     "name": [
       "500 ienes"
     ],
-    "subtitle": "  ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
-      "Just a coin worth 500 Yen",
+      "Apenas uma moeda de 500 Ienes",
       "Se isso entrar no gacha... quem sabe — só quem sabe —",
       "venha um item lendário no sorteio...!"
     ],
-    "ability": " "
+    "ability": ""
   },
   "8": {
     "name": [
       "1.000 ienes"
     ],
-    "subtitle": "  ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
-      "Just a 1000 Yen banknote",
+      "Apenas uma nota de 1.000 Ienes",
       "Ninguém sabe porque até os monstros começaram ",
       "a coletar dinheiro humano…"
     ],
-    "ability": " "
+    "ability": ""
   },
   "9": {
     "name": [
       "5.000 ienes"
     ],
-    "subtitle": "  ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
-      "Just a 5000 Yen banknote",
+      "Apenas uma nota de 5.000 Ienes",
       "Qualquer um que veja isso não consegue evitar se emocionar—",
       "esse é o poder do dinheiro...?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "10": {
     "name": [
       "10.000 ienes"
     ],
-    "subtitle": "  ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
-      "Just a 10000 Yen banknote",
+      "Apenas uma nota de 10.000 Ienes",
       "Até uma máquina gacha sorriria com tal valor—"
     ],
-    "ability": " "
+    "ability": ""
   },
   "11": {
     "name": [
       "50.000 ienes"
     ],
-    "subtitle": "  ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
-      "A thick stack of 5000 Yen banknotes",
+      "Um maço grosso de notas de 5.000 Ienes",
       "À medida que as criadas Coelhinhas expandem rapidamente o comércio",
       "monstros também começaram a furtar as carteiras dos aventureiros",
       "apenas para experimentar algo chamado \"fazer compras\" "
     ],
-    "ability": " "
+    "ability": ""
   },
   "12": {
     "name": [
       "100.000 ienes"
     ],
-    "subtitle": " ",
-    "beIndependent": false,
+    "subtitle": "",
+    "beIndependent": true,
     "description": [
       "Um bolo grosso de notas de 10.000 ienes",
       "Seu aroma de riqueza é capaz até de fazer ",
       "demônios gananciosos sorrirem de forma sedutora—"
     ],
-    "ability": " "
+    "ability": ""
   },
   "13": {
     "name": [
       "Mapa da Coelha"
     ],
     "beIndependent": true,
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um mapa usado pelas coelhinhas empregadas, ainda coberto de cascas de cenoura",
       "Elas cavam buracos de coelho e se movem por eles — quase como uma equipe de entrega",
@@ -178,14 +192,15 @@
       "Câmera Mágica"
     ],
     "beIndependent": true,
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Dizem ser um artefato oriental, primorosamente feito, mas perdido",
       "no Abismo... Ele congela cenas em imagens, mas é",
       "facilmente afetado por magia, às vezes capturando coisas estranhas"
     ],
     "ability": [
-      "Pressione F7 para tirar uma foto"
+      "Pode gravar vídeos ou tirar fotos",
+      "Pode ser usado pela tecla de atalho F7"
     ]
   },
   "15": {
@@ -203,7 +218,7 @@
       "mas o seu complexo processo de produção mantém o processo extremamente raro."
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "16": {
@@ -211,7 +226,7 @@
       "DLC de Shadow Souls"
     ],
     "beIndependent": true,
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um pacote de expansão para Shadow Souls.",
       "Um trabalho lançado com confiança pelo cavaleiro após entrevistas ",
@@ -220,34 +235,34 @@
       "ainda assim os jogadores não cansam de jogar não por menos…"
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "17": {
     "name": [
       "\\str[120]\"s Ahoge"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um ahoge discretamente puxado da cabeça de \\str[120],",
       "aparentemente sem ela reparar... Mesmo separada de sua dona,",
       "teimosamente se mantém prostrada graças à sua inexplicável elasticidade."
     ],
-    "ability": " "
+    "ability": ""
   },
   "18": {
     "name": [
       "Patinho de Borracha"
     ],
     "beIndependent": true,
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um pato de borracha inexplicavelmente deixado completamente sozinho no rio.",
       "Talvez por uma súbita onda de simpatia, foi resgatado.",
       "\\str[120] provavelmente gostará dele, embora…"
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "19": {
@@ -255,13 +270,13 @@
       "Ventilador Elétrico"
     ],
     "beIndependent": true,
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um pequeno ventilador elétrico, um modelo desatualizado e um fluxo de ar bastante fraco.",
       "Mas em comparação com ele, usar a magia de refrigeração é muito mais caro…"
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "20": {
@@ -275,18 +290,18 @@
     "description": [
       "Mesmo apenas um fragmento contém um poder imenso—"
     ],
-    "ability": " "
+    "ability": ""
   },
   "21": {
     "name": [
       "Código Misterioso"
     ],
-    "beIndependent": false,
-    "subtitle": " ",
+    "beIndependent": true,
+    "subtitle": "",
     "description": [
       "\"Mantenha pressionada a moldura do avatar para ativar o campo de entrada...”"
     ],
-    "ability": " ",
+    "ability": "",
     "howToUse": [
       "《Guia de Códigos de Trapaça》",
       "",
@@ -294,13 +309,17 @@
       "Digite o código e pressione Enter para ativá-lo.Após usar um código de trapaça, você receberá o título \"FRACOTE\".",
       "Você pode ativar ou desativar os efeitos de easter egg do título no menu Configurações.",
       "Isso não causará nenhum impacto negativo nos seus atributos, progresso da história ou final.",
+      "Isso não terá nenhum impacto negativo nos seus atributos, progresso da história ou finais.",
       "",
-      "《Lista de Códigos de Trapaça》",
-      "",
+      "<<Lista de Códigos de Trapaça>>",
       ""
     ],
     "notUnlocked": [
       "Você ainda não desbloqueou nenhum cheat code — talvez aquele cavaleiro esquisito possa lhe dar algumas pistas!"
+    ],
+    "yes1mh0rny": [
+      "< yes1mh0rny >",
+      "Desbloqueia as entradas de Recordação para ${Object.keys(RecallStage.stageSetupMap).length} cenas H (podem ser ativadas no quarto da \\str[120])."
     ],
     "hard2k1ll": [
       "< hard2k1ll >",
@@ -334,6 +353,27 @@
     "1f0g0ty0u": [
       "< 1f0g0ty0u >",
       "Altera o nome da imouto."
+    ]
+  },
+  "22": {
+    "name": [
+      "Conjunto de Verão"
+    ],
+    "subtitle": [
+      "\"Mar, Você e Eu\""
+    ],
+    "unlockCondition": [
+      "Já ter obtido \\ii[22]",
+      "Escolher voltar para casa cedo durante o clima quente"
+    ],
+    "beIndependent": true,
+    "description": [
+      "Um conjunto de produtos comemorativos de verão do jogo Shadow Souls",
+      "Dizem que seu design foi inspirado em um dos eventos clássicos de verão mais amados do jogo",
+      "Mas... por que um jogo de ação tem um elemento de romance tão bem desenvolvido, afinal?"
+    ],
+    "ability": [
+      "Pode ativar um evento relacionado ao voltar para casa durante o clima quente"
     ]
   },
   "23": {
@@ -411,6 +451,38 @@
       "PV +75. Aumenta temporariamente a Velocidade de Ataque e a Velocidade de Movimento"
     ]
   },
+  "28": {
+    "name": [
+      "Leite com Chocolate"
+    ],
+    "subtitle": [
+      "\"Patrocinado por:NLCH\""
+    ],
+    "description": [
+      "Uma bebida de uma máquina de vendas estranha",
+      "Deixando o sabor de lado, por que tem uma máquina de vendas aqui?"
+    ],
+    "ability": [
+      "HP+75, concede um escudo de 300 pontos por 10 minutos"
+    ]
+  },
+  "29": {
+    "name": [
+      "Leite de Dragão Selvagem"
+    ],
+    "subtitle": [
+      "\"Após sinais de dragões serem descobertos nas profundezas escaldantes,",
+      "as bem-informadas Coelhinhas Empregadas colocaram este produto à venda da noite para o dia\""
+    ],
+    "description": [
+      "Uma bebida de uma máquina de vendas estranha",
+      "Desde quando existem dragões lactantes aqui embaixo…?",
+      "Com certeza ninguém teria coragem de beber uma coisa dessas…"
+    ],
+    "ability": [
+      "HP+375, concede um grande bônus de Defesa por 10 minutos"
+    ]
+  },
   "30": {
     "name": [
       "Konpeitō Rosa"
@@ -472,6 +544,22 @@
       "Se for consumido após ser arremessado, o alvo recebe temporariamente o status Sensibilidade Elevada"
     ]
   },
+  "34": {
+    "name": [
+      "Chocolate"
+    ],
+    "subtitle": [
+      "\"Por algum motivo, apenas não-humanos foram envenenados.\""
+    ],
+    "description": [
+      "Um curioso doce marrom de uma máquina de gacha",
+      "As pessoas chamam esses quadradinhos de “chocolate” por causa da palavra na embalagem. Eles têm um aroma agridoce",
+      "Sua textura que derrete na boca virou febre por toda parte, mas o povo ficou receoso com os relatos contínuos de envenenamento fatal"
+    ],
+    "ability": [
+      "Concede um escudo de alta capacidade por 10 minutos"
+    ]
+  },
   "35": {
     "name": [
       "Cola da NLCH (G)"
@@ -485,7 +573,12 @@
     ],
     "ability": [
       "Agite vigorosamente e arremesse para provocar uma explosão massiva"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "Colocar na geladeira ou dar para a \\str[120] beber pode trazer uma pequena surpresa"
+      ]
+    }
   },
   "41": {
     "name": [
@@ -515,8 +608,8 @@
       "sem conhecimento de magia possam ativar seu efeito facilmente"
     ],
     "ability": [
-      "Quando arremessado, transforma temporariamente em ouro qualquer alvo que tocar",
-      "Despedaçar um alvo nesse estado dourado gerará uma enorme quantidade de dinheiro"
+      "Quando arremessada, marca o alvo ou o local com uma runa explosiva",
+      "Detona causando uma grande explosão de fogo em área"
     ]
   },
   "43": {
@@ -548,7 +641,12 @@
     ],
     "ability": [
       "Arremessa um marcador que permite troca de posição"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "Pode ajudar você a escapar de lugares dos quais não dá para sair por meios normais…"
+      ]
+    }
   },
   "45": {
     "name": [
@@ -563,7 +661,12 @@
     ],
     "ability": [
       "Arremessa e troca de posição com o alvo que tocar"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "Pode ajudar você a escapar de lugares dos quais não dá para sair por meios normais…"
+      ]
+    }
   },
   "46": {
     "name": [
@@ -653,7 +756,13 @@
     ],
     "ability": [
       "Ao usar, um caminhão da NLCH atinge o jogador"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "Assim que as garotas-gato recebem o sinal de invocação, elas vêm rasgando com as buzinas tocando e o pé no fundo, então cuidado!",
+        "Se você acabar sendo jogado longe… pode acordar em outro mundo…"
+      ]
+    }
   },
   "54": {
     "name": [
@@ -713,7 +822,15 @@
     ],
     "ability": [
       "Ao usar, o poder do Demônio da Morte se manifesta aqui"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "O alquimista que fez esta carta quase não recebeu avaliações negativas até hoje…"
+      ],
+      "2": [
+        "O poder do Demônio da Morte afeta apenas criaturas vivas, deixando todo o resto aparentemente intacto"
+      ]
+    }
   },
   "60": {
     "name": [
@@ -730,6 +847,23 @@
       "Ao usar, invoca uma máquina de gacha"
     ]
   },
+  "61": {
+    "name": [
+      "O Diabo"
+    ],
+    "subtitle": [
+      "\"♫～O Raio do Diabo é um feixe escaldante～♫\""
+    ],
+    "description": [
+      "Uma carta mágica imbuída de feitiços",
+      "Projetada para que até iniciantes possam ativar seus efeitos com facilidade"
+    ],
+    "ability": [
+      "Ao usar, dispara um Raio do Diabo na direção escolhida",
+      "O raio ignora 85% da resistência mágica do alvo",
+      "Quanto mais tempo o raio permanecer no alvo, maior o dano causado"
+    ]
+  },
   "62": {
     "name": [
       "A Torre"
@@ -743,7 +877,15 @@
     ],
     "ability": [
       "Quando usado, invoca o Pilar Selado"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "O Pilar Selado só aparece dentro do Grande Labirinto do Abismo"
+      ],
+      "2": [
+        "A energia espiritual do Abismo é limitada, então o Pilar Selado só pode aparecer uma vez por dia"
+      ]
+    }
   },
   "63": {
     "name": [
@@ -758,7 +900,16 @@
     ],
     "ability": [
       "Invoca uma Porta Estelar perto do jogador para retornar ao início"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "A carta especial \"A Estrela\" do \\str[121] nunca é consumida, e a saída da Porta Estelar parece estar permanentemente ligada à casa"
+      ],
+      "2": [
+        "A Porta Estelar do \\str[121] até contém um espaço separado dentro dela, que também parece ter sido especialmente projetado…",
+        "Para outros aventureiros, magia espacial nessa escala é um milagre além da imaginação"
+      ]
+    }
   },
   "65": {
     "name": [
@@ -803,7 +954,7 @@
       "só de segurar",
       "Vai explodir instantaneamente em ambientes quentes!"
     ],
-    "ability": " "
+    "ability": ""
   },
   "71": {
     "name": [
@@ -817,7 +968,7 @@
       "Devido à sua natureza altamente instável, detona imediatamente",
       "só de segurar"
     ],
-    "ability": " "
+    "ability": ""
   },
   "72": {
     "name": [
@@ -831,25 +982,40 @@
       "Devido à sua natureza altamente instável, detona imediatamente",
       "só de segurar"
     ],
-    "ability": " "
+    "ability": ""
+  },
+  "74": {
+    "name": [
+      "Armadilha de Urso"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma armadilha de metal com espinhos e uma mola potente. Sua mordida ao disparar é aterrorizante!",
+      "Não importa que tipo de fera ela foi originalmente feita para capturar, ",
+      "seu alvo agora claramente passou a ser as almas azaradas no Abismo"
+    ],
+    "ability": [
+      "Coloca uma armadilha de urso sob seus pés",
+      "Dispara sempre que qualquer criatura não voadora passar por cima dela"
+    ]
   },
   "75": {
     "name": [
       "Relógio Selado"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um artefato mágico especial inscrito com um feitiço de selamento",
       "Ao ser despedaçado, ativa seu efeito, fazendo com que tudo",
       "dentro de certo alcance—incluindo o próprio tempo—entre em pausa"
     ],
-    "ability": " "
+    "ability": ""
   },
   "76": {
     "name": [
       "Ginkela"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um estranho alimento de origem desconhecida, é dito que tem um gosto surpreendentemente bom",
       "Seu aroma atrai não só animais, mas até mesmo monstros!",
@@ -864,21 +1030,23 @@
       "Pudim de Sushi"
     ],
     "beIndependent": true,
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um familiar pertencente a um certo Arquidemônio",
       "Libertá-lo revelará a localização do demônio",
       "É um gato, um pedaço de sushi ou um pudim?",
       "Independentemente de sua verdadeira forma, parece apetitoso!"
     ],
-    "ability": " "
+    "ability": [
+      "Use e siga o Pudim de Sushi para encontrar a loja da Aki"
+    ]
   },
   "80": {
     "name": [
       "Pergaminho de Selamento"
     ],
-    "beIndependent": false,
-    "subtitle": "  ",
+    "beIndependent": true,
+    "subtitle": "",
     "description": [
       "Uma ferramenta secreta transmitida exclusivamente entre ninjas",
       "Ativar as Marcas da Maldição abre uma fenda espacial, selando itens em seu interior",
@@ -889,306 +1057,385 @@
       "\\str[110]"
     ]
   },
+  "81": {
+    "name": [
+      "Tintura da Noiva Vermelha"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma poção de encantamento preparada por meio da alquimia",
+      "Desde que o Abismo foi aberto para exploração livre, ",
+      "materiais de monstros que antes eram incrivelmente raros ",
+      "começaram a aparecer nos mercados aos montes..."
+    ],
+    "ability": [
+      "Encanta a arma corpo a corpo equipada no momento por 10 minutos ao usar",
+      "Enquanto ativa, os ataques têm chance de infligir Queimadura e causar dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma enquanto ativa"
+    ]
+  },
+  "82": {
+    "name": [
+      "Tintura Beijo do Inverno"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma poção de encantamento preparada por meio da alquimia",
+      "Desde que o Abismo foi aberto para exploração livre, ",
+      "materiais de monstros que antes eram incrivelmente raros ",
+      "começaram a aparecer nos mercados aos montes..."
+    ],
+    "ability": [
+      "Encanta a arma corpo a corpo equipada no momento por 10 minutos ao usar",
+      "Enquanto ativa, os ataques têm chance de infligir Congelamento e causar dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma enquanto ativa"
+    ]
+  },
+  "83": {
+    "name": [
+      "Tintura Serpente Dourada"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma poção de encantamento preparada por meio da alquimia",
+      "Desde que o Abismo foi aberto para exploração livre, ",
+      "materiais de monstros que antes eram incrivelmente raros ",
+      "começaram a aparecer nos mercados aos montes..."
+    ],
+    "ability": [
+      "Encanta a arma corpo a corpo equipada no momento por 10 minutos ao usar",
+      "Enquanto ativa, os ataques têm chance de infligir Raio e causar dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma enquanto ativa"
+    ]
+  },
+  "84": {
+    "name": [
+      "Tintura Viúva-Negra"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma poção de encantamento preparada por meio da alquimia",
+      "Desde que o Abismo foi aberto para exploração livre, ",
+      "materiais de monstros que antes eram incrivelmente raros ",
+      "começaram a aparecer nos mercados aos montes..."
+    ],
+    "ability": [
+      "Encanta a arma corpo a corpo equipada no momento por 10 minutos ao usar",
+      "Enquanto ativa, os ataques têm chance de infligir Veneno e causar dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma enquanto ativa"
+    ]
+  },
   "88": {
     "name": [
       "Coxa de Ave"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Carne de coxa colhida de várias aves",
       "A carne é tenra e suculenta,",
       "perfeita para pratos de carne"
     ],
-    "ability": " "
+    "ability": ""
   },
   "89": {
     "name": [
       "Carne de Grande Fera"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Carne fresca retirada de um monstro. Dá para preparar pratos",
       "deliciosos com ela. Monstros comem pessoas, e pessoas comem monstros",
       "Esta é a ordem natural"
     ],
-    "ability": " "
+    "ability": ""
   },
   "90": {
     "name": [
       "Carne de Pequena Fera"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Carne fresca retirada de um monstro. Dá para preparar pratos",
       "deliciosos com ela. Monstros comem pessoas, e pessoas comem monstros",
       "Esta é a ordem natural"
     ],
-    "ability": " "
+    "ability": ""
+  },
+  "91": {
+    "name": [
+      "Cauda de Dragão Jovem"
+    ],
+    "subtitle": "",
+    "description": [
+      "Carne de cauda grossa e suculenta retirada de um dragão jovem que ainda está crescendo",
+      "Me sinto um pouco culpado por isso… mas a cauda de um dragão deve crescer de novo como a de um lagarto, né?"
+    ],
+    "ability": ""
   },
   "97": {
     "name": [
       "Muco de WaterWeird"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Muco secretado por um WaterWeird, comumente usado como",
       "ingrediente geral em alquimia",
       "Às vezes também é usado como lubrificante"
     ],
-    "ability": " "
+    "ability": ""
   },
   "98": {
     "name": [
       "Cogumelos Andantes"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um cogumelo de um Walking Mushroom, agora imóvel",
       "Quando fatiado, parece um cogumelo comum"
     ],
-    "ability": " "
+    "ability": ""
   },
   "100": {
     "name": [
       "Muco de Slime"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Muco secretado por um slime, comumente usado como",
       "ingrediente geral em alquimia",
       "Às vezes também é usado como lubrificante"
     ],
-    "ability": " "
+    "ability": ""
   },
   "101": {
     "name": [
       "Maçã"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Fruta recém-colhida, cheia de sabor refrescante",
       "Comer diretamente restaura um pouco de vida"
     ],
-    "ability": " "
+    "ability": ""
   },
   "102": {
     "name": [
       "Cubo de Curry"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um cubo de curry picante feito com especiarias exóticas",
       "Combina bem com arroz e pode ser adicionado a vários ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "103": {
     "name": [
       "Arroz Branco"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Arroz branco simples e reconfortante",
       "Pode ser comido puro ou combinado com vários ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "104": {
     "name": [
       "Cenoura"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um vegetal comum, mas é estranho encontrá-lo no abismo",
       "Precisa de preparo adequado antes de comer"
     ],
-    "ability": " "
+    "ability": ""
   },
   "105": {
     "name": [
       "Batata"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um vegetal comum, mas é estranho encontrá-lo no abismo",
       "Precisa de preparo adequado antes de comer"
     ],
-    "ability": " "
+    "ability": ""
   },
   "106": {
     "name": [
       "Pimenta Chili Vermelha"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um vegetal comum, mas é estranho encontrá-lo no abismo",
       "Precisa de preparo adequado antes de comer"
     ],
-    "ability": " "
+    "ability": ""
   },
   "107": {
     "name": [
       "Tomate"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um vegetal comum, mas é estranho encontrá-lo no abismo",
       "Precisa de preparo adequado antes de comer"
     ],
-    "ability": " "
+    "ability": ""
   },
   "108": {
     "name": [
       "Banana"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Fruta recém-colhida, cheia de sabor refrescante",
       "Comer diretamente restaura um pouco de vida"
     ],
-    "ability": " "
+    "ability": ""
   },
   "109": {
     "name": [
       "Morango"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Fruta recém-colhida, cheia de sabor refrescante",
       "Comer diretamente restaura um pouco de vida"
     ],
-    "ability": " "
+    "ability": ""
   },
   "110": {
     "name": [
       "Uva"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Fruta recém-colhida, cheia de sabor refrescante",
       "Comer diretamente restaura um pouco de vida"
     ],
-    "ability": " "
+    "ability": ""
   },
   "111": {
     "name": [
       "Abacaxi"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Fruta recém-colhida, cheia de sabor refrescante",
       "Comer diretamente restaura um pouco de vida"
     ],
-    "ability": " "
+    "ability": ""
   },
   "112": {
     "name": [
       "Melancia"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Fruta recém-colhida, cheia de sabor refrescante",
       "Comer diretamente restaura um pouco de vida"
     ],
-    "ability": " "
+    "ability": ""
   },
   "113": {
     "name": [
       "Espaguete"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Massa elástica e macia que combina com qualquer prato",
       "Fica deliciosa com apenas um pouco de molho"
     ],
-    "ability": " "
+    "ability": ""
   },
   "114": {
     "name": [
       "Molho de Tomate"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Feito de tomates, com um sabor ácido e doce",
       "É melhor não pensar por que um monstro deixaria isso cair"
     ],
-    "ability": " "
+    "ability": ""
   },
   "115": {
     "name": [
       "Farinha de Trigo"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Farinha feita de trigo moído, útil para vários pratos"
     ],
-    "ability": " "
+    "ability": ""
   },
   "116": {
     "name": [
       "Cogumelo-ostra"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um cogumelo comum frequentemente visto do lado de fora",
       "No entanto, encontrá-lo no abismo é bastante incomum"
     ],
-    "ability": " "
+    "ability": ""
   },
   "117": {
     "name": [
       "Shitake"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um cogumelo comum frequentemente visto do lado de fora",
       "No entanto, encontrá-lo no abismo é bastante incomum"
     ],
-    "ability": " "
+    "ability": ""
   },
   "118": {
     "name": [
       "Shimeji (faia)"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um cogumelo comum frequentemente visto do lado de fora",
       "No entanto, encontrá-lo no abismo é bastante incomum"
     ],
-    "ability": " "
+    "ability": ""
   },
   "119": {
     "name": [
       "Cogumelo-lilás"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um cogumelo comum frequentemente visto do lado de fora",
       "No entanto, encontrá-lo no abismo é bastante incomum"
     ],
-    "ability": " "
+    "ability": ""
   },
   "120": {
     "name": [
       "Cogumelo da Luz da Lua"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um cogumelo comum frequentemente visto do lado de fora",
       "No entanto, encontrá-lo no abismo é bastante incomum"
     ],
-    "ability": " "
+    "ability": ""
   },
   "121": {
     "name": [
       "Cogumelo-bambu"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um cogumelo comum frequentemente visto do lado de fora",
       "No entanto, encontrá-lo no abismo é bastante incomum"
     ],
-    "ability": " "
+    "ability": ""
   },
   "122": {
     "name": [
@@ -1202,188 +1449,277 @@
       "que ela não consegue comer. Mas mesmo após protegê-lo",
       "desesperadamente até o fim, ainda acaba só como um troféu—"
     ],
-    "ability": " "
+    "ability": ""
+  },
+  "123": {
+    "name": [
+      "Laranja"
+    ],
+    "subtitle": "",
+    "description": [
+      "Fruta recém-colhida, cheia de sabor refrescante",
+      "Comê-la diretamente restaura um pouco de vida"
+    ],
+    "ability": ""
+  },
+  "124": {
+    "name": [
+      "Pera Verde"
+    ],
+    "subtitle": "",
+    "description": [
+      "Fruta recém-colhida, cheia de sabor refrescante",
+      "Comê-la diretamente restaura um pouco de vida"
+    ],
+    "ability": ""
+  },
+  "125": {
+    "name": [
+      "Pêssego"
+    ],
+    "subtitle": "",
+    "description": [
+      "Fruta recém-colhida, cheia de sabor refrescante",
+      "Comê-la diretamente restaura um pouco de vida"
+    ],
+    "ability": ""
+  },
+  "126": {
+    "name": [
+      "Maçã Dourada"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma maçã dourada excepcionalmente rara com um rico ",
+      "aroma adocicado de mel que atravessa sua casca",
+      "Valorizada como um ingrediente fino, uma única maçã já vale uma pequena fortuna por si só"
+    ],
+    "ability": ""
   },
   "127": {
     "name": [
       "Tentáculos de Polvo"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Tentáculos de polvo quebrados pescados no mar; ficam ótimos grelhados",
       "Também podem ser cozidos com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
+  },
+  "128": {
+    "name": [
+      "Tentáculo do Soberano"
+    ],
+    "subtitle": "",
+    "description": [
+      "Um tentáculo grosso decepado do Soberano",
+      "Mesmo sem seu corpo, ainda se contorce como se estivesse vivo",
+      "Como ingrediente culinário, é sem dúvida considerado uma iguaria rara e de altíssimo nível",
+      "Porém, diz-se que além da culinária, também pode ter alguns ",
+      "usos inesperadamente milagrosos em situações bastante estranhas..."
+    ],
+    "ability": ""
   },
   "130": {
     "name": [
       "Pargo"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "131": {
     "name": [
       "Atum"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": "  "
+    "ability": ""
   },
   "132": {
     "name": [
       "Peixe-bico-listrado"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "133": {
     "name": [
       "Garoupa"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "134": {
     "name": [
       "Saira do Pacífico"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "135": {
     "name": [
       "Camarão-doce"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Camarão recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "136": {
     "name": [
       "Lagosta-espinhosa"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Lagosta recém-pescada do mar; cuidado para não levar uma beliscada",
       "Também pode ser cozida com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "137": {
     "name": [
       "Caranguejo-peludo"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Caranguejo recém-pescado; cuidado para não levar uma beliscada",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "139": {
     "name": [
       "X△X"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Um Sacabambaspis que perdeu sua vitalidade depois de ser pego em uma explosão",
       "Provavelmente nunca imaginou que seu desejo de \"ver a terra\" seria ",
       "realizado dessa forma..."
     ],
-    "ability": " "
+    "ability": ""
   },
   "142": {
     "name": [
       "Salmão"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
   },
   "143": {
     "name": [
       "Salmão-real"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Recém-pescado do mar, perfeito para sashimi",
       "Também pode ser cozido com outros ingredientes"
     ],
-    "ability": " "
+    "ability": ""
+  },
+  "150": {
+    "name": [
+      "Pimenta Ceifeira"
+    ],
+    "subtitle": "",
+    "description": [
+      "Uma pimenta ultrapiccante das profundezas, irradiando ondas visíveis de calor",
+      "Coma crua, e vai parecer que sua língua está queimando até sumir!"
+    ],
+    "ability": [
+      "Uma picância intensa o bastante para botar fogo em qualquer um!"
+    ]
   },
   "151": {
     "name": [
       "Carne de Fera"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Carne de monstro. Pode ser usada para fazer pratos deliciosos",
       "Monstros comem humanos, e humanos comem monstros — é natural"
     ],
-    "ability": " "
+    "ability": ""
   },
   "153": {
     "name": [
       "Um Ovo Grande"
     ],
-    "subtitle": "  ",
+    "subtitle": "",
     "description": [
       "Um ovo enorme do abismo. De que criatura será?",
       "Não pensei muito — um ovo é um ovo"
     ],
-    "ability": "  "
+    "ability": ""
   },
   "173": {
     "name": [
       "Fada Banana"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Mas o que é isso afinal?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "175": {
     "name": [
       "Fada Maçã"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Mas o que é isso afinal?"
     ],
-    "ability": " "
+    "ability": ""
+  },
+  "184": {
+    "name": [
+      "Shampoo Masculino 13 em 1"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Como os treze ingredientes ainda têm algumas pequenas divergências, ",
+      "agite bem antes de usar!\""
+    ],
+    "description": [
+      "Uma obra-prima magnífica da magia alquímica",
+      "Um produto de limpeza lendário que combina shampoo, condicionador, sabonete líquido, ",
+      "pasta de dente, enxaguante bucal, desodorante, óleo diesel, isotônico, leite, papel-alumínio, ",
+      "tênis, fio dental e pílulas anticoncepcionais em um só frasco"
+    ],
+    "ability": ""
   },
   "185": {
     "name": [
       "Jesus Pessoal"
     ],
-    "beIndependent": false,
+    "beIndependent": true,
     "subtitle": [
       "\"Trabalhos sujos feitos a preço de banana...\""
     ],
@@ -1403,7 +1739,7 @@
     ],
     "beIndependent": true,
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
       "Um meio especial que armazena imagens de uma era passada, reproduzível",
@@ -1412,7 +1748,7 @@
       "Sua raridade também faz com que colecionadores tenham grande interesse em obtê-la"
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "188": {
@@ -1421,7 +1757,7 @@
     ],
     "beIndependent": true,
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
       "Um meio especial que armazena imagens de uma era passada, reproduzível",
@@ -1430,7 +1766,7 @@
       "Também parece amaldiçoada — as imagens são sempre perturbadoramente arrepiantes"
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "189": {
@@ -1439,7 +1775,7 @@
     ],
     "beIndependent": true,
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
       "Um meio especial que armazena imagens de uma era passada, reproduzível",
@@ -1448,7 +1784,7 @@
       "Parece um conteúdo de acesso restrito, carregado de cenas eróticas"
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "190": {
@@ -1502,6 +1838,41 @@
       "Aumenta o desejo após a leitura!"
     ]
   },
+  "193": {
+    "name": [
+      "Dildo de Tentáculo"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Ara ara~ Estou bem curiosa para saber onde exatamente você quer usar isso, onii-san~~\""
+    ],
+    "description": [
+      "Um brinquedo erótico refinado após entregar materiais de monstros para uma certa arquidemônia",
+      "Dizem que ele se contrai e se move automaticamente de acordo com o nível de desejo do usuário...",
+      "Mas por que eu fiz algo assim—ERA PARA SER EU...!!"
+    ],
+    "productSubtitle": [
+      ""
+    ],
+    "productDescription": [
+      "Um brinquedo erótico misterioso que passa uma aura estranhamente sinistra",
+      "Sinceramente, estou meio curioso para saber como se usa isso...",
+      "N-não, mais importante, tem uma coisa que estou morrendo de vontade de comentar esse tempo todo—",
+      "Não me diga que as prateleiras lá atrás estão completamente lotadas de coisas assim!?"
+    ],
+    "ability": ""
+  },
+  "196": {
+    "name": [
+      "Galeria de Memórias [Polaroid NLCH]"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "Entre na Galeria de Memórias para ver todas as Polaroids coletadas desta série"
+    ],
+    "ability": ""
+  },
   "197": {
     "name": [
       "Elixir Rubrum"
@@ -1517,7 +1888,7 @@
       "tente beber como se fosse uma bebida…"
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "198": {
@@ -1535,7 +1906,7 @@
       "Para evitar lavá-la, ela só a usa quando está em espíritos elevados."
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "199": {
@@ -1551,7 +1922,7 @@
       "Mesmo assim, \\str[120] sempre quis fazer algo bom para ",
       "\\str[121], com ou sem o passe —"
     ],
-    "ability": " "
+    "ability": ""
   },
   "200": {
     "name": [
@@ -1564,7 +1935,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "201": {
     "name": [
@@ -1577,7 +1948,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "202": {
     "name": [
@@ -1590,7 +1961,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "203": {
     "name": [
@@ -1603,7 +1974,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "204": {
     "name": [
@@ -1616,7 +1987,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "205": {
     "name": [
@@ -1629,7 +2000,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "206": {
     "name": [
@@ -1642,7 +2013,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "207": {
     "name": [
@@ -1655,7 +2026,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "208": {
     "name": [
@@ -1668,7 +2039,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "209": {
     "name": [
@@ -1681,7 +2052,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "210": {
     "name": [
@@ -1694,7 +2065,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "211": {
     "name": [
@@ -1707,7 +2078,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "212": {
     "name": [
@@ -1720,7 +2091,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "213": {
     "name": [
@@ -1733,7 +2104,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "214": {
     "name": [
@@ -1746,7 +2117,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "215": {
     "name": [
@@ -1759,7 +2130,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "216": {
     "name": [
@@ -1772,7 +2143,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "217": {
     "name": [
@@ -1785,7 +2156,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "218": {
     "name": [
@@ -1798,7 +2169,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "219": {
     "name": [
@@ -1811,7 +2182,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "220": {
     "name": [
@@ -1824,7 +2195,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "221": {
     "name": [
@@ -1837,7 +2208,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "222": {
     "name": [
@@ -1850,7 +2221,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "223": {
     "name": [
@@ -1863,7 +2234,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "224": {
     "name": [
@@ -1876,7 +2247,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "225": {
     "name": [
@@ -1889,7 +2260,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "226": {
     "name": [
@@ -1902,7 +2273,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "227": {
     "name": [
@@ -1915,7 +2286,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "228": {
     "name": [
@@ -1928,7 +2299,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "229": {
     "name": [
@@ -1941,7 +2312,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "230": {
     "name": [
@@ -1954,7 +2325,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "231": {
     "name": [
@@ -1967,7 +2338,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "232": {
     "name": [
@@ -1980,7 +2351,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "233": {
     "name": [
@@ -1993,7 +2364,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "234": {
     "name": [
@@ -2006,7 +2377,7 @@
       "Fotos que capturam o cotidiano das garotas do Clube do Chá...",
       "mas quem tirou essas fotos?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "235": {
     "name": [
@@ -2045,13 +2416,13 @@
       "Arroz com Curry"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "241": {
@@ -2059,13 +2430,13 @@
       "Torta de Maçã"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "242": {
@@ -2073,13 +2444,13 @@
       "Maçã Assada"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "243": {
@@ -2087,13 +2458,13 @@
       "Frutos do Mar Salteados"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "244": {
@@ -2101,13 +2472,13 @@
       "Peixe Grelhado"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "245": {
@@ -2115,13 +2486,13 @@
       "Cogumelos Salteados"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "246": {
@@ -2129,13 +2500,13 @@
       "Espetinhos De Carne Grelhados"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "247": {
@@ -2143,13 +2514,13 @@
       "Oniguiri"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "248": {
@@ -2157,13 +2528,13 @@
       "Curry De Costeleta De Porco"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "249": {
@@ -2171,13 +2542,13 @@
       "Barriga De Porco Braseada"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "250": {
@@ -2185,13 +2556,13 @@
       "Sopa De Carne Fatiada"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "251": {
@@ -2199,13 +2570,13 @@
       "Rosbife"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "252": {
@@ -2213,13 +2584,13 @@
       "Onigiri De Costeleta De Porco"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "253": {
@@ -2227,13 +2598,13 @@
       "Geleia De Slime"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "254": {
@@ -2241,13 +2612,13 @@
       "Geleia Sombria"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "255": {
@@ -2255,13 +2626,13 @@
       "Geleia De Blaze"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "256": {
@@ -2269,13 +2640,13 @@
       "Geleia Arco-Íris?"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "257": {
@@ -2283,13 +2654,13 @@
       "Banana Grelhada"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "258": {
@@ -2297,13 +2668,13 @@
       "Borscht"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "259": {
@@ -2311,13 +2682,13 @@
       "Espetinhos De Polvo Grelhados"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "260": {
@@ -2325,13 +2696,13 @@
       "Salada De Vegetais"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "261": {
@@ -2339,13 +2710,13 @@
       "Purê De Batatas"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "262": {
@@ -2353,13 +2724,13 @@
       "Sopa de Rabanete e Cogumelo"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "263": {
@@ -2367,13 +2738,13 @@
       "Macarrão"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "264": {
@@ -2381,13 +2752,13 @@
       "Massa de Tomate"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "265": {
@@ -2395,13 +2766,13 @@
       "Massa de Frutos do Mar"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "266": {
@@ -2409,13 +2780,13 @@
       "Arroz com Curry de Ovo"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "267": {
@@ -2423,13 +2794,13 @@
       "Omurice"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "268": {
@@ -2437,13 +2808,13 @@
       "Omurice de Tomate"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "269": {
@@ -2451,13 +2822,13 @@
       "Risoto de Frutos do Mar"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "270": {
@@ -2465,13 +2836,13 @@
       "Bebida de Abacaxi"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "271": {
@@ -2479,13 +2850,13 @@
       "Refogado de Okinawa"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "272": {
@@ -2493,13 +2864,13 @@
       "Balde de Frango Frito"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "273": {
@@ -2507,13 +2878,13 @@
       "Coxa de Frango Frita"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "274": {
@@ -2521,13 +2892,13 @@
       "Onigiri de Tempura"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "275": {
@@ -2535,13 +2906,13 @@
       "Lagosta Assada"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "276": {
@@ -2549,13 +2920,13 @@
       "Caranguejo Ensopado"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "277": {
@@ -2563,13 +2934,13 @@
       "Cabeça de Atum"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "278": {
@@ -2577,13 +2948,13 @@
       "Takoyaki"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "279": {
@@ -2591,13 +2962,13 @@
       "Bife de Hamburgo"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "280": {
@@ -2605,13 +2976,13 @@
       "Purê de Batatas Picante"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "281": {
@@ -2619,13 +2990,13 @@
       "Sopa de Chili"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "282": {
@@ -2633,13 +3004,13 @@
       "Balas de Gelatina de Monstro Marinho"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "283": {
@@ -2647,13 +3018,13 @@
       "Raspadinha de Gelo de Monstro Marinho"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "284": {
@@ -2661,13 +3032,13 @@
       "Balas de Gelatina de Monstro Marinho Vermelho"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "285": {
@@ -2675,13 +3046,13 @@
       "Panqueca"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "286": {
@@ -2689,13 +3060,13 @@
       "Panqueca de Morango"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "287": {
@@ -2703,13 +3074,13 @@
       "Sopa de Tomate"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "288": {
@@ -2717,13 +3088,13 @@
       "Morangos Lavados"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "289": {
@@ -2731,13 +3102,13 @@
       "Onigiri de Frango Defumado"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "290": {
@@ -2745,13 +3116,13 @@
       "Arroz com Curry de Frango"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "291": {
@@ -2759,13 +3130,13 @@
       "Espetinhos de Cenoura Grelhados"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "292": {
@@ -2773,13 +3144,13 @@
       "Sushi de Sacabambaspis"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "293": {
@@ -2787,13 +3158,13 @@
       "Sushi de Camarão de Sacabambaspis"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "294": {
@@ -2801,13 +3172,13 @@
       "Sushi de Carne de Sacabambaspis"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "295": {
@@ -2815,13 +3186,13 @@
       "Pato Assado na Lava"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "296": {
@@ -2829,13 +3200,27 @@
       "Onigiri de Tubarão"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
+    ]
+  },
+  "297": {
+    "name": [
+      "Onigiri de Tubarão Grelhado"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
     ]
   },
   "298": {
@@ -2843,13 +3228,27 @@
       "Ramen Infernal"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
+    ]
+  },
+  "299": {
+    "name": [
+      "Cauda de Dragão Grelhada"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
     ]
   },
   "300": {
@@ -2857,63 +3256,63 @@
       "Macarrão Instantâneo Picante"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
-      " "
+      ""
     ],
     "ability": [
-      " "
+      ""
     ]
   },
   "311": {
     "name": [
       "Pedra Radiante Azul"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma gema azul com um brilho hipnotizante",
       "Sem valor prático, mas alguém pode pagar um bom preço...",
       "ou ter outras intenções?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "312": {
     "name": [
       "Gel de Mana Pequeno"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Substância em gel formada puramente por mana condensada",
       "É comestível, mas seu sabor varia muito conforme a aptidão mágica",
       "Seu principal uso é como material consumível para magia"
     ],
-    "ability": " "
+    "ability": ""
   },
   "314": {
     "name": [
       "Pedra Romboide Vermelha"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma gema vermelha com um brilho hipnotizante",
       "Sem valor prático, mas alguém pode pagar um bom preço...",
       "ou ter outras intenções?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "315": {
     "name": [
       "Multa da Catgirl"
     ],
-    "subtitle": " ",
+    "subtitle": "",
     "description": [
       "Uma multa recebida depois de ser espancado no local por pegar as mercadorias ",
       "sem permissão. Claro, fui eu quem agiu primeiro, mas depois ",
       "de uma surra, algum dinheiro que eu tinha foi tomado forçosamente também.",
       "Esta forma de lidar com as coisas parece bastante brutal…"
     ],
-    "ability": " "
+    "ability": ""
   },
   "320": {
     "name": [
@@ -2928,13 +3327,25 @@
       "Ele contém mana escaldante, mas é excepcionalmente dura, ",
       "e só pode ser extraída e processada por meios específicos."
     ],
-    "ability": " "
+    "ability": ""
+  },
+  "326": {
+    "name": [
+      "Melancia Gelada"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "Melancia fresca tirada direto da geladeira e cortada em pedaços fáceis de comer",
+      "Fria, doce, refrescante e suculenta—a guloseima perfeita para vencer o calor do verão!"
+    ],
+    "ability": ""
   },
   "410": {
     "name": [
       "A Sugestão do Cavaleiro"
     ],
-    "beIndependent": false,
+    "beIndependent": true,
     "subtitle": [
       "\"Entendo... Você diz que o jogo está difícil demais?",
       "Se Vossa Excelência não se importar, posso lhe oferecer um método especial...”"
@@ -2943,13 +3354,13 @@
       "Um código misterioso fornecido secretamente pelo Cavaleiro.",
       "Ele pode melhorar instantaneamente a experiência de jogo — mas a que custo?"
     ],
-    "ability": " "
+    "ability": ""
   },
   "411": {
     "name": [
       "Contos de Coleta"
     ],
-    "beIndependent": false,
+    "beIndependent": true,
     "subtitle": [
       "\"Acho que vou procurar caminhos ocultos...”"
     ],
@@ -2966,7 +3377,7 @@
     "name": [
       "Para a \\str[120]"
     ],
-    "beIndependent": false,
+    "beIndependent": true,
     "subtitle": [
       "\"Continue explorando as camadas mais profundas do Abismo...”"
     ],
@@ -2976,14 +3387,994 @@
       "um ingrediente do medicamento lendário."
     ],
     "ability": [
-      " "
+      ""
     ]
+  },
+  "430": {
+    "name": [
+      "Brincadeira da Vergonha"
+    ],
+    "recallEventName": [
+      "Brincadeira da Vergonha no Espelho do Banheiro"
+    ],
+    "subtitle": [
+      "Enquanto tomavam banho juntos, incapaz de resistir às provocações da \\str[120]",
+      "e tomado pelo impulso de mimá-la, ",
+      "\\str[121] a levou para a frente do espelho—"
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "431": {
+    "name": [
+      "Serviço de Lavagem Especial II"
+    ],
+    "recallEventName": [
+      "Serviço de Lavagem Especial II da \\str[120]"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]",
+      "Convidar a \\str[120] com sucesso para tomar banho juntos",
+      "Pedir para a \\str[120] lavar as costas, e depois o pau",
+      "Requer ter ativado com sucesso a rota de lavar o braço primeiro"
+    ],
+    "subtitle": [
+      "Para aprofundar o laço entre eles, \\str[121] pediu para a \\str[120] lavar suas costas,",
+      "mas abusando da sorte, \\str[121] logo pediu para lavar o pênis na frente também.",
+      "Entendendo perfeitamente, \\str[120] ofereceu um serviço de lavagem especial na hora..."
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "432": {
+    "name": [
+      "Serviço de Lavagem Especial I"
+    ],
+    "recallEventName": [
+      "Serviço de Lavagem Especial I da \\str[120]"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]",
+      "Convidar a \\str[120] com sucesso para tomar banho juntos",
+      "Pedir para a \\str[120] lavar as costas, e depois um braço"
+    ],
+    "subtitle": [
+      "Para aprofundar o laço entre eles, \\str[121] pediu para a \\str[120] lavar suas costas,",
+      "mas abusando da sorte, \\str[121] logo pediu para lavar os braços na frente também.",
+      "Entendendo perfeitamente, \\str[120] ofereceu um serviço de lavagem especial na hora..."
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "433": {
+    "name": [
+      "Corrigindo a \\str[120]"
+    ],
+    "recallEventName": [
+      "Corrigindo a \\str[120] Que Ficou Safada às Escondidas"
+    ],
+    "unlockCondition": [
+      "Já ter obtido \\ii[193]",
+      "Escolher voltar para casa cedo em um dia que não esteja quente",
+      "Dependendo do nível de libido da \\str[120], há chance de pegá-la usando o dildo escondida na sala de estar"
+    ],
+    "subtitle": [
+      "Voltando para casa cedo, \\str[121] pegou a \\str[120] por acaso assistindo ",
+      "filmes adultos sozinha escondida e aprendendo a se masturbar com um dildo de tentáculo. ",
+      "Diante da \\str[120], que estava ficando cada vez mais safada por baixo dos panos,",
+      "\\str[121] decidiu erguer seu pênis e submetê-la a uma correção severa—"
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "434": {
+    "name": [
+      "Assistindo a um Filme de Terror"
+    ],
+    "recallEventName": [
+      "Assistindo a um Filme de Terror com a \\str[120]"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[16]\\dimg[16]\\dimg[16]\\dimg[16]",
+      "Requer concluir pelo menos um tratamento",
+      "Assistir TV com a \\str[120] na sala de estar pelo menos duas vezes",
+      "Assistir \\ii[188] com a \\str[120] na sala de estar tarde da noite (após as 22:00)"
+    ],
+    "subtitle": [
+      "\\str[121] chama a \\str[120], que nunca ficou acordada até tarde antes, para assistir a uma ",
+      "fita de vídeo misteriosa que ele comprou, só para descobrir que é um filme de terror!",
+      "Apavorada pelas cenas assustadoras, \\str[120] se agarra firme ao \\str[121], ",
+      "tentando aliviar a ansiedade pelo contato físico próximo, mas antes que ",
+      "percebam, o clima aos poucos vai ficando mais quente e íntimo..."
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "435": {
+    "name": [
+      "Espiando o Banho"
+    ],
+    "recallEventName": [
+      "Espiando a \\str[120] Tomando Banho"
+    ],
+    "description": [
+      ""
+    ],
+    "subtitle": [
+      "Apostando todas as minhas habilidades ninja! ",
+      "A cena diante de mim agora É O MEU JEITO NINJA, RAAAAAAGH—!"
+    ],
+    "ability": ""
+  },
+  "436": {
+    "name": [
+      "Vire um Hentai pela \\str[120]!"
+    ],
+    "recallEventName": [
+      "Vire um Hentai pela \\str[120]!"
+    ],
+    "unlockCondition": [
+      "Quando a \\str[120] estiver tirando a roupa na área de lavagem para tomar banho, escolha invadir",
+      "Quando confrontado pela \\str[120], escolha \"Quero safadeza\""
+    ],
+    "subtitle": [
+      "'Minha querida \\str[120], você não ia querer que o \\str[121] continuasse sofrendo assim, né?'",
+      "Mesmo sendo pego em flagrante espiando a \\str[120], ",
+      "\\str[121] de algum jeito ficou cheio de razão do nada,",
+      "e convenceu a tímida \\str[120] passo a passo com o seu pau—"
+    ],
+    "ability": ""
+  },
+  "437": {
+    "name": [
+      "serviço de calcinha"
+    ],
+    "recallEventName": [
+      "serviço de calcinha da \\str[120]"
+    ],
+    "unlockCondition": [
+      "Já ter obtido \\ia[130]",
+      "Ser pego pela \\str[120] enquanto se masturba com a calcinha dela na Área de Lavagem",
+      "Requer \\dMPFCstart[Receptiveness] de pelo menos 8"
+    ],
+    "subtitle": [
+      "'Fazendo uma coisa dessas com a minha calcinha enquanto pensa em mim...",
+      "Você não tem jeito mesmo, \\str[121]♥'",
+      "Embora espantada com o \\str[121] que está sempre aprontando safadezas, ",
+      "a doce e adorável \\str[120] ainda assim o serve com carinho ",
+      "usando sua calcinha quentinha, recém-tirada—"
+    ],
+    "ability": ""
+  },
+  "438": {
+    "name": [
+      "Três Escolhas de Recém-Casados I"
+    ],
+    "recallEventName": [
+      "Três Escolhas de Recém-Casados: Um banho primeiro~?"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "\\str[120] está de muito bom humor",
+      "Ter ativado a sequência das três perguntas de recém-casados da \\str[120] na entrada ao voltar para casa ao entardecer",
+      "Ter tomado banho junto com a \\str[120] pelo menos uma vez",
+      "Ter feito amor com a \\str[120] pelo menos uma vez",
+      "Requer \\dMPFCstart[Receptiveness] de pelo menos 10"
+    ],
+    "subtitle": [
+      "\"Você prefere um banho primeiro?",
+      "Você prefere o jantar primeiro?",
+      "Ou você prefere... E·u~?\""
+    ],
+    "ability": ""
+  },
+  "439": {
+    "name": [
+      "Três Escolhas de Recém-Casados II"
+    ],
+    "recallEventName": [
+      "Três Escolhas de Recém-Casados: A \\str[120] primeiro~?"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "\\str[120] está de muito bom humor",
+      "Ter ativado a sequência das três perguntas de recém-casados da \\str[120] na entrada ao voltar para casa ao entardecer",
+      "\\dMPFCstart[Koufun] do \\str[121] é de pelo menos 40",
+      "Ter feito amor com a \\str[120] pelo menos uma vez",
+      "Requer \\dMPFCstart[Receptiveness] de pelo menos 10"
+    ],
+    "subtitle": [
+      "\"Você prefere um banho primeiro?",
+      "Você prefere o jantar primeiro?",
+      "Ou você prefere... E·u~?\""
+    ],
+    "ability": ""
+  },
+  "440": {
+    "name": [
+      "Maxx C"
+    ],
+    "recallEventName": [
+      "\"Não importa quantas vezes leve, eu voltarei do Inferno! ▓▓▓▓▓▓▓ manda lembranças♪\""
+    ],
+    "unlockCondition": [
+      "Dar \\ii[30] para a \\str[120] para ativar seu estado de cio",
+      "Seguir a \\str[120] e espiá-la quando ela for ao banheiro",
+      "\\str[120] já encontrou o C no banheiro pelo menos uma vez"
+    ],
+    "subtitle": [
+      "O Inominável C—o arqui-inimigo destinado a voltar ao banheiro não importa quantas vezes seja morto!",
+      "Agora ele observa a \\str[120], corada e prendendo a respiração no banheiro!",
+      "\\str[121], com os dois punhos e o pau duros feito pedra, levante-se e lute!"
+    ],
+    "ability": ""
+  },
+  "441": {
+    "name": [
+      "Invasão ao Banheiro"
+    ],
+    "recallEventName": [
+      "Serviço da \\str[120] no Cio"
+    ],
+    "subtitle": [
+      "\\str[120] mostrou a língua de forma travessa, ",
+      "mas dava para perceber que ela ainda estava bem tímida.",
+      "Ela nunca faria algo tão ousado normalmente—",
+      "deve ser o efeito daquele doce."
+    ],
+    "ability": ""
+  },
+  "442": {
+    "name": [
+      "Secar o Cabelo"
+    ],
+    "recallEventName": [
+      "Secar o Cabelo da \\str[120]"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]",
+      "Convidar a \\str[120] com sucesso para tomar banho juntos"
+    ],
+    "subtitle": [
+      "\"Seu cabelo ficou tão comprido.",
+      "Lembro que não era tão comprido quando você era pequena...\""
+    ],
+    "ability": ""
+  },
+  "443": {
+    "name": [
+      "Sempre Juntos"
+    ],
+    "recallEventName": [
+      "Vou ficar ao seu lado esta noite..."
+    ],
+    "unlockCondition": [
+      "Fazer sexo com a \\str[120] na sala de estar à noite"
+    ],
+    "subtitle": [
+      "\"\\str[121]... não me deixe...",
+      "Esta noite... vamos dormir juntos...\""
+    ],
+    "ability": ""
+  },
+  "444": {
+    "name": [
+      "B-Bom Dia..."
+    ],
+    "recallEventName": [
+      "B-Bom Dia..."
+    ],
+    "unlockCondition": [
+      "Fazer sexo com a \\str[120] tarde da noite até a estamina dela se esgotar por completo,",
+      "ou dormir juntos depois de fazer sexo no quarto principal"
+    ],
+    "subtitle": [
+      "\"Eh... \\str[121]...?",
+      "Por que... você está na cama também...?\""
+    ],
+    "ability": ""
+  },
+  "445": {
+    "name": [
+      "Tomar Banho Juntos"
+    ],
+    "recallEventName": [
+      "Tomar Banho com a \\str[120]"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]",
+      "Convidar a \\str[120] para tomar banho juntos com sucesso",
+      "Enquanto estiver na banheira, persuadir a \\str[120] a sentar juntos com sucesso"
+    ],
+    "subtitle": [
+      "\"Esse olhar nos seus olhos...",
+      "Dá pra ver só de olhar que o \\str[121] está ",
+      "pensando em coisas obscenas de novo.",
+      "Seu grande pervertido...\""
+    ],
+    "ability": ""
+  },
+  "446": {
+    "name": [
+      "Disputa pelo Banheiro"
+    ],
+    "recallEventName": [
+      "Uma tragédia causada por intoxicação alimentar..."
+    ],
+    "unlockCondition": [
+      "Cozinhe um prato usando ingredientes venenosos",
+      "ou tenha intoxicação alimentar por acaso após fazer um prato fracassado"
+    ],
+    "subtitle": [
+      "\"Uwaaaahhh——!",
+      "Não consigo mais segurar...!\""
+    ],
+    "ability": ""
+  },
+  "447": {
+    "name": [
+      "Escovar os Dentes Juntos"
+    ],
+    "recallEventName": [
+      "Escovar os Dentes com a \\str[120]"
+    ],
+    "unlockCondition": [
+      "Ativado após acordar a \\str[120] de manhã com sucesso",
+      "Eventos diferentes podem ocorrer dependendo do número de ativações e da condição da \\str[120] ao acordar"
+    ],
+    "subtitle": [
+      "\"pwo lado ahim... fika maith wimpo...\"",
+      " ",
+      "\"O-nii-cha... vohê... que é—!\""
+    ],
+    "ability": ""
+  },
+  "448": {
+    "name": [
+      "Acordar a \\str[120]"
+    ],
+    "recallEventName": [
+      "Se não acordar, o \\str[121] vai falar sério~!"
+    ],
+    "unlockCondition": [
+      "Acordar a \\str[120] de manhã com sucesso uma vez",
+      "Requer concluir pelo menos um tratamento"
+    ],
+    "subtitle": [
+      "\"Rola, rola, rola, rola, rola, rola~!\"",
+      " ",
+      "\"Aperta, aperta, aperta, aperta, aperta~!\""
+    ],
+    "ability": ""
+  },
+  "449": {
+    "name": [
+      "Agitar a Cola"
+    ],
+    "recallEventName": [
+      "Uwaaahhh—mmmmmffff———!!"
+    ],
+    "unlockCondition": [
+      "Escolha voltar para casa cedo durante um dia quente",
+      "Escolha agitar secretamente a \\ii[35] gelada antes de entregá-la à \\str[120]",
+      "A partir da segunda vez, este evento tem 75% de chance de ocorrer"
+    ],
+    "subtitle": [
+      "Parece ser uma cola especial com gás extra,",
+      "se eu agitar um pouco…"
+    ],
+    "ability": ""
+  },
+  "450": {
+    "name": [
+      "Acordar o \\str[121]"
+    ],
+    "recallEventName": [
+      "Acordar o \\str[121]"
+    ],
+    "unlockCondition": [
+      "Conclua o Terceiro Tratamento",
+      "O \\str[121] acordou muito tarde por ter ficado acordado até tarde"
+    ],
+    "subtitle": [
+      "\"Já é de manhã, sabia? ",
+      "Ainda não acordou, \\str[121]~?",
+      "Se você não levantar, vou ter que fazer o que você sempre faz comigo——\""
+    ],
+    "ability": ""
+  },
+  "451": {
+    "name": [
+      "Espiando Enquanto Tira a Roupa II"
+    ],
+    "recallEventName": [
+      "Isso é estritamente um exame médico para a \\str[120], tá bom?! II"
+    ],
+    "subtitle": [
+      "\"Certo, já chega!",
+      "Você já olhou mais do que o suficiente pro seu 'exame médico', não acha, \\str[121]?",
+      "Eu vou tomar banho, então sai logo!\""
+    ],
+    "ability": ""
+  },
+  "452": {
+    "name": [
+      "Ajuda no Banho"
+    ],
+    "recallEventName": [
+      "Ajudando a \\str[120] no banho"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]",
+      "Convidar a \\str[120] para tomar banho juntos com sucesso",
+      "Requer \\dMPFCstart[Receptiveness] de pelo menos 8",
+      "Escolha ajudar a \\str[120] a tomar banho"
+    ],
+    "subtitle": [
+      "Os cuidados que as garotas têm consigo mesmas são bem complicados...",
+      "Olhando para esse cabelo prateado, agora macio como seda, não pude deixar de pensar:",
+      "será que eu deveria tentar aprender a prender o cabelo dela da próxima vez?"
+    ],
+    "ability": ""
+  },
+  "453": {
+    "name": [
+      "Escorregão"
+    ],
+    "recallEventName": [
+      "\"—Nyaaah!?\""
+    ],
+    "unlockCondition": [
+      "Quando for a vez da \\str[120] tomar banho sozinha, o xampu acabou",
+      "Quando a \\str[120] chamar para repor o xampu, peça para a \\str[120] sair",
+      "Há 50% de chance da \\str[120] escorregar ao voltar para o banheiro"
+    ],
+    "subtitle": [
+      "A \\str[120] escorregou de repente bem na minha frente,",
+      "caindo de cara no chão—",
+      "doía só de olhar..."
+    ],
+    "ability": ""
+  },
+  "454": {
+    "name": [
+      "Fantasia?"
+    ],
+    "recallEventName": [
+      "\\str[120] Imaginária?"
+    ],
+    "unlockCondition": [
+      "Entre sorrateiramente na área de banho enquanto a \\str[120] estiver se banhando",
+      "Quando \\dMPFCstart[Koufun] do \\str[121] estiver acima de 50, escolha fantasiar"
+    ],
+    "subtitle": [
+      "\\{Eu consigo!  \\}",
+      "Com isso, eu devo conseguir imaginar ",
+      "o corpo perfeito da \\str[120]!"
+    ],
+    "ability": ""
+  },
+  "455": {
+    "name": [
+      "Pesadelo I"
+    ],
+    "recallEventName": [
+      "Pesadelo do \\str[121] I"
+    ],
+    "unlockCondition": [
+      "Arranque o ahoge da \\str[120] um total de 5 vezes"
+    ],
+    "subtitle": [
+      "Isso me matou de susto... ",
+      "Sinto que vi uma \\str[120] realmente aterrorizante..."
+    ],
+    "ability": ""
+  },
+  "456": {
+    "name": [
+      "Pesadelo II"
+    ],
+    "recallEventName": [
+      "Pesadelo do \\str[121] II"
+    ],
+    "unlockCondition": [
+      "Requer concluir pelo menos um tratamento",
+      "Assista \\ii[188] com a \\str[120] na sala tarde da noite (após as 22:00)"
+    ],
+    "subtitle": [
+      "Isso me matou de susto... ",
+      "Sinto que vi uma \\str[120] realmente aterrorizante..."
+    ],
+    "ability": ""
+  },
+  "457": {
+    "name": [
+      "Pesadelo III"
+    ],
+    "recallEventName": [
+      "Pesadelo do \\str[121] III"
+    ],
+    "unlockCondition": [
+      "Requer concluir pelo menos três tratamentos",
+      "Faça a \\str[120] acordar o \\str[121] de manhã",
+      "Quando as condições de ativação de qualquer outro pesadelo forem atendidas, há uma chance de ser substituído por este pesadelo"
+    ],
+    "subtitle": [
+      "Isso me matou de susto... ",
+      "Sinto que vi uma \\str[120] realmente aterrorizante..."
+    ],
+    "ability": ""
+  },
+  "458": {
+    "name": [
+      "\\str[120]?"
+    ],
+    "recallEventName": [
+      "\"—Aquela era a voz da \\str[120]?\""
+    ],
+    "subtitle": [
+      "\"\\str[121], você está bem? ",
+      "Você está muito pálido.\""
+    ],
+    "ability": ""
+  },
+  "459": {
+    "name": [
+      "Pratos de Carne"
+    ],
+    "recallEventName": [
+      "O prato de carne saboroso e perfumado foi um sucesso!"
+    ],
+    "unlockCondition": [
+      "Cozinhou um prato de carne para a \\str[120] usando ingredientes de carne"
+    ],
+    "subtitle": [
+      "Antes mesmo que eu pudesse reagir,",
+      "a \\str[120] já tinha devorado toda a carne",
+      "do prato com um apetite incrível..."
+    ],
+    "ability": ""
+  },
+  "460": {
+    "name": [
+      "Sermão"
+    ],
+    "recallEventName": [
+      "Dando um sermão no \\str[121]"
+    ],
+    "subtitle": [
+      "\"Você só pensa em coisas pervertidas, dia após dia...!",
+      "A partir de agora, estou impondo oficialmente a regra 'Sem Safadeza' para o \\str[121]!\""
+    ],
+    "ability": ""
+  },
+  "461": {
+    "name": [
+      "Cochilando"
+    ],
+    "recallEventName": [
+      "\\str[120] Cochilando"
+    ],
+    "unlockCondition": [
+      "Se o jogador permanecer inativo por um certo tempo, a \\str[120] ficará com sono aos poucos enquanto estiver sentada"
+    ],
+    "subtitle": [
+      "Hã?",
+      "Ela ainda não acordou mesmo depois disso…?",
+      "Será que eu… posso fazer de novo…?"
+    ],
+    "ability": ""
+  },
+  "462": {
+    "name": [
+      "Comendo Melancia"
+    ],
+    "recallEventName": [
+      "\"Ooh~! Melancia geladinha!!\""
+    ],
+    "unlockCondition": [
+      "Coma melancia com a \\str[120] em um dia quente"
+    ],
+    "subtitle": [
+      "...Ela comeu tão rápido!?",
+      "Eu nem dei uma mordida ainda..."
+    ],
+    "ability": ""
+  },
+  "463": {
+    "name": [
+      "Tratamento?"
+    ],
+    "unlockCondition": [
+      "Realize a rubedo no \\ii[20] especial dentro do Portal das Estrelas para obter \\ii[197],",
+      "depois misture no leite e faça a \\str[120] beber."
+    ],
+    "subtitle": [
+      "No fim das contas, ",
+      "nada pareceu mudar depois que ela bebeu o \\ii[197].",
+      "Será que realmente não teve efeito nenhum?"
+    ],
+    "ability": ""
+  },
+  "464": {
+    "name": [
+      "Jogando Jogos"
+    ],
+    "recallEventName": [
+      "No quarto da Imouto, usando o computador dela para fazer coisas indecentes com a Imouto"
+    ],
+    "unlockCondition": [
+      "Já obteve \\ii[15]",
+      "Enquanto a \\str[120] estiver jogando, escolha sentá-la no seu colo e depois selecione \"Observar de perto\"."
+    ],
+    "subtitle": [
+      "Não consigo evitar apertar meus braços ao redor da \\str[120], ",
+      "afundando meu rosto no cabelo dela e me esfregando nele,",
+      "entregando-me a essa sensação de pura satisfação."
+    ],
+    "ability": ""
+  },
+  "465": {
+    "name": [
+      "Brincadeira Secreta com Consolo"
+    ],
+    "recallEventName": [
+      "Descobriu a \\str[120] aprendendo coisas obscenas às escondidas..."
+    ],
+    "subtitle": [
+      "\"\\str[121]...!? Por que você está aqui...",
+      "E-Espera um segundo, você acabou de... ver tudo...!?\""
+    ],
+    "ability": ""
+  },
+  "466": {
+    "name": [
+      "Sendo Observado"
+    ],
+    "recallEventName": [
+      "Fazer a \\str[120] assistir o \\str[121] fazendo coisas obscenas"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]",
+      "Convidar a \\str[120] para tomar banho juntos com sucesso",
+      "Requer \\dMPFCstart[Receptiveness] de pelo menos 8",
+      "Escolha ajudar a \\str[120] a tomar banho"
+    ],
+    "subtitle": [
+      "\"Eh...!?",
+      "V-você só quer que eu fique olhando...?",
+      "\\str[121]... você sempre vem com uns pedidos tão estranhos...\""
+    ],
+    "ability": ""
+  },
+  "467": {
+    "name": [
+      "Gozada no Rosto"
+    ],
+    "recallEventName": [
+      "O pau do \\str[121] realmente explodiu?!"
+    ],
+    "subtitle": [
+      "\"Nnngyaaaaaaa—\""
+    ],
+    "ability": ""
+  },
+  "468": {
+    "name": [
+      "Espiando Enquanto Tira a Roupa I"
+    ],
+    "recallEventName": [
+      "Isso é estritamente um exame médico para a \\str[120], tá bom?! I"
+    ],
+    "subtitle": [
+      "Chegando de fininho…………",
+      "Se eu vou espiar, preciso abrir a porta com cuidado ",
+      "para a \\str[120] não perceber—"
+    ],
+    "ability": ""
+  },
+  "469": {
+    "name": [
+      "O Banheiro"
+    ],
+    "recallEventName": [
+      "Entrando por Acidente Enquanto a \\str[120] Usa o Banheiro"
+    ],
+    "subtitle": [
+      "\\{\"\\str[121]...?!",
+      "O-O que você tá espiando—?! ",
+      "Sai daqui agora!!\""
+    ],
+    "unlockCondition": [
+      "Siga a \\str[120] e espie quando ela for ao banheiro"
+    ],
+    "ability": ""
+  },
+  "470": {
+    "name": [
+      "Assistindo a um Vídeo Adulto"
+    ],
+    "recallEventName": [
+      "Assistindo a um Vídeo Adulto com a \\str[120]"
+    ],
+    "subtitle": [
+      "\"E-Eu tô bem! Você vive... brincando com o meu corpo mesmo... ",
+      "Uma coisa dessas... E-Eu já estava preparada faz tempo!!\""
+    ],
+    "ability": ""
+  },
+  "471": {
+    "name": [
+      "Exploração Anal"
+    ],
+    "recallEventName": [
+      "Será que no meu bumbum... realmente cabe algo tão grande assim...?"
+    ],
+    "subtitle": [
+      "\"Eh...!? Hum... \\str[121]... aí não... ",
+      "Esse lugar não é só pra... quando eu preciso ir no banheiro...?",
+      "Eu acho que... ficaria tão sujo e nojento.",
+      "Por que... você ia querer tocar num lugar desses...?\""
+    ],
+    "ability": ""
+  },
+  "472": {
+    "name": [
+      "Cuidados Matinais"
+    ],
+    "subtitle": [
+      "\"Hum, \\str[121]…",
+      "Você consegue mesmo ficar excitado todo machucado assim...?\""
+    ],
+    "unlockCondition": [
+      "Já ter obtido \\ia[149]",
+      "Ativa automaticamente quando um ferimento grave te força a voltar para casa"
+    ],
+    "ability": ""
+  },
+  "473": {
+    "name": [
+      "Tratamento Obsceno I"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "Ter desbloqueado o evento secundário \\ii[472]",
+      "Ter voltado para casa gravemente ferido no dia anterior",
+      "\\str[120] ter experiência com sexo oral",
+      "Requer \\dMPFCstart[Receptiveness] de pelo menos 10"
+    ],
+    "subtitle": [
+      "\"Você ainda parece estar sentindo dor, \\str[121].",
+      "Só curativos não vão te curar rápido o bastante…",
+      "Você prefere um 'tratamento especial', não é, \\str[121]?♥\""
+    ],
+    "ability": ""
+  },
+  "474": {
+    "name": [
+      "Tratamento Obsceno II"
+    ],
+    "unlockCondition": [
+      "Requer pelo menos \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "Ter desbloqueado o evento obsceno \\ii[473]",
+      "Ter vigor suficiente restante após ativar \\ii[473]",
+      "\\str[120] já ter feito sexo antes",
+      "Requer \\dMPFCstart[Receptiveness] de pelo menos 12"
+    ],
+    "subtitle": [
+      "\"Já que você gosta tanto deles, \\str[121],",
+      "dessa vez vou te curar direitinho com os meus seios primeiro♪\""
+    ],
+    "ability": ""
+  },
+  "475": {
+    "name": [
+      "Promessa de Ver o Mar"
+    ],
+    "recallEventName": [
+      "\"...Como é um mar brilhante?\""
+    ],
+    "unlockCondition": [
+      "Concluiu o Quarto Tratamento"
+    ],
+    "subtitle": [
+      "\\c[10]\\{\"Esta promessa jamais deve ser esquecida\""
+    ],
+    "ability": ""
+  },
+  "477": {
+    "name": [
+      "Visita à Meia-Noite II"
+    ],
+    "unlockCondition": [
+      "Faça a \\str[120] comer \\ii[31]",
+      "Ao acordar no meio da noite, escolha visitar o quarto da \\str[120]",
+      "Tire tudo o que a \\str[120] estiver vestindo da cintura pra baixo antes de ela acordar"
+    ],
+    "subtitle": [
+      "Quando ela acordar na manhã seguinte,",
+      "será que a \\str[120] vai lembrar do que fizeram com ela…"
+    ],
+    "ability": ""
+  },
+  "478": {
+    "name": [
+      "Espiando Enquanto Tira a Roupa III"
+    ],
+    "recallEventName": [
+      "Isso é estritamente um exame médico para a \\str[120], tá bom?! III"
+    ],
+    "subtitle": [
+      "...A \\str[120] me pegou espiando!",
+      "Mas será que é só impressão minha?",
+      "A \\str[120] parece estar se despindo de propósito bem na minha frente..."
+    ],
+    "ability": ""
+  },
+  "479": {
+    "name": [
+      "Tratamento Obsceno III"
+    ],
+    "subtitle": [
+      "\"Você ficou duro tão rápido~ ",
+      "Você ama mesmo isso, né, \\str[121]♥",
+      "Então~ em cima ou embaixo... qual lado o \\str[121] prefere~?\""
+    ],
+    "ability": ""
+  },
+  "480": {
+    "name": [
+      "O Poder da Oração"
+    ],
+    "subtitle": [
+      "\"Contanto que você faça suas orações,",
+      "todos os problemas deste mundo simplesmente... desaparecerão!\""
+    ],
+    "description": [
+      "Fotos capturando o dia a dia das garotas da Festa do Chá…",
+      "mas quem tirou essas fotos?"
+    ],
+    "ability": ""
+  },
+  "481": {
+    "name": [
+      "Solilóquio"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "ability": ""
+  },
+  "482": {
+    "name": [
+      "Anjos de Branco?"
+    ],
+    "subtitle": [
+      "\"Então... anjos de branco...",
+      "existem... mesmo...\""
+    ],
+    "ability": ""
+  },
+  "483": {
+    "name": [
+      "Calor Demais?"
+    ],
+    "recallEventName": [
+      "Não ficaria mais fresquinho se você tirasse?"
+    ],
+    "subtitle": [
+      "Foi o que eu sugeri pra \\str[120]…",
+      "Não tem nada de estranho nisso, né?!"
+    ],
+    "ability": ""
+  },
+  "485": {
+    "name": [
+      "Perto do Ventilador"
+    ],
+    "recallEventName": [
+      "Bom, afinal estamos no verão!"
+    ],
+    "subtitle": [
+      "Isso foi descuidado demais pra uma garota.",
+      "Eu ia avisar a \\str[120],",
+      "mas o vislumbre que ela me deu sem perceber me distraiu um pouco."
+    ],
+    "ability": ""
+  },
+  "486": {
+    "name": [
+      "Maldição do Demônio"
+    ],
+    "recallEventName": [
+      "Ah— são mesmo as minhas bolas que estão brilhando—"
+    ],
+    "unlockCondition": [
+      "AKI te amaldiçoou por recusar entregar \\ii[142]",
+      "A maldição faz efeito quando você toma banho com a \\str[120]"
+    ],
+    "subtitle": [
+      "\\{\"Ahwa, ahwahwahwahwah!",
+      "As bolas do \\str[121] tão brilhando ainda mais!!?\""
+    ],
+    "ability": ""
+  },
+  "487": {
+    "name": [
+      "Culinária da \\str[120]"
+    ],
+    "recallEventName": [
+      "Eu cuido do jantar hoje à noite!"
+    ],
+    "subtitle": [
+      "\\{\"\\str[121], senta direitinho na mesa e espera a comida ficar pronta!\""
+    ],
+    "ability": ""
+  },
+  "488": {
+    "name": [
+      "Beber Cola"
+    ],
+    "recallEventName": [
+      "Cola gelada!? Eu quero! Eu quero!"
+    ],
+    "subtitle": [
+      "\\str[120] virou quase a garrafa grande inteira de cola de uma vez…",
+      "Eu via a barriguinha dela inchando.",
+      "E-ela tá bem mesmo!?"
+    ],
+    "ability": ""
+  },
+  "489": {
+    "name": [
+      "No Cio"
+    ],
+    "recallEventName": [
+      "Será que é efeito do doce que eu dei pra \\str[120] antes!?"
+    ],
+    "unlockCondition": [
+      "Faça a \\str[120] comer \\ii[30]",
+      "A vontade de fazer xixi da imouto precisa atingir certo nível"
+    ],
+    "subtitle": [
+      "Tô começando a ficar meio excitado também...",
+      "Será que eu me junto à \\str[120]...?"
+    ],
+    "ability": ""
+  },
+  "490": {
+    "name": [
+      "Visita à Meia-Noite I"
+    ],
+    "unlockCondition": [
+      "Ao acordar no meio da noite, escolha visitar o quarto da \\str[120]"
+    ],
+    "subtitle": [
+      "\\str[120] ainda tá dormindo pesado, sem sinal de acordar...",
+      "Talvez eu possa fazer um pouco mais enquanto tenho chance?"
+    ],
+    "ability": ""
+  },
+  "491": {
+    "name": [
+      "Fita VHS de Terror"
+    ],
+    "unlockCondition": [
+      "Requer ter concluído pelo menos um tratamento",
+      "Assistir TV com a \\str[120] na sala pelo menos duas vezes",
+      "Assistir \\ii[188] com a \\str[120] na sala tarde da noite (após 22:00)"
+    ],
+    "subtitle": [
+      "\\{\"Aaaaiiiiiiii",
+      "aaaaahhh—————————\""
+    ],
+    "ability": ""
   },
   "500": {
     "name": [
       "Guia de Missões Ocultas"
     ],
-    "beIndependent": false,
+    "beIndependent": true,
     "subtitle": [
       "\"É só ler o guia inteiro que zerar o jogo vai ser moleza——",
       "Mas é assim que os FRACOTES pensam.",
