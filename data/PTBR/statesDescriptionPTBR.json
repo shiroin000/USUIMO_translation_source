@@ -2,10 +2,10 @@
   "3": {
     "name": [],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -44,7 +44,7 @@
     ]
   },
   "5": {
-    "name": [],
+    "name": "Veneno",
     "subtitle": [
       "\"Veneno infectou seu corpo\""
     ],
@@ -53,7 +53,7 @@
     ]
   },
   "6": {
-    "name": [],
+    "name": "Sangramento",
     "subtitle": [
       "\"O sangramento não vai parar\""
     ],
@@ -62,7 +62,7 @@
     ]
   },
   "7": {
-    "name": [],
+    "name": "Raio",
     "subtitle": [
       "\"Olha, ele foi atingido por um raio!\""
     ],
@@ -71,7 +71,7 @@
     ]
   },
   "8": {
-    "name": [],
+    "name": "Queimadura",
     "subtitle": [
       "\"Quente, quente, quente, quente—!\""
     ],
@@ -80,7 +80,7 @@
     ]
   },
   "9": {
-    "name": [],
+    "name": "Congelamento",
     "subtitle": [
       "\"Transforme-se em um picolé!\""
     ],
@@ -88,14 +88,24 @@
       "Congelado por completo!"
     ]
   },
+  "10": {
+    "name": "Saciedade",
+    "subtitle": [],
+    "description": []
+  },
   "11": {
-    "name": [],
+    "name": "Atordoamento",
     "subtitle": [
       "\"Tonto e desorientado!\""
     ],
     "description": [
       "Incapaz de agir!"
     ]
+  },
+  "12": {
+    "name": "Encharcado",
+    "subtitle": [],
+    "description": []
   },
   "13": {
     "name": [],
@@ -133,13 +143,31 @@
       "Você foi certificado como um FRACOTE por trapacear!"
     ]
   },
+  "17": {
+    "name": "Cegueira",
+    "subtitle": [
+      "\"Tudo ficou escuro...!\""
+    ],
+    "description": [
+      "Visão envolta em escuridão—você só enxerga os arredores imediatos!"
+    ]
+  },
+  "20": {
+    "name": [],
+    "subtitle": [
+      "\"As feridas que ainda não sararam continuam doendo...\""
+    ],
+    "description": [
+      "PV Máximo reduzido"
+    ]
+  },
   "28": {
     "name": [],
     "subtitle": [
       "\\str[120] está jogando"
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -162,7 +190,7 @@
       "\\str[120] está se banhando"
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -185,7 +213,7 @@
       "\\str[120] está descasando"
     ],
     "description": [
-      " "
+      ""
     ],
     "variants": {
       "0": {
@@ -232,7 +260,7 @@
       "\\str[120] está dormindo"
     ],
     "description": [
-      " "
+      ""
     ],
     "variants": {
       "0": {
@@ -285,7 +313,7 @@
       "\\str[120] está faminta"
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -314,7 +342,7 @@
       "\\str[120] está relaxando"
     ],
     "description": [
-      " "
+      ""
     ],
     "variants": {
       "0": {
@@ -331,7 +359,7 @@
       "\\str[120] está escovando os dentes"
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -363,7 +391,7 @@
       "\\str[120] está chorando"
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -387,7 +415,7 @@
       "\\str[120] está assistindo TV"
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -410,7 +438,7 @@
       "\\str[120] está assustada"
     ],
     "description": [
-      "  "
+      ""
     ],
     "variants": {
       "0": {
@@ -525,7 +553,7 @@
       "\"Velocidade tripla do Verdadeiro Vermelho\""
     ],
     "description": [
-      "  "
+      ""
     ]
   },
   "64": {
@@ -643,7 +671,7 @@
       "\"Velocidade tripla do Verdadeiro Vermelho\""
     ],
     "description": [
-      " "
+      ""
     ]
   },
   "83": {
@@ -673,6 +701,15 @@
       "Você foi provocado sem piedade! Sua defesa e sorte caíram drasticamente!"
     ]
   },
+  "89": {
+    "name": [],
+    "subtitle": [
+      "\"Poder de dragão... fluindo pelo meu corpo...\""
+    ],
+    "description": [
+      "Defesa e Defesa Mágica muito aumentadas!"
+    ]
+  },
   "90": {
     "name": [],
     "subtitle": [
@@ -680,6 +717,45 @@
     ],
     "description": [
       "No arbusto, você se sente seguro... HP regenera automaticamente"
+    ]
+  },
+  "92": {
+    "name": [],
+    "subtitle": [
+      "\"Ele está observando você—\""
+    ],
+    "description": [
+      "Velocidade de ataque e movimento aumentadas!",
+      "Monstros te notam mais fácil, mas podem ficar aterrorizados"
+    ]
+  },
+  "93": {
+    "name": [],
+    "subtitle": [
+      "\"Guh...!? T-Tão pesado...! Sinto que estou afundando... E-Estou me afogando...!!\""
+    ],
+    "description": [
+      "Afetado por ${$gameParty.leader().getStateCounter(93)} acúmulos de Encharcado! ",
+      "A Velocidade de Movimento diminui a cada acúmulo! Afogamento instantâneo acima de 10 acúmulos!"
+    ]
+  },
+  "94": {
+    "name": [],
+    "subtitle": [
+      "\"Mirando...\""
+    ],
+    "description": [
+      "Velocidade de movimento reduzida ao puxar o arco"
+    ]
+  },
+  "96": {
+    "name": [],
+    "subtitle": [
+      "Mistilteinn com Poder Máximo——!"
+    ],
+    "description": [
+      "Aumenta o Ataque, concede 33% de Penetração de Defesa,",
+      "e confere aos ataques um efeito teleguiado"
     ]
   },
   "98": {
@@ -736,40 +812,13 @@
       "Força insuficiente para usar a arma por completo!"
     ]
   },
-  "107": {
+  "111": {
     "name": [],
     "subtitle": [
       "\"Nós somos os guardiões!\""
     ],
     "description": [
-      "Velocidade de movimento aumentada!"
-    ]
-  },
-  "108": {
-    "name": [],
-    "subtitle": [
-      "\"Nós somos os guardiões!\""
-    ],
-    "description": [
-      "Ataque e defesa aumentados!"
-    ]
-  },
-  "109": {
-    "name": [],
-    "subtitle": [
-      "\"Nós somos os guardiões!\""
-    ],
-    "description": [
-      "Defesa aumentada!"
-    ]
-  },
-  "110": {
-    "name": [],
-    "subtitle": [
-      "\"Nós somos os guardiões!\""
-    ],
-    "description": [
-      "HP máximo e defesa aumentados!"
+      "O HP necessário para ativar os efeitos do conjunto Cavaleiro foi ajustado para abaixo de 75%"
     ]
   },
   "115": {
@@ -796,7 +845,17 @@
       "\"Assim alcançarás a glória do mundo, e todas as trevas hão de fugir\""
     ],
     "description": [
-      "  "
+      ""
+    ]
+  },
+  "119": {
+    "name": [],
+    "subtitle": [
+      "\"O cristal de mana do núcleo te protege\""
+    ],
+    "description": [
+      "Defesa Física aumentada",
+      "Chance reduzida de sofrer Veneno, Sangramento, Raio, Queimadura ou Congelamento"
     ]
   },
   "122": {
@@ -815,6 +874,55 @@
     ],
     "description": [
       "Todos os equipamentos da série Hunter foram reforçados!"
+    ]
+  },
+  "126": {
+    "name": [],
+    "subtitle": [
+      "\"Chamas carmesins ardem na lâmina\""
+    ],
+    "description": [
+      "Ataques têm chance de infligir Queimadura e causam dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma"
+    ]
+  },
+  "127": {
+    "name": [],
+    "subtitle": [
+      "\"Gelo cortante envolve a lâmina\""
+    ],
+    "description": [
+      "Ataques têm chance de infligir Congelamento e causam dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma"
+    ]
+  },
+  "128": {
+    "name": [],
+    "subtitle": [
+      "\"Raios dançantes envolvem a lâmina\""
+    ],
+    "description": [
+      "Ataques têm chance de infligir Raio e causam dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma"
+    ]
+  },
+  "129": {
+    "name": [],
+    "subtitle": [
+      "\"Veneno mortal escorre da lâmina\""
+    ],
+    "description": [
+      "Ataques têm chance de infligir Veneno e causam dano mágico adicional",
+      "Aumenta levemente o consumo de durabilidade da arma"
+    ]
+  },
+  "150": {
+    "name": [],
+    "subtitle": [
+      "\"...Que apimentado!? Minha boca está literalmente pegando fogo—!?\""
+    ],
+    "description": [
+      "Será que vou parar de cuspir fogo se eu não aliviar esse calor...?"
     ]
   }
 }

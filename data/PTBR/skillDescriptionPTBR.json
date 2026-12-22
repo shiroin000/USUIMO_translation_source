@@ -8,7 +8,7 @@
       "Bolsa de Armazenamento Mágica"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "Uma ferramenta mágica portátil que lhe permite carregar ",
@@ -25,7 +25,7 @@
       "Senpo"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "Um passo rápido no chão cobre uma curta distância,",
@@ -41,7 +41,7 @@
       "Senpo Tachi"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "Uma técnica de sacar a espada apreendida com o jovem Espadachim.",
@@ -62,7 +62,7 @@
       "Golpe Redemoinho"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
       "Girando enquanto empunha a sua arma para atacar continuamente. ",
@@ -100,7 +100,7 @@
       "Senso de Perigo"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "Muitas vezes chamado de \"Olho da mente\", mas na verdade é um sentido ",
@@ -167,7 +167,7 @@
       "Fluxo Explosivo de Musou"
     ],
     "subtitle": [
-      " "
+      ""
     ],
     "description": [
       "Uma técnica de finalização herdada do ASABA, aquele que abraçou a tristeza",
@@ -184,7 +184,7 @@
       "Travestindo"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "Você botou roupas que não foram feitas pra você... e algo dentro de você ",
@@ -201,7 +201,7 @@
       "Guardiões de Lâminas"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "\"Não importa como você maneja suas armas!\" \"Nós nos levantaremos ao seu chamado!\"",
@@ -219,7 +219,7 @@
       "Quebra de Armas"
     ],
     "subtitle": [
-      "  "
+      ""
     ],
     "description": [
       "Todas as armas tem seu limite de durabilidade, ",
@@ -229,6 +229,50 @@
     ],
     "ability": [
       "Aumento do dano final: \\c[6]${200+(100*$gameActors.actor(1).skillMasteryLevel(48))}%\\c[0]"
+    ]
+  },
+  "21": {
+    "name": [
+      "Detecção de Coordenadas"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Exibe as coordenadas atuais do mapa"
+    ]
+  },
+  "22": {
+    "name": [
+      "Detecção de Relíquias"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Exibe o número de monstros e relíquias no mapa atual"
+    ]
+  },
+  "23": {
+    "name": [
+      "Detecção de Chefes"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Exibe o status de reaparecimento dos chefes desafiáveis"
+    ]
+  },
+  "24": {
+    "name": [
+      "Detecção de HP"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Exibe as informações de HP dos alvos ao acertá-los"
     ]
   },
   "26": {
@@ -246,6 +290,171 @@
     "ability": [
       "Golpes de Treino Concluídos: {\\c[6]${QJ.MPMZ.tl.playerSwordsmanshipTraining(1)}\\c[0]",
       "Dano base de ataque de armas corpo a corpo aumentado em \\c[6]${QJ.MPMZ.tl.playerSwordsmanshipTraining(2)}%"
+    ]
+  },
+  "53": {
+    "name": [
+      "Dreno de Vida"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Drena automaticamente o sangue de criaturas abatidas com uma arma, convertendo-o em HP"
+    ]
+  },
+  "55": {
+    "name": [
+      "Tachi da Luz"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Imobiliza temporariamente os alvos atingidos pela Tachi da Luz e então detona as partículas de luz sobre eles"
+    ]
+  },
+  "66": {
+    "name": [
+      "Magia de Congelamento"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "O gelo gerado tenta congelar periodicamente os inimigos que estiverem sobre ele",
+      "Inimigos sobre o gelo são congelados mais facilmente por geada"
+    ]
+  },
+  "82": {
+    "name": [
+      "Magia de Extermínio"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Borrifa uma névoa venenosa altamente eficaz contra pragas",
+      "Um Ataque Mágico mais alto aumenta o dano adicional de veneno",
+      "A névoa venenosa permanece brevemente no local e explode quando exposta ao fogo"
+    ]
+  },
+  "87": {
+    "name": [
+      "Veneno Potente"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Envenenamentos repetidos aumentam o dano acumulado de veneno em 40%",
+      "Cada ativação de dano de veneno aumenta o dano acumulado de veneno em 40%"
+    ]
+  },
+  "93": {
+    "name": [
+      "Nuvem Trovejante Vajra"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "\\is[93] persiste e atinge automaticamente inimigos próximos",
+      "Durante tempo chuvoso, todos os efeitos do cajado são grandemente aprimorados"
+    ]
+  },
+  "95": {
+    "name": [
+      "Buraco Negro"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Cria um buraco negro que puxa inimigos e causa dano contínuo",
+      "Explode quando o efeito termina, arremessando inimigos próximos para trás"
+    ]
+  },
+  "96": {
+    "name": [
+      "Estocada Ondulante"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Manipula a água no local alvo para atacar",
+      "Causa dano muito maior se o local alvo for água",
+      "Quando usado na água, também pode arremessar para fora itens escondidos sob a superfície"
+    ]
+  },
+  "97": {
+    "name": [
+      "Sepultamento Torrencial"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Atrai e comprime continuamente os elementos de água próximos (o carregamento para se não houver água disponível)",
+      "Quando o carregamento termina, libera uma poderosa onda de choque de água na direção alvo"
+    ]
+  },
+  "98": {
+    "name": [
+      "Meteoro Lótus Carmesim"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Canaliza magia de invocação, marcando um local alvo quando o carregamento termina",
+      "Após alguns segundos, faz cair um meteoro para atingir o local marcado"
+    ]
+  },
+  "103": {
+    "name": [
+      "Retribuição Cármica"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Libera uma onda de choque para contra-atacar inimigos ao redor ao sofrer dano",
+      "Libera uma onda de cura que cura inimigos ao redor ao receber cura"
+    ]
+  },
+  "105": {
+    "name": [
+      "Transmutação em Ouro"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Transforma temporariamente em ouro todas as unidades na área de efeito da magia, impedindo-as de agir",
+      "Inimigos derrotados enquanto ainda transformados em ouro derrubam uma grande quantidade de dinheiro"
     ]
   }
 }

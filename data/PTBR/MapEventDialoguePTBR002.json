@@ -1,4 +1,18 @@
 {
+  "beginnersGuide": {
+    "0": [
+      "{fastForward}Segure este botão, segure {messageSkip} ou o botão esquerdo do mouse {mouseHold} para avançar o texto",
+      "{hideText}Clique neste botão para ocultar o texto e clique em qualquer lugar para trazê-lo de volta"
+    ],
+    "0Mobile": [
+      "{fastForward}Segure este botão para avançar o texto",
+      "{hideText}Toque neste botão para ocultar o texto e toque em qualquer lugar para trazê-lo de volta"
+    ],
+    "0Pad": [
+      "{fastForward}Segure {messageSkip} para avançar o texto",
+      "{hideText}Pressione {virtualCursor} para o cursor, depois {cursorClick} neste botão para ocultar o texto, e novamente para voltar"
+    ]
+  },
   "father": [
     "Homem"
   ],

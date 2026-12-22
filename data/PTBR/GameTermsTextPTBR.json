@@ -1,0 +1,38 @@
+{
+  "Receptiveness": {
+    "name": "Receptividade da \\str[120]",
+    "description": [
+      "Mede o quão receptiva a \\str[120] está aos pedidos indecentes do \\str[121].",
+      "A pontuação base é calculada a partir dos vários Corações que a \\str[120] possui no momento:",
+      "\\dimg[15] = 1    \\dimg[16] = 2",
+      "\\dimg[17] = 1    \\dimg[18] = 2",
+      "\\dimg[19] = 2    \\dimg[20] = 3",
+      "\\dimg[21] = 3",
+      "No cio, ganha 2 pontos adicionais.",
+      "De bom humor, ganha aleatoriamente 0–2 pontos.",
+      "De mau humor, perde aleatoriamente 0–2 pontos.",
+      "Receptividade atual da \\str[120]: ${QJ.MPMZ.tl.canImoutoAcceptHentaiRequest({ predictedScore: true })}"
+    ]
+  },
+  "Koufun": {
+    "name": "Excitação",
+    "description": [
+      "Mede o nível de desejo sexual do \\str[121].",
+      "Uma notificação aparece na barra de status quando passa de 20.",
+      "Aumenta ao fazer coisas safadas ou ao dormir a cada dia.",
+      "Certos eventos exigem uma quantidade específica de Excitação.",
+      "Ejacular zera toda a Excitação imediatamente e ativa o Modo Sábio.",
+      "Todos os atributos aumentam enquanto estiver no Modo Sábio."
+    ]
+  },
+  "TraumaRescueTeam": {
+    "name": "Equipe de Resgate de Trauma",
+    "description": [
+      "\"Já que você pediu sinceramente pela nossa ajuda!\"",
+      "\"Nós atenderemos graciosamente ao seu chamado!\"",
+      "Enfermeiras gêmeas que vagam entre os mundos. Firme um contrato com elas para receber seus serviços de resgate.",
+      "Quando seu HP chegar a zero e a sequência de morte começar, a Equipe de Resgate de Trauma aparecerá automaticamente e tentará uma reanimação de emergência.",
+      "Dizem as más línguas que elas nem sequer têm licença médica."
+    ]
+  }
+}

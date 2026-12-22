@@ -1,4 +1,63 @@
 {
+  "MapExploration": {
+    "mapTemplate": [
+      "Entrada",
+      "Sala de Jantar",
+      "Sala de Estar",
+      "Quarto da \\str[120]",
+      "Meu Quarto",
+      "Quarto Principal",
+      "Lavabo",
+      "Banheiro",
+      "Toalete"
+    ],
+    "saveButton": [
+      "Carregar",
+      "Salvar"
+    ]
+  },
+  "changelogScene": {
+    "Announcements": "Anúncios",
+    "Changelog": "Notas de Atualização",
+    "ReleaseDate": "Data de Lançamento",
+    "LastModified": "Última Modificação",
+    "UpgradableFrom": "Atualizável a partir de",
+    "NotRecorded": "Não Registrado",
+    "MajorUpdate": "Atualização Principal",
+    "PatchUpdate": "Atualização de Correção",
+    "ReadControls": "Arraste / Roda do Mouse para Ler · Passe o Mouse ou Segure as Setas para Rolar",
+    "NotProvided": "Não informado",
+    "ClickToUpdate": "Clique para atualizar",
+    "Collapsed": "Recolhido",
+    "UncategorizedLog": "Registro antigo (sem categoria)",
+    "CategoryNew": "Conteúdo Novo",
+    "CategoryChanges": "Alterações e Melhorias",
+    "CategoryFixes": "Correções de Bugs"
+  },
+  "languageScene": {
+    "OfficialLanguages": "Idiomas Oficiais",
+    "FanTranslations": "Traduções de Fãs",
+    "UseLanguage": "Usar este idioma",
+    "InUse": "Em uso",
+    "ContributeOnGitHub": "Contribuir no GitHub",
+    "NoLanguageFound": "Não encontrou seu idioma?",
+    "LanguageSystemGuide": [
+      "O jogo atualmente oferece suporte a quatro idiomas oficiais: 简体中文, 繁體中文, 日本語 e English.",
+      "Além disso, jogadores apaixonados do mundo todo trouxeram ainda mais idiomas para o jogo.",
+      "Um agradecimento sincero a cada voluntário pelas suas contribuições generosas!",
+      "As seguintes traduções feitas por jogadores estão disponíveis no momento:",
+      "{fanLanguages}"
+    ],
+    "TranslationProgress": "Progresso da tradução",
+    "EntryCount": "{done} / {total} entradas",
+    "Calculating": "Calculando…",
+    "NoStatistics": "Sem estatísticas disponíveis",
+    "Volunteers": "Tradutores voluntários",
+    "NoVolunteers": "Ainda não registrado.",
+    "TranslatorNotes": "Notas dos tradutores",
+    "ProgressByFile": "Progresso por arquivo",
+    "ReadControls": "Escolha um idioma à esquerda · Arraste / role para ler"
+  },
   "autoUpdateReminder": {
     "0": [
       "O processo de atualização começará automaticamente quando você acordar no dia seguinte.",
@@ -11,24 +70,167 @@
       "\\w[120]"
     ]
   },
+  "rpgMapButtonDescription": {
+    "starDoor": "CASA",
+    "option": "CONFIG",
+    "skill": "HABIL.",
+    "inventory": "ITENS",
+    "status": "STATUS",
+    "collection": "NEXUS"
+  },
+  "equipmentDescriptionKeyword": {
+    "sentouryoku": "Poder de Combate",
+    "HP": "HP Máx.",
+    "HPLimitBreak": "Quebra de Limite de HP",
+    "durability": "Durabilidade",
+    "ATK": "Ataque",
+    "ATKLimitBreak": "Quebra de Limite de Ataque",
+    "DEF": "Defesa",
+    "MAT": "Poder Mágico",
+    "MDF": "Resistência Mágica",
+    "LUK": "Sorte",
+    "ASP": "Velocidade de Ataque",
+    "CSP": "Velocidade de Conjuração",
+    "HRG": "Autorrecuperação",
+    "SPD": "Velocidade de Movimento"
+  },
+  "EquipScene": {
+    "operationInstructions": "Clique ou arraste os ícones de equipamento para equipar ou descartar.",
+    "discardDescription": "Arraste equipamentos aqui para descartar.",
+    "unequipDescription": "Arraste equipamentos aqui para desequipar e devolver à bolsa."
+  },
+  "CollectionScene": {
+    "itemCollection": "ITEM",
+    "weaponCollection": "ARMA",
+    "gearCollection": "EQUIP.",
+    "traceCollection": "RASTRO",
+    "lockedObject": "?????",
+    "lockedNotice": [
+      "Dados Ausentes—",
+      "Adquira este item pelo menos uma vez para desbloqueá-lo."
+    ],
+    "collectionProgress": "Progresso da Coleção: %1 / %2",
+    "acquiredCount": "Vezes Adquirido",
+    "firstAcquiredTime": [
+      "Adquirido pela 1ª vez:",
+      "Dia %1, %2h %3m"
+    ],
+    "obtainableFrom": "Pode ser obtido em:",
+    "quickTipTitle": "Dicas:",
+    "allEvents": "Todos os Eventos",
+    "mainEvents": "Eventos Principais",
+    "sideEvents": "Eventos Secundários",
+    "eroEvents": "Eventos Ero",
+    "readMore": "Ler Mais",
+    "achievementEvents": "Conquistas",
+    "unlockTime": "Dia %1 · %2",
+    "unlockCondition": "Requisitos: ",
+    "howToObtain": "Obtido em: ",
+    "traceControls": "Arraste para navegar pela linha do tempo · Role / Faça pinça para dar zoom",
+    "readMoreControls": "Role / Deslize para cima ou para baixo para ler",
+    "viewEffectDescription": "Ver Descrição",
+    "viewCompendiumDescription": "Ver Info do Compêndio",
+    "enemyCollection": "ENCONTROS",
+    "enemyProgress": "Registrados: %1 / %2",
+    "enemyFilterMonster": "Monstros",
+    "enemyFilterElite": "Elites",
+    "enemyFilterBoss": "Chefes",
+    "enemyFilterNeutral": "Neutros",
+    "enemyEliteBadge": "ELITE",
+    "enemyBossBadge": "CHEFE",
+    "enemyNeutralBadge": "NEUTRO",
+    "enemyKillCount": "Derrotados ×%1",
+    "enemyLockedNotice": [
+      "Dados Ausentes—",
+      "Derrote ou encontre uma vez para desbloquear."
+    ],
+    "enemyActionIdle": "Parado",
+    "enemyActionMove": "Mover",
+    "enemyActionAttack": "Ataque",
+    "enemyActionDeath": "Morte",
+    "enemyDrops": "Drops",
+    "enemyNoDrops": "Nenhum",
+    "enemyStateRate": "Taxa de %1 %2",
+    "enemyStateImmune": "Imune a %1"
+  },
+  "magicCamera": {
+    "record": "Gravar Vídeo",
+    "stop": "Parar Gravação",
+    "screenshot": "Capturar Tela",
+    "view": "Ver Arquivos",
+    "starting": "Gravando...",
+    "saving": "Salvando...",
+    "screenshotting": "Capturando...",
+    "failed": "Falhou!",
+    "duration": "Gravado {time}"
+  },
+  "gallerySystem": {
+    "startRecall": [
+      "O registro de memória deste evento foi desbloqueado.",
+      "Gostaria de reviver esta lembrança?"
+    ],
+    "recallButton": [
+      "Relembrar Evento",
+      "Deixa pra Lá",
+      "Ver Compêndio",
+      "Sala de Música"
+    ],
+    "lockedVariation": "Você ainda não desbloqueou esta variação!",
+    "lockedEntry": [
+      "Este registro ainda não está disponível.",
+      "Por favor, aguarde uma futura atualização."
+    ],
+    "placeholder": "Conteúdo da Galeria Disponível no Momento (Mais em Breve)",
+    "takeBathWithImouto": "Tomando banho com a \\str[120]",
+    "Polaroid": "Série Polaroid NLCH"
+  },
+  "AnsuzSystem": {
+    "writeNotLoggedIn": "Jogador não conectado! Falha ao enviar Ansuz!",
+    "uploadFailed": "Não foi possível conectar ao servidor! Falha ao enviar Ansuz!",
+    "writeLimitReached": "Você atingiu o limite diário para criar Ansuz!",
+    "writeRejected": "Dados anormais! Falha ao enviar Ansuz!",
+    "rateNotLoggedIn": "Jogador não conectado! Falha na avaliação!",
+    "rateFailed": "Não foi possível conectar ao servidor! Falha na avaliação!",
+    "rateLimitReached": "Você atingiu o limite diário para avaliar Ansuz!",
+    "rateRejected": "Você não pode avaliar seu próprio Ansuz!"
+  },
   "cheatCodeTutorial": {
     "0": [
       "⬆ Mantenha pressionada a moldura do avatar para abrir a janela de inserção de códigos de trapaça.",
       "Desbloqueie os recursos correspondentes inserindo o código de trapaça correto!"
     ]
   },
+  "UnitINexus": {
+    "bossRespawnCountdown": "%1 reaparecerá em %2 dias!",
+    "bossChallengeAvailable": "%1 reapareceu!",
+    "noBossDetected": "Nenhum chefe com \\ii[20] detectado!"
+  },
+  "warehouseIsFull": "Não é possível guardar mais itens!",
+  "cannotUseItem": "Não é possível usar o item agora!",
   "bulkSelectButton": "Clique para ativar/desativar a seleção em massa",
   "usingItem": {
     "0": [
       "Retirou \\ii[\\v[90]]  ",
       "o que eu devo fazer…?"
     ],
-    "1": [
+    "doubleConfirm": [
       "Usar",
-      "Não Usar",
       "Descartar"
+    ],
+    "cannotQuickUse": "Este item não pode ser adicionado à roda de uso rápido",
+    "discardDescription": "Arraste itens aqui para descartar.",
+    "operationInstructions": [
+      "Arraste itens compatíveis com uso rápido para a roda de atalho",
+      "para alternar entre eles e usá-los no mapa"
+    ],
+    "operationInstructionsForPC": [
+      "(Pressione F/G para alternar e R para usar o item)"
     ]
   },
+  "forceGoHome": [
+    "Está ficando tarde... O Abismo à noite é perigoso,",
+    "É melhor eu voltar para casa o quanto antes...!"
+  ],
   "gameAnnouncement": {
     "0": [
       "Dê uma olhada",
@@ -116,6 +318,46 @@
       " apareceu no abismo "
     ]
   },
+  "unlockWildDragonMilk": {
+    "0": [
+      " Leite de Dragão Selvagem "
+    ],
+    "1": [
+      " apareceu na máquina de vendas! "
+    ]
+  },
+  "unlockMystletainn": {
+    "0": [
+      " Mistilteinn "
+    ],
+    "1": [
+      " apareceu no Abismo! "
+    ]
+  },
+  "unlockTraumaRescueTeam": {
+    "0": [
+      " Equipe de Resgate de Traumas "
+    ],
+    "1": [
+      " apareceu no Abismo! "
+    ]
+  },
+  "unlockAppleFairy": {
+    "0": [
+      " Fada da Maçã "
+    ],
+    "1": [
+      " apareceu no Abismo! "
+    ]
+  },
+  "unlockStrangeTentacle": {
+    "0": [
+      " Tentáculo Estranho "
+    ],
+    "1": [
+      " apareceu no Abismo! "
+    ]
+  },
   "maidBunnyBoss": {
     "0": [
       "Não há realmente nada de especial à frente!",
@@ -152,6 +394,10 @@
       "Faça por sua conta e risco!"
     ]
   },
+  "minecartTutorial": [
+    "Se o carrinho de mina não estiver funcionando, ",
+    "tente dar umas batidas nele."
+  ],
   "nekoTruck": {
     "0": [
       "Quer comprar \\v[84]?",
@@ -325,6 +571,16 @@
     "title": [
       "Fragmento do Filósofo"
     ],
+    "description12": [
+      "Um fragmento especial obtido do Soberano",
+      "Se vários fragmentos puderem ser reunidos",
+      "isso pode ajudar a melhorar a condição de ${}"
+    ],
+    "description48": [
+      "Um fragmento especial obtido da Espada Demoníaca Mistilteinn",
+      "Se vários fragmentos puderem ser reunidos",
+      "isso pode ajudar a melhorar a condição de ${}"
+    ],
     "description50": [
       "Um fragmento especial obtido da Besta Vermelha",
       "Se vários fragmentos forem coletados",
@@ -334,6 +590,11 @@
       "Um fragmento especial obtido da coelha empregada",
       "Se vários fragmentos forem coletados",
       "Podem ajudar a melhorar a condição de ${}"
+    ],
+    "description73": [
+      "Um fragmento especial obtido do Golem Guardião",
+      "Se vários fragmentos puderem ser reunidos",
+      "isso pode ajudar a melhorar a condição de ${}"
     ]
   },
   "imoutoAhoge": {
@@ -374,6 +635,9 @@
     ],
     "2": [
       "Ainda coletando ingredientes!"
+    ],
+    "3": [
+      "Preciso escolher pelo menos mais um ingrediente..."
     ]
   },
   "inventoryExpansion": {
@@ -672,5 +936,690 @@
       "Nesse momento,",
       "Nada mais importa…"
     ]
+  },
+  "TraumaRescueTeam": {
+    "FirstRescue": {
+      "0": [
+        "………………?",
+        "Um teto desconhecido…"
+      ],
+      "1": [
+        "Onee-chan!",
+        "Acho que ele acabou de se mexer!"
+      ],
+      "2": [
+        "Calma aí,",
+        "pode ser que ele só não tenha morrido de vez ainda."
+      ],
+      "3": [
+        "Parece que ainda está vivo!",
+        "—Então, a gente ainda vai salvar ele?"
+      ],
+      "4": [
+        "Mas é claro que vamos.",
+        "Finalmente conseguimos um paciente."
+      ],
+      "5": [
+        "Ebaaa! Desta vez, ",
+        "a gente vai impressionar mesmo a Enfermeira-Chefe!"
+      ],
+      "6": [
+        "Está me ouvindo?",
+        "Você está na enfermaria."
+      ],
+      "7": [
+        "Você ficou gravemente ferido,",
+        "mas não se preocupe."
+      ],
+      "8": [
+        "Agora que está sob nossos cuidados,",
+        "vamos acompanhar você até o fim."
+      ],
+      "9": [
+        "Isso aí! Vamos tratar você até o último suspiro!",
+        "Isso é cuidado terminal!"
+      ],
+      "9.1": [
+        "Não é isso que 'cuidado terminal' significa,",
+        "isso é para pacientes que estão morrendo—"
+      ],
+      "10": [
+        "Opa, ele está falando~",
+        "Mas não consigo entender uma única palavra~"
+      ],
+      "11": [
+        "Até a fala dele parece comprometida.",
+        "Que paciente coitado—"
+      ],
+      "12": [
+        "(E-Eu só estou…",
+        "fraco demais para falar…)"
+      ],
+      "13": [
+        "Não há tempo a perder,",
+        "vamos começar o tratamento agora mesmo!"
+      ],
+      "14": [
+        "Mas a Enfermeira-Chefe não deixa a gente usar o desfibrilador,",
+        "então como vamos tratar ele agora?"
+      ],
+      "15": [
+        "Hehe~ Antes da Enfermeira-Chefe sair,",
+        "eu fiz questão de esconder isto aqui—"
+      ],
+      "16": [
+        "Essa é a minha Onee-chan~!",
+        "Você escondeu até da Enfermeira-Chefe!"
+      ],
+      "17": [
+        "—Segura.",
+        "Prepare-se para iniciar a operação."
+      ],
+      "18": [
+        "(N-Não pode ser…",
+        "Será que elas vão—?!)"
+      ],
+      "19": [
+        "—Entendido~",
+        "Iniciando a operação~!"
+      ],
+      "20": [
+        "GAAAAAAAH",
+        "AAAAAAAH~!!"
+      ],
+      "21": [
+        "Ele se mexeu! Ele se mexeu—!",
+        "Onee-chan, a operação foi um sucesso enorme!"
+      ],
+      "22": [
+        "Uhum.",
+        "A fala dele também parece ter voltado ao normal."
+      ],
+      "23": [
+        "Parabéns, caro hóspede~",
+        "\\iw[40] não achou que você fosse uma pessoa má."
+      ],
+      "24": [
+        "Se você fosse uma pessoa má, aquela última pancada",
+        "provavelmente teria te matado de verdade."
+      ],
+      "25": [
+        "Crianças boazinhas têm suas dores espantadas~",
+        "Crianças más levam uma bela paulada!"
+      ],
+      "26": [
+        "Salvar aquela coelha foi mesmo uma ótima ideia.",
+        "Ela carregava tantas coisas divertidas~!"
+      ],
+      "27": [
+        "Aham, já chega por aí—",
+        "Ainda estamos atendendo o nosso hóspede."
+      ],
+      "28": [
+        "Hmph~",
+        "Foi você quem escondeu o martelo, Onee-chan…"
+      ],
+      "29": [
+        "Quando a Enfermeira-Chefe está fora,",
+        "você faz o que a sua Onee-chan manda, lembra?"
+      ],
+      "30": [
+        "Aham, perdoe os modos—",
+        "Nós somos a Equipe de Resgate de Traumas."
+      ],
+      "31": [
+        "Esta pode ser uma dimensão separada,",
+        "mas prestamos serviços contínuos de resgate aos nossos clientes contratados—"
+      ],
+      "32": [
+        "A Enfermeira-Chefe, que normalmente cuida de tudo, está fora a trabalho.",
+        "Então, se tiver qualquer dúvida, fique à vontade para me perguntar."
+      ]
+    },
+    "SecondVisit": {
+      "1": [
+        "Não podia ter esperado antes de chutar ele?",
+        "Eu nem consegui perguntar se ele queria um contrato!"
+      ],
+      "2": [
+        "Foi você quem disse que já estava na hora de ele voltar para o próprio mundo!",
+        "Como a culpa é minha por mandar ele de volta?!"
+      ],
+      "3": [
+        "Eu quis dizer para o nosso hóspede pular lá embaixo sozinho!",
+        "Ele sabe andar, sabia?! Precisava mesmo chutar ele?!"
+      ],
+      "4": [
+        "Então por que não perguntou antes, Onee-chan?",
+        "O Onii-san não conseguia andar quando ainda estava na cama!"
+      ],
+      "5": [
+        "Intervir",
+        "Ficar de fora"
+      ],
+      "6": [
+        "…Por favor, retire-se, caro hóspede!",
+        "Estamos fechadas no momento!"
+      ],
+      "7": [
+        "Isso mesmo!",
+        "Este é o horário particular de atendimento meu e da Onee-chan!!"
+      ],
+      "8": [
+        "…Hã? Onii-san?",
+        "Onee-chan! O Onii-san que eu chutei lá pra baixo voltou!"
+      ],
+      "9": [
+        "…Olhando bem agora, é você mesmo.",
+        "Você conseguiu mesmo encontrar o caminho de volta para cá?"
+      ],
+      "10": [
+        "…Que estranho.",
+        "Como você voltou sem um contrato?"
+      ],
+      "11": [
+        "Quem liga para esse detalhezinho?",
+        "O Onii-san voltou, então quer dizer que eu ganhei, né?"
+      ],
+      "12": [
+        "Isso é uma questão completamente à parte!",
+        "Sua Onee-chan ainda está brava com você por agir por conta própria!"
+      ],
+      "13": [
+        "Você só queria aproveitar a chance para conseguir um cliente novo mesmo!",
+        "É só fazer o Onii-san assinar agora, e todo mundo sai feliz!"
+      ],
+      "14": [
+        "Q-Que jeito é esse de falar?!",
+        "Você está fazendo a gente parecer algum negócio suspeito!"
+      ],
+      "15": [
+        "Hmph~",
+        "Você se preocupa demais com coisinhas assim, Onee-chan!"
+      ],
+      "16": [
+        "Ei, ei, Onii-san~",
+        "Você também acha a Onee-chan bonitinha, não acha~?"
+      ],
+      "17": [
+        "Pois eu sou ainda mais bonitinha que a Onee-chan!",
+        "Então assina um contrato comigo, Onii-san~!"
+      ],
+      "18": [
+        "Sempre que você estiver em perigo,",
+        "eu vou correr na hora para te salvar~!"
+      ],
+      "19": [
+        "E-Espera! O que você está dizendo?!",
+        "Não tente conquistar clientes de um jeito tão estranho!"
+      ],
+      "20": [
+        "Eeeh~? Mas a Enfermeira-Chefe disse",
+        "que a gente devia ser gentil com os nossos hóspedes~!"
+      ],
+      "21": [
+        "Ser gentil e enganar os outros são coisas bem diferentes!",
+        "Você nem explicou o que o contrato cobre!"
+      ],
+      "22": [
+        "Eu deixo tudo isso com você, Onee-chan~",
+        "Você é a melhor em falar de coisas complicadas, não é?"
+      ],
+      "23": [
+        "…Aham.",
+        "Nesse caso, permita que a sua Onee-chan dê uma explicação adequada."
+      ],
+      "24": [
+        "Como já deve saber, caro hóspede,",
+        "somos a Equipe de Resgate de Traumas e prestamos serviços de resgate de emergência."
+      ],
+      "25": [
+        "Depois de assinar um contrato conosco,",
+        "você poderá pedir nossa ajuda sempre que sua vida correr perigo."
+      ],
+      "26": [
+        "No entanto, temos nossos limites.",
+        "Conseguir ou não salvar você depende das circunstâncias."
+      ],
+      "27": [
+        "O teletransporte interdimensional não é totalmente confiável,",
+        "então às vezes podemos não chegar a tempo."
+      ],
+      "28": [
+        "Em outras palavras~",
+        "Não vá desmaiar em lugares esquisitos, Onii-san!"
+      ],
+      "29": [
+        "…Por que você faz parecer que",
+        "o nosso hóspede vai acabar se matando de propósito?"
+      ],
+      "30": [
+        "Ué, da última vez ele veio parar aqui depois de ser atropelado!",
+        "Vai ver ele gosta da sensação~!"
+      ],
+      "31": [
+        "…Duvido que alguém gostaria disso.",
+        "Nenhuma pessoa normal, pelo menos."
+      ],
+      "32": [
+        "D-De qualquer forma!",
+        "Assim que assinar um contrato, você terá a nossa proteção."
+      ],
+      "33": [
+        "Então, caro hóspede~",
+        "Gostaria de assinar um contrato comigo?"
+      ],
+      "34": [
+        "Ei! Você está tentando passar na minha frente de novo, Onee-chan!",
+        "Eu perguntei primeiro para o Onii-san!"
+      ],
+      "35": [
+        "Onii-san~!",
+        "Escolhe a mim! Escolhe a mim~!"
+      ],
+      "36": [
+        "…Pare de importunar o nosso hóspede!",
+        "Isso é algo que ele deve decidir por conta própria!"
+      ],
+      "37": [
+        "Hmph! Você sempre diz isso!",
+        "Você só quer que a Enfermeira-Chefe te elogie!"
+      ],
+      "38": [
+        "Quanta ousadia! Não pense que eu não sei",
+        "que você arrombou o armário ontem à noite! ",
+        "Queria brincar com o desfibrilador de novo, ",
+        "não é?!"
+      ],
+      "38.1": [
+        "(E-Espera, do jeito que a coisa vai…",
+        "Será que eu vou acabar…?)"
+      ],
+      "39": [
+        "NNNNNNNNN",
+        "NNNNNN—!!"
+      ],
+      "40": [
+        "Irmã mais velha!",
+        "Irmã mais nova!"
+      ],
+      "40.1": [
+        "Um contrato! Eu assino um contrato—!",
+        "Então parem de puxar, GUOOOOOAAAAAH—!"
+      ],
+      "41": [
+        "Que escolha sábia~",
+        "Você certamente tem bom olho para pessoas, caro hóspede~!"
+      ],
+      "42": [
+        "O quêêêê—?!",
+        "Por que a Onee-chan?! Eu que sou a mais bonitinha!"
+      ],
+      "43": [
+        "Hehe~",
+        "Parece que o nosso hóspede prefere uma irmã mais velha confiável~!"
+      ],
+      "44": [
+        "Prefere nada!",
+        "Você deve ter enganado o Onii-san, Onee-chan!"
+      ],
+      "46": [
+        "Ebaaa—!",
+        "Eu sabia que você gostava mais de mim, Onii-san~!"
+      ],
+      "47": [
+        "Hehe~ Viu só, Onee-chan?",
+        "Esse é o poder de ser bonitinha~!"
+      ],
+      "48": [
+        "…Caro hóspede.",
+        "Você pensou mesmo bem nisso?"
+      ],
+      "49": [
+        "Ela gosta de usar o desfibrilador como brinquedo,",
+        "sabia? Ela dá um bocado de trabalho."
+      ],
+      "50": [
+        "Ei—! Que maldade, Onee-chan!",
+        "Você está falando mal de mim!"
+      ],
+      "51": [
+        "Você que não me deixa falar nada de ruim sobre você,",
+        "então não é você a pior de todas, Onee-chan?!"
+      ]
+    },
+    "NurseMio": {
+      "1": [
+        "Olá, caro hóspede.",
+        "Há algo que gostaria de perguntar?"
+      ],
+      "1.1": [
+        "Onde estou?",
+        "Por que estou aqui?"
+      ],
+      "2": [
+        "Este é um lugar onde fragmentos de incontáveis mundos paralelos vêm parar.",
+        "Nossa enfermaria é um deles."
+      ],
+      "3": [
+        "Enquanto o nosso contrato estiver ativo em você,",
+        "você poderá ser guiado até aqui."
+      ],
+      "4": [
+        "Encontramos você desacordado lá fora e o trouxemos para dentro.",
+        "Presumo que o contrato o tenha trazido até aqui."
+      ],
+      "5": [
+        "…Um contrato?",
+        "Tudo de que me lembro é de ser atingido por um veículo."
+      ],
+      "6": [
+        "O-O quêêê…?!",
+        "Quer dizer que você nunca assinou um contrato, caro hóspede?"
+      ],
+      "7": [
+        "…Talvez tenha havido alguma interferência",
+        "de outro cliente contratado no seu mundo."
+      ],
+      "8": [
+        "Estávamos prestes a sair para resgatar esse cliente,",
+        "mas perdemos o contato de repente."
+      ],
+      "9": [
+        "A Enfermeira-Chefe saiu",
+        "para investigar o que aconteceu."
+      ],
+      "10": [
+        "Parece complicado…",
+        "Então como eu saio daqui?"
+      ],
+      "11": [
+        "Ah, sim. Agora que já acordou,",
+        "está na hora de voltar para o seu próprio mundo."
+      ],
+      "12": [
+        "Sair deste lugar é muito simples.",
+        "Por favor, venha até aqui—"
+      ],
+      "13": [
+        "—Simples, não é?",
+        "Tudo o que precisa fazer é pular daqui para baixo."
+      ],
+      "14": [
+        "Onee-chan…",
+        "Acho que o Onii-san não ouviu uma palavra do que dissemos."
+      ],
+      "15": [
+        "Quem chama o outro de idiota é que é o verdadeiro idiota!",
+        "Bobona! Bobona!"
+      ],
+      "16": [
+        "Se quiser saber mais sobre este mundo,",
+        "espere até a Enfermeira-Chefe voltar."
+      ],
+      "17": [
+        "Agora que fizemos um contrato,",
+        "nós vamos manter você em segurança."
+      ]
+    },
+    "NurseAsaba": {
+      "1": [
+        "A Onee-chan é uma boba…",
+        "Ela que nunca escuta…"
+      ],
+      "2": [
+        "…Ah, Onii-san.",
+        "Você também viu, né? Foi a Onee-chan quem escondeu o martelo!"
+      ],
+      "3": [
+        "Ela não obedece à Enfermeira-Chefe, mas eu tenho que fazer tudo o que ela manda…",
+        "Você também acha a Onee-chan injusta, né, Onii-san?"
+      ],
+      "4": [
+        "Sim",
+        "Não"
+      ],
+      "5": [
+        "Exatamente! Quando a Enfermeira-Chefe voltar,",
+        "vou contar tudo para ela!"
+      ],
+      "6": [
+        "Hmph… Você também está do lado da Onee-chan, Onii-san.",
+        "Não falo mais com nenhum de vocês."
+      ],
+      "7": [
+        "Onee-chan, sua boba…!",
+        "Isso não teria acontecido se você tivesse explicado antes!"
+      ],
+      "8": [
+        "Não conta para a Enfermeira-Chefe",
+        "que eu peguei o desfibrilador sem pedir, tá bom?!"
+      ],
+      "9": [
+        "Se você me trouxer umas coisas divertidas,",
+        "talvez eu te conte os segredos da Onee-chan…"
+      ]
+    },
+    "anatomicalModel": [
+      "………………Um modelo de esqueleto humano",
+      "Mas parece que ele não para de me encarar"
+    ],
+    "storageCabinet": [
+      "………………Não abre",
+      "Está bem trancado"
+    ],
+    "headNurseDoodle": [
+      "Essa provavelmente é a Enfermeira-Chefe de quem elas estavam falando",
+      "Cuidar daquelas duas pestinhas deve ser exaustivo…"
+    ],
+    "messageLetter": [
+      "Para vocês duas:",
+      "",
+      "Vou ficar fora por apenas alguns dias.",
+      "Não virem a enfermaria de cabeça para baixo enquanto eu estiver fora.",
+      "",
+      "Suas tarefas são simples:",
+      "Trocar os lençóis, organizar os armários e regar as flores.",
+      "Eu já ensinei vocês a fazerem tudo isso.",
+      "Lembrem-se: regar as flores, não os lençóis.",
+      "",
+      "Não abram o armário de remédios.",
+      "Não toquem nos meus equipamentos médicos.",
+      "Principalmente no desfibrilador.",
+      "",
+      "Vou deixar isto perfeitamente claro.",
+      "Ele NÃO serve para acordar as pessoas.",
+      "Nem é um brinquedo para testar quem tem mais energia.",
+      "",
+      "Se alguma coisa estranha vier parar aqui de fora de novo,",
+      "deixem quieto até eu voltar.",
+      "Se for um humano, apenas deixem descansar em paz.",
+      "",
+      "Falta de resposta NÃO significa que devem aumentar a voltagem.",
+      "E com certeza não significa que devem tentar de novo.",
+      "",
+      "Aliás, sobre aquele uniforme de enfermeira na cadeira.",
+      "",
+      "Eu sei que compraram para substituir o que vocês estragaram.",
+      "Agradeço a intenção, de verdade.",
+      "",
+      "Mas… vocês não compraram um tamanho grande demais?",
+      "Ele serve perfeitamente na cintura, mas aquela parte…",
+      "…D-Deixa pra lá! Deve ser o modelo!",
+      "",
+      "…N-Não é como se isso me incomodasse tanto assim!",
+      "É só que essa roupa tem um corte muito estranho!",
+      "",
+      "D-De qualquer forma!",
+      "Eu me recuso terminantemente a trabalhar com uma roupa dessas!",
+      "",
+      "Sumam com isso antes que eu volte!",
+      "",
+      "E nem se atrevam a colocar enchimento no peito sem minha permissão!",
+      "",
+      "Enfim, comportem-se enquanto eu estiver fora.",
+      "Se forem boazinhas, eu trago uns docinhos na volta.",
+      "",
+      "— Da sua carinhosa Enfermeira-Chefe",
+      "\\py[300]",
+      "P.S.",
+      "O modelo de esqueleto no corredor foi comprado em loja.",
+      "Parem de assustar as pessoas dizendo que foi o último paciente que se comportou mal."
+    ]
+  },
+  "keyConfigScene": {
+    "title": "Atalhos de Teclas",
+    "hint": "Clique em uma ação e pressione a nova tecla. Z, X, Esc e F7 não podem ser alterados.",
+    "capture": "Pressione uma tecla para \"%1\" (Esc para cancelar)",
+    "reserved": "Esta tecla não pode ser atribuída.",
+    "swapped": "Teclas trocadas com \"%1\".",
+    "reset": "Restaurar Padrões",
+    "resetDone": "Teclas padrão restauradas.",
+    "tabKeyboard": "Teclado",
+    "tabGamepad": "Controle",
+    "padHint": "Selecione um botão e use Esquerda/Direita para escolher a ação. %1, %2, %3, Menu e ambos os analógicos não podem ser alterados.",
+    "padEditing": "Esquerda/Direita: escolher ação para \"%1\"; Confirmar salva, Cancelar descarta",
+    "padWillSwap": " (troca com \"%1\")",
+    "padNote": "%1 / %2",
+    "cursorSpeed": "Velocidade do Cursor Virtual",
+    "cursorSpeedHint": "Esquerda/Direita ou arraste a barra para ajustar a velocidade do cursor virtual.",
+    "actions": {
+      "moveUp": "Mover p/ Cima",
+      "moveLeft": "Mover p/ Esquerda",
+      "moveDown": "Mover p/ Baixo",
+      "moveRight": "Mover p/ Direita",
+      "senpo": "Senpo",
+      "runToggle": "Andar / Correr",
+      "weaponSkill": "Habilidade da Arma",
+      "useItem": "Usar Item",
+      "prevItem": "Item Anterior",
+      "nextItem": "Próximo Item",
+      "inventory": "Itens",
+      "skills": "Habilidades",
+      "settings": "Config",
+      "goHome": "Ir p/ Casa",
+      "textBox": "Caixa de Texto Escura",
+      "confirm": "Confirmar / Checar",
+      "cancel": "Cancelar",
+      "escape": "Config / Voltar",
+      "screenshot": "Captura de Tela",
+      "openConfig": "Config",
+      "move": "Mover",
+      "attack": "Atacar (inclinar)",
+      "specialAttack": "Ataque Especial (segurar)",
+      "virtualCursor": "Cursor Virtual",
+      "cursorClick": "Clique do Cursor",
+      "fastForward": "Avançar Texto"
+    }
+  },
+  "musicRoomScene": {
+    "title": "Sala de Música",
+    "home": "Casa",
+    "abyss": "Abismo",
+    "collected": "Coletadas",
+    "idle": "Nenhum disco tocando",
+    "idleHint": "Escolha um disco para tocar",
+    "firstHeard": "Ouvida pela 1ª vez: Dia %1, %2:%3",
+    "timeUnknown": "Ouvida pela 1ª vez: sem registro",
+    "modeSingle": "Repetir Uma",
+    "modeSequence": "Tocar em Ordem",
+    "modeShuffle": "Aleatório",
+    "original": "Trilha Sonora Original"
+  },
+  "inputTutorial": {
+    "steps": {
+      "move": {
+        "keyboard": "Pressione {move} para se mover",
+        "gamepad": "Incline {move} para se mover",
+        "touch": "Arraste {move} para se mover",
+        "sub": "Pressione {runToggle} para alternar entre andar e correr",
+        "subTouch": "Toque em {runToggle} para alternar entre andar e correr"
+      },
+      "senpo": {
+        "text": "Pressione {senpo} para usar Senpo",
+        "touch": "Toque em {senpo} para usar Senpo",
+        "sub": "A esquiva Senpo deixa você invencível por um instante, podendo desviar de ataques.",
+        "nudge": "Pressione {senpo} enquanto se move com {move} para avançar",
+        "nudgeGamepad": "Pressione {senpo} enquanto inclina {move} para avançar",
+        "nudgeTouch": "Toque em {senpo} enquanto arrasta {move} para avançar"
+      },
+      "attack": {
+        "keyboard": "Clique em {attack} para ataque normal",
+        "gamepad": "Incline {attack} para ataque normal",
+        "touch": "Toque em {attack} para ataque normal",
+        "sub": "Segure {chargeAttack} para ataque carregado",
+        "subGamepad": "Segure {specialAttack} e incline {attack} para ataque carregado"
+      },
+      "weapon": {
+        "text": "Clique em um espaço brilhando para trocar sua arma ou equipamento",
+        "touch": "Pressione e segure um espaço brilhando para trocar sua arma ou equipamento",
+        "gamepad": "Pressione {virtualCursor} para o cursor e depois {cursorClick} em um espaço",
+        "sub": [
+          "\\str[121] pode equipar 1 arma e até 5 equipamentos de uma vez",
+          "Uma boa combinação aumenta muito o poder de combate do \\str[121]!",
+          "Passe o mouse sobre um equipamento para ver sua descrição",
+          "Armas também têm durabilidade, que diminui sempre que causam dano",
+          "Quando a durabilidade chega a zero, a arma quebra e desaparece"
+        ],
+        "subGamepad": [
+          "\\str[121] pode equipar 1 arma e até 5 equipamentos de uma vez",
+          "Uma boa combinação aumenta muito o poder de combate do \\str[121]!",
+          "Mova o cursor sobre um equipamento para ver sua descrição",
+          "Armas também têm durabilidade, que diminui sempre que causam dano",
+          "Quando a durabilidade chega a zero, a arma quebra e desaparece"
+        ],
+        "subTouch": [
+          "\\str[121] pode equipar 1 arma e até 5 equipamentos de uma vez",
+          "Uma boa combinação aumenta muito o poder de combate do \\str[121]!",
+          "Toque em um equipamento para ver sua descrição",
+          "Armas também têm durabilidade, que diminui sempre que causam dano",
+          "Quando a durabilidade chega a zero, a arma quebra e desaparece"
+        ]
+      },
+      "items": {
+        "text": "Pressione {prevItem} {nextItem} para trocar itens na barra rápida",
+        "touch": "Toque nas setas ao lado da barra para trocar itens na barra rápida",
+        "sub": [
+          "Pressione {useItem} para usar o item selecionado na hora",
+          "Você pode pressionar {inventory} para abrir o inventário e conferir ou usar itens",
+          "ou para registrar itens na barra rápida"
+        ],
+        "subTouch": [
+          "Toque na barra de itens para usar o item selecionado na hora",
+          "Você pode tocar no botão ITEM brilhando no topo esquerdo para abrir o inventário",
+          "ou para registrar itens na barra rápida"
+        ]
+      },
+      "home": {
+        "keyboard": "Pressione {goHome} ou clique no botão brilhando para invocar o Portal Estelar",
+        "gamepad": "Pressione {goHome} para invocar o Portal Estelar",
+        "touch": "Toque no botão brilhando para invocar o Portal Estelar",
+        "sub": [
+          "Atravesse a porta e o círculo mágico no Portal Estelar te teletransporta pra casa",
+          "Você também pode voltar a pé pelo caminho por onde veio.",
+          "Voltar pra casa em horários diferentes ativa eventos diferentes",
+          "O Portal Estelar também pode te soltar se ficar preso em uma parede"
+        ]
+      },
+      "goal": {
+        "text": "Explore livremente e encontre os materiais para fazer \\ii[197]!",
+        "sub": "Mas pra \\str[120] não se preocupar, você só pode ficar fora até 17:00"
+      }
+    },
+    "skip": {
+      "text": "Segure para pular o tutorial",
+      "keyboard": "Segure {skip} para pular o tutorial",
+      "gamepad": "Segure {skip} para pular o tutorial"
+    },
+    "unbound": "Não atribuído"
+  },
+  "optionsScene": {
+    "general": "Geral",
+    "sound": "Áudio",
+    "on": "Ligado",
+    "off": "Desligado",
+    "empty": "Nenhuma opção aqui ainda",
+    "hint": "Arraste a barra para ajustar · Setas selecionam e ajustam · Q / E trocam categoria",
+    "hintTouch": "Arraste a barra para ajustar · Toque nos botões à esquerda para trocar categoria"
   }
 }

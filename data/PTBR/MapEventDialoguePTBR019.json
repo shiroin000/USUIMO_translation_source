@@ -1,4 +1,30 @@
 {
+  "beginnersGuide": {
+    "0": [
+      "\\str[120] está dormindo profundamente",
+      "Tente observar ou tocar suavemente nela para ver como ela está"
+    ],
+    "1": [
+      "Para trocar de ação, basta clicar com o botão direito"
+    ],
+    "2": [
+      "Mas cuidado para não acordar a \\str[120]",
+      "Quando esta barra de despertar estiver quase cheia, ela está prestes a acordar..."
+    ]
+  },
+  "AndroidBeginnersGuide": {
+    "0": [
+      "\\str[120] está dormindo profundamente",
+      "Tente observar ou tocar suavemente nela para ver como ela está"
+    ],
+    "1": [
+      "Para trocar de ação, basta tocar no botão Voltar no canto superior esquerdo"
+    ],
+    "2": [
+      "Mas cuidado para não acordar a \\str[120]",
+      "Quando esta barra de despertar estiver quase cheia, ela está prestes a acordar..."
+    ]
+  },
   "Note": [
     "(Esta nota é apenas para o tradutor e não precisa ser traduzida.)",
     "Se você notar espaços estranhos aparecendo em cada linha de texto, são placeholders.",
@@ -115,6 +141,15 @@
     "5": [
       "\"...Ah, droga!",
       "No final acabou virando uma pose estranha de dormir mesmo...!\""
+    ]
+  },
+  "3": {
+    "0": [
+      "\\nl< >\"Nngh... mmh…\""
+    ],
+    "1": [
+      "\\str[120] parece achar essa posição desconfortável...",
+      "Ainda meio dormindo, ela se vira sozinha."
     ]
   },
   "6": {

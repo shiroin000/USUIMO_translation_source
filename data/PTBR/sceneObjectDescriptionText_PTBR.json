@@ -94,14 +94,16 @@
     "para o abismo, é agora desconhecido..."
   ],
   "16": [
-    "\\fr\\fs[28]\\c[114]Grande Labirinto",
-    "\\fr\\fs[22]\\i[16]???",
-    "A lenda fala de corredores abandonados pelos deuses, ",
-    "que se estendem aqui até o infinito.",
-    "Sob cúpulas em ruínas e vinhas antigas e entrelaçadas, ",
-    "o brilho de uma civilização perdida ainda permanece.",
-    "Incontáveis aventureiros se aventuraram em seu interior, para nunca mais retornar—",
-    "O Labirinto não recusa nenhum visitante; ele apenas decide quem pode partir. "
+    "\\fr\\fs[28]Grande Labirinto",
+    "\\HSEP",
+    "\\fr\\fs[32]\\i[16]400 \\fr",
+    "✦Diz a lenda que o corredor, ",
+    "abandonado pelos deuses, estende-se aqui ao infinito.",
+    "Sob a cúpula desabada e as vinhas antigas ",
+    "entrelaçadas, o brilho de uma civilização perdida ainda persiste.",
+    "Incontáveis aventureiros entraram nele,",
+    "para nunca mais voltar— O labirinto não rejeita ninguém.",
+    "Ele apenas decide quem pode sair."
   ],
   "17": [
     "✦Uma TV de 85 polegadas construída com tecnologia de ponta.",
@@ -113,5 +115,24 @@
     "✦A calcinha que a \\str[120] acabou de tirar.",
     "Ainda conserva o calor do corpo dela, e aquela pequena ",
     "parte de tecido no meio parece estar encharcada."
-  ]
+  ],
+  "Fridge": {
+    "objectName": "Geladeira NV1",
+    "objectDescription": [
+      "Uma geladeira grande com bastante espaço para ingredientes frescos",
+      "As prateleiras da porta pertencem à \\str[120], ",
+      "reservadas exclusivamente para as bebidas favoritas dela",
+      "Todos os dias há a cena adorável dela vindo de fininho ",
+      "à caça de uma bebida gelada"
+    ],
+    "allDrinksCollected": [
+      "Todos os sabores estão estocados! O suficiente para deixar a \\str[120] feliz por um bom tempo!"
+    ],
+    "drinkCapacity": "Capacidade de Bebidas",
+    "storedCount": "Quantidade Armazenada",
+    "affectionPledgeReward": "Ganho Diário Automático de Afeição",
+    "moodPledgeReward": "Ganho Diário Automático de Humor",
+    "affectionDrinkGain": "Ganho de Afeição ao Beber",
+    "moodDrinkGain": "Ganho de Humor ao Beber"
+  }
 }
