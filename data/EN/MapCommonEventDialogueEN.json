@@ -87,12 +87,14 @@
     "ATKLimitBreak": "Attack Limit Break",
     "DEF": "Defense",
     "MAT": "Magic Power",
+    "MATLimitBreak": "Magic Limit Break",
     "MDF": "Magic Resist",
     "LUK": "Luck",
     "ASP": "Attack Speed",
     "CSP": "Cast Speed",
     "HRG": "Auto Recovery",
-    "SPD": "Move Speed"
+    "SPD": "Move Speed",
+    "Hardened": "Durability Boost"
   },
   "EquipScene": {
     "operationInstructions": "Click or drag equipment icons to equip or discard.",

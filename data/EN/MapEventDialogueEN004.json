@@ -35,11 +35,11 @@
       "Move the cursor onto \\str[120] and press or hold {cursorClick} to engage in intimate interaction"
     ],
     "3Mobile": [
-      "Tap the back button at the top left, or tap the screen with two fingers",
+      "Tap the back button at the top left",
       "to exit intimate interaction mode"
     ],
     "3Pad": [
-      "Press or hold {cancel}",
+      "Press or hold {cancel}, or click the top-left back button",
       "to exit intimate interaction mode"
     ],
     "4Mobile": [

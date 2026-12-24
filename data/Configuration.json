@@ -1,7 +1,7 @@
 {
   "test": true,
   "translationPackage": {
-    "gameVersion": "1.5.6",
+    "gameVersion": "1.5.7",
     "tag": "1.5"
   },
   "translationFiles": [
@@ -51,7 +51,8 @@
       "@xavmb"
     ],
     "PTBR": [
-      "@1nexoravel"
+      "@1nexoravel",
+      "@chrysttiananadriell-max"
     ],
     "KR": [
       "@TelAr",

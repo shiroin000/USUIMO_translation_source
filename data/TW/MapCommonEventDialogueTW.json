@@ -87,12 +87,14 @@
     "ATKLimitBreak": "攻擊力破限",
     "DEF": "防禦力",
     "MAT": "魔法強度",
+    "MATLimitBreak": "魔法強度破限",
     "MDF": "魔法抗性",
     "LUK": "幸運",
     "ASP": "攻擊速度",
     "CSP": "吟唱速度",
     "HRG": "自動回覆",
-    "SPD": "移動速度"
+    "SPD": "移動速度",
+    "Hardened": "武器耐久提升"
   },
   "EquipScene": {
     "operationInstructions": "點擊或拖拽裝備圖標進行裝備或丟棄",

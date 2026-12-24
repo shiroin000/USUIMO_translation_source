@@ -85,6 +85,7 @@
     "ATKLimitBreak": "攻撃力限界突破",
     "DEF": "防御力",
     "MAT": "魔法攻撃力",
+    "MATLimitBreak": "魔法攻撃力限界突破",
     "MDF": "魔法耐性",
     "LUK": "運",
     "ASP": "攻撃速度",
@@ -92,7 +93,8 @@
     "HRG": "自動回復",
     "SPD": "移動速度",
     "HP": "最大体力",
-    "HPLimitBreak": "体力限界突破"
+    "HPLimitBreak": "体力限界突破",
+    "Hardened": "武器耐久上昇"
   },
   "EquipScene": {
     "operationInstructions": "装備アイコンをクリックまたはドラッグして装備・破棄",

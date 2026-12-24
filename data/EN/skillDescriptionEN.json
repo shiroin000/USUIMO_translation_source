@@ -456,5 +456,51 @@
       "Temporarily turns all units within the spell’s area of effect into gold, preventing them from acting",
       "Enemies defeated while still turned to gold drop a large amount of money"
     ]
+  },
+  "107": {
+    "name": [
+      "Rain of Prayers"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Fires a volley of arrows of light skyward. They rain down on marked targets first",
+      "The arrows linger briefly where they land, then explode, dealing magic damage and applying marks",
+      "Arrows that hit \\str[121] heal him"
+    ]
+  },
+  "108": {
+    "name": [
+      "Status Infliction Boost"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Status effect chance ×${}"
+    ]
+  },
+  "109": {
+    "name": [
+      "Lesser Spirit: Flarin"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Summons Flarin, a lesser fire spirit, to fight alongside you as a servant",
+      "Flarin automatically circles you, blocking incoming projectiles and spitting fireballs",
+      "Flarin evolves under the right conditions"
+    ]
   }
 }

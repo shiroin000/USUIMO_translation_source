@@ -561,6 +561,23 @@
       "Using it for evil deeds causes backlash damage to the wielder"
     ]
   },
+  "41": {
+    "name": [
+      "Black Dragon Horn"
+    ],
+    "subtitle": [
+      "\"Wakakakakaka—!\""
+    ],
+    "description": [
+      "The broken horn of an ancient dragon that breathed fire",
+      "and commanded fire elementals. Fond of its lingering scent,",
+      "a young dragon keeps the horn close at all times"
+    ],
+    "ability": [
+      "Breathes fire that can set enemies ablaze",
+      "Hold the right mouse button to cast \\is[109]"
+    ]
+  },
   "42": {
     "name": [
       "Den's Hand Scythe"
@@ -925,6 +942,24 @@
       "Continually draws on the wielder's own blood while the bow is drawn to empower the current shot",
       "Hold right-click to charge and release a \\c[27]Blood Piercing Arrow\\c[0]",
       "\\c[27]Blood Piercing Arrows\\c[0] instantly pierce all units in their path"
+    ]
+  },
+  "109": {
+    "name": [
+      "Gift of Phoebus"
+    ],
+    "subtitle": [
+      "\"His robes, his seven-stringed lyre, his bow and quiver—all of pure gold\""
+    ],
+    "description": [
+      "A magical bow named for the Shining One",
+      "Draw the string and an arrow of light takes shape in answer to the wielder's will"
+    ],
+    "ability": [
+      "Fires an arrow of light that applies one mark on hit",
+      "At 3 marks, Decree triggers and consumes all marks to call down the Light of Judgment",
+      "The light bypasses all defenses and explodes on impact, dealing magic damage to nearby targets",
+      "Hold right-click to charge and release \\is[107]"
     ]
   },
   "250": {
