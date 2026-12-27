@@ -1,230 +1,430 @@
 {
-    "1": {
-        "0": [
-            "Hiện tại là thời đại mà nhiều năm sau khi ",
-			"Ma Vương bị Anh Hùng đánh bại."
-		],
-		"1": [
-            "Có một Anh Hùng và Nhà Hiền Triết từng rất nổi tiếng,",
-			"giờ đây truyền thuyết của họ chỉ còn lại là",
-			"những câu chuyện cổ tích mà người lớn dùng để giáo huấn trẻ con."
-        ],
-        "2": [
-            "Đây là tên được đặt cho mê cung khổng lồ bí ẩn",
-            "đột ngột xuất hiện lên trên bề mặt cách đây mười năm."
-        ],
-        "3": [
-            "Độ sâu dường như vô tận,",
-			"những khu vực đầy các tàn tích khác nhau,",
-			"và quái vật sinh sôi nhanh chóng dưới sức mạnh ma thuật của nó."
-        ],
-        "4": [
-            "Với việc Ma Vương không còn đe dọa nhân loại,",
-			"sự xuất hiện đột ngột của một mê cung chưa từng biết đến này,",
-			"ngay lập tức phá vỡ sự bình yên ngắn ngủi của thế giới loài người."
-        ],
-        "5": [
-            "Hội Mạo Hiểm Giả đã nhiều lần cử các đội thám hiểm, ",
-			"nhưng chưa bao giờ đạt được bước tiến mang tính quyết định.",
-			"Tuy vậy, mê cung cũng không hề tỏ ra muốn xâm lấn ",
-			"hay gây nguy hại cho thế giới bên ngoài."
-        ],
-        "6": [
-            "Các lãnh chúa địa phương và nhiều thế lực khác,",
-            "đều cố gắng đặt tên và giành quyền quản lý mê cung."
-        ],
-        "7": [
-            "Nhưng tất cả những cái tên đó dần bị lãng quên theo thời gian,",
-			"và cuối cùng chỉ còn cái tên 'Vực Sâu'",
-			"khắc sâu vào ký ức của mọi người."
-        ],
-        "8": [
-            "Vì mê cung không có dấu hiệu ",
-			"mở rộng để nuốt chửng thế giới,",
-			"Hội Mạo Hiểm Giả cuối cùng quyết định——",
-			"mở quyền thám hiểm cho công chúng."
-        ],
-        "9": [
-            "Vì vậy, những nghề nghiệp từng bị lãng quên,",
-			"'Mạo Hiểm Giả',",
-			"đón nhận một thời đại vinh quang và nhiệt huyết mới."
-        ],
-        "10": [
-            "Và trong mê cung to lớn vô cùng này,",
-			"Tôi chỉ có một mục tiêu duy nhất——",
-			"tìm cách chữa hoàn toàn căn bệnh của \\str[120]———"
-        ]		
-    },
-    "4": {
-        "0": [
-            "Cha tôi là một nhà giả kim lỗi lạc."
-		],
-		"1": [
-            "Ngay cả trong thời đại hòa bình này, nơi không cần chiến đấu với ma tộc,",
-			"ông ấy vẫn tích cực giải đáp nhiều bí ẩn của thuật giả kim."
-        ],
-        "2": [
-            "\"Ta xin lỗi... về mẹ của con...\""
-        ],
-        "3": [
-            "\"Cha đã cố gắng thử mọi cách...",
-			"nhưng...!\""
-        ],
-        "4": [
-            "Thế nhưng người đàn ông được mọi người ngưỡng mộ này,",
-			"giờ đang yếu ớt quỳ trên mặt đất,",
-			"liên tục nói những lời xin lỗi với tôi lúc còn bé.",
-			""
-        ],
-        "5": [
-            "Ông nắm chặt vai tôi,",
-			"và tôi cũng không thể kìm được mà rơi nước mắt.",
-			"Có lẽ nhận ra mình hơi mất kiểm soát,",
-			"ông từ từ nới lỏng tay và nhẹ nhàng xoa đầu tôi."
-        ],
-        "6": [
-            "\"Bây giờ ổn rồi... lỗi là ở cha,",
-            "ta không nên dễ dàng bỏ cuộc...\""
-        ],
-        "7": [
-            "\"Con là một đứa trẻ ngoan, ",
-			"không nên gánh chịu tất cả...",
-			"hãy để cha lo hết mọi thứ.\""
-        ],
-        "8": [
-            "\"Đúng vậy... dù phải mất mọi thứ... ta cũng phải...\""
-        ],
-        "9": [
-            "Giọng ông bắt đầu run lên,",
-			"liệu có phải đang sợ điều gì đó?"
-        ],
-        "10": [
-            "Lúc đó tôi không hiểu gì cả, ",
-			"nhưng tôi nhớ rằng sau ngày hôm đó,",
-			"ông không bao giờ trở lại thành người cha hiền lành,", 
-            "dịu dàng mà tôi từng biết."
-        ]		
-    },
-    "5": {		
-        "0": [
-            "\\nl<Người đàn ông>\"Những chiếc lông rơi ra từ Phượng Hoàng...",
-			"Ngay cả khi bị ngâm trong axit mạnh, chúng cũng không bị ăn mòn...",
-			"Nếu là vì điều đó... thì chúng ta vẫn cần—\""
-		],
-		"1": [
-            "Giọng nói của người đàn ông vang lên trầm thấp trong xưởng, ",
-			"nơi chật kín những cuốn sách cổ.",
-			"Trên bàn làm việc, đủ loại dụng cụ giả kim ",
-			"được xếp gọn gàng ngay ngắn."
-        ],
-		"2": [
-            "Một luồng ánh sáng lóe lên đột ngột, ",
-			"cùng với tiếng bước chân vội vã đã cắt ngang lời lẩm bẩm của ông.",
-			"Một cô bé đi chân trần với mái tóc trắng như tuyết xông thẳng vào khung cảnh",
-			"hỗn loạn đầy bụi bặm và mùi thuốc của xưởng mà không hề báo trước."
-        ],		
-        "3": [
-            "\\nl<Cậu bé>\\{\"Ah...! Tìm thấy rồi nhá!!",
-			"Đừng có chạy lung tung khắp nơi nữa coi!!\""
-        ],		
-        "4": [
-            "Theo sát phía sau cô bé là một cậu thiếu niên lớn hơn một chút.",
-			"Rõ ràng cậu đã đuổi theo cô bé trong một thời gian dài. ",
-			"Cậu khom người, chống tay lên đầu gối, thở hổn hển, ",
-			"vừa chỉ vào cô bé vừa hét lên đầy bực bội."
-        ],
-        "5": [
-            "\\nl<Cô bé>\"……………………………………",
-			"……………………………………\""
-        ],
-        "6": [
-            "Cô bé, đối tượng bị cậu mắng mỏ, chỉ đứng đó một cách trống rỗng.",
-			"Đôi mắt vô hồn của cô không phản chiếu hình bóng của bất kỳ ai."
-        ],
-        "7": [
-            "\\nl<Cậu bé>\"Thật luôn đó! Lại là cái vẻ mặt đấy nữa!",
-            "Một tiếng cũng không thèm nói!",
-			"Cha! Con không muốn chăm sóc nó nữa đâu!!\""
-        ],
-        "8": [
-            "\\nl<Cậu bé>\"Đã mấy ngày rồi mà nó vẫn chưa mở miệng nói một lần nào!",
-			"Cứ tự mình đi lang thang khắp nơi... ",
-			"như thế này thì chẳng có chút vui vẻ gì cả!!\""
-        ],		
-        "9": [
-            "\\nl<Người đàn ông>\"Haaah... Lại vẫn là câu chuyện cũ ấy à, ta hiểu rồi...\""
-        ],
-        "10": [
-            "Nhìn cô bé chăm chú nhìn chằm chằm vào những dụng cụ ",
-			"trong khi con trai mình thì đang nổi cơn ăn vạ, ",
-            "người đàn ông thở dài một hơi thật sâu và buộc phải dừng công việc lại."
-        ],
-        "11": [
-            "\\nl<Người đàn ông>\"Con cũng phiền phức chẳng kém gì ai đâu, nhóc con.",
-			"Ta đã nói với con bao nhiêu lần rồi hả? ",
-			"Đừng bước vào xưởng khi chưa được ta cho phép. Nguy hiểm lắm!\""
-        ],		
-        "12": [
-            "\\nl<Cậu bé>\"Hmph... ",
-			"nói thế mà nghe được à, một người lớn vô dụng phải dựa vào một đứa trẻ",
-			"để nấu bữa trưa! Bao giờ cha mới thôi nghịch mấy thứ rác rưởi ",
-			"chán ngắt này và dạy con giả kim thuật thực sự đây?\""
-        ],
-        "13": [
-            "\\nl<Người đàn ông>\"Khụ, khụ...! ",
-			"Chẳng phải hôm trước ta vừa biến đổi cho con một thanh kiếm đồ chơi sao? ",
-            "Cha đang bận xác định danh tính những thánh vật được mang lên từ Vực Sâu cho Hội đấy.",
-            "Thật sự không có thời gian để chiều theo mấy trò nghịch ngợm của con đâu—\""
-        ],
-        "14": [
-            "\\nl<Cậu bé>\"Thanh kiếm tệ hại đó hỏng từ lâu rồi!—Vực Sâu á?",
-			"Ý cha là Đại Mê Cung đột nhiên xuất hiện đó sao!?",
-			"Này, này! Bao giờ con mới được đi xem thử chứ?\""
-        ],
-        "15": [
-            "\\nl<Người đàn ông>\"Tuyệt đối không! Đó không phải nơi cho những chuyến phiêu lưu của trẻ con đâu!",
-			"Chúng ta chuyển đến đây chính là để tiến hành nghiên cứu và ",
-			"phát triển các biện pháp đối phó. ",
-			"Cứ kiên nhẫn chờ đợi đi...!\""
-        ],
-        "16": [
-            "\\nl<Cô bé>\"……………………………………",
-			"……………………………………\""
-        ],
-        "17": [
-			"Cô bé, trước đó đứng yên như một con búp bê, dường như đã cảm nhận được điều gì đó.",
-            "Những cử động chính xác như máy móc của cô lại khẽ chuyển động.",
-            "Cô đột ngột quay người rồi lao vụt qua hai người họ, ",
-			"chạy thẳng ra khỏi xưởng."
-        ],
-        "18": [
-            "\\nl<Cậu bé>\"Ahhh—! Thấy chưa! Nó lại làm thế nữa rồi đó!!\""
-        ],
-        "19": [
-            "\\nl<Người đàn ông>\"Haiz... ",
-			"cả hai đứa đúng là chẳng đứa nào khiến mọi chuyện dễ dàng hơn cả...",
-			"mau đi bắt con bé lại! Và nhớ kỹ, đừng để nó rời khỏi khuôn viên trang! ",
-			"Kết giới ở đây vẫn chưa ổn định hoàn toàn đâu!\""
-        ],
-        "20": [
-            "Cậu bé muốn cãi lại, ",
-			"nhưng thấy cô bé sắp biến mất khỏi tầm mắt,",
-			"cậu chỉ có thể giậm chân bực bội rồi ",
-			"lại vội vàng đuổi theo."
-        ],
-        "21": [
-            "\\nl<Người đàn ông>\"..................Haiz.",
-			"Mong là thời gian... vẫn còn đứng về phía chúng ta.\""
-        ],
-        "22": [
-            "Đứng bên cửa, người đàn ông dõi theo những bóng dáng xa dần—",
-			"cậu bé cuối cùng cũng đuổi kịp, rồi cả hai vật lộn với nhau.",
-			"Ông khẽ thì thầm, giọng nói nặng trĩu lo âu."
-        ],
-        "23": [
-			"Sau đó, như thể đang trốn chạy một điềm báo u ám nào đấy, ",
-			"ông quay lại ngồi xuống ghế và một lần nữa ",
-			"vùi mình vào công trình nghiên cứu."
-        ]
-    }
+  "1": {
+    "0": [
+      "Hiện tại là thời đại mà nhiều năm sau khi ",
+      "Ma Vương bị Anh Hùng đánh bại."
+    ],
+    "1": [
+      "Có một Anh Hùng và Nhà Hiền Triết từng rất nổi tiếng,",
+      "giờ đây truyền thuyết của họ chỉ còn lại là",
+      "những câu chuyện cổ tích mà người lớn dùng để giáo huấn trẻ con."
+    ],
+    "2": [
+      "Đây là tên được đặt cho mê cung khổng lồ bí ẩn",
+      "đột ngột xuất hiện lên trên bề mặt cách đây mười năm."
+    ],
+    "3": [
+      "Độ sâu dường như vô tận,",
+      "những khu vực đầy các tàn tích khác nhau,",
+      "và quái vật sinh sôi nhanh chóng dưới sức mạnh ma thuật của nó."
+    ],
+    "4": [
+      "Với việc Ma Vương không còn đe dọa nhân loại,",
+      "sự xuất hiện đột ngột của một mê cung chưa từng biết đến này,",
+      "ngay lập tức phá vỡ sự bình yên ngắn ngủi của thế giới loài người."
+    ],
+    "5": [
+      "Hội Mạo Hiểm Giả đã nhiều lần cử các đội thám hiểm, ",
+      "nhưng chưa bao giờ đạt được bước tiến mang tính quyết định.",
+      "Tuy vậy, mê cung cũng không hề tỏ ra muốn xâm lấn ",
+      "hay gây nguy hại cho thế giới bên ngoài."
+    ],
+    "6": [
+      "Các lãnh chúa địa phương và nhiều thế lực khác,",
+      "đều cố gắng đặt tên và giành quyền quản lý mê cung."
+    ],
+    "7": [
+      "Nhưng tất cả những cái tên đó dần bị lãng quên theo thời gian,",
+      "và cuối cùng chỉ còn cái tên 'Vực Sâu'",
+      "khắc sâu vào ký ức của mọi người."
+    ],
+    "8": [
+      "Vì mê cung không có dấu hiệu ",
+      "mở rộng để nuốt chửng thế giới,",
+      "Hội Mạo Hiểm Giả cuối cùng quyết định——",
+      "mở quyền thám hiểm cho công chúng."
+    ],
+    "9": [
+      "Vì vậy, những nghề nghiệp từng bị lãng quên,",
+      "'Mạo Hiểm Giả',",
+      "đón nhận một thời đại vinh quang và nhiệt huyết mới."
+    ],
+    "10": [
+      "Và trong mê cung to lớn vô cùng này,",
+      "Tôi chỉ có một mục tiêu duy nhất——",
+      "tìm cách chữa hoàn toàn căn bệnh của \\str[120]———"
+    ]
+  },
+  "4": {
+    "0": [
+      "Cha tôi là một nhà giả kim lỗi lạc."
+    ],
+    "1": [
+      "Ngay cả trong thời đại hòa bình này, nơi không cần chiến đấu với ma tộc,",
+      "ông ấy vẫn tích cực giải đáp nhiều bí ẩn của thuật giả kim."
+    ],
+    "2": [
+      "\"Ta xin lỗi... về mẹ của con...\""
+    ],
+    "3": [
+      "\"Cha đã cố gắng thử mọi cách...",
+      "nhưng...!\""
+    ],
+    "4": [
+      "Thế nhưng người đàn ông được mọi người ngưỡng mộ này,",
+      "giờ đang yếu ớt quỳ trên mặt đất,",
+      "liên tục nói những lời xin lỗi với tôi lúc còn bé.",
+      ""
+    ],
+    "5": [
+      "Ông nắm chặt vai tôi,",
+      "và tôi cũng không thể kìm được mà rơi nước mắt.",
+      "Có lẽ nhận ra mình hơi mất kiểm soát,",
+      "ông từ từ nới lỏng tay và nhẹ nhàng xoa đầu tôi."
+    ],
+    "6": [
+      "\"Bây giờ ổn rồi... lỗi là ở cha,",
+      "ta không nên dễ dàng bỏ cuộc...\""
+    ],
+    "7": [
+      "\"Con là một đứa trẻ ngoan, ",
+      "không nên gánh chịu tất cả...",
+      "hãy để cha lo hết mọi thứ.\""
+    ],
+    "8": [
+      "\"Đúng vậy... dù phải mất mọi thứ... ta cũng phải...\""
+    ],
+    "9": [
+      "Giọng ông bắt đầu run lên,",
+      "liệu có phải đang sợ điều gì đó?"
+    ],
+    "10": [
+      "Lúc đó tôi không hiểu gì cả, ",
+      "nhưng tôi nhớ rằng sau ngày hôm đó,",
+      "ông không bao giờ trở lại thành người cha hiền lành,",
+      "dịu dàng mà tôi từng biết."
+    ]
+  },
+  "5": {
+    "0": [
+      "\\nl<Người đàn ông>\"Những chiếc lông rơi ra từ Phượng Hoàng...",
+      "Ngay cả khi bị ngâm trong axit mạnh, chúng cũng không bị ăn mòn...",
+      "Nếu là vì điều đó... thì chúng ta vẫn cần—\""
+    ],
+    "1": [
+      "Giọng nói của người đàn ông vang lên trầm thấp trong xưởng, ",
+      "nơi chật kín những cuốn sách cổ.",
+      "Trên bàn làm việc, đủ loại dụng cụ giả kim ",
+      "được xếp gọn gàng ngay ngắn."
+    ],
+    "2": [
+      "Một luồng ánh sáng lóe lên đột ngột, ",
+      "cùng với tiếng bước chân vội vã đã cắt ngang lời lẩm bẩm của ông.",
+      "Một cô bé đi chân trần với mái tóc trắng như tuyết xông thẳng vào khung cảnh",
+      "hỗn loạn đầy bụi bặm và mùi thuốc của xưởng mà không hề báo trước."
+    ],
+    "3": [
+      "\\nl<Cậu bé>\\{\"Ah...! Tìm thấy rồi nhá!!",
+      "Đừng có chạy lung tung khắp nơi nữa coi!!\""
+    ],
+    "4": [
+      "Theo sát phía sau cô bé là một cậu thiếu niên lớn hơn một chút.",
+      "Rõ ràng cậu đã đuổi theo cô bé trong một thời gian dài. ",
+      "Cậu khom người, chống tay lên đầu gối, thở hổn hển, ",
+      "vừa chỉ vào cô bé vừa hét lên đầy bực bội."
+    ],
+    "5": [
+      "\\nl<Cô bé>\"……………………………………",
+      "……………………………………\""
+    ],
+    "6": [
+      "Cô bé, đối tượng bị cậu mắng mỏ, chỉ đứng đó một cách trống rỗng.",
+      "Đôi mắt vô hồn của cô không phản chiếu hình bóng của bất kỳ ai."
+    ],
+    "7": [
+      "\\nl<Cậu bé>\"Thật luôn đó! Lại là cái vẻ mặt đấy nữa!",
+      "Một tiếng cũng không thèm nói!",
+      "Cha! Con không muốn chăm sóc nó nữa đâu!!\""
+    ],
+    "8": [
+      "\\nl<Cậu bé>\"Đã mấy ngày rồi mà nó vẫn chưa mở miệng nói một lần nào!",
+      "Cứ tự mình đi lang thang khắp nơi... ",
+      "như thế này thì chẳng có chút vui vẻ gì cả!!\""
+    ],
+    "9": [
+      "\\nl<Người đàn ông>\"Haaah... Lại vẫn là câu chuyện cũ ấy à, ta hiểu rồi...\""
+    ],
+    "10": [
+      "Nhìn cô bé chăm chú nhìn chằm chằm vào những dụng cụ ",
+      "trong khi con trai mình thì đang nổi cơn ăn vạ, ",
+      "người đàn ông thở dài một hơi thật sâu và buộc phải dừng công việc lại."
+    ],
+    "11": [
+      "\\nl<Người đàn ông>\"Con cũng phiền phức chẳng kém gì ai đâu, nhóc con.",
+      "Ta đã nói với con bao nhiêu lần rồi hả? ",
+      "Đừng bước vào xưởng khi chưa được ta cho phép. Nguy hiểm lắm!\""
+    ],
+    "12": [
+      "\\nl<Cậu bé>\"Hmph... ",
+      "nói thế mà nghe được à, một người lớn vô dụng phải dựa vào một đứa trẻ",
+      "để nấu bữa trưa! Bao giờ cha mới thôi nghịch mấy thứ rác rưởi ",
+      "chán ngắt này và dạy con giả kim thuật thực sự đây?\""
+    ],
+    "13": [
+      "\\nl<Người đàn ông>\"Khụ, khụ...! ",
+      "Chẳng phải hôm trước ta vừa biến đổi cho con một thanh kiếm đồ chơi sao? ",
+      "Cha đang bận xác định danh tính những thánh vật được mang lên từ Vực Sâu cho Hội đấy.",
+      "Thật sự không có thời gian để chiều theo mấy trò nghịch ngợm của con đâu—\""
+    ],
+    "14": [
+      "\\nl<Cậu bé>\"Thanh kiếm tệ hại đó hỏng từ lâu rồi!—Vực Sâu á?",
+      "Ý cha là Đại Mê Cung đột nhiên xuất hiện đó sao!?",
+      "Này, này! Bao giờ con mới được đi xem thử chứ?\""
+    ],
+    "15": [
+      "\\nl<Người đàn ông>\"Tuyệt đối không! Đó không phải nơi cho những chuyến phiêu lưu của trẻ con đâu!",
+      "Chúng ta chuyển đến đây chính là để tiến hành nghiên cứu và ",
+      "phát triển các biện pháp đối phó. ",
+      "Cứ kiên nhẫn chờ đợi đi...!\""
+    ],
+    "16": [
+      "\\nl<Cô bé>\"……………………………………",
+      "……………………………………\""
+    ],
+    "17": [
+      "Cô bé, trước đó đứng yên như một con búp bê, dường như đã cảm nhận được điều gì đó.",
+      "Những cử động chính xác như máy móc của cô lại khẽ chuyển động.",
+      "Cô đột ngột quay người rồi lao vụt qua hai người họ, ",
+      "chạy thẳng ra khỏi xưởng."
+    ],
+    "18": [
+      "\\nl<Cậu bé>\"Ahhh—! Thấy chưa! Nó lại làm thế nữa rồi đó!!\""
+    ],
+    "19": [
+      "\\nl<Người đàn ông>\"Haiz... ",
+      "cả hai đứa đúng là chẳng đứa nào khiến mọi chuyện dễ dàng hơn cả...",
+      "mau đi bắt con bé lại! Và nhớ kỹ, đừng để nó rời khỏi khuôn viên trang! ",
+      "Kết giới ở đây vẫn chưa ổn định hoàn toàn đâu!\""
+    ],
+    "20": [
+      "Cậu bé muốn cãi lại, ",
+      "nhưng thấy cô bé sắp biến mất khỏi tầm mắt,",
+      "cậu chỉ có thể giậm chân bực bội rồi ",
+      "lại vội vàng đuổi theo."
+    ],
+    "21": [
+      "\\nl<Người đàn ông>\"..................Haiz.",
+      "Mong là thời gian... vẫn còn đứng về phía chúng ta.\""
+    ],
+    "22": [
+      "Đứng bên cửa, người đàn ông dõi theo những bóng dáng xa dần—",
+      "cậu bé cuối cùng cũng đuổi kịp, rồi cả hai vật lộn với nhau.",
+      "Ông khẽ thì thầm, giọng nói nặng trĩu lo âu."
+    ],
+    "23": [
+      "Sau đó, như thể đang trốn chạy một điềm báo u ám nào đấy, ",
+      "ông quay lại ngồi xuống ghế và một lần nữa ",
+      "vùi mình vào công trình nghiên cứu."
+    ]
+  },
+  "6": {
+    "1": [
+      "—Cuối cùng, cha cũng bỏ lại hai anh em chúng tôi."
+    ],
+    "2": [
+      "Các thí nghiệm chỉ vừa mới bắt đầu có chút tiến triển.",
+      "Giờ thì ông đã đi mất, bỏ lại chúng tôi cùng toàn bộ công việc dang dở ấy."
+    ],
+    "3": [
+      "Thật là một người đàn ông vô trách nhiệm...",
+      "Lúc chúng tôi cần nhất, ông chẳng bao giờ có mặt kịp thời cả.",
+      "...Hồi của mẹ cũng y như vậy."
+    ],
+    "4": [
+      "—Và giờ em ấy sẽ ra sao đây?",
+      "Mình có thực sự tự hoàn thành được các thí nghiệm đó một mình không?"
+    ],
+    "5": [
+      "\\nl<\\str[121]>\"...Giờ chỉ còn lại hai anh em mình thôi nhỉ?\""
+    ],
+    "6": [
+      "\\nl<\\str[121]>\"Nhưng không sao đâu. ",
+      "Từ giờ trở đi anh sẽ chăm sóc em.\""
+    ],
+    "7": [
+      "\\nl<\\str[121]>\"Nấu ăn, điều chế thuốc...",
+      "Anh sẽ tự tìm cách làm hết.\""
+    ],
+    "8": [
+      "\\nl< >\"...Anh biết điều chế thuốc sao, \\str[121]?\""
+    ],
+    "9": [
+      "\\nl<\\str[121]>\"...Kh-không hẳn. Giờ thì chưa.",
+      "Nhưng ngày nào anh cũng đứng xem sư phụ làm việc mà!",
+      "Còn có cả hồ sơ thí nghiệm nữa! Sổ ghi chép các thứ đầy đủ hết!",
+      "Nếu anh học theo mấy thứ đó, rồi sớm muộn gì cũng làm được thôi!\""
+    ],
+    "10": [
+      "\\nl< >\"...Nhưng anh cũng chỉ mới là một đứa trẻ thôi.\""
+    ],
+    "11": [
+      "\\nl<\\str[121]>\"Em cũng là trẻ con còn gì...?",
+      "Ít nhất em cũng phải nói 'Em trông cậy vào anh đấy, onii-chan' chứ.\""
+    ],
+    "12": [
+      "\\nl< >\"...Tại sao?\""
+    ],
+    "13": [
+      "\\nl< >\"...Tại sao anh vẫn cứ cố gắng đến thế?\""
+    ],
+    "14": [
+      "\\nl<\\str[121]>\"Sao lại hỏi tại sao chứ...? ",
+      "Em vẫn chưa khỏi bệnh mà.",
+      "Anh không thể cứ bỏ mặc em như thế này được.",
+      "Nếu vậy thì anh chẳng khác nào ông ấy sao?\""
+    ],
+    "15": [
+      "\\nl<\\str[121]>\"...Anh sẽ tiếp tục những thí nghiệm mà ông ấy bỏ dở.",
+      "Anh nhất định sẽ tìm ra cách chữa khỏi cho em!\""
+    ],
+    "16": [
+      "\\nl<\\str[121]>\"Với lại, em đâu thể ở mãi trong căn phòng này được, đúng không?",
+      "Là anh thì anh chịu chẳng nổi quá hai ba ngày đâu!",
+      "Anh sẽ trở thành mạo hiểm giả và khám phá Vực Sâu!\""
+    ],
+    "17": [
+      "\\nl< >\"...Ở đây không tốt sao?\""
+    ],
+    "18": [
+      "\\nl<\\str[121]>\"Không phải là không tốt, nhưng mà...",
+      "Ngày nào cũng chỉ nhìn mấy thứ giống hệt nhau, em không thấy chán à?\""
+    ],
+    "19": [
+      "\\nl< >\"...Có đồ ăn, và có cả sách để đọc nữa.",
+      "Vẫn còn rất nhiều cuốn em chưa đọc xong.\""
+    ],
+    "20": [
+      "\\nl<\\str[121]>\"Chà, đọc sách cả ngày thì có gì vui chứ?",
+      "Chỉ nghĩ đến việc phải ngồi yên lâu như vậy thôi là anh đã thấy ngứa ngáy tay chân rồi!\""
+    ],
+    "21": [
+      "\\nl< >\"...Trong sách có tất cả mọi thứ mà.\""
+    ],
+    "22": [
+      "\\nl<\\str[121]>\"Nhưng đó chỉ là thứ do người khác viết lại thôi, đúng không?",
+      "Phải tận mắt nhìn thấy thì mới biết nó có thật hay không chứ!\""
+    ],
+    "23": [
+      "\\nl<\\str[121]>\"À này, em có biết không?",
+      "Sâu dưới Vực Sâu còn có cả một vùng biển đấy!\""
+    ],
+    "24": [
+      "\\nl<\\str[121]>\"Tuy ở dưới lòng đất, nhưng người ta bảo nó rộng lớn đến mức",
+      "chẳng thể nhìn thấy bờ bên kia luôn!",
+      "Mà nước biển còn phát sáng nữa cơ!",
+      "Lấp lánh lắm—đẹp hơn cả những vì sao trên trời ấy!\""
+    ],
+    "25": [
+      "\\nl< >\"...Dưới lòng đất đâu có mặt trời.\""
+    ],
+    "26": [
+      "\\nl<\\str[121]>\"Chính xác! Không có mặt trời, cũng chẳng có mặt trăng,",
+      "vậy mà biển vẫn phát sáng. Nghe tuyệt vời lắm đúng không?\""
+    ],
+    "27": [
+      "\\nl< >\"...Sao nó lại phát sáng?\""
+    ],
+    "28": [
+      "\\nl<\\str[121]>\"Anh cũng không biết nữa!",
+      "Biết đâu có thứ gì đó ẩn dưới làn nước.",
+      "Hay là những con cá phát sáng...",
+      "Thế nên anh mới muốn xuống tận đó để tự mình xem!\""
+    ],
+    "29": [
+      "\\nl<\\str[121]>\"Mà đó lại là biển trong Vực Sâu nữa.",
+      "Ai mà biết còn thứ gì ở dưới đó chứ!",
+      "Biết đâu có cả Chúa Tể Sông Nước chưa từng ai thấy bao giờ!\""
+    ],
+    "30": [
+      "\\nl<\\str[121]>\"Ngay cả cá thường anh còn chẳng câu nổi,",
+      "nên anh lại càng tò mò xem Chúa Tể Sông Nước trông ra sao!",
+      "Ước gì anh được tận mắt nhìn thấy nó!\""
+    ],
+    "31": [
+      "\\nl< >\"...Một vùng biển phát sáng trông sẽ như thế nào nhỉ?\""
+    ],
+    "32": [
+      "\\nl<\\str[121]>\"Người ta kể nó lấp lánh khắp mọi nơi,",
+      "từ ngay bờ cát trải dài ra tận tít ngoài xa.",
+      "Mỗi khi sóng xô, những ánh sáng đó cũng dập dềnh theo.",
+      "Cứ như thể tất cả những vì sao trên trời đều rơi xuống mặt nước vậy!\""
+    ],
+    "33": [
+      "\\nl<\\str[121]>\"Và nó đâu chỉ gói gọn trong một trang sách tranh nhỏ xíu.",
+      "Nhìn sang trái, nhìn sang phải—chỗ nào cũng thấy hết!",
+      "Em sẽ chẳng biết nên ngắm từ đâu trước luôn ấy!\""
+    ],
+    "34": [
+      "\\nl< >\"...Ánh sáng ở khắp mọi nơi.\""
+    ],
+    "35": [
+      "\\nl<\\str[121]>\"Ừ! Em có thể đi thẳng tới đó,",
+      "cởi giày ra, rồi đứng ngay chỗ nước nông.",
+      "Khi sóng vỗ vào bờ, tất cả những ánh sáng ấy sẽ ùa tới ngay dưới chân em!\""
+    ],
+    "36": [
+      "\\nl<\\str[121]>\"Nước thì mát lạnh, còn dưới chân là lớp cát mềm mịn.",
+      "Khi con sóng rút ra, cát cũng trôi nhẹ theo dòng nước.",
+      "Nếu không đứng vững là chân em sẽ hơi lún xuống một chút đấy!\""
+    ],
+    "37": [
+      "\\nl<\\str[121]>\"Rồi con sóng tiếp theo lại tràn tới,",
+      "lấp lánh rực rỡ, chảy nhẹ qua các ngón chân...",
+      "Cứ như thể chính em đang đứng giữa bầu trời sao vậy!\""
+    ],
+    "38": [
+      "\\nl< >\"...Em muốn chạm vào nó.\""
+    ],
+    "39": [
+      "\\nl<\\str[121]>\"Thì em cứ việc chạm thôi!",
+      "Em có thể vốc nước lên xem những ánh sáng đó thực sự là gì.",
+      "À, tụi mình mang theo cả cái chai nữa nhé!",
+      "Biết đâu mang được một ít về nhà!\""
+    ],
+    "40": [
+      "\\nl< >\"...Em cũng được đi sao?\""
+    ],
+    "41": [
+      "\\nl<\\str[121]>\"Tất nhiên rồi! Khi nào em khỏi bệnh, anh em mình sẽ cùng đi.",
+      "Nên cố lên nhé, có điều gì đó để mong chờ rồi đấy!",
+      "Thế giới ngoài kia còn nhiều thứ hơn mấy cảnh quen thuộc em thấy mỗi ngày nhiều!\""
+    ],
+    "42": [
+      "\\nl< >\"...Bao giờ?\""
+    ],
+    "43": [
+      "\\nl<\\str[121]>\"Ừm... em sẽ phải đợi một chút đấy.",
+      "Anh phải học cách điều chế thuốc trước đã,",
+      "rồi còn phải tìm đường xuống đó nữa...\""
+    ],
+    "44": [
+      "\\nl<\\str[121]>\"Dù sao thì, khi mọi thứ sẵn sàng anh sẽ tới đón em!",
+      "Tụi mình sẽ cùng nhau tận mắt ngắm nó, chứ không chỉ nghe kể nữa.\""
+    ],
+    "45": [
+      "\\nl< >\"...Nhớ mang theo cái chai.\""
+    ],
+    "46": [
+      "\\nl<\\str[121]>\"Anh biết rồi, biết rồi! Anh sẽ không quên đâu!\""
+    ],
+    "47": [
+      "\\nl< >\"...Hứa rồi đấy nhé.\""
+    ],
+    "48": [
+      "\\nl<\\str[121]>\"Ừ, anh hứa!\""
+    ],
+    "49": [
+      "\\c[10]\"Lời hứa này tuyệt đối không được quên.\""
+    ]
+  }
 }
