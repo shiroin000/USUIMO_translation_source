@@ -366,7 +366,7 @@
   },
   "22": {
     "name": [
-      "Летний комплект"
+      "Летний набор"
     ],
     "subtitle": [
       " «Ты, я и море.»"
@@ -461,6 +461,38 @@
       "ОЗ+75, ускоряет на время"
     ]
   },
+  "28": {
+    "name": [
+      "Шоколадное молоко"
+    ],
+    "subtitle": [
+      " «Спонсор: NLCH»"
+    ],
+    "description": [
+      " Напиток из странного автомата.",
+      "Вкус — ладно, но почему здесь вообще стоит автомат?"
+    ],
+    "ability": [
+      "ОЗ+75, даёт щит на 300 единиц на 10 минут"
+    ]
+  },
+  "29": {
+    "name": [
+      "Молоко дикого дракона"
+    ],
+    "subtitle": [
+      "«Когда в знойных глубинах обнаружили следы драконов,",
+      "осведомлённые Кролики-Горничные за одну ночь выставили этот товар на продажу.»"
+    ],
+    "description": [
+      "Напиток из странного торгового автомата.",
+      "С каких это пор здесь водятся кормящие драконицы?..",
+      "Наверняка никто не осмелится это пить..."
+    ],
+    "ability": [
+      "ОЗ+375, даёт значительный бонус к защите на 10 минут"
+    ]
+  },
   "30": {
     "name": [
       "Розовое конпейто"
@@ -522,6 +554,23 @@
       "После броска цель получает временное повышение чувствительности"
     ]
   },
+  "34": {
+    "name": [
+      "Шоколад"
+    ],
+    "subtitle": [
+      " «Почему-то отравились только нелюди.»"
+    ],
+    "description": [
+      "Любопытная коричневая сладость из гача-автомата.",
+      "Эти квадратики называют «шоколадом» по надписи на обёртке. Они пахнут горько-сладким.",
+      "Их тающая во рту текстура вызвала повальное увлечение, но люди стали осторожнее, когда",
+      "начали поступать сообщения о смертельных отравлениях."
+    ],
+    "ability": [
+      "Даёт прочный щит на 10 минут"
+    ]
+  },
   "35": {
     "name": [
       "Кола NLCH (L)"
@@ -535,7 +584,12 @@
     ],
     "ability": [
       "Сильная тряска может вызвать мощный взрыв"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "Если убрать это в холодильник или дать выпить сестрёнке, может получиться небольшой сюрприз."
+      ]
+    }
   },
   "41": {
     "name": [
@@ -602,7 +656,12 @@
     ],
     "ability": [
       "Бросает маркер, позволяющий меняться местами"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "Might help you escape from places you cannot leave by normal means…"
+      ]
+    }
   },
   "45": {
     "name": [
@@ -618,7 +677,12 @@
     ],
     "ability": [
       "Бросьте — и поменяетесь местами с целью, к которой он прикоснётся"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "Might help you escape from places you cannot leave by normal means…"
+      ]
+    }
   },
   "46": {
     "name": [
@@ -713,7 +777,13 @@
     ],
     "ability": [
       "При использовании грузовик NLCH врезается в игрока"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "As soon as the catgirls receive the summoning signal, they come barreling in with horns blaring and the pedal to the metal, so watch out!",
+        "If you happen to get sent flying… you might wake up in another world…"
+      ]
+    }
   },
   "54": {
     "name": [
@@ -777,7 +847,15 @@
     ],
     "ability": [
       "При использовании здесь явится сила Дьявола Смерти"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "The alchemist who made this card has received almost no negative reviews to date…"
+      ],
+      "2": [
+        "The Death Devil's power only affects living creatures, leaving everything else seemingly untouched"
+      ]
+    }
   },
   "60": {
     "name": [
@@ -809,7 +887,15 @@
     ],
     "ability": [
       "При использовании призывает Запечатанный столп"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "The Sealed Pillar only appears inside the Grand Labyrinth of the Abyss"
+      ],
+      "2": [
+        "The spiritual energy of the Abyss is limited, so the Sealed Pillar can only appear once per day"
+      ]
+    }
   },
   "63": {
     "name": [
@@ -825,7 +911,16 @@
     ],
     "ability": [
       "Призывает рядом с игроком Звёздную Дверь для возврата к началу"
-    ]
+    ],
+    "quickTip": {
+      "1": [
+        "\\str[121]'s special \"The Star\" card is never consumed, and the Star Door's exit seems to be permanently linked to home"
+      ],
+      "2": [
+        "\\str[121]'s Star Door even contains a separate space within it, which also seems to have been specially designed…",
+        "To other adventurers, spatial magic on this scale is a miracle beyond imagination"
+      ]
+    }
   },
   "65": {
     "name": [
@@ -1393,6 +1488,18 @@
     "description": [
       " Свежесобранные фрукты, обладающие освежающим вкусом.",
       "При поедании немного восстанавливает здоровье."
+    ],
+    "ability": ""
+  },
+  "126": {
+    "name": [
+      "Золотое яблоко"
+    ],
+    "subtitle": "",
+    "description": [
+      "Исключительно редкое золотое яблоко с насыщенным медовым ароматом,",
+      "который пробивается даже сквозь кожуру.",
+      "Ценится как изысканный ингредиент, и одно такое яблоко само по себе стоит целое состояние."
     ],
     "ability": ""
   },
@@ -3129,6 +3236,20 @@
       ""
     ]
   },
+  "297": {
+    "name": [
+      "Онигири с жареной акулой"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
   "298": {
     "name": [
       "Адский рамен"
@@ -3138,6 +3259,20 @@
     ],
     "description": [
       " "
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "299": {
+    "name": [
+      "Жареный драконий хвост"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
     ],
     "ability": [
       ""
@@ -3291,7 +3426,7 @@
   },
   "430": {
     "name": [
-      "Игра в стыд у зеркала в ванной"
+      "Игра в стыд\nу зеркала\nв ванной"
     ],
     "subtitle": [
       "Принимая ванну вместе, не в силах противостоять дразнилкам ",
@@ -3306,7 +3441,7 @@
   },
   "431": {
     "name": [
-      "Особая услуга мытья II от \\str[120]"
+      "Особая услуга мытья\n[Часть 2]"
     ],
     "subtitle": [
       "Чтобы укрепить связь, Куроха попросил \\str[120] помыть себе спину,",
@@ -3316,7 +3451,7 @@
     "description": "",
     "ability": "",
     "recallEventName": [
-      "Особая услуга мытья II от \\str[120]"
+      "Особая услуга мытья [Часть 2]"
     ],
     "unlockCondition": [
       "❖ Требуемый уровень привязанности: \\px[10]\\dimg[15]\\dimg[15]",
@@ -3327,7 +3462,7 @@
   },
   "432": {
     "name": [
-      "Особая услуга мытья I от \\str[120]"
+      "Особая услуга мытья\n[Часть 1]"
     ],
     "subtitle": [
       "Чтобы укрепить связь, Куроха попросил \\str[120] помыть себе спину,",
@@ -3337,7 +3472,7 @@
     "description": "",
     "ability": "",
     "recallEventName": [
-      "Особая услуга мытья I от \\str[120]"
+      "Особая услуга мытья [Часть 1]"
     ],
     "unlockCondition": [
       "❖ Требуемый уровень привязанности: \\px[10]\\dimg[15]\\dimg[15]",
@@ -3347,19 +3482,18 @@
   },
   "433": {
     "name": [
-      "Урок для \\str[120]. Тайно стала развратной"
+      "Урок для\nсестрёнки.\nТайно стала\nразвратной"
     ],
     "subtitle": [
-      "Вернувшись домой пораньше, Куроха случайно застал \\str[120], ",
-      "которая в одиночестве тайно смотрела фильмы для взрослых и училась ",
-      "мастурбировать с помощью щупало-фаллоимитатора. ",
-      "Увидев \\str[120], которая «за кулисами» становилась всё более развратной, ",
-      "Куроха возбудился и решил приподать ей суровый урок..."
+      "Вернувшись домой пораньше, Куроха случайно застал \\str[120], которая в одиночестве тайно смотрела фильмы ",
+      "для взрослых и училась мастурбировать с помощью щупало-фаллоимитатора. ",
+      "Увидев \\str[120], которая «за кулисами» становилась всё более развратной, Куроха возбудился и решил ",
+      "приподать ей суровый урок..."
     ],
     "description": "",
     "ability": "",
     "recallEventName": [
-      "Урок для \\str[120]. Тайно стала развратной"
+      "Урок для сестрёнки. Тайно стала развратной"
     ],
     "unlockCondition": [
       "Получено \\ii[193]",
@@ -3369,7 +3503,7 @@
   },
   "434": {
     "name": [
-      "Просмотр ужастиков вместе с \\str[120]"
+      "Утешая\nдруг друга"
     ],
     "subtitle": [
       "Куроха приводит \\str[120], которая никогда раньше не засиживалась допоздна,",
@@ -3393,7 +3527,7 @@
   },
   "435": {
     "name": [
-      "Подглядывание за купанием \\str[120]"
+      "Подглядываю\nза купанием\n\\str[120]"
     ],
     "description": [
       ""
@@ -3409,7 +3543,7 @@
   },
   "436": {
     "name": [
-      "Стать извращенцем для \\str[120]!"
+      "Стань\nизвращенцем\nдля неё!"
     ],
     "subtitle": [
       "«Моя дорогая \\str[120], ты же не хотела бы, чтобы Куроха и дальше так страдал, верно?»",
@@ -3428,7 +3562,7 @@
   },
   "437": {
     "name": [
-      "Трусики от \\str[120]"
+      "Трусиками\nсестрёнки"
     ],
     "subtitle": [
       "«Делать что-то подобное со своими трусиками, думая обо мне...»",
@@ -3447,7 +3581,7 @@
   },
   "438": {
     "name": [
-      "У молодоженов Три пути I"
+      "Три пути\nмолодоженов\n[Часть 1]"
     ],
     "recallEventName": [
       "У молодоженов Три пути: Сначала в ванну?〜"
@@ -3470,7 +3604,7 @@
   },
   "439": {
     "name": [
-      "У молодоженов Три пути II"
+      "Три пути\nмолодоженов\n[Часть 2]"
     ],
     "recallEventName": [
       "У молодоженов Три пути: Сначала \\str[120]?〜"
@@ -3480,11 +3614,19 @@
       "Хочешь поужинать?",
       "Или же хочешь... ме-ня~?»"
     ],
-    "ability": ""
+    "ability": "",
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "\\str[120] is in a pretty good mood",
+      "Triggered \\str[120]'s newlywed three question sequence in the entryway upon returning home at dusk",
+      "\\str[121]'s \\dMPFCstart[Koufun] is at least 40",
+      "Have made love with \\str[120] at least once",
+      "Requires \\dMPFCstart[Receptiveness] of at least 10"
+    ]
   },
   "440": {
     "name": [
-      "Сражение с Тараканом"
+      "Сражение с\nтараканом"
     ],
     "recallEventName": [
       "«Сколько бы раз ни потребовалось, я вернусь из Ада! ▓▓▓ приветствует Вас!♪»"
@@ -3504,7 +3646,7 @@
   },
   "441": {
     "name": [
-      "Вторжение в туалет."
+      "Вторжение\nв туалет"
     ],
     "recallEventName": [
       "Услуга \\str[120] при течке."
@@ -3534,7 +3676,7 @@
   },
   "443": {
     "name": [
-      "Вместе навсегда!"
+      "Вместе\nнавсегда!"
     ],
     "recallEventName": [
       "Сегодня ночью я останусь рядом с тобой..."
@@ -3550,7 +3692,7 @@
   },
   "444": {
     "name": [
-      "Д-доброе утро..."
+      "Д-доброе\nутро..."
     ],
     "recallEventName": [
       "Д-доброе утро..."
@@ -3567,7 +3709,7 @@
   },
   "445": {
     "name": [
-      "Ванна вместе."
+      "Совместное\nкупание"
     ],
     "recallEventName": [
       "Ванна вместе с \\str[120]."
@@ -3585,7 +3727,7 @@
   },
   "446": {
     "name": [
-      "Битва за туалет."
+      "Битва за\nтуалет"
     ],
     "recallEventName": [
       "Трагедия, вызванная пищевым отравлением..."
@@ -3601,7 +3743,7 @@
   },
   "447": {
     "name": [
-      "Чистим зубы вместе!"
+      "Чистим зубы\nвместе!"
     ],
     "recallEventName": [
       "Почистить зубы вместе с \\str[120]."
@@ -3619,7 +3761,7 @@
   },
   "448": {
     "name": [
-      "\\str[120], вставай!"
+      "Сестрёнка,\nвставай!"
     ],
     "recallEventName": [
       "Если не встанешь, то Куроха возьмётся за дело всерьёз!〜"
@@ -3635,7 +3777,7 @@
   },
   "449": {
     "name": [
-      "Взболтаная Кола"
+      "Взболтанная\nКола"
     ],
     "recallEventName": [
       "Буль-буль-буль!"
@@ -3651,7 +3793,7 @@
   },
   "450": {
     "name": [
-      "Просыпайся, Куроха!"
+      "Просыпайся,\nКуроха!"
     ],
     "recallEventName": [
       "Следуй за её мечтой, Куроха!"
@@ -3669,10 +3811,10 @@
   },
   "451": {
     "name": [
-      "Подглядывание при переодевании II"
+      "Подглядываю за\nсестрёнкой\n[Часть 2]"
     ],
     "recallEventName": [
-      "Это лишь медицинский осмотр \\str[120], хорошо?! II"
+      "Это лишь медицинский осмотр \\str[120], хорошо?! [Часть 2]"
     ],
     "subtitle": [
       "«Ладно, хватит!",
@@ -3683,7 +3825,7 @@
   },
   "452": {
     "name": [
-      "Помощь в ванной"
+      "Помощь\nв ванной"
     ],
     "recallEventName": [
       "Помочь \\str[120] в ванной"
@@ -3702,7 +3844,7 @@
   },
   "453": {
     "name": [
-      "Подскользнулась"
+      "Скользкий\nпол"
     ],
     "recallEventName": [
       "«А-а?!..»"
@@ -3738,43 +3880,43 @@
   },
   "455": {
     "name": [
-      "Ночной кошмар I"
+      "Ночной\nкошмар\n[Часть 1]"
     ],
     "recallEventName": [
-      "Кошмар Курохи I"
+      "Кошмар Курохи [Часть 1]"
     ],
     "unlockCondition": [
       "❖ \\c[27]Условие:\\c[0] «Дёрните \\str[120] за ахоге в общей сложности 5 раз.»"
     ],
     "subtitle": [
-      "Я чуть не умер от страха... ",
+      "Я чуть не умер от страха...",
       "Кажется, я видел действительно страшную версию \\str[120]..."
     ],
     "ability": ""
   },
   "456": {
     "name": [
-      "Ночной кошмар II"
+      "Ночной\nкошмар\n[Часть 2]"
     ],
     "recallEventName": [
-      "Кошмар Курохи II"
+      "Кошмар Курохи [Часть 2]"
     ],
     "unlockCondition": [
       "\\c[10]❖ Сначала требуется вылечить \\str[120] минимум один раз.\\c[0]",
       "❖ \\c[27]Условие:\\c[0] «Watch \\ii[188] with \\str[120] in the living room late at night (after 22:00).»"
     ],
     "subtitle": [
-      "Я чуть не умер от страха... ",
+      "Я чуть не умер от страха...",
       "Кажется, я видел действительно страшную версию \\str[120]..."
     ],
     "ability": ""
   },
   "457": {
     "name": [
-      "Ночной кошмар III"
+      "Ночной\nкошмар\n[Часть 3]"
     ],
     "recallEventName": [
-      "Кошмар Курохи III"
+      "Кошмар Курохи [Часть 3]"
     ],
     "unlockCondition": [
       "\\c[10]❖ Сначала требуется вылечить \\str[120] минимум три раза.\\c[0]",
@@ -3802,7 +3944,7 @@
   },
   "459": {
     "name": [
-      "Мясные блюда"
+      "Мясные\nблюда"
     ],
     "recallEventName": [
       "Ароматное и аппетитное мясное блюдо удалось!"
@@ -3847,7 +3989,7 @@
   },
   "462": {
     "name": [
-      "Поедание арбуза"
+      "Поедание\nарбуза"
     ],
     "recallEventName": [
       "«Ого!〜 Прохладный арбузик!»"
@@ -3877,10 +4019,10 @@
   },
   "464": {
     "name": [
-      "Игры"
+      "Играя\nв приставку"
     ],
     "recallEventName": [
-      "❖ \\c[27]Условие:\\c[0] «В комнате \\str[120] дождитесь пока она начнёт использовать свою игровую приставку.»"
+      "«В комнате \\str[120] дождитесь пока она начнёт использовать свою игровую приставку.»"
     ],
     "unlockCondition": [
       "❖ \\c[27]Получение:\\c[0] Требуется \\ii[15].",
@@ -3895,23 +4037,23 @@
   },
   "465": {
     "name": [
-      "sneaky dildo play"
+      "Тайная игра\nс дилдо"
     ],
     "recallEventName": [
-      "Discovered \\str[120] secretly learning lewd things..."
+      "«Увидеть, что \\str[120] тайно изучает непристойные вещи...»"
     ],
     "subtitle": [
-      "\"\\str[121]...!? Why are you here...",
-      "W-Wait a minute, you just... saw everything...!?\""
+      "«Куроха?!.. Что ты сделать делаешь?!..",
+      "П-подожди, ты что... всё видел?!..»"
     ],
     "ability": ""
   },
   "466": {
     "name": [
-      "Being Watched"
+      "Под\nнаблюдением"
     ],
     "recallEventName": [
-      "Make \\str[120] watch \\str[121] do lewd things"
+      "«Попросить сестрёнку понаблюдать как Куроха делает непристойные вещи.»"
     ],
     "unlockCondition": [
       "Requires at least \\px[10]\\dimg[15]\\dimg[15]",
@@ -3920,41 +4062,41 @@
       "Choose to help \\str[120] take a bath"
     ],
     "subtitle": [
-      "\"Eh...!?",
-      "Y-you just want me to watch...?",
-      "\\str[121]... you're always coming up with such weird requests...\""
+      "«А?!..»",
+      "«Т-ты хочешь, чтобы я смотрела?..",
+      "Куроха... ты вечно придумываешь такие странные запросы...»"
     ],
     "ability": ""
   },
   "467": {
     "name": [
-      "Cum on face"
+      "Кончил\nна лицо"
     ],
     "recallEventName": [
-      "\\str[121]'s cock actually exploded?!"
+      "«Член Курохи правда взорвался?!»"
     ],
     "subtitle": [
-      "\"Nnngyaaaaaaa—\""
+      "«Э-э-эй!..»"
     ],
     "ability": ""
   },
   "468": {
     "name": [
-      "Peeping while Undressing I"
+      "Подглядываю за\nсестрёнкой\n[Часть 1]"
     ],
     "recallEventName": [
-      "This is strictly a health checkup for \\str[120], alright?! I"
+      "«Это исключительно проверка здоровья \\str[120], ясно?!»"
     ],
     "subtitle": [
-      "Sneaking over quietly............",
-      "If I'm gonna peep, I gotta open the door carefully ",
-      "so \\str[120] doesn't notice—"
+      "Тихо подкрадываюсь...",
+      "Если я хочу подсмотреть, то должен открыть дверь осторожно,",
+      "чтобы она не заметила..."
     ],
     "ability": ""
   },
   "469": {
     "name": [
-      "The Toilet"
+      "Туалет"
     ],
     "recallEventName": [
       "Accidentally Walking in on \\str[120] Using the Toilet"
@@ -3962,33 +4104,140 @@
     "subtitle": [
       ""
     ],
-    "ability": ""
+    "ability": "",
+    "unlockCondition": [
+      "Tail \\str[120] and peep on her when she goes to the toilet"
+    ]
   },
   "470": {
     "name": [
-      "Watching an Adult Video"
+      "Совместный\nпросмотр\nпорно"
     ],
     "recallEventName": [
-      "Watching an Adult Video with \\str[120]"
+      "Посмотреть кассету для взрослых вместе."
     ],
     "subtitle": [
-      "\"I-I'm fine! You're always... playing with my body anyway... ",
-      "Something like this... I-I've been prepared for it for a long time!!\""
+      "«I-I'm fine! You're always... playing with my body anyway... ",
+      "Something like this... I-I've been prepared for it for a long time!»"
     ],
     "ability": ""
   },
   "471": {
     "name": [
-      "Anal Exploration"
+      "Анальное\nисследование"
     ],
     "recallEventName": [
       "Can my butt... really fit something this big inside...?"
     ],
     "subtitle": [
-      "\"Eh...!? Um... \\str[121]... not there... ",
+      "«Eh...!? Um... \\str[121]... not there... ",
       "Isn't that place just for... when I have to go...?",
       "I feel like... it would be so messy and gross.",
-      "Why... would you want to touch a place like that...?\""
+      "Why... would you want to touch a place like that...?»"
+    ],
+    "ability": ""
+  },
+  "472": {
+    "name": [
+      "Утренний уход"
+    ],
+    "subtitle": [
+      "«Эм-м, Куроха...",
+      "Неужели ты можешь так возбуждаться, даже когда тебе так больно?..»"
+    ],
+    "unlockCondition": [
+      "❖ \\c[27]Условие:\\c[0] «Получить: \\ia[149]».",
+      "— Срабатывает автоматически, если из-за серьёзной травмы вам пришлось вернуться домой."
+    ],
+    "ability": ""
+  },
+  "473": {
+    "name": [
+      "Непристойное\nобращение\n[Часть 1]"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "Unlocked the side event \\ii[472]",
+      "A serious injury forced you to return home the previous day",
+      "\\str[120] has experience with oral sex",
+      "Requires \\dMPFCstart[Receptiveness] of at least 10"
+    ],
+    "subtitle": [
+      "«You still look like you're in pain, \\str[121].",
+      "Bandages alone won't heal you fast enough…",
+      "You'd rather have some 'special treatment,' wouldn't you, \\str[121]?♥»"
+    ],
+    "ability": ""
+  },
+  "474": {
+    "name": [
+      "Непристойное\nобращение\n[Часть 2]"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "Unlocked the lewd event \\ii[473]",
+      "Have enough stamina left after triggering \\ii[473]",
+      "\\str[120] has had sex before",
+      "Requires \\dMPFCstart[Receptiveness] of at least 12"
+    ],
+    "subtitle": [
+      "«Since you like them so much, \\str[121],",
+      "this time I'll heal you properly with my chest first♪»"
+    ],
+    "ability": ""
+  },
+  "475": {
+    "name": [
+      "Обещание\nувидеть\nморе"
+    ],
+    "recallEventName": [
+      "«Как выглядит светящееся море?..»"
+    ],
+    "unlockCondition": [
+      "Completed the Fourth Treatment"
+    ],
+    "subtitle": [
+      "\\c[10]\\{«Это обещание никогда не должно быть забыто...»"
+    ],
+    "ability": ""
+  },
+  "477": {
+    "name": [
+      "Полуночный\nвизит\n[Часть 2]"
+    ],
+    "unlockCondition": [
+      "Have \\str[120] eat \\ii[31]",
+      "When you wake up in the middle of the night, choose to visit \\str[120]’s room",
+      "Remove everything \\str[120] is wearing from the waist down before she wakes up"
+    ],
+    "subtitle": [
+      "When she wakes up the next morning,",
+      "I wonder if \\str[120] will remember what was done to her…"
+    ],
+    "ability": ""
+  },
+  "478": {
+    "name": [
+      "Подглядываю за\nсестрёнкой\n[Часть 3]"
+    ],
+    "recallEventName": [
+      "This is strictly a health checkup for \\str[120], alright?! III"
+    ],
+    "subtitle": [
+      "...\\str[120] caught me peeking!",
+      "But is it just my imagination?",
+      "\\str[120] seems to be deliberately undressing right in front of me..."
+    ],
+    "ability": ""
+  },
+  "479": {
+    "name": [
+      "Непристойное\nобращение\n[Часть 3]"
+    ],
+    "subtitle": [
+      "«You got hard so fast~ ",
+      "You really love this, don't you, \\str[121]♥",
+      "So~ top or bottom... which side does \\str[121] like better~?»"
     ],
     "ability": ""
   },
@@ -3997,12 +4246,146 @@
       "Сила молитвы"
     ],
     "subtitle": [
-      " \"Пока вы возносите свои молитвы, все проблемы ",
-      "до единой в этом мире просто... исчезнут!\""
+      " «Пока вы возносите свои молитвы, все проблемы ",
+      "до единой в этом мире просто... исчезнут!»"
     ],
     "description": [
       " Фотографии, запечатлевшие повседневную жизнь девушек-участниц ",
       "чаепития... но кто сделал эти снимки?"
+    ],
+    "ability": ""
+  },
+  "481": {
+    "name": [
+      "Монолог"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "ability": ""
+  },
+  "482": {
+    "name": [
+      "Ангелы\nв белом?"
+    ],
+    "subtitle": [
+      "«Значит... ангелы в белом...",
+      "на самом деле... существуют...»"
+    ],
+    "ability": ""
+  },
+  "483": {
+    "name": [
+      "Очень жарко?"
+    ],
+    "recallEventName": [
+      "Wouldn't it feel cooler if you took it off?"
+    ],
+    "subtitle": [
+      "That's what I suggested to \\str[120]…",
+      "There's nothing weird about that, right?!"
+    ],
+    "ability": ""
+  },
+  "485": {
+    "name": [
+      "От фанатки"
+    ],
+    "recallEventName": [
+      "Well, it is summer after all!"
+    ],
+    "subtitle": [
+      "That was a little too unguarded for a girl.",
+      "I meant to say something to \\str[120],",
+      "but the glimpse she gave me without realizing it was a little distracting."
+    ],
+    "ability": ""
+  },
+  "486": {
+    "name": [
+      "Проклятие\nДемона"
+    ],
+    "recallEventName": [
+      "Ah— it really is my balls that are glowing—"
+    ],
+    "unlockCondition": [
+      "AKI cursed you for refusing to hand over \\ii[142]",
+      "The curse takes effect when you take a bath with \\str[120]"
+    ],
+    "subtitle": [
+      "\\{\"Ahwa, ahwahwahwahwah!",
+      "\\str[121]’s balls are getting even brighter!!?\""
+    ],
+    "ability": ""
+  },
+  "487": {
+    "name": [
+      "Готовка\nвместе с\nсестрёнкой"
+    ],
+    "recallEventName": [
+      "I’ll handle dinner tonight!"
+    ],
+    "subtitle": [
+      "\\{\"\\str[121], just sit nicely at the table and wait for the food to be ready!\""
+    ],
+    "ability": ""
+  },
+  "488": {
+    "name": [
+      "Питьё Колы"
+    ],
+    "recallEventName": [
+      "Cold cola!? I want it! I want it!"
+    ],
+    "subtitle": [
+      "\\str[120] gulped down almost the whole big bottle of cola in one go…",
+      "I could see her belly swelling up.",
+      "I-is she really okay!?"
+    ],
+    "ability": ""
+  },
+  "489": {
+    "name": [
+      "В течке"
+    ],
+    "recallEventName": [
+      "Could it be the effect of the candy I gave \\str[120] earlier!?"
+    ],
+    "unlockCondition": [
+      "Have \\str[120] eat \\ii[30]",
+      "Imouto's urge to pee must reach a certain level"
+    ],
+    "subtitle": [
+      "I'm starting to feel a little excited too...",
+      "Should I join \\str[120]...?"
+    ],
+    "ability": ""
+  },
+  "490": {
+    "name": [
+      "Полуночный\nвизит\n[Часть 1]"
+    ],
+    "unlockCondition": [
+      "When you wake up in the middle of the night, choose to visit \\str[120]’s room"
+    ],
+    "subtitle": [
+      "\\str[120] is still fast asleep, with no sign of waking up...",
+      "Maybe I could do a little more while I have the chance?"
+    ],
+    "ability": ""
+  },
+  "491": {
+    "name": [
+      "Ужастик"
+    ],
+    "unlockCondition": [
+      "Requires completing at least one treatment",
+      "Watch TV with \\str[120] in the living room at least twice",
+      "Watch \\ii[188] with \\str[120] in the living room late at night (after 22:00)"
+    ],
+    "subtitle": [
+      "\\{\"Eeeeaaaaahhhhh",
+      "aaaaahhh—————————\""
     ],
     "ability": ""
   },
