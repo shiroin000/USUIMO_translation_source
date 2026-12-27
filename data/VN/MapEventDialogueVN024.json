@@ -1,1160 +1,1530 @@
 {
-	"2": {
-		"0": [
-			"\"Đến lúc phải đi rồi...\""
-		],
-		"1": [
-			"\"Được rồi, anh đi đây.\""
-		],
-		"2": [
-			"\"Ổn cả rồi, xuất phát thôi!\""
-		],
-		"3": [
-			"\\nl< >\"Đi đường cẩn thận nhé, \\str[121]!\""
-		],
-		"4": [
-			"\\nl< >\"Thời tiết hôm nay trông có vẻ không tốt,",
-			"nên nhớ cẩn thận đó...\""
-		],
-		"5": [
-			"\\nl< >\"Nếu không chịu nổi nữa, ",
-			"thì phải quay về ngay nhé!\""
-		],
-		"6": [
-			"Thấy \\str[120] buổi sáng tràn đầy năng lượng,",
-			"một hình ảnh hiếm có khiến tôi bất giác dâng trào cảm xúc."
-		],
-		"7": [
-			"Kìm nén mong muốn được ôm chặt lấy \\str[120], ",
-			"tôi chỉ mỉm cười đáp lại em ấy."
-		],
-		"8": [
-			"\\{\"Anh sẽ về sớm thôi!\""
-		],
-		"9": [
-			"\"Ừ... nhớ ngoan ngoãn trông nhà nhé?\""
-		],
-		"10": [
-			"Tôi vẫy tay chào \\str[120] khi rời khỏi nhà,",
-			"tự nhắc bản thân hôm nay phải cố gắng vì em ấy!"
-		],
-		"11": [
-			"\\nl< >\"Xin lỗi nhé, \\str[121]...    \\w[60]",
-			"Em lại phải để anh đến nơi nguy hiểm đó nữa rồi—\""
-		],
-		"12": [
-			"\"Lại thế nữa! Đừng lo, không sao đâu mà.\""
-		],
-		"13": [
-			"\\nl< >\"Nhưng mà—\""
-		],
-		"14": [
-			"\"Anh đã khám phá nơi đó nhiều lần rồi,",
-			"mà suốt bao năm qua mê cung đó vẫn luôn ổn định, ",
-			"nên là không sao đâu.\""
-		],
-		"15": [
-			"\"Ừ... nhớ ngoan ngoãn trông nhà nhé?\""
-		],
-		"16": [
-			"\\nl< >\"Được rồi... nhưng anh nhớ cẩn thận đấy...\""
-		],
-		"17": [
-			"Ừ. \\str[120]... em ấy mắc phải một căn bệnh kỳ lạ."
-		],
-		"18": [
-			"Em ấy không thể ra ngoài, cũng như không được tiếp xúc với ánh nắng. ",
-			"Và nếu không uống đều đặn loại thuốc giả kim đặc chế, ",
-			"tình trạng của em sẽ trở nên tệ hơn..."
-		],
-		"19": [
-			"Nguyên liệu để điều chế loại thuốc này ",
-			"không thể mua được ở ngoài chợ. ",
-			"Nơi duy nhất còn có thể tìm được chúng chính là chỗ đó—"
-		],
-		"20": [
-			"Vậy nên, là người thân của em ấy, dù phải đi bao nhiêu lần đi nữa, ",
-			"tôi nhất định phải bước vào nơi đó để tìm ra cách ",
-			"chữa khỏi hoàn toàn cho \\str[120]."
-		]
-	},
-	"3": {
-		"0": [
-			"\"Anh về rồi đây.\""
-		],
-		"1": [
-			"\\nl< >\"\\str[121]? Hôm nay anh về sớm vậy.\""
-		],
-		"2": [
-			"\"Ừ, hôm nay anh thấy hơi mệt,",
-			"nên không cố gắng đi thám hiểm nữa...\""
-		],
-		"3": [
-			"\\nl< >\"Cái đó gọi là... bệnh tháng Năm đúng không?\""
-		],
-		"4": [
-			"Tháng Năm...? Nhưng bây giờ đang giữa mùa hè mà."
-		],
-		"5": [
-			"\\nl< >\"Em cũng hay thấy như vậy...",
-			"tưởng vẫn còn trưa, nhưng khi tỉnh dậy thì ",
-			"\\str[121] đã nấu xong bữa tối rồi...\""
-		],
-		"6": [
-			"...Chẳng phải đó chỉ là ngủ nướng thôi sao?"
-		],
-		"7": [
-			"\\nl< >\"Đôi khi thoải mái một chút cũng tốt mà, \\str[121]. ",
-			"Chơi với em đi!\""
-		],
-		"8": [
-			"\\nl< >\"Nghỉ ngơi đúng cách cũng quan trọng lắm, ",
-			"nên lần sau nhớ chú ý nhé.\""
-		],
-		"9": [
-			"\\nl< >\"Em hiểu rồi,",
-			"để em xoa bóp cho anh nhé, \\str[121]!\""
-		],
-		"10": [
-			"Ừ, còn nhiều thời gian mà nên hôm nay cứ nghỉ ngơi thư giãn thôi."
-		],
-		"11": [
-			"Em nói đúng, còn nhiều thời gian nên hôm nay cứ nghỉ ngơi thư giãn thôi."
-		],
-		"12": [
-			"\\nl< >\"Vậy thì sao anh không thử ngủ trưa luôn đi, \\str[121]…",
-			"ngủ vậy thật sự rất dễ chịu đó nha~\""
-		],
-		"13": [
-			"Cuối cùng, tôi đã ngủ trưa cùng với \\str[120] cho đến khi mặt trời lặn."
-		],
-		"14": [
-			"Tôi đã dành cả ngày chơi game với \\str[120]."
-		],
-		"15": [
-			"Tôi đã có một ngày thật thư giãn bên \\str[120]."
-		],
-		"16": [
-			"\\str[120] hào hứng xoa bóp cho tôi một lúc lâu,",
-			"và vì thoải mái quá nên tôi đã thiếp đi lúc nào không hay..."
-		],
-		"17": [
-			"\\nl< >\"\\str[121]? Anh về sớm thế!?\""
-		],
-		"18": [
-			"\\nl< >\"Mừng anh về nhà, \\str[121].\""
-		],
-		"19": [
-			"\"Hehehe, này \\str[120]—",
-			"đoán xem hôm nay anh mang gì về nè—!\""
-		],
-		"20": [
-			"\\nl< >\"Gói gì mà to thế—     \\w[90]\\^"
-		],
-		"21": [
-			"\\nl< >\"Không lẽ... là món gì ngon sao!?\""
-		],
-		"22": [
-			"Ừm... có vẻ như \\str[120] ngoài đồ ăn ra thì ",
-			"chẳng hứng thú với thứ gì khác..."
-		],
-		"23": [
-			"\\nl< >\"Mừng anh về nhà...       \\w[45]\\^"
-		],
-		"24": [
-			"\\nl< >\"\\{Ugh, ghê quá!         \\}\\w[20]",
-			"\\str[121], người anh hôi quá!\""
-		],
-		"25": [
-			"\"Ehh!?\""
-		],
-		"26": [
-			"\\nl< >\"\\str[121], anh nồng nặc mùi thúi luôn đó!   \\w[90]",
-			"Đừng có mà lại gần em...               \\w[90]",
-			"Đi tắm ngay đi!           \\w[150]\\^"
-		],
-		"27": [
-			"\"Cái gìiiii—!?\""
-		],
-		"28": [
-			"\\str[120] bỏ chạy mất.     \\w[60]",
-			"...Mình thực sự hôi đến thế sao? ",
-			"Hay là lúc đi thám hiểm dính phải thứ gì đó rồi?"
-		],
-		"29": [
-			"Thôi kệ, trước tiên phải đi tắm cái đã..."
-		]
-	},
-	"4": {
-		"0": [
-			"\\nl< >\"..............................",
-			"..............................\""
-		],
-		"1": [
-			"Tôi cứ nghĩ mọi thứ sẽ như thường lệ, ",
-			"\\str[120] sẽ chạy ra đón tôi với nụ cười chữa lành quen thuộc.",
-			"Nhưng ngay khi vừa về đến nhà, tôi đã thấy em ấy đang đứng ở lối vào ",
-			"với hai tay chống hông.",
-			"Gương mặt nhỏ nhắn, xinh xắn của em ấy hiện rõ vẻ bất mãn, ",
-			"như một vị thẩm phán đang chờ tội nhân bị đưa ra xét xử."
-		],
-		"2": [
-			"Nhìn vào dáng đứng nghiêm túc của em ấy,",
-			"rõ ràng là em ấy đã giữ nguyên tư thế này ",
-			"và đứng chờ tôi từ rất lâu rồi."
-		],
-		"3": [
-			"Lạ thật, gần đây mình có làm gì khiến \\str[120] giận à...? ",
-			"Tôi nhanh chóng lục lại trí nhớ về những hành động gần đây của mình,",
-			"nhưng chẳng tìm ra manh mối nào cả.",
-			""
-		],
-		"4": [
-			"\\nl< >\"Mừng anh trở về... \\str[121].\""
-		],
-		"5": [
-			"Nguy rồi! Ngay cả giọng nói của \\str[120] cũng lạnh như băng! \\{",
-			"Chắc chắn là em ấy đang giận thật rồi!?"
-		],
-		"6": [
-			"\\fs[21]Đầu hàng ngay lập tức",
-			"Giả vờ ngây thơ",
-			"Thử thăm dò"
-		],
-		"7": [
-			"Hàng loạt 'hiện trường phạm tội' thoáng lên trong đầu tôi chỉ trong chớp mắt.",
-			"Là vì hôm trước tôi lén uống sữa của em ấy sao?",
-			"Hay là vì tôi véo má em ấy lúc đang ngủ?",
-			"Hay là em ấy vẫn còn để bụng chuyện tôi nhìn lén trong phòng tắm!?"
-		],
-		"8": [
-			"Càng nghĩ càng thấy tình hình vô cùng nguy hiểm.",
-			"Tôi lập tức đưa ra phán đoán và chọn cách phản ứng hợp lý nhất là—"
-		],
-		"9": [
-			"\"Anh xin lỗi! Anh xin nhận tội hết!\""
-		],
-		"10": [
-			"Tôi lao tới, thực hiện một màn xin lỗi dogeza chuẩn mực trước \\str[120].",
-			"Trong tình huống này, thể hiện sự hối lỗi chân thành bằng cách",
-			"cúi rạp mình xuống là cách dễ dàng nhất để giành được sự tha thứ của em ấy..."
-		],
-		"11": [
-			"\"Dù là chuyện sữa hay mấy trò chọc ghẹo kia...",
-			"Làm ơn xử nhẹ tay thôi nhé!!\""
-		],
-		"12": [
-			"\\nl< >\"Eh!? Đ-đợi chút đã...",
-			"\\str[121]... anh đang nói cái gì vậy?\""
-		],
-		"13": [
-			"\\str[120] oai phong của tôi bị tư thế ",
-			"khoa trương ấy dọa lùi lại nửa bước.",
-			"Ngay cả vẻ giận dữ trên mặt em ấy ",
-			"cũng tan biến đi một nửa vì quá bất ngờ."
-		],
-		"14": [
-			"\"—Khoan đã, vậy không phải em giận vì mấy chuyện đó à...?\""
-		],
-		"15": [
-			"\\nl< >\"Tất nhiên là không rồi—!",
-			"Ý em là, đúng là em đang giận, nhưng không phải vì mấy cái đó!\""
-		],
-		"16": [
-			"\\nl< >\"Là vì cái này đây...!",
-			"Hôm nay em dọn phòng thì phát hiện ra ",
-			"đống này dưới gầm giường của anh!!\""
-		],
-		"16.5": [
-			"\\nl< >\"Trước đó em cũng đã để ý là ",
-			"anh lén sưu tầm mấy thứ này rồi...",
-			"Nhưng càng ngày nó càng nhiều lên!",
-			"Anh phải giải thích cho em rõ ràng đó!\""
-		],
-		"17": [
-			"\\str[120] bước sang một bên, để lộ ra một thùng carton lớn",
-			"bên trong chất đầy đủ loại đồ vật.",
-			"Do tôi mải tập trung vào em ấy,  ",
-			"nên đến tận lúc này mới nhận ra sự tồn tại của cái thùng đó."
-		],
-		"18": [
-			"\"Ah, chỉ là mấy thứ anh quay từ máy Gacha thôi mà...\""
-		],
-		"19": [
-			"\\nl< >\"Chính là cái đó đấy! Bộ sưu tập này cứ tăng lên mãi!",
-			"\\str[121], dạo này anh tiêu tiền hơi nhiều rồi đúng không?\""
-		],
-		"20": [
-			"Bị \\str[120] hỏi như vậy khiến tôi cảm thấy chột dạ.",
-			"Tôi chỉ có thể cúi gằm mặt, vẫn giữ nguyên tư thế dogeza."
-		],
-		"21": [
-			"\\nl< >\"Dù là tiền anh tự kiếm được,",
-			"thì cũng phải tiêu một cách cẩn thận chứ...!",
-			"Số tiền anh vất vả kiếm được phải sử dụng cho ",
-			"đàng hoàng biết không đó!\""
-		],
-		"22": [
-			"\"Guh...\""
-		],
-		"23": [
-			"Nghe lời trách mắng đầy quan tâm của \\str[120],",
-			"tôi chỉ có thể cúi đầu dạ vâng các kiểu, ",
-			"không dám hé miệng cãi lại dù chỉ một câu nào.",
-			" ",
-			"Trong lối vào chật hẹp ấy, dáng người nhỏ nhắn của em ấy",
-			"lúc này lại trông vô cùng cao lớn và đáng tin cậy."
-		],
-		"24": [
-			"\"Nhưng mà... lỡ dính vào gacha rồi... tay anh không dừng lại được...!\""
-		],
-		"25": [
-			"Đó là sự thật. ",
-			"Mỗi khi bắt đầu quay gacha, cảm giác những đầu ngón tay",
-			"cứ như bị ma thuật nào đó mê hoặc vậy.",
-			" ",
-			"Cái câu thần chú mang tên 'Lần quay tiếp theo chắc chắn sẽ trúng' ",
-			"luôn khiến tôi mất hoàn toàn kiểm soát.",
-			"Đến khi tỉnh táo lại thì ví tiền đã trống rỗng từ lúc nào không hay."
-		],
-		"26": [
-			"\\nl< >\"...Haizz. Em đoán trước là anh sẽ nói vậy mà...",
-			"Nếu anh không tự kiểm soát cái tay được, ",
-			"thì cứ để em giữ tiền giúp cho!\""
-		],
-		"27": [
-			"\\nl< >\"Đằng nào em cũng chẳng thể dùng tới số tiền này...",
-			"Nếu anh có thứ gì thật sự muốn mua thì cứ nói với em là được!\"",
-			" "
-		],
-		"28": [
-			"Nghe lời đề nghị đó, tôi sững người một lúc,",
-			"rồi một cảm giác ấm áp kỳ lạ dâng lên trong lòng.",
-			"Nghĩ lại thì, vì tình trạng cơ thể của em ấy nên gần như không thể ra ngoài,",
-			"do đó cũng chưa từng có khái niệm tiền tiêu vặt."
-		],
-		"29": [
-			"Có lẽ việc này không hẳn có ý nghĩa thực tế gì lớn,",
-			"nhưng cũng chẳng có lý do gì để không cho em ấy cảm thấy mình đặc biệt."
-		],
-		"30": [
-			"\"Cũng được... như vậy thật sự giúp anh rất nhiều lắm.\""
-		],
-		"31": [
-			"\\nl< >\"Hehe...",
-			"Anh tin tưởng em đến vậy, ",
-			"thì em nhất định sẽ quản lý từng đồng một cho thật cẩn thận!\""
-		],
-		"32": [
-			"\\nl< >\"À còn nữa... ",
-			"chuyện về sữa của em, ",
-			"lát nữa anh phải giải thích",
-			"cho rõ ràng đấy...\""
-		],
-		"33": [
-			"\"................................\""
-		],
-		"34": [
-			"\\{\\c[2]",
-			"Giờ bạn đã có thể đưa tiền tiêu vặt cho \\str[120]!"
-		]
-	},
-	"5": {
-		"0": [
-			"\"K-không chịu nổi nữa...   \\w[30]",
-			"Suýt thì phải mất mạng ngoài đó...\""
-		],
-		"1": [
-			"May mắn lắm mới thoát ra được vào phút chót...",
-			"Đúng như mình nghĩ, với sức mạnh hiện tại thì ",
-			"vẫn còn quá liều lĩnh để thách thức nơi đó..."
-		],
-		"2": [
-			"Mình phải tập luyện thêm, chuẩn bị kỹ càng hơn,",
-			"rồi mới nghĩ đến chuyện chinh phục nó..."
-		],
-		"3": [
-			"\\nl< >\"Mừng anh về nhà...    \\w[60]\\^"
-		],
-		"4": [
-			"\\nl< >\"\\str[121]!?"
-		],
-		"5": [
-			"\\nl< >\"\\str[121], anh có sao không vậy!?    \\w[60]",
-			"Người anh toàn vết thương kìa...!\""
-		],
-		"6": [
-			"\"Ahaha... Anh có hơi ép bản thân quá sức ấy mà,",
-			"rồi cuối cùng lại thất bại...\""
-		],
-		"7": [
-			"\\nl< >\"\\str[121], thiệt tình...",
-			"anh phải biết giữ gìn sức khỏe hơn chứ!\""
-		],
-		"8": [
-			"\\nl< >\"Anh bị thương thế này thì phải băng bó ngay mới được!\""
-		],
-		"9": [
-			"\\str[120] khéo léo xử lý vết thương, ",
-			"tôi cảm nhận sức lực dần quay trở lại."
-		],
-		"10": [
-			"\\str[120] cẩn thận băng bó cho tôi bằng đôi tay vụng về, ",
-			"tôi cảm thấy khá hơn đôi chút."
-		],
-		"11": [
-			"\\str[120] vụng về quấn băng khắp người tôi từ đầu đến chân, ",
-			"và tôi chỉ thấy dễ chịu hơn được một chút."
-		],
-		"12": [
-			"\\nl< >\"Giờ thì \\str[121], anh cứ nghỉ ngơi đi!",
-			"Để bữa tối cho em lo cho!\""
-		],
-		"13": [
-			"\"Ừ... được thôi...\""
-		],
-		"14": [
-			"Có điều, cả người tôi bị quấn như xác ướp, ",
-			"nên chẳng thể cử động nổi..."
-		],
-		"15": [
-			"\\nl< >\"Mhm, \\str[121], ngoan lắm.\""
-		],
-		"16": [
-			"Không biết có phải ảo giác không, ",
-			"mà trông \\str[120] có vẻ hào hứng hơn thường lệ..."
-		],
-		"17": [
-			"\\nl< >\"\\str[121], anh lại cố quá sức nữa rồi!\""
-		],
-		"18": [
-			"\\nl< >\"Phải cầm máu ngay mới được!\""
-		],
-		"19": [
-			"\\nl< >\"Kể từ bây giờ ",
-			"hãy để em chăm sóc cho anh nhé, \\str[121]!\""
-		],
-		"20": [
-			"Không biết có phải do mình nghĩ nhiều không, ",
-			"mà trông \\str[120] lại phấn khởi hơn thường lệ..."
-		]
-	},
-	"7": {
-		"0": [
-			"——Lối ra vào hoàn toàn im ắng.",
-			"Bình thường vào giờ này đáng lẽ \\str[120] đã lập tức ra chào tôi ",
-			"ngay khi thấy tôi về nhà sớm mà nhỉ."
-		],
-		"1": [
-			"\"Lạ thật... ",
-			"Chẳng lẽ giờ này mà em ấy vẫn còn đang ngủ à.\""
-		],
-		"2": [
-			"Tôi khẽ bước nhẹ rồi xỏ dép vào, ",
-			"định đi thẳng lên gác xép để xem em ấy thế nào,",
-			"nhưng bất chợt nghe thấy một loạt tiếng rên khe khẽ ",
-			"đầy ngượng ngùng vọng ra từ phía phòng khách."
-		],
-		"3": [
-			"\\nl< >\\}\"Ngh... Ah...♥ ",
-			"Mmm... Nnnngh...♥\""
-		],
-		"4": [
-			"\"G-giọng nói này...     \\{\\w[60]",
-			"Là \\str[120] sao!?\""
-		],
-		"5": [
-			"Tim tôi đập thình thịch. ",
-			"Bị thôi thúc bởi cảm giác muốn nhìn trộm mãnh liệt xen lẫn hồi hộp và phấn khích,",
-			"tôi lặng lẽ tiến đến cửa phòng khách như một tên trộm,",
-			"rồi từ từ hé mắt nhìn lén——"
-		]
-	},
-	"8": {
-		"1": [
-			"\"Để anh đi tắm trước đã... ",
-			"Người anh đang đẫm mồ hôi rồi.\""
-		],
-		"2": [
-			"\\nl< >\"Vậy để em đi chuẩn bị nước tắm nhé~! ",
-			"\\str[121] nghỉ ngơi một lát đi~!\""
-		],
-		"3": [
-			"Mời \\str[120]",
-			"Thôi vậy"
-		],
-		"4": [
-			"\"C-Có phải em cũng nên vào tắm cùng anh luôn không nhỉ?\""
-		],
-		"5": [
-			"\\nl< >\"...Không đời nào! ",
-			"Bây giờ người của \\str[121] đang đầy mồ hôi kìa! ",
-			"Sao lại còn rủ em tắm cùng chứ...?\""
-		],
-		"6": [
-			"\"Ehh... Nếu em đang đóng vai vợ mới cưới, ",
-			"chẳng phải nên diễn cho đúng vai sao? ",
-			"Giúp người chồng đã vất vả cả ngày rửa sạch mệt mỏi và mồ hôi ",
-			"chính là bổn phận cơ bản nhất của một người vợ mới cưới đấy, biết chưa.\""
-		],
-		"7": [
-			"\\nl< >\"V-Vợ mới cưới?! Sao anh lại nói thế chứ?! ",
-			"Câu em vừa nói chỉ là lời thoại em học được từ TV thôi mà...!\""
-		],
-		"8": [
-			"Hóa ra em ấy thậm chí còn chẳng nhận ra mình vừa nói gì...",
-			"Cũng chẳng hề để ý xem mình đang xem loại chương trình gì..."
-		],
-		"9": [
-			"\\nl< >\"D-Dù sao đi nữa! ",
-			"Em sẽ đi xả nước tắm trước đây~~! ",
-			"Kết hôn cái gì chứ~! ",
-			"Vẫn còn quá sớm cho chuyện đó mà~~!\""
-		],
-		"10": [
-			"Đỏ bừng cả mặt, \\str[120] vọt thẳng vào phòng tắm như thể đang bỏ chạy.",
-			"Nhưng mà... trông em ấy có vẻ khá vui thì phải?"
-		],
-		"11": [
-			"\\nl< >\"Hả? C-Cứ như vậy là được sao...?\""
-		],
-		"12": [
-			"Có vẻ ngượng ngùng vì cách gọi 'vợ mới cưới',",
-			"mặt của \\str[120] lập tức đỏ bừng, ",
-			"hai chiếc tai dài cũng bồn chồn vẫy qua vẫy lại.",
-			"Nhưng nhìn phản ứng của em ấy.... xem ra mình vẫn có cơ hội nhỉ?"
-		],
-		"13": [
-			"\"Phải đó~ Có thể nói đây là một dạng 'huấn luyện làm vợ' mà đúng không? ",
-			"Làm quen với bổn phận của một người vợ từ sớm cũng là luyện tập tốt cho \\str[120] đấy~ ",
-			"\\}Đùa thôi!\""
-		],
-		"14": [
-			"\\nl< >\"Ugh... H-Huấn luyện làm vợ gì chứ...! ",
-			"E-Em biết rồi mà...! Được thôi, em sẽ tắm cùng anh...! ",
-			"Cũng... cũng giống như mọi khi thôi chứ có gì đâu...\""
-		],
-		"15": [
-			"Dù đã đỏ bừng lan xuống tận cổ,",
-			"\\str[120] vẫn cố giả vờ bình tĩnh, ưỡn ngực lên như thể mình vẫn còn dư dả sự tự tin ",
-			"Nhìn em ấy thế này... ",
-			"quả thật trông hơi giống một người vợ mới cưới."
-		],
-		"16": [
-			"\\nl< >\"...Tắm cùng nhau à? Em nghĩ cũng được thôi... ",
-			"\\str[121] đã vất vả cả ngày rồi, anh xứng đáng được thưởng một chút chứ♥\""
-		],
-		"17": [
-			"\"Vậy thì... Giờ thì đến lúc tận hưởng \\str[120] trước đã nào~! ",
-			"Mwahahaha, yaaay~~\""
-		],
-		"18": [
-			"Để phối hợp với màn diễn xuất của \\str[120],",
-			"tôi bày ra vẻ mặt gian ác như một tên tay sai như ",
-			"bước ra từ truyện tranh về vùng đất hoang tàn hậu tận thế,",
-			"dang rộng hai tay với nụ cười nham hiểm rồi từ từ áp sát em ấy."
-		],
-		"19": [
-			"\\nl< >\"Eek~ Yaah~ Aah~! \\str[121] sắp ăn thịt em rồi~~!\""
-		],
-		"21": [
-			"\\nl< >\"Anh muốn đi tắm trước?\\w[60]",
-			"Hay muốn ăn tối trước?\\w[60]",
-			"Hay là anh muốn..."
-		],
-		"22": [
-			"\\nl< >\\{\"Em·trước~?\""
-		],
-		"23": [
-			"—Đây là kiểu chào đón mới gì thế này!?",
-			"Nguy hiểm quá! \\str[120] đang dễ thương đến mức đáng báo động luôn rồi~!"
-		],
-		"24": [
-			"Ăn \\str[120] trước",
-			"Đi tắm trước",
-			"Ăn tối trước"
-		],
-		"25": [
-			"\"Ăn tối trước đi!\""
-		],
-		"26": [
-			"\\nl< >\"Xin lỗi nhé~ Em vẫn chưa nấu món gì cả~\""
-		],
-		"27": [
-			"\"—Eh.\""
-		],
-		"28": [
-			"\\nl< >\"Hôm nay em xem trên TV thấy cái này thú vị quá nên muốn thử chút~\""
-		],
-		"29": [
-			"\\nl< >\"Nhưng nếu \\str[121] muốn ăn thì em ",
-			"vừa mới nảy ra ý tưởng cho một món mới rồi~!\""
-		],
-		"30": [
-			"\"—Ehhh!?\""
-		],
-		"31": [
-			"Trước khi tôi kịp hoàn hồn khỏi cú sốc, ",
-			"\\str[120] đã vui vẻ chạy vào bếp với vẻ mặt đầy hào hứng.",
-			"Nhớ lại những món ăn mà \\str[120] từng làm trước đây, ",
-			"một cảm giác lạnh sống lưng bất chợt chạy dọc người tôi."
-		],
-		"32": [
-			"\"Để chắc chắn... tốt hơn hết là mình nên đi xem thử đã...\""
-		],
-		"33": [
-			"Khi tôi dang hai tay rón rén tiến về phía em ấy,",
-			"\\str[120] chẳng hề tỏ ra sợ hãi chút nào cả.",
-			"Ngược lại, em ấy cứ cười khúc khích không ngừng, ",
-			"Em ấy nhẹ nhàng chạy quanh sảnh, khéo léo né tránh mọi nỗ lực bắt lấy của tôi."
-		],
-		"34": [
-			"Khiến \\str[120] vấp ngã",
-			"Vồ tới bắt \\str[120]"
-		],
-		"35": [
-			"\"Chết tiệt... Đừng có đắc ý quá sớm!\""
-		],
-		"36": [
-			"Tôi hét lớn, khuỵu gối rồi đạp mạnh xuống sàn,",
-			"bật người lên không trung hết sức, sau đó lao thẳng ",
-			"về phía \\str[120] như một con sói đói đang vồ lấy con mồi!"
-		],
-		"37": [
-			"\\nl< >\"Chậm~ quá~ đi~!\""
-		],
-		"38": [
-			"\\str[120] dường như đã nhìn thấu chính xác nơi tôi định lao tới.",
-			"Ngay khi tôi sắp bắt được em ấy, em ấy nhẹ nhàng lách sang một bên.",
-			"Khi tôi bay vụt qua, em ấy thậm chí còn kịp quay lại lè lưỡi trêu tôi."
-		],
-		"39": [
-			"RẦM——!!"
-		],
-		"40": [
-			"Mục tiêu đã biến mất, tôi chẳng còn cách nào dừng lại kịp nữa.",
-			"Cú vồ hoàn toàn trượt mục tiêu, khiến tôi đập mạnh xuống sàn trong một tư thế trông khá thảm hại."
-		],
-		"41": [
-			"\\nl< >\"Hahahahaha~! \\str[121] ngốc quá đi! Đồ ngốc, đồ ngốc~!\""
-		],
-		"42": [
-			"\\str[120] nhìn tôi đang nằm sõng soài trên sàn, ",
-			"cười đến mức gần như không thể ngừng lại được."
-		],
-		"43": [
-			"\\nl< >\"Ehehe~ \\str[121] không bắt được em, nên em thắng rồi đó nha~♪",
-			"Mà vì đã anh thua, tối nay anh phải nấu bữa tối nhé~!\""
-		],
-		"44": [
-			"\"Đợi đã, từ bao giờ thua lại có hình phạt thế...?\""
-		],
-		"45": [
-			"\\nl< >\"Em vừa~ nghĩ ra thôi~♪\""
-		],
-		"46": [
-			"\\str[120] ngồi xổm xuống, vui vẻ xoa xoa trán tôi đang hơi đau.",
-			"Rồi trước khi tôi kịp phản đối, ",
-			"em ấy đã bật dậy và cười khúc khích chạy về phía phòng ăn."
-		],
-		"47": [
-			"Nhìn \\str[120] đắc thắng chạy đi, ",
-			"tôi chỉ còn biết chấp nhận thất bại rồi tự đứng dậy khỏi sàn.",
-			" ",
-			" ",
-			"...Lần sau mình không thể cứ ngốc nghếch lao thẳng vào em ấy như thế được.",
-			"Phải nghĩ ra cách khác để dạy cho cái con bé đắc ý này một bài học mới được."
-		],
-		"48": [
-			"\"...Đừng tưởng cái chiêu cũ kia có thể lừa được anh lần thứ hai nhé!!\""
-		],
-		"49": [
-			"Lần này, ",
-			"thay vì lại liều lĩnh vồ thẳng vào \\str[120], tôi đột nhiên hạ thấp người,",
-			"quan sát hướng em ấy chuẩn bị né sang rồi lao sát mặt đất về phía trước."
-		],
-		"50": [
-			"\\nl< >\"H-Hả...!?\""
-		],
-		"51": [
-			"Rõ ràng là em ấy không hề lường trước được nước đi bất ngờ này của tôi.",
-			"Phản ứng chậm mất một nhịp, \\str[120] vội xoay người sang một bên để né, ",
-			"nhưng vẫn vấp phải tôi khi tôi đã lao sát đến chân em ấy,",
-			"mất thăng bằng rồi ngã nhào về phía trước."
-		],
-		"52": [
-			"Nhưng tôi đã chuẩn bị trước cho tình huống đó và lập tức dang cả hai tay ra,",
-			"đỡ lấy \\str[120] trước khi em ấy kịp ngã xuống sàn rồi kéo thẳng em ấy vào lòng.",
-			" "
-		],
-		"53": [
-			"\\nl< >\"Kyaa...! C-Chờ đã... Oaaa!?\""
-		],
-		"54": [
-			"\"Hehehe...! Bắt được em rồi nhé?\""
-		],
-		"55": [
-			"Tôi đắc ý đứng dậy, bế lên \\str[120] trong tay.",
-			"Bị giữ chặt trong vòng tay tôi, \\str[120] chỉ có thể vùng vẫy đầy bất mãn, ",
-			"hai chân liên tục đạp loạn giữa không trung, nhưng dù em ấy có giãy giụa thế nào,",
-			"lần này tôi nhất quyết sẽ không để em ấy chạy thoát."
-		],
-		"56": [
-			"\\nl< >\"K-Không công bằng gì cả! Pha đó không tính!",
-			"Làm em vấp ngã như thế... Rõ là chơi an gian! ",
-			"Không được bắt em kiểu đó!\""
-		],
-		"57": [
-			"Nhận ra mình không thể nào thoát được, ",
-			"\\str[120] phồng má, ngước lên lườm tôi đầy tức tối.",
-			"Dù đã bị tôi ôm trọn trong lòng, ",
-			"em ấy vẫn nhất quyết không cam tâm chịu thua."
-		],
-		"58": [
-			"\"Chúng ta có đặt luật là anh phải bắt em bằng cách nào đâu, đúng không nào?",
-			"Kẻ thắng được quyền quyết định~ Dù có nhìn thế nào đi nữa thì lần này anh vẫn thắng đấy nhé.\""
-		],
-		"59": [
-			"Tôi thản nhiên biện minh với vẻ mặt tỉnh bơ, ",
-			"đồng thời siết vòng tay quanh \\str[120] thêm một chút.",
-			"Nhìn em ấy rõ ràng muốn cãi lại nhưng chẳng nghĩ ra được gì để nói,",
-			"tôi không kìm được mà nở một nụ cười tinh quái."
-		],
-		"60": [
-			"\"Giờ bắt được em rồi—",
-			"đến lúc nghĩ xem nên ăn em thế nào để phạt đây~\""
-		],
-		"61": [
-			"\\nl< >\"Ă-Ăn em!?",
-			"C-Chờ đã! Chẳng phải chúng ta chỉ đang chơi đuổi bắt thôi sao!?",
-			"Từ bao giờ bị bắt lại có cả hình phạt vậy hả~!?\""
-		],
-		"62": [
-			"\"Anh vừa~ nghĩ ra thôi~♪\""
-		],
-		"63": [
-			"\\nl< >\"W-Waaaaaaaah—!\""
-		],
-		"64": [
-			"Cuối cùng nhận ra mình đang gặp nguy hiểm thật sự, ",
-			"\\str[120] hoảng hốt và càng vùng vẫy dữ dội hơn trong vòng tay tôi.",
-			" ",
-			" ",
-			"Nhưng đã quá muộn rồi. ",
-			"Hoàn toàn trở thành con mồi của tôi, em ấy chỉ có thể bất lực kêu lên,",
-			"trong khi tôi ôm chặt em ấy và bế thẳng về phía phòng ăn."
-		]
-	},
-	"9": {
-		"0": [
-			"Cảm giác ấm áp trong tay khiến tôi chợt nhận ra rằng. ",
-			"Tôi đã thực sự có được loại thuốc mà mình tìm kiếm bấy lâu nay. ",
-			"Thế nhưng, mọi thứ diễn ra như một giấc mơ khiến lòng tôi bất an."
-		],
-		"1": [
-			"Lá bài Ngôi Sao ở lối vào đã phát ra tín hiệu kết nối.",
-			"Đó là một trong những vật kỷ niệm mà cha để lại.",
-			"Dù ông đã dành cả đời để nghiên cứu phương pháp chữa trị cho \\str[120],",
-			"nhưng tại sao bây giờ nó lại dễ dàng phản ứng đến thế…?"
-		],
-		"2": [
-			"Dù suy nghĩ thế nào đi nữa, tôi vẫn không thể tìm ra đáp án.",
-			"Nghĩ ngợi thêm cũng chỉ vô ích. ",
-			"Điều quan trọng là—giờ đây tôi đã có trong tay Elixir Rubrum.",
-			"Giờ chỉ cần tìm dịp thích hợp cho \\str[120] thử xem sao."
-		],
-		"3": [
-			"Màu sắc của nó trông hệt như nước ép dâu vậy,",
-			"biết đâu còn có vị giống món sữa dâu mà em ấy thích nữa…"
-		],
-		"4": [
-			"\\nl< >\"Chào mừng trở về, \\str[121].\""
-		],
-		"5": [
-			"\\nl< >\"Bụng của em đói quá đi...\""
-		],
-		"6": [
-			"\"Được rồi, được rồi, anh sẽ chuẩn bị bữa tối ngay đây.\""
-		],
-		"7": [
-			"Tôi nhẹ nhàng xoa đầu \\str[120] và an ủi em ấy một chút. ",
-			"Được rồi, mình nên làm gì tiếp theo nhỉ?"
-		],
-		"8": [
-			"Chuẩn bị bữa tối",
-			"Đi vào toilet"
-		],
-		"9": [
-			"Ừ, cũng muộn rồi, mình nên đi chuẩn bị bữa tối thôi."
-		],
-		"10": [
-			"\"Em muốn ăn gì cho bữa tối nay?\""
-		],
-		"11": [
-			"\\nl< >\\{\"Miễn có thịt là được!\""
-		],
-		"12": [
-			"Hmm… đúng như mình nghĩ…",
-			"Có vẻ mình thật sự phải tìm cơ hội để giải thích cho \\str[120] ",
-			"hiểu tầm quan trọng của việc ăn uống cân bằng rồi."
-		],
-		"13": [
-			"Ugh, mình hơi muốn đi vệ sinh…"
-		],
-		"14": [
-			"\"Xin lỗi, đợi lát nữa, anh sẽ chuẩn bị bữa tối sau nha.\""
-		],
-		"15": [
-			"\\nl< >\"Hiểu rồi.\""
-		],
-		"19": [
-			"\\nl< >\"........\\str[121]?",
-			"Mừng anh về nhà~\""
-		],
-		"20": [
-			"\\nl< >\"Chào mừng trở về, \\str[121]! ",
-			"Hôm nay anh đã vất vả rồi!\""
-		],
-		"21": [
-			"\\nl< >\"Anh định nấu bữa tối luôn à? Em vào giúp anh nhé~!\""
-		],
-		"22": [
-			"\\nl< >\"Tối nay anh cũng cho em nấu cùng nhé, \\str[121]~?\"",
-			" "
-		],
-		"23": [
-			"Ừ, cũng đến giờ ăn tối rồi. Tiếp theo chúng ta nên làm gì đây?"
-		],
-		"24": [
-			"Dù sao thì trước tiên cứ đến phòng ăn đã."
-		]
-	},
-	"13": {
-		"0": [
-			"\\nl< >\"\\str[121], hôm nay anh về mà không bị bầm dập gì hết ",
-			"Giỏi quá~ đúng như lời hứa luôn! ",
-			"Anh xứng đáng được khen thưởng vì đã cố gắng hết mình đó!\""
-		],
-		"1": [
-			"\\nl< >\"\\str[121], hôm nay anh lại giữ đúng lời hứa rồi. ",
-			"Đây là phần thưởng của hôm nay nhé!\""
-		],
-		"2": [
-			"\\nl< >\"\\str[121], dạo này anh làm việc chăm chỉ quá. ",
-			"Đây là phần thưởng của hôm nay nhé—\""
-		],
-		"3": [
-			"\\nl< >\"Sắp tròn một tháng rồi đó. Anh đã làm rất rốt,",
-			"\\str[121]. Nè, phần thưởng hôm nay đây—\""
-		],
-		"4": [
-			"\\nl< >\"\\str[121]! Tuyệt quá, đã một tháng trôi qua rồi nè. ",
-			"Anh thật tuyệt vời, \\str[121]!\""
-		],
-		"5": [
-			"\\nl< >\"Dù sao đi nữa~ đây là phần thưởng cuối cùng đó nha!\""
-		],
-		"6": [
-			"\\nl< >\"Hehe~ vẽ xong rồi nè!",
-			"Đây là bằng chứng cho thấy hôm nay \\str[121] ngoan lắm nhé! ",
-			"Cấm rửa nha, ít nhất cũng phải giữ tới mai đó!\""
-		],
-		"7": [
-			"Tôi nhìn xuống bàn tay phải của mình, nơi \\str[120] đã dùng bút ",
-			"vẽ lên đó một bức hình vẽ nhỏ nhắn đáng yêu vô cùng."
-		],
-		"8": [
-			"Thật là một phần thưởng tuyệt vời… nhưng dù sao thì…"
-		],
-		"9": [
-			"\\nl< >\"Eh? ",
-			"‘Nếu cứ tiếp tục sưu tầm thì sẽ có phần thưởng đặc biệt à?’",
-			"…\\str[121], anh muốn được khen thêm nữa hả?\""
-		],
-		"10": [
-			"\\nl< >\"Hmm…, nếu anh tiếp tục thế này thêm một tháng nữa,",
-			"em sẽ thưởng cho anh một phần quà đặc biệt hơn nữa nhé…\""
-		],
-		"11": [
-			"\\nl< >\"Nhưng… xấu hổ lắm, ",
-			"nên giờ em chưa thể nói cho anh biết được đâu…\""
-		],
-		"12": [
-			"Tôi chỉ nói đùa một chút thôi, thế mà \\str[120] lại có vẻ ",
-			"đang thật sự suy nghĩ nghiêm túc về phần thưởng đặc biệt. ",
-			"Nhìn em ấy như thế, tự nhiên mình lại thấy động lực hẳn lên!"
-		],
-		"13": [
-			"\\nl< >\"Phần thưởng đặc biệt ấy… vẫn là bí mật nhé~. ",
-			"Giờ em không thể nói cho anh biết được, \\str[121]…!\""
-		],
-		"14": [
-			"\\nl< >\"Của anh đây, \\str[121]! ",
-			"Đúng như đã hứa, đây là phần thưởng đặc biệt của anh nè!\""
-		],
-		"15": [
-			"\\nl< >\"Hehe… đó là tấm phiếu ‘Làm bất cứ điều gì’ mà em đã làm ra.\""
-		],
-		"16": [
-			"\\nl< >\"\\str[121], Anh lúc nào cũng nghĩ cho em, nhưng...",
-			"Em cũng muốn anh có thể gác lại gánh nặng đó, thả lỏng một chút…\""
-		],
-		"17": [
-			"\\nl< >\"Thế nên, hãy xem đây như là phần thưởng để anh được ",
-			"thoải mái tận hưởng cùng em nhé!",
-			"Bất cứ điều gì anh muốn cũng được—miễn là giúp anh thư giãn thật tốt!\""
-		],
-		"18": [
-			"\\nl< >\"Eh!?     \\w[30]",
-			"‘Cả… những chuyện hơi nhạy cảm cũng được… sao?’",
-			"Um, um…\""
-		],
-		"19": [
-			"\\nl< >\"Không sao đâu… nếu đó thật sự là điều anh muốn,",
-			"Thì em sẽ không từ chối...\""
-		],
-		"20": [
-			"\\nl< >\"Dù sao thì, \\str[121], ",
-			"anh lúc nào cũng chọc ghẹo em mà…\""
-		],
-		"21": [
-			"\\>Nhận được \\ii[199] từ \\str[120]!                   \\w[60]",
-			"\\>Giờ bạn có thể làm nũng và đưa ra một yêu cầu với \\str[120]!     \\w[60]"
-		]
-	},
-	"14": {
-		"0": [
-			"\\nl< >\"Oh? \\str[121], anh đang cầm cái gì thế?\""
-		],
-		"1": [
-			"\"Ah… hôm nay anh vừa nhận được bộ đồ này từ một hiệp sĩ,",
-			"anh ấy nói đó là phần thưởng của trò chơi—\"          \\w[30]\\^"
-		],
-		"2": [
-			"\\nl< >\"Hiệp sĩ từ 'Shadow Soul'!? ",
-			"Nhanh lên, cho em xem với—\""
-		],
-		"3": [
-			"\\str[120] lao đến trước mặt tôi với tốc độ tia chớp ",
-			"và giật lấy bộ đồ—",
-			"Huh… có vẻ như em ấy thật sự thích món quà này."
-		],
-		"4": [
-			"\\nl< >\"Ooooh—! Thậm chí còn có chữ ký của hiệp sĩ trên đó nữa nè!\""
-		],
-		"5": [
-			"\\nl< >\"Em sẽ mặc thử nó ngay bây giờ—\""
-		],
-		"6": [
-			"\\{\"Ah, khoan đã—!? ",
-			"Chúng ta vẫn còn ở lối vào!\""
-		],
-		"7": [
-			"Tôi hoảng hốt quay đi, vội vàng đóng sầm cửa lại. ",
-			"Làn da của \\str[120] không chịu được khi tiếp xúc với ánh nắng quá lâu. ",
-			"Chẳng lẽ em ấy phấn khích đến mức quên cả điểm yếu của mình rồi à!?"
-		],
-		"8": [
-			"\\nl< >\"Đã thay đồ xong—!\""
-		],
-		"9": [
-			"\"Heh… nó thực sự vừa vặn này.\""
-		],
-		"10": [
-			"Hiệp sĩ đó lúc nào cũng bọc mình trong bộ giáp nặng nề, ",
-			"khiến tôi nghĩ anh ta hẳn là người cao lớn. ",
-			"Tôi lo \\str[120] sẽ không thể mặc vừa, ",
-			"nhưng thật ngạc nhiên nó lại vừa vặn đến hoàn hảo…"
-		],
-		"11": [
-			"\\nl< >\"Ehehe… từ giờ em sẽ lấy bộ này làm đồ ngủ nhé~\""
-		],
-		"12": [
-			"\"Nhăn hết rồi kìa… ",
-			"chẳng phải đây là đồ sưu tầm sao…\""
-		],
-		"13": [
-			"\"Với lại cũng sắp đến giờ ăn rồi đấy. ",
-			"Mau thay đồ ra trước đi.\""
-		],
-		"14": [
-			"\\nl< >\"Biết rồi~\""
-		]
-	},
-	"15": {
-		"0": [
-			"\"...Anh về rồi đây.\""
-		],
-		"1": [
-			"Tôi chào một cách yếu ớt và ngay khi bước vào trong,",
-			"cái nóng rát khắp cơ thể liền tan biến đi. ",
-			"Cái thời tiết chết tiệt... sao có thể nóng đến mức này chứ...",
-			" "
-		],
-		"2": [
-			"\"—Hm? Lạ nhỉ.\""
-		],
-		"3": [
-			"Tôi nhận ra \\str[120] không ra chào đón như mọi khi nhỉ. ",
-			"Chẳng lẽ em ấy vẫn còn ngủ sao?"
-		],
-		"4": [
-			"\\nl< >\"\\str[121], mừng anh về nhà...\""
-		],
-		"5": [
-			"Chỉ mặc mỗi chiếc áo thun, ",
-			"\\str[120] lững thững bước ra chào tôi,",
-			"rõ ràng cái nóng cũng đã làm em ấy kiệt sức..."
-		],
-		"6": [
-			"\\nl< >\\{\"Nóng quá...!\"",
-			"\\w[40]\\^"
-		],
-		"7": [
-			"\\nl< >\"\\str[121], người anh nóng hầm hập luôn kìa...!\""
-		],
-		"8": [
-			"Nhìn xuống cơ thể mình vẫn còn bốc hơi,",
-			"trong thoáng chốc tôi còn tưởng mình sẽ phát nổ..."
-		],
-		"9": [
-			"\\nl< >\"\\str[121], mừng anh về nhà...    \\w[60]",
-			"Bên ngoài chắc nóng lắm nhỉ?\""
-		],
-		"10": [
-			"\"Ừ, cảm giác như bị nướng trong lò vậy...   \\w[60]",
-			"Cái thời tiết quái quỷ gì thế này...\""
-		],
-		"11": [
-			"\"Nhưng giờ thì ổn rồi!!    \\w[40]",
-			"Ta-da! Anh mua cái quạt về rồi đây!\""
-		],
-		"12": [
-			"\\nl< >\"Tuyệt quá! Mau, mau lên!   \\w[60]",
-			"Lắp nó ngay đi nào!\""
-		],
-		"13": [
-			"\\nl< >\"Em chuẩn bị sẵn cả quạt với kem que rồi, lại đây nào!\""
-		],
-		"14": [
-			"\"Ohhh—!\""
-		],
-		"15": [
-			"Trở về nhà mát mẻ với kem que để ăn,",
-			"cảm giác này cũng chẳng tệ chút nào..."
-		],
-		"16": [
-			"Đợi một lúc lâu mà \\str[120] vẫn chưa ra.",
-			"Lạ thật... em ấy vẫn còn đang ngủ sao?"
-		],
-		"17": [
-			"Mình nên làm gì đây..."
-		],
-		"18": [
-			"Lén xem thử",
-			"Gọi \\str[120]"
-		],
-		"19": [
-			"Được rồi! Mình sẽ lặng lẽ đi đến phòng em ấy,",
-			"thật tiếc nếu lỡ đánh thức em ấy khi đang ngủ trưa."
-		],
-		"20": [
-			"\\{\"Anh về rồi đâyー!\""
-		],
-		"21": [
-			"Tôi cất tiếng gọi và",
-			"chẳng bao lâu sau đã nghe thấy ",
-			"tiếng bước chân vội vã chạy xuống cầu thang."
-		],
-		"22": [
-			"...Wow, nhanh thế sao?"
-		],
-		"23": [
-			"\\nl< >\"\\str[121]!?",
-			"Anh về sớm thật đó—\""
-		],
-		"24": [
-			"Có lẽ vì vội vã,",
-			"khuôn mặt \\str[120] đã đỏ ửng, ",
-			"hơi thở thì gấp gáp bất thường."
-		],
-		"25": [
-			"\"………Huh?    \\w[45]",
-			"\\str[120], chẳng lẽ em—\""
-		],
-		"26": [
-			"\\nl< >\"Eek!?\""
-		],
-		"27": [
-			"\"Em vừa lén ăn snack đúng không!?",
-			"Nhìn kìa, khóe miệng còn dính vụn bánh nè!\""
-		],
-		"28": [
-			"\\nl< >\"Eh... à... \\w[45] umm... đúng vậy,    \\w[45]",
-			"ehehe... em chỉ ăn một chút thôi mà...\"                 \\w[45]"
-		],
-		"29": [
-			"\\str[120] lúng túng tìm cớ, ",
-			"khiến cho em ấy trông càng đáng nghi hơn..."
-		],
-		"30": [
-			"\\nl< >\"Thôi được rồi, em có chừa phần cho anh nữa mà,",
-			"Ăn cùng em nhé...!\""
-		],
-		"31": [
-			"Không để tôi kịp tra hỏi thêm, ",
-			"\\str[120] nhanh chóng lẩn đi."
-		],
-		"32": [
-			"Quay lại trước cửa, trong đầu tôi cứ ",
-			"mãi hình dung lại dáng vẻ hớ hênh của \\str[120] khi nãy.     \\w[60]",
-			"...Thì cũng phải thôi, hè mà."
-		],
-		"33": [
-			"\"E hèm, e hèm...         \\w[60]\\{",
-			"Anh về rồi đâyー!\""
-		],
-		"34": [
-			"Tôi giả vờ như chẳng thấy gì ",
-			"rồi cất tiếng gọi với \\str[120] trong nhà."
-		],
-		"35": [
-			"\\nl< >\"\\str[121]... Mừng anh trở về...",
-			"Hôm nay lại nóng thật đấy nhỉ...?\""
-		],
-		"36": [
-			"\\nl< >\"...Hmm? Anh đang cầm gì thế...?",
-			"\\str[121] mua thứ gì đó mang về à?\""
-		],
-		"37": [
-			"\"Phải đó... từ chỗ của tên Hiệp Sĩ kia... ủa mà là nam hay nữ nhỉ...?,",
-			"Thôi kệ vậy, dù sao thì anh cũng mua được vài món đồ hay ho",
-			"để vui chơi mùa hè từ vị Hiệp sĩ đó này.",
-			"Nhưng mà nghe nè, hóa ra Hiệp sĩ đó lại là—  \\w[200]\\^"
-		],
-		"38": [
-			"\\nl< >\"Đây chẳng phải là quà tặng kèm của 'Shadows Soul' sao—!?\""
-		],
-		"39": [
-			"\\nl< >\"Bộ đồ bơi này...! ",
-			"Quả nhiên đúng là bộ từ phần quà của buổi hẹn hò ở bãi biển nè!",
-			"Còn cả chiếc hồ bơi lưu niệm này nữa...! ",
-			"Không ngờ \\str[121] cũng mua được cả thứ này luôn đấy!?\""
-		],
-		"40": [
-			"\"Thì ra trò chơi đó còn có cốt truyện như vậy...",
-			"À, nhắc mới nhớ, anh đã cởi đồ của vị Hiệp sĩ kia và—",
-			"\\w[120]\\^"
-		],
-		"41": [
-			"\\nl< >\\{\"Chuyện đó không quan trọng lúc này đâu~!",
-			"Nhanh lên, nhanh lên~! Em muốn thử ngay bây giờ~!\""
-		],
-		"42": [
-			"Thôi thì... đành kệ vậy. ",
-			"Dù sao thì thân phận thật sự của Hiệp sĩ cũng ",
-			"chẳng quan trọng mấy so với \\str[120] của mình cả.",
-			"Chỉ cần em ấy vui vẻ tận hưởng là được rồi—"
-		]
-	}
+  "2": {
+    "0": [
+      "\"Đến lúc phải đi rồi...\""
+    ],
+    "1": [
+      "\"Được rồi, anh đi đây.\""
+    ],
+    "2": [
+      "\"Ổn cả rồi, xuất phát thôi!\""
+    ],
+    "3": [
+      "\\nl< >\"Đi đường cẩn thận nhé, \\str[121]!\""
+    ],
+    "4": [
+      "\\nl< >\"Thời tiết hôm nay trông có vẻ không tốt,",
+      "nên nhớ cẩn thận đó...\""
+    ],
+    "5": [
+      "\\nl< >\"Nếu không chịu nổi nữa, ",
+      "thì phải quay về ngay nhé!\""
+    ],
+    "6": [
+      "Thấy \\str[120] buổi sáng tràn đầy năng lượng,",
+      "một hình ảnh hiếm có khiến tôi bất giác dâng trào cảm xúc."
+    ],
+    "7": [
+      "Kìm nén mong muốn được ôm chặt lấy \\str[120], ",
+      "tôi chỉ mỉm cười đáp lại em ấy."
+    ],
+    "8": [
+      "\\{\"Anh sẽ về sớm thôi!\""
+    ],
+    "9": [
+      "\"Ừ... nhớ ngoan ngoãn trông nhà nhé?\""
+    ],
+    "10": [
+      "Tôi vẫy tay chào \\str[120] khi rời khỏi nhà,",
+      "tự nhắc bản thân hôm nay phải cố gắng vì em ấy!"
+    ],
+    "11": [
+      "\\nl< >\"Xin lỗi nhé, \\str[121]...    \\w[60]",
+      "Em lại phải để anh đến nơi nguy hiểm đó nữa rồi—\""
+    ],
+    "12": [
+      "\"Lại thế nữa! Đừng lo, không sao đâu mà.\""
+    ],
+    "13": [
+      "\\nl< >\"Nhưng mà—\""
+    ],
+    "14": [
+      "\"Anh đã khám phá nơi đó nhiều lần rồi,",
+      "mà suốt bao năm qua mê cung đó vẫn luôn ổn định, ",
+      "nên là không sao đâu.\""
+    ],
+    "15": [
+      "\"Ừ... nhớ ngoan ngoãn trông nhà nhé?\""
+    ],
+    "16": [
+      "\\nl< >\"Được rồi... nhưng anh nhớ cẩn thận đấy...\""
+    ],
+    "17": [
+      "Ừ. \\str[120]... em ấy mắc phải một căn bệnh kỳ lạ."
+    ],
+    "18": [
+      "Em ấy không thể ra ngoài, cũng như không được tiếp xúc với ánh nắng. ",
+      "Và nếu không uống đều đặn loại thuốc giả kim đặc chế, ",
+      "tình trạng của em sẽ trở nên tệ hơn..."
+    ],
+    "19": [
+      "Nguyên liệu để điều chế loại thuốc này ",
+      "không thể mua được ở ngoài chợ. ",
+      "Nơi duy nhất còn có thể tìm được chúng chính là chỗ đó—"
+    ],
+    "20": [
+      "Vậy nên, là người thân của em ấy, dù phải đi bao nhiêu lần đi nữa, ",
+      "tôi nhất định phải bước vào nơi đó để tìm ra cách ",
+      "chữa khỏi hoàn toàn cho \\str[120]."
+    ],
+    "21": [
+      "\\nl< >\"Ưm... \\str[121].",
+      "Vết thương của anh... thật sự ổn rồi chứ?\""
+    ],
+    "22": [
+      "\\nl< >\"Hôm qua anh về nhà trong bộ dạng bị thương nặng như thế,",
+      "rồi sau đó anh... anh ngất lịm đi luôn",
+      "và ngủ một mạch tới tận sáng...\""
+    ],
+    "23": [
+      "\"Anh ổn thật mà.",
+      "Ngủ một giấc ngon xong thấy người nhẹ nhõm hẳn rồi.\""
+    ],
+    "24": [
+      "Nói vậy thôi chứ chuyến thám hiểm hôm qua vẫn để lại cảm giác đau âm ỉ,",
+      "và tôi vô thức đưa tay lên xoa bờ vai đang cứng đờ."
+    ],
+    "25": [
+      "\\nl< >\"Á... Quả nhiên là vẫn còn đau đúng không!",
+      "Anh lúc nào cũng vậy cả, \\str[121]—đang đau mà cứ",
+      "tỏ ra như mình ổn lắm ấy...\""
+    ],
+    "26": [
+      "\"Ch-Chỉ là hơi mỏi cơ chút thôi mà.",
+      "Vận động một lát là hết ngay ấy. Thật đấy, anh không sao đâu.\""
+    ],
+    "27": [
+      "\\nl< >\"...V-Vậy thì hứa với em đi, được không?",
+      "Nếu ra ngoài đó mà anh bắt đầu thấy kiệt sức,",
+      "hãy quay về nhà sớm ngay nhé!\""
+    ],
+    "28": [
+      "\\nl< >\"Anh không thu thập được nguyên liệu nào em cũng chẳng quan tâm đâu...",
+      "Với em, việc anh bình an trở về, \\str[121],",
+      "mới là điều quan trọng hơn tất thảy.\""
+    ],
+    "29": [
+      "\"Ừ, anh hứa.",
+      "Hễ thấy tình hình có vẻ căng là anh quay về ngay.\""
+    ],
+    "30": [
+      "\\nl< >\"Ưm! Và khi anh về...",
+      "Y tá \\str[120] sẽ lại 'điều trị' cho anh thật chu đáo nhé...♪\""
+    ],
+    "31": [
+      "...Mà nghiêm túc đấy, rốt cuộc cái 'điều trị hư hỏng'",
+      "mà em ấy nói là gì thế...? Mang theo tâm trạng lẫn lộn cùng chút",
+      "hồi hộp kỳ lạ, tôi vẫy tay chào \\str[120] rồi bước ra ngoài."
+    ]
+  },
+  "3": {
+    "0": [
+      "\"Anh về rồi đây.\""
+    ],
+    "1": [
+      "\\nl< >\"\\str[121]? Hôm nay anh về sớm vậy.\""
+    ],
+    "2": [
+      "\"Ừ, hôm nay anh thấy hơi mệt,",
+      "nên không cố gắng đi thám hiểm nữa...\""
+    ],
+    "3": [
+      "\\nl< >\"Cái đó gọi là... bệnh tháng Năm đúng không?\""
+    ],
+    "4": [
+      "Tháng Năm...? Nhưng bây giờ đang giữa mùa hè mà."
+    ],
+    "5": [
+      "\\nl< >\"Em cũng hay thấy như vậy...",
+      "tưởng vẫn còn trưa, nhưng khi tỉnh dậy thì ",
+      "\\str[121] đã nấu xong bữa tối rồi...\""
+    ],
+    "6": [
+      "...Chẳng phải đó chỉ là ngủ nướng thôi sao?"
+    ],
+    "7": [
+      "\\nl< >\"Đôi khi thoải mái một chút cũng tốt mà, \\str[121]. ",
+      "Chơi với em đi!\""
+    ],
+    "8": [
+      "\\nl< >\"Nghỉ ngơi đúng cách cũng quan trọng lắm, ",
+      "nên lần sau nhớ chú ý nhé.\""
+    ],
+    "9": [
+      "\\nl< >\"Em hiểu rồi,",
+      "để em xoa bóp cho anh nhé, \\str[121]!\""
+    ],
+    "10": [
+      "Ừ, còn nhiều thời gian mà nên hôm nay cứ nghỉ ngơi thư giãn thôi."
+    ],
+    "11": [
+      "Em nói đúng, còn nhiều thời gian nên hôm nay cứ nghỉ ngơi thư giãn thôi."
+    ],
+    "12": [
+      "\\nl< >\"Vậy thì sao anh không thử ngủ trưa luôn đi, \\str[121]…",
+      "ngủ vậy thật sự rất dễ chịu đó nha~\""
+    ],
+    "13": [
+      "Cuối cùng, tôi đã ngủ trưa cùng với \\str[120] cho đến khi mặt trời lặn."
+    ],
+    "14": [
+      "Tôi đã dành cả ngày chơi game với \\str[120]."
+    ],
+    "15": [
+      "Tôi đã có một ngày thật thư giãn bên \\str[120]."
+    ],
+    "16": [
+      "\\str[120] hào hứng xoa bóp cho tôi một lúc lâu,",
+      "và vì thoải mái quá nên tôi đã thiếp đi lúc nào không hay..."
+    ],
+    "17": [
+      "\\nl< >\"\\str[121]? Anh về sớm thế!?\""
+    ],
+    "18": [
+      "\\nl< >\"Mừng anh về nhà, \\str[121].\""
+    ],
+    "19": [
+      "\"Hehehe, này \\str[120]—",
+      "đoán xem hôm nay anh mang gì về nè—!\""
+    ],
+    "20": [
+      "\\nl< >\"Gói gì mà to thế—     \\w[90]\\^"
+    ],
+    "21": [
+      "\\nl< >\"Không lẽ... là món gì ngon sao!?\""
+    ],
+    "22": [
+      "Ừm... có vẻ như \\str[120] ngoài đồ ăn ra thì ",
+      "chẳng hứng thú với thứ gì khác..."
+    ],
+    "23": [
+      "\\nl< >\"Mừng anh về nhà...       \\w[45]\\^"
+    ],
+    "24": [
+      "\\nl< >\"\\{Ugh, ghê quá!         \\}\\w[20]",
+      "\\str[121], người anh hôi quá!\""
+    ],
+    "25": [
+      "\"Ehh!?\""
+    ],
+    "26": [
+      "\\nl< >\"\\str[121], anh nồng nặc mùi thúi luôn đó!   \\w[90]",
+      "Đừng có mà lại gần em...               \\w[90]",
+      "Đi tắm ngay đi!           \\w[150]\\^"
+    ],
+    "27": [
+      "\"Cái gìiiii—!?\""
+    ],
+    "28": [
+      "\\str[120] bỏ chạy mất.     \\w[60]",
+      "...Mình thực sự hôi đến thế sao? ",
+      "Hay là lúc đi thám hiểm dính phải thứ gì đó rồi?"
+    ],
+    "29": [
+      "Thôi kệ, trước tiên phải đi tắm cái đã..."
+    ]
+  },
+  "4": {
+    "0": [
+      "\\nl< >\"..............................",
+      "..............................\""
+    ],
+    "1": [
+      "Tôi cứ nghĩ mọi thứ sẽ như thường lệ, ",
+      "\\str[120] sẽ chạy ra đón tôi với nụ cười chữa lành quen thuộc.",
+      "Nhưng ngay khi vừa về đến nhà, tôi đã thấy em ấy đang đứng ở lối vào ",
+      "với hai tay chống hông.",
+      "Gương mặt nhỏ nhắn, xinh xắn của em ấy hiện rõ vẻ bất mãn, ",
+      "như một vị thẩm phán đang chờ tội nhân bị đưa ra xét xử."
+    ],
+    "2": [
+      "Nhìn vào dáng đứng nghiêm túc của em ấy,",
+      "rõ ràng là em ấy đã giữ nguyên tư thế này ",
+      "và đứng chờ tôi từ rất lâu rồi."
+    ],
+    "3": [
+      "Lạ thật, gần đây mình có làm gì khiến \\str[120] giận à...? ",
+      "Tôi nhanh chóng lục lại trí nhớ về những hành động gần đây của mình,",
+      "nhưng chẳng tìm ra manh mối nào cả.",
+      ""
+    ],
+    "4": [
+      "\\nl< >\"Mừng anh trở về... \\str[121].\""
+    ],
+    "5": [
+      "Nguy rồi! Ngay cả giọng nói của \\str[120] cũng lạnh như băng! \\{",
+      "Chắc chắn là em ấy đang giận thật rồi!?"
+    ],
+    "6": [
+      "\\fs[21]Đầu hàng ngay lập tức",
+      "Giả vờ ngây thơ",
+      "Thử thăm dò"
+    ],
+    "7": [
+      "Hàng loạt 'hiện trường phạm tội' thoáng lên trong đầu tôi chỉ trong chớp mắt.",
+      "Là vì hôm trước tôi lén uống sữa của em ấy sao?",
+      "Hay là vì tôi véo má em ấy lúc đang ngủ?",
+      "Hay là em ấy vẫn còn để bụng chuyện tôi nhìn lén trong phòng tắm!?"
+    ],
+    "8": [
+      "Càng nghĩ càng thấy tình hình vô cùng nguy hiểm.",
+      "Tôi lập tức đưa ra phán đoán và chọn cách phản ứng hợp lý nhất là—"
+    ],
+    "9": [
+      "\"Anh xin lỗi! Anh xin nhận tội hết!\""
+    ],
+    "10": [
+      "Tôi lao tới, thực hiện một màn xin lỗi dogeza chuẩn mực trước \\str[120].",
+      "Trong tình huống này, thể hiện sự hối lỗi chân thành bằng cách",
+      "cúi rạp mình xuống là cách dễ dàng nhất để giành được sự tha thứ của em ấy..."
+    ],
+    "11": [
+      "\"Dù là chuyện sữa hay mấy trò chọc ghẹo kia...",
+      "Làm ơn xử nhẹ tay thôi nhé!!\""
+    ],
+    "12": [
+      "\\nl< >\"Eh!? Đ-đợi chút đã...",
+      "\\str[121]... anh đang nói cái gì vậy?\""
+    ],
+    "13": [
+      "\\str[120] oai phong của tôi bị tư thế ",
+      "khoa trương ấy dọa lùi lại nửa bước.",
+      "Ngay cả vẻ giận dữ trên mặt em ấy ",
+      "cũng tan biến đi một nửa vì quá bất ngờ."
+    ],
+    "14": [
+      "\"—Khoan đã, vậy không phải em giận vì mấy chuyện đó à...?\""
+    ],
+    "15": [
+      "\\nl< >\"Tất nhiên là không rồi—!",
+      "Ý em là, đúng là em đang giận, nhưng không phải vì mấy cái đó!\""
+    ],
+    "16": [
+      "\\nl< >\"Là vì cái này đây...!",
+      "Hôm nay em dọn phòng thì phát hiện ra ",
+      "đống này dưới gầm giường của anh!!\""
+    ],
+    "16.5": [
+      "\\nl< >\"Trước đó em cũng đã để ý là ",
+      "anh lén sưu tầm mấy thứ này rồi...",
+      "Nhưng càng ngày nó càng nhiều lên!",
+      "Anh phải giải thích cho em rõ ràng đó!\""
+    ],
+    "17": [
+      "\\str[120] bước sang một bên, để lộ ra một thùng carton lớn",
+      "bên trong chất đầy đủ loại đồ vật.",
+      "Do tôi mải tập trung vào em ấy,  ",
+      "nên đến tận lúc này mới nhận ra sự tồn tại của cái thùng đó."
+    ],
+    "18": [
+      "\"Ah, chỉ là mấy thứ anh quay từ máy Gacha thôi mà...\""
+    ],
+    "19": [
+      "\\nl< >\"Chính là cái đó đấy! Bộ sưu tập này cứ tăng lên mãi!",
+      "\\str[121], dạo này anh tiêu tiền hơi nhiều rồi đúng không?\""
+    ],
+    "20": [
+      "Bị \\str[120] hỏi như vậy khiến tôi cảm thấy chột dạ.",
+      "Tôi chỉ có thể cúi gằm mặt, vẫn giữ nguyên tư thế dogeza."
+    ],
+    "21": [
+      "\\nl< >\"Dù là tiền anh tự kiếm được,",
+      "thì cũng phải tiêu một cách cẩn thận chứ...!",
+      "Số tiền anh vất vả kiếm được phải sử dụng cho ",
+      "đàng hoàng biết không đó!\""
+    ],
+    "22": [
+      "\"Guh...\""
+    ],
+    "23": [
+      "Nghe lời trách mắng đầy quan tâm của \\str[120],",
+      "tôi chỉ có thể cúi đầu dạ vâng các kiểu, ",
+      "không dám hé miệng cãi lại dù chỉ một câu nào.",
+      " ",
+      "Trong lối vào chật hẹp ấy, dáng người nhỏ nhắn của em ấy",
+      "lúc này lại trông vô cùng cao lớn và đáng tin cậy."
+    ],
+    "24": [
+      "\"Nhưng mà... lỡ dính vào gacha rồi... tay anh không dừng lại được...!\""
+    ],
+    "25": [
+      "Đó là sự thật. ",
+      "Mỗi khi bắt đầu quay gacha, cảm giác những đầu ngón tay",
+      "cứ như bị ma thuật nào đó mê hoặc vậy.",
+      " ",
+      "Cái câu thần chú mang tên 'Lần quay tiếp theo chắc chắn sẽ trúng' ",
+      "luôn khiến tôi mất hoàn toàn kiểm soát.",
+      "Đến khi tỉnh táo lại thì ví tiền đã trống rỗng từ lúc nào không hay."
+    ],
+    "26": [
+      "\\nl< >\"...Haizz. Em đoán trước là anh sẽ nói vậy mà...",
+      "Nếu anh không tự kiểm soát cái tay được, ",
+      "thì cứ để em giữ tiền giúp cho!\""
+    ],
+    "27": [
+      "\\nl< >\"Đằng nào em cũng chẳng thể dùng tới số tiền này...",
+      "Nếu anh có thứ gì thật sự muốn mua thì cứ nói với em là được!\"",
+      " "
+    ],
+    "28": [
+      "Nghe lời đề nghị đó, tôi sững người một lúc,",
+      "rồi một cảm giác ấm áp kỳ lạ dâng lên trong lòng.",
+      "Nghĩ lại thì, vì tình trạng cơ thể của em ấy nên gần như không thể ra ngoài,",
+      "do đó cũng chưa từng có khái niệm tiền tiêu vặt."
+    ],
+    "29": [
+      "Có lẽ việc này không hẳn có ý nghĩa thực tế gì lớn,",
+      "nhưng cũng chẳng có lý do gì để không cho em ấy cảm thấy mình đặc biệt."
+    ],
+    "30": [
+      "\"Cũng được... như vậy thật sự giúp anh rất nhiều lắm.\""
+    ],
+    "31": [
+      "\\nl< >\"Hehe...",
+      "Anh tin tưởng em đến vậy, ",
+      "thì em nhất định sẽ quản lý từng đồng một cho thật cẩn thận!\""
+    ],
+    "32": [
+      "\\nl< >\"À còn nữa... ",
+      "chuyện về sữa của em, ",
+      "lát nữa anh phải giải thích",
+      "cho rõ ràng đấy...\""
+    ],
+    "33": [
+      "\"................................\""
+    ],
+    "34": [
+      "\\{\\c[2]",
+      "Giờ bạn đã có thể đưa tiền tiêu vặt cho \\str[120]!"
+    ]
+  },
+  "5": {
+    "0": [
+      "\"K-không chịu nổi nữa...   \\w[30]",
+      "Suýt thì phải mất mạng ngoài đó...\""
+    ],
+    "1": [
+      "May mắn lắm mới thoát ra được vào phút chót...",
+      "Đúng như mình nghĩ, với sức mạnh hiện tại thì ",
+      "vẫn còn quá liều lĩnh để thách thức nơi đó..."
+    ],
+    "2": [
+      "Mình phải tập luyện thêm, chuẩn bị kỹ càng hơn,",
+      "rồi mới nghĩ đến chuyện chinh phục nó..."
+    ],
+    "3": [
+      "\\nl< >\"Mừng anh về nhà...    \\w[60]\\^"
+    ],
+    "4": [
+      "\\nl< >\"\\str[121]!?"
+    ],
+    "5": [
+      "\\nl< >\"\\str[121], anh có sao không vậy!?    \\w[60]",
+      "Người anh toàn vết thương kìa...!\""
+    ],
+    "6": [
+      "\"Ahaha... Anh có hơi ép bản thân quá sức ấy mà,",
+      "rồi cuối cùng lại thất bại...\""
+    ],
+    "7": [
+      "\\nl< >\"\\str[121], thiệt tình...",
+      "anh phải biết giữ gìn sức khỏe hơn chứ!\""
+    ],
+    "8": [
+      "\\nl< >\"Anh bị thương thế này thì phải băng bó ngay mới được!\""
+    ],
+    "9": [
+      "\\str[120] khéo léo xử lý vết thương, ",
+      "tôi cảm nhận sức lực dần quay trở lại."
+    ],
+    "10": [
+      "\\str[120] cẩn thận băng bó cho tôi bằng đôi tay vụng về, ",
+      "tôi cảm thấy khá hơn đôi chút."
+    ],
+    "11": [
+      "\\str[120] vụng về quấn băng khắp người tôi từ đầu đến chân, ",
+      "và tôi chỉ thấy dễ chịu hơn được một chút."
+    ],
+    "12": [
+      "\\nl< >\"Giờ thì \\str[121], anh cứ nghỉ ngơi đi!",
+      "Để bữa tối cho em lo cho!\""
+    ],
+    "13": [
+      "\"Ừ... được thôi...\""
+    ],
+    "14": [
+      "Có điều, cả người tôi bị quấn như xác ướp, ",
+      "nên chẳng thể cử động nổi..."
+    ],
+    "15": [
+      "\\nl< >\"Mhm, \\str[121], ngoan lắm.\""
+    ],
+    "16": [
+      "Không biết có phải ảo giác không, ",
+      "mà trông \\str[120] có vẻ hào hứng hơn thường lệ..."
+    ],
+    "17": [
+      "\\nl< >\"\\str[121], anh lại cố quá sức nữa rồi!\""
+    ],
+    "18": [
+      "\\nl< >\"Phải cầm máu ngay mới được!\""
+    ],
+    "19": [
+      "\\nl< >\"Kể từ bây giờ ",
+      "hãy để em chăm sóc cho anh nhé, \\str[121]!\""
+    ],
+    "20": [
+      "Không biết có phải do mình nghĩ nhiều không, ",
+      "mà trông \\str[120] lại phấn khởi hơn thường lệ..."
+    ]
+  },
+  "7": {
+    "0": [
+      "——Lối ra vào hoàn toàn im ắng.",
+      "Bình thường vào giờ này đáng lẽ \\str[120] đã lập tức ra chào tôi ",
+      "ngay khi thấy tôi về nhà sớm mà nhỉ."
+    ],
+    "1": [
+      "\"Lạ thật... ",
+      "Chẳng lẽ giờ này mà em ấy vẫn còn đang ngủ à.\""
+    ],
+    "2": [
+      "Tôi khẽ bước nhẹ rồi xỏ dép vào, ",
+      "định đi thẳng lên gác xép để xem em ấy thế nào,",
+      "nhưng bất chợt nghe thấy một loạt tiếng rên khe khẽ ",
+      "đầy ngượng ngùng vọng ra từ phía phòng khách."
+    ],
+    "3": [
+      "\\nl< >\\}\"Ngh... Ah...♥ ",
+      "Mmm... Nnnngh...♥\""
+    ],
+    "4": [
+      "\"G-giọng nói này...     \\{\\w[60]",
+      "Là \\str[120] sao!?\""
+    ],
+    "5": [
+      "Tim tôi đập thình thịch. ",
+      "Bị thôi thúc bởi cảm giác muốn nhìn trộm mãnh liệt xen lẫn hồi hộp và phấn khích,",
+      "tôi lặng lẽ tiến đến cửa phòng khách như một tên trộm,",
+      "rồi từ từ hé mắt nhìn lén——"
+    ]
+  },
+  "8": {
+    "1": [
+      "\"Để anh đi tắm trước đã... ",
+      "Người anh đang đẫm mồ hôi rồi.\""
+    ],
+    "2": [
+      "\\nl< >\"Vậy để em đi chuẩn bị nước tắm nhé~! ",
+      "\\str[121] nghỉ ngơi một lát đi~!\""
+    ],
+    "3": [
+      "Mời \\str[120]",
+      "Thôi vậy"
+    ],
+    "4": [
+      "\"C-Có phải em cũng nên vào tắm cùng anh luôn không nhỉ?\""
+    ],
+    "5": [
+      "\\nl< >\"...Không đời nào! ",
+      "Bây giờ người của \\str[121] đang đầy mồ hôi kìa! ",
+      "Sao lại còn rủ em tắm cùng chứ...?\""
+    ],
+    "6": [
+      "\"Ehh... Nếu em đang đóng vai vợ mới cưới, ",
+      "chẳng phải nên diễn cho đúng vai sao? ",
+      "Giúp người chồng đã vất vả cả ngày rửa sạch mệt mỏi và mồ hôi ",
+      "chính là bổn phận cơ bản nhất của một người vợ mới cưới đấy, biết chưa.\""
+    ],
+    "7": [
+      "\\nl< >\"V-Vợ mới cưới?! Sao anh lại nói thế chứ?! ",
+      "Câu em vừa nói chỉ là lời thoại em học được từ TV thôi mà...!\""
+    ],
+    "8": [
+      "Hóa ra em ấy thậm chí còn chẳng nhận ra mình vừa nói gì...",
+      "Cũng chẳng hề để ý xem mình đang xem loại chương trình gì..."
+    ],
+    "9": [
+      "\\nl< >\"D-Dù sao đi nữa! ",
+      "Em sẽ đi xả nước tắm trước đây~~! ",
+      "Kết hôn cái gì chứ~! ",
+      "Vẫn còn quá sớm cho chuyện đó mà~~!\""
+    ],
+    "10": [
+      "Đỏ bừng cả mặt, \\str[120] vọt thẳng vào phòng tắm như thể đang bỏ chạy.",
+      "Nhưng mà... trông em ấy có vẻ khá vui thì phải?"
+    ],
+    "11": [
+      "\\nl< >\"Hả? C-Cứ như vậy là được sao...?\""
+    ],
+    "12": [
+      "Có vẻ ngượng ngùng vì cách gọi 'vợ mới cưới',",
+      "mặt của \\str[120] lập tức đỏ bừng, ",
+      "hai chiếc tai dài cũng bồn chồn vẫy qua vẫy lại.",
+      "Nhưng nhìn phản ứng của em ấy.... xem ra mình vẫn có cơ hội nhỉ?"
+    ],
+    "13": [
+      "\"Phải đó~ Có thể nói đây là một dạng 'huấn luyện làm vợ' mà đúng không? ",
+      "Làm quen với bổn phận của một người vợ từ sớm cũng là luyện tập tốt cho \\str[120] đấy~ ",
+      "\\}Đùa thôi!\""
+    ],
+    "14": [
+      "\\nl< >\"Ugh... H-Huấn luyện làm vợ gì chứ...! ",
+      "E-Em biết rồi mà...! Được thôi, em sẽ tắm cùng anh...! ",
+      "Cũng... cũng giống như mọi khi thôi chứ có gì đâu...\""
+    ],
+    "15": [
+      "Dù đã đỏ bừng lan xuống tận cổ,",
+      "\\str[120] vẫn cố giả vờ bình tĩnh, ưỡn ngực lên như thể mình vẫn còn dư dả sự tự tin ",
+      "Nhìn em ấy thế này... ",
+      "quả thật trông hơi giống một người vợ mới cưới."
+    ],
+    "16": [
+      "\\nl< >\"...Tắm cùng nhau à? Em nghĩ cũng được thôi... ",
+      "\\str[121] đã vất vả cả ngày rồi, anh xứng đáng được thưởng một chút chứ♥\""
+    ],
+    "17": [
+      "\"Vậy thì... Giờ thì đến lúc tận hưởng \\str[120] trước đã nào~! ",
+      "Mwahahaha, yaaay~~\""
+    ],
+    "18": [
+      "Để phối hợp với màn diễn xuất của \\str[120],",
+      "tôi bày ra vẻ mặt gian ác như một tên tay sai như ",
+      "bước ra từ truyện tranh về vùng đất hoang tàn hậu tận thế,",
+      "dang rộng hai tay với nụ cười nham hiểm rồi từ từ áp sát em ấy."
+    ],
+    "19": [
+      "\\nl< >\"Eek~ Yaah~ Aah~! \\str[121] sắp ăn thịt em rồi~~!\""
+    ],
+    "21": [
+      "\\nl< >\"Anh muốn đi tắm trước?\\w[60]",
+      "Hay muốn ăn tối trước?\\w[60]",
+      "Hay là anh muốn..."
+    ],
+    "22": [
+      "\\nl< >\\{\"Em·trước~?\""
+    ],
+    "23": [
+      "—Đây là kiểu chào đón mới gì thế này!?",
+      "Nguy hiểm quá! \\str[120] đang dễ thương đến mức đáng báo động luôn rồi~!"
+    ],
+    "24": [
+      "Ăn \\str[120] trước",
+      "Đi tắm trước",
+      "Ăn tối trước"
+    ],
+    "25": [
+      "\"Ăn tối trước đi!\""
+    ],
+    "26": [
+      "\\nl< >\"Xin lỗi nhé~ Em vẫn chưa nấu món gì cả~\""
+    ],
+    "27": [
+      "\"—Eh.\""
+    ],
+    "28": [
+      "\\nl< >\"Hôm nay em xem trên TV thấy cái này thú vị quá nên muốn thử chút~\""
+    ],
+    "29": [
+      "\\nl< >\"Nhưng nếu \\str[121] muốn ăn thì em ",
+      "vừa mới nảy ra ý tưởng cho một món mới rồi~!\""
+    ],
+    "30": [
+      "\"—Ehhh!?\""
+    ],
+    "31": [
+      "Trước khi tôi kịp hoàn hồn khỏi cú sốc, ",
+      "\\str[120] đã vui vẻ chạy vào bếp với vẻ mặt đầy hào hứng.",
+      "Nhớ lại những món ăn mà \\str[120] từng làm trước đây, ",
+      "một cảm giác lạnh sống lưng bất chợt chạy dọc người tôi."
+    ],
+    "32": [
+      "\"Để chắc chắn... tốt hơn hết là mình nên đi xem thử đã...\""
+    ],
+    "33": [
+      "Khi tôi dang hai tay rón rén tiến về phía em ấy,",
+      "\\str[120] chẳng hề tỏ ra sợ hãi chút nào cả.",
+      "Ngược lại, em ấy cứ cười khúc khích không ngừng, ",
+      "Em ấy nhẹ nhàng chạy quanh sảnh, khéo léo né tránh mọi nỗ lực bắt lấy của tôi."
+    ],
+    "34": [
+      "Khiến \\str[120] vấp ngã",
+      "Vồ tới bắt \\str[120]"
+    ],
+    "35": [
+      "\"Chết tiệt... Đừng có đắc ý quá sớm!\""
+    ],
+    "36": [
+      "Tôi hét lớn, khuỵu gối rồi đạp mạnh xuống sàn,",
+      "bật người lên không trung hết sức, sau đó lao thẳng ",
+      "về phía \\str[120] như một con sói đói đang vồ lấy con mồi!"
+    ],
+    "37": [
+      "\\nl< >\"Chậm~ quá~ đi~!\""
+    ],
+    "38": [
+      "\\str[120] dường như đã nhìn thấu chính xác nơi tôi định lao tới.",
+      "Ngay khi tôi sắp bắt được em ấy, em ấy nhẹ nhàng lách sang một bên.",
+      "Khi tôi bay vụt qua, em ấy thậm chí còn kịp quay lại lè lưỡi trêu tôi."
+    ],
+    "39": [
+      "RẦM——!!"
+    ],
+    "40": [
+      "Mục tiêu đã biến mất, tôi chẳng còn cách nào dừng lại kịp nữa.",
+      "Cú vồ hoàn toàn trượt mục tiêu, khiến tôi đập mạnh xuống sàn trong một tư thế trông khá thảm hại."
+    ],
+    "41": [
+      "\\nl< >\"Hahahahaha~! \\str[121] ngốc quá đi! Đồ ngốc, đồ ngốc~!\""
+    ],
+    "42": [
+      "\\str[120] nhìn tôi đang nằm sõng soài trên sàn, ",
+      "cười đến mức gần như không thể ngừng lại được."
+    ],
+    "43": [
+      "\\nl< >\"Ehehe~ \\str[121] không bắt được em, nên em thắng rồi đó nha~♪",
+      "Mà vì đã anh thua, tối nay anh phải nấu bữa tối nhé~!\""
+    ],
+    "44": [
+      "\"Đợi đã, từ bao giờ thua lại có hình phạt thế...?\""
+    ],
+    "45": [
+      "\\nl< >\"Em vừa~ nghĩ ra thôi~♪\""
+    ],
+    "46": [
+      "\\str[120] ngồi xổm xuống, vui vẻ xoa xoa trán tôi đang hơi đau.",
+      "Rồi trước khi tôi kịp phản đối, ",
+      "em ấy đã bật dậy và cười khúc khích chạy về phía phòng ăn."
+    ],
+    "47": [
+      "Nhìn \\str[120] đắc thắng chạy đi, ",
+      "tôi chỉ còn biết chấp nhận thất bại rồi tự đứng dậy khỏi sàn.",
+      " ",
+      " ",
+      "...Lần sau mình không thể cứ ngốc nghếch lao thẳng vào em ấy như thế được.",
+      "Phải nghĩ ra cách khác để dạy cho cái con bé đắc ý này một bài học mới được."
+    ],
+    "48": [
+      "\"...Đừng tưởng cái chiêu cũ kia có thể lừa được anh lần thứ hai nhé!!\""
+    ],
+    "49": [
+      "Lần này, ",
+      "thay vì lại liều lĩnh vồ thẳng vào \\str[120], tôi đột nhiên hạ thấp người,",
+      "quan sát hướng em ấy chuẩn bị né sang rồi lao sát mặt đất về phía trước."
+    ],
+    "50": [
+      "\\nl< >\"H-Hả...!?\""
+    ],
+    "51": [
+      "Rõ ràng là em ấy không hề lường trước được nước đi bất ngờ này của tôi.",
+      "Phản ứng chậm mất một nhịp, \\str[120] vội xoay người sang một bên để né, ",
+      "nhưng vẫn vấp phải tôi khi tôi đã lao sát đến chân em ấy,",
+      "mất thăng bằng rồi ngã nhào về phía trước."
+    ],
+    "52": [
+      "Nhưng tôi đã chuẩn bị trước cho tình huống đó và lập tức dang cả hai tay ra,",
+      "đỡ lấy \\str[120] trước khi em ấy kịp ngã xuống sàn rồi kéo thẳng em ấy vào lòng.",
+      " "
+    ],
+    "53": [
+      "\\nl< >\"Kyaa...! C-Chờ đã... Oaaa!?\""
+    ],
+    "54": [
+      "\"Hehehe...! Bắt được em rồi nhé?\""
+    ],
+    "55": [
+      "Tôi đắc ý đứng dậy, bế lên \\str[120] trong tay.",
+      "Bị giữ chặt trong vòng tay tôi, \\str[120] chỉ có thể vùng vẫy đầy bất mãn, ",
+      "hai chân liên tục đạp loạn giữa không trung, nhưng dù em ấy có giãy giụa thế nào,",
+      "lần này tôi nhất quyết sẽ không để em ấy chạy thoát."
+    ],
+    "56": [
+      "\\nl< >\"K-Không công bằng gì cả! Pha đó không tính!",
+      "Làm em vấp ngã như thế... Rõ là chơi an gian! ",
+      "Không được bắt em kiểu đó!\""
+    ],
+    "57": [
+      "Nhận ra mình không thể nào thoát được, ",
+      "\\str[120] phồng má, ngước lên lườm tôi đầy tức tối.",
+      "Dù đã bị tôi ôm trọn trong lòng, ",
+      "em ấy vẫn nhất quyết không cam tâm chịu thua."
+    ],
+    "58": [
+      "\"Chúng ta có đặt luật là anh phải bắt em bằng cách nào đâu, đúng không nào?",
+      "Kẻ thắng được quyền quyết định~ Dù có nhìn thế nào đi nữa thì lần này anh vẫn thắng đấy nhé.\""
+    ],
+    "59": [
+      "Tôi thản nhiên biện minh với vẻ mặt tỉnh bơ, ",
+      "đồng thời siết vòng tay quanh \\str[120] thêm một chút.",
+      "Nhìn em ấy rõ ràng muốn cãi lại nhưng chẳng nghĩ ra được gì để nói,",
+      "tôi không kìm được mà nở một nụ cười tinh quái."
+    ],
+    "60": [
+      "\"Giờ bắt được em rồi—",
+      "đến lúc nghĩ xem nên ăn em thế nào để phạt đây~\""
+    ],
+    "61": [
+      "\\nl< >\"Ă-Ăn em!?",
+      "C-Chờ đã! Chẳng phải chúng ta chỉ đang chơi đuổi bắt thôi sao!?",
+      "Từ bao giờ bị bắt lại có cả hình phạt vậy hả~!?\""
+    ],
+    "62": [
+      "\"Anh vừa~ nghĩ ra thôi~♪\""
+    ],
+    "63": [
+      "\\nl< >\"W-Waaaaaaaah—!\""
+    ],
+    "64": [
+      "Cuối cùng nhận ra mình đang gặp nguy hiểm thật sự, ",
+      "\\str[120] hoảng hốt và càng vùng vẫy dữ dội hơn trong vòng tay tôi.",
+      " ",
+      " ",
+      "Nhưng đã quá muộn rồi. ",
+      "Hoàn toàn trở thành con mồi của tôi, em ấy chỉ có thể bất lực kêu lên,",
+      "trong khi tôi ôm chặt em ấy và bế thẳng về phía phòng ăn."
+    ],
+    "65": [
+      "Nhìn thấy em ấy phồng má lên,",
+      "tôi nhịn cười và quyết định không trêu em ấy nữa."
+    ],
+    "66": [
+      "\"Được rồi, được rồi. Lần này coi như hòa nhé.",
+      "Nhưng tối nay em lo bữa tối được không?",
+      "Chạy nhảy nãy giờ làm anh đói bụng rồi.\""
+    ],
+    "67": [
+      "\\nl< >\"...Được thôi.",
+      "Nhưng đằng nào anh cũng đang bế em lên rồi,",
+      "bế em ra tận phòng ăn luôn đi, \\str[121]~\""
+    ],
+    "68": [
+      "Vừa nhận ra tôi không định tranh cãi xem ai thắng ai thua nữa,",
+      "vẻ phụng phịu của \\str[120] liền tan biến ngay.",
+      "Em ấy mỉm cười rồi giơ tay chỉ về phía phòng ăn."
+    ],
+    "69": [
+      "\\nl< >\"Xuất phát thôi~!",
+      "Tới nơi rồi em sẽ nấu bữa tối cho anh, \\str[121].\""
+    ],
+    "70": [
+      "\"Em đúng là biết cách sai vặt anh thật đấy...",
+      "Rồi rồi, bữa tối nay trông cậy vào em nhé.\""
+    ]
+  },
+  "9": {
+    "0": [
+      "Cảm giác ấm áp trong tay khiến tôi chợt nhận ra rằng. ",
+      "Tôi đã thực sự có được loại thuốc mà mình tìm kiếm bấy lâu nay. ",
+      "Thế nhưng, mọi thứ diễn ra như một giấc mơ khiến lòng tôi bất an."
+    ],
+    "1": [
+      "Lá bài Ngôi Sao ở lối vào đã phát ra tín hiệu kết nối.",
+      "Đó là một trong những vật kỷ niệm mà cha để lại.",
+      "Dù ông đã dành cả đời để nghiên cứu phương pháp chữa trị cho \\str[120],",
+      "nhưng tại sao bây giờ nó lại dễ dàng phản ứng đến thế…?"
+    ],
+    "2": [
+      "Dù suy nghĩ thế nào đi nữa, tôi vẫn không thể tìm ra đáp án.",
+      "Nghĩ ngợi thêm cũng chỉ vô ích. ",
+      "Điều quan trọng là—giờ đây tôi đã có trong tay Elixir Rubrum.",
+      "Giờ chỉ cần tìm dịp thích hợp cho \\str[120] thử xem sao."
+    ],
+    "3": [
+      "Màu sắc của nó trông hệt như nước ép dâu vậy,",
+      "biết đâu còn có vị giống món sữa dâu mà em ấy thích nữa…"
+    ],
+    "4": [
+      "\\nl< >\"Chào mừng trở về, \\str[121].\""
+    ],
+    "5": [
+      "\\nl< >\"Bụng của em đói quá đi...\""
+    ],
+    "6": [
+      "\"Được rồi, được rồi, anh sẽ chuẩn bị bữa tối ngay đây.\""
+    ],
+    "7": [
+      "Tôi nhẹ nhàng xoa đầu \\str[120] và an ủi em ấy một chút. ",
+      "Được rồi, mình nên làm gì tiếp theo nhỉ?"
+    ],
+    "8": [
+      "Chuẩn bị bữa tối",
+      "Đi vào toilet"
+    ],
+    "9": [
+      "Ừ, cũng muộn rồi, mình nên đi chuẩn bị bữa tối thôi."
+    ],
+    "10": [
+      "\"Em muốn ăn gì cho bữa tối nay?\""
+    ],
+    "11": [
+      "\\nl< >\\{\"Miễn có thịt là được!\""
+    ],
+    "12": [
+      "Hmm… đúng như mình nghĩ…",
+      "Có vẻ mình thật sự phải tìm cơ hội để giải thích cho \\str[120] ",
+      "hiểu tầm quan trọng của việc ăn uống cân bằng rồi."
+    ],
+    "13": [
+      "Ugh, mình hơi muốn đi vệ sinh…"
+    ],
+    "14": [
+      "\"Xin lỗi, đợi lát nữa, anh sẽ chuẩn bị bữa tối sau nha.\""
+    ],
+    "15": [
+      "\\nl< >\"Hiểu rồi.\""
+    ],
+    "19": [
+      "\\nl< >\"........\\str[121]?",
+      "Mừng anh về nhà~\""
+    ],
+    "20": [
+      "\\nl< >\"Chào mừng trở về, \\str[121]! ",
+      "Hôm nay anh đã vất vả rồi!\""
+    ],
+    "21": [
+      "\\nl< >\"Anh định nấu bữa tối luôn à? Em vào giúp anh nhé~!\""
+    ],
+    "22": [
+      "\\nl< >\"Tối nay anh cũng cho em nấu cùng nhé, \\str[121]~?\"",
+      " "
+    ],
+    "23": [
+      "Ừ, cũng đến giờ ăn tối rồi. Tiếp theo chúng ta nên làm gì đây?"
+    ],
+    "24": [
+      "Dù sao thì trước tiên cứ đến phòng ăn đã."
+    ]
+  },
+  "13": {
+    "0": [
+      "\\nl< >\"\\str[121], hôm nay anh về mà không bị bầm dập gì hết ",
+      "Giỏi quá~ đúng như lời hứa luôn! ",
+      "Anh xứng đáng được khen thưởng vì đã cố gắng hết mình đó!\""
+    ],
+    "1": [
+      "\\nl< >\"\\str[121], hôm nay anh lại giữ đúng lời hứa rồi. ",
+      "Đây là phần thưởng của hôm nay nhé!\""
+    ],
+    "2": [
+      "\\nl< >\"\\str[121], dạo này anh làm việc chăm chỉ quá. ",
+      "Đây là phần thưởng của hôm nay nhé—\""
+    ],
+    "3": [
+      "\\nl< >\"Sắp tròn một tháng rồi đó. Anh đã làm rất rốt,",
+      "\\str[121]. Nè, phần thưởng hôm nay đây—\""
+    ],
+    "4": [
+      "\\nl< >\"\\str[121]! Tuyệt quá, đã một tháng trôi qua rồi nè. ",
+      "Anh thật tuyệt vời, \\str[121]!\""
+    ],
+    "5": [
+      "\\nl< >\"Dù sao đi nữa~ đây là phần thưởng cuối cùng đó nha!\""
+    ],
+    "6": [
+      "\\nl< >\"Hehe~ vẽ xong rồi nè!",
+      "Đây là bằng chứng cho thấy hôm nay \\str[121] ngoan lắm nhé! ",
+      "Cấm rửa nha, ít nhất cũng phải giữ tới mai đó!\""
+    ],
+    "7": [
+      "Tôi nhìn xuống bàn tay phải của mình, nơi \\str[120] đã dùng bút ",
+      "vẽ lên đó một bức hình vẽ nhỏ nhắn đáng yêu vô cùng."
+    ],
+    "8": [
+      "Thật là một phần thưởng tuyệt vời… nhưng dù sao thì…"
+    ],
+    "9": [
+      "\\nl< >\"Eh? ",
+      "‘Nếu cứ tiếp tục sưu tầm thì sẽ có phần thưởng đặc biệt à?’",
+      "…\\str[121], anh muốn được khen thêm nữa hả?\""
+    ],
+    "10": [
+      "\\nl< >\"Hmm…, nếu anh tiếp tục thế này thêm một tháng nữa,",
+      "em sẽ thưởng cho anh một phần quà đặc biệt hơn nữa nhé…\""
+    ],
+    "11": [
+      "\\nl< >\"Nhưng… xấu hổ lắm, ",
+      "nên giờ em chưa thể nói cho anh biết được đâu…\""
+    ],
+    "12": [
+      "Tôi chỉ nói đùa một chút thôi, thế mà \\str[120] lại có vẻ ",
+      "đang thật sự suy nghĩ nghiêm túc về phần thưởng đặc biệt. ",
+      "Nhìn em ấy như thế, tự nhiên mình lại thấy động lực hẳn lên!"
+    ],
+    "13": [
+      "\\nl< >\"Phần thưởng đặc biệt ấy… vẫn là bí mật nhé~. ",
+      "Giờ em không thể nói cho anh biết được, \\str[121]…!\""
+    ],
+    "14": [
+      "\\nl< >\"Của anh đây, \\str[121]! ",
+      "Đúng như đã hứa, đây là phần thưởng đặc biệt của anh nè!\""
+    ],
+    "15": [
+      "\\nl< >\"Hehe… đó là tấm phiếu ‘Làm bất cứ điều gì’ mà em đã làm ra.\""
+    ],
+    "16": [
+      "\\nl< >\"\\str[121], Anh lúc nào cũng nghĩ cho em, nhưng...",
+      "Em cũng muốn anh có thể gác lại gánh nặng đó, thả lỏng một chút…\""
+    ],
+    "17": [
+      "\\nl< >\"Thế nên, hãy xem đây như là phần thưởng để anh được ",
+      "thoải mái tận hưởng cùng em nhé!",
+      "Bất cứ điều gì anh muốn cũng được—miễn là giúp anh thư giãn thật tốt!\""
+    ],
+    "18": [
+      "\\nl< >\"Eh!?     \\w[30]",
+      "‘Cả… những chuyện hơi nhạy cảm cũng được… sao?’",
+      "Um, um…\""
+    ],
+    "19": [
+      "\\nl< >\"Không sao đâu… nếu đó thật sự là điều anh muốn,",
+      "Thì em sẽ không từ chối...\""
+    ],
+    "20": [
+      "\\nl< >\"Dù sao thì, \\str[121], ",
+      "anh lúc nào cũng chọc ghẹo em mà…\""
+    ],
+    "21": [
+      "\\>Nhận được \\ii[199] từ \\str[120]!                   \\w[60]",
+      "\\>Giờ bạn có thể làm nũng và đưa ra một yêu cầu với \\str[120]!     \\w[60]"
+    ]
+  },
+  "14": {
+    "0": [
+      "\\nl< >\"Oh? \\str[121], anh đang cầm cái gì thế?\""
+    ],
+    "1": [
+      "\"Ah… hôm nay anh vừa nhận được bộ đồ này từ một hiệp sĩ,",
+      "anh ấy nói đó là phần thưởng của trò chơi—\"          \\w[30]\\^"
+    ],
+    "2": [
+      "\\nl< >\"Hiệp sĩ từ 'Shadow Soul'!? ",
+      "Nhanh lên, cho em xem với—\""
+    ],
+    "3": [
+      "\\str[120] lao đến trước mặt tôi với tốc độ tia chớp ",
+      "và giật lấy bộ đồ—",
+      "Huh… có vẻ như em ấy thật sự thích món quà này."
+    ],
+    "4": [
+      "\\nl< >\"Ooooh—! Thậm chí còn có chữ ký của hiệp sĩ trên đó nữa nè!\""
+    ],
+    "5": [
+      "\\nl< >\"Em sẽ mặc thử nó ngay bây giờ—\""
+    ],
+    "6": [
+      "\\{\"Ah, khoan đã—!? ",
+      "Chúng ta vẫn còn ở lối vào!\""
+    ],
+    "7": [
+      "Tôi hoảng hốt quay đi, vội vàng đóng sầm cửa lại. ",
+      "Làn da của \\str[120] không chịu được khi tiếp xúc với ánh nắng quá lâu. ",
+      "Chẳng lẽ em ấy phấn khích đến mức quên cả điểm yếu của mình rồi à!?"
+    ],
+    "8": [
+      "\\nl< >\"Đã thay đồ xong—!\""
+    ],
+    "9": [
+      "\"Heh… nó thực sự vừa vặn này.\""
+    ],
+    "10": [
+      "Hiệp sĩ đó lúc nào cũng bọc mình trong bộ giáp nặng nề, ",
+      "khiến tôi nghĩ anh ta hẳn là người cao lớn. ",
+      "Tôi lo \\str[120] sẽ không thể mặc vừa, ",
+      "nhưng thật ngạc nhiên nó lại vừa vặn đến hoàn hảo…"
+    ],
+    "11": [
+      "\\nl< >\"Ehehe… từ giờ em sẽ lấy bộ này làm đồ ngủ nhé~\""
+    ],
+    "12": [
+      "\"Nhăn hết rồi kìa… ",
+      "chẳng phải đây là đồ sưu tầm sao…\""
+    ],
+    "13": [
+      "\"Với lại cũng sắp đến giờ ăn rồi đấy. ",
+      "Mau thay đồ ra trước đi.\""
+    ],
+    "14": [
+      "\\nl< >\"Biết rồi~\""
+    ]
+  },
+  "15": {
+    "0": [
+      "\"...Anh về rồi đây.\""
+    ],
+    "1": [
+      "Tôi chào một cách yếu ớt và ngay khi bước vào trong,",
+      "cái nóng rát khắp cơ thể liền tan biến đi. ",
+      "Cái thời tiết chết tiệt... sao có thể nóng đến mức này chứ...",
+      " "
+    ],
+    "2": [
+      "\"—Hm? Lạ nhỉ.\""
+    ],
+    "3": [
+      "Tôi nhận ra \\str[120] không ra chào đón như mọi khi nhỉ. ",
+      "Chẳng lẽ em ấy vẫn còn ngủ sao?"
+    ],
+    "4": [
+      "\\nl< >\"\\str[121], mừng anh về nhà...\""
+    ],
+    "5": [
+      "Chỉ mặc mỗi chiếc áo thun, ",
+      "\\str[120] lững thững bước ra chào tôi,",
+      "rõ ràng cái nóng cũng đã làm em ấy kiệt sức..."
+    ],
+    "6": [
+      "\\nl< >\\{\"Nóng quá...!\"",
+      "\\w[40]\\^"
+    ],
+    "7": [
+      "\\nl< >\"\\str[121], người anh nóng hầm hập luôn kìa...!\""
+    ],
+    "8": [
+      "Nhìn xuống cơ thể mình vẫn còn bốc hơi,",
+      "trong thoáng chốc tôi còn tưởng mình sẽ phát nổ..."
+    ],
+    "9": [
+      "\\nl< >\"\\str[121], mừng anh về nhà...    \\w[60]",
+      "Bên ngoài chắc nóng lắm nhỉ?\""
+    ],
+    "10": [
+      "\"Ừ, cảm giác như bị nướng trong lò vậy...   \\w[60]",
+      "Cái thời tiết quái quỷ gì thế này...\""
+    ],
+    "11": [
+      "\"Nhưng giờ thì ổn rồi!!    \\w[40]",
+      "Ta-da! Anh mua cái quạt về rồi đây!\""
+    ],
+    "12": [
+      "\\nl< >\"Tuyệt quá! Mau, mau lên!   \\w[60]",
+      "Lắp nó ngay đi nào!\""
+    ],
+    "13": [
+      "\\nl< >\"Em chuẩn bị sẵn cả quạt với kem que rồi, lại đây nào!\""
+    ],
+    "14": [
+      "\"Ohhh—!\""
+    ],
+    "15": [
+      "Trở về nhà mát mẻ với kem que để ăn,",
+      "cảm giác này cũng chẳng tệ chút nào..."
+    ],
+    "16": [
+      "Đợi một lúc lâu mà \\str[120] vẫn chưa ra.",
+      "Lạ thật... em ấy vẫn còn đang ngủ sao?"
+    ],
+    "17": [
+      "Mình nên làm gì đây..."
+    ],
+    "18": [
+      "Lén xem thử",
+      "Gọi \\str[120]"
+    ],
+    "19": [
+      "Được rồi! Mình sẽ lặng lẽ đi đến phòng em ấy,",
+      "thật tiếc nếu lỡ đánh thức em ấy khi đang ngủ trưa."
+    ],
+    "20": [
+      "\\{\"Anh về rồi đâyー!\""
+    ],
+    "21": [
+      "Tôi cất tiếng gọi và",
+      "chẳng bao lâu sau đã nghe thấy ",
+      "tiếng bước chân vội vã chạy xuống cầu thang."
+    ],
+    "22": [
+      "...Wow, nhanh thế sao?"
+    ],
+    "23": [
+      "\\nl< >\"\\str[121]!?",
+      "Anh về sớm thật đó—\""
+    ],
+    "24": [
+      "Có lẽ vì vội vã,",
+      "khuôn mặt \\str[120] đã đỏ ửng, ",
+      "hơi thở thì gấp gáp bất thường."
+    ],
+    "25": [
+      "\"………Huh?    \\w[45]",
+      "\\str[120], chẳng lẽ em—\""
+    ],
+    "26": [
+      "\\nl< >\"Eek!?\""
+    ],
+    "27": [
+      "\"Em vừa lén ăn snack đúng không!?",
+      "Nhìn kìa, khóe miệng còn dính vụn bánh nè!\""
+    ],
+    "28": [
+      "\\nl< >\"Eh... à... \\w[45] umm... đúng vậy,    \\w[45]",
+      "ehehe... em chỉ ăn một chút thôi mà...\"                 \\w[45]"
+    ],
+    "29": [
+      "\\str[120] lúng túng tìm cớ, ",
+      "khiến cho em ấy trông càng đáng nghi hơn..."
+    ],
+    "30": [
+      "\\nl< >\"Thôi được rồi, em có chừa phần cho anh nữa mà,",
+      "Ăn cùng em nhé...!\""
+    ],
+    "31": [
+      "Không để tôi kịp tra hỏi thêm, ",
+      "\\str[120] nhanh chóng lẩn đi."
+    ],
+    "32": [
+      "Quay lại trước cửa, trong đầu tôi cứ ",
+      "mãi hình dung lại dáng vẻ hớ hênh của \\str[120] khi nãy.     \\w[60]",
+      "...Thì cũng phải thôi, hè mà."
+    ],
+    "33": [
+      "\"E hèm, e hèm...         \\w[60]\\{",
+      "Anh về rồi đâyー!\""
+    ],
+    "34": [
+      "Tôi giả vờ như chẳng thấy gì ",
+      "rồi cất tiếng gọi với \\str[120] trong nhà."
+    ],
+    "35": [
+      "\\nl< >\"\\str[121]... Mừng anh trở về...",
+      "Hôm nay lại nóng thật đấy nhỉ...?\""
+    ],
+    "36": [
+      "\\nl< >\"...Hmm? Anh đang cầm gì thế...?",
+      "\\str[121] mua thứ gì đó mang về à?\""
+    ],
+    "37": [
+      "\"Phải đó... từ chỗ của tên Hiệp Sĩ kia... ủa mà là nam hay nữ nhỉ...?,",
+      "Thôi kệ vậy, dù sao thì anh cũng mua được vài món đồ hay ho",
+      "để vui chơi mùa hè từ vị Hiệp sĩ đó này.",
+      "Nhưng mà nghe nè, hóa ra Hiệp sĩ đó lại là—  \\w[200]\\^"
+    ],
+    "38": [
+      "\\nl< >\"Đây chẳng phải là quà tặng kèm của 'Shadows Soul' sao—!?\""
+    ],
+    "39": [
+      "\\nl< >\"Bộ đồ bơi này...! ",
+      "Quả nhiên đúng là bộ từ phần quà của buổi hẹn hò ở bãi biển nè!",
+      "Còn cả chiếc hồ bơi lưu niệm này nữa...! ",
+      "Không ngờ \\str[121] cũng mua được cả thứ này luôn đấy!?\""
+    ],
+    "40": [
+      "\"Thì ra trò chơi đó còn có cốt truyện như vậy...",
+      "À, nhắc mới nhớ, anh đã cởi đồ của vị Hiệp sĩ kia và—",
+      "\\w[120]\\^"
+    ],
+    "41": [
+      "\\nl< >\\{\"Chuyện đó không quan trọng lúc này đâu~!",
+      "Nhanh lên, nhanh lên~! Em muốn thử ngay bây giờ~!\""
+    ],
+    "42": [
+      "Thôi thì... đành kệ vậy. ",
+      "Dù sao thì thân phận thật sự của Hiệp sĩ cũng ",
+      "chẳng quan trọng mấy so với \\str[120] của mình cả.",
+      "Chỉ cần em ấy vui vẻ tận hưởng là được rồi—"
+    ]
+  },
+  "10": {
+    "0": [
+      "\\nl< >\"Thật tình...",
+      "Anh lại để bản thân bầm dập hết cả lên rồi, \\str[121]...\""
+    ],
+    "1": [
+      "\\nl< >\"...Ồ! Em nghĩ ra rồi!\""
+    ],
+    "2": [
+      "\\nl< >\"Anh nằm yên đây chờ em nhé, \\str[121]!",
+      "Đừng có nhúc nhích dù chỉ một bước đấy!!\""
+    ],
+    "3": [
+      "Trước khi tôi kịp hỏi em ấy định làm gì,",
+      "đôi mắt \\str[120] sáng rực lên rồi chạy vụt lên lầu.",
+      "Bị bỏ lại nằm dài trên sàn lối vào như con cá mắc cạn,",
+      "tôi chỉ còn biết ngơ ngác nhìn lên trần nhà."
+    ],
+    "4": [
+      "Một lát sau, tiếng lục lọi hối hả vang lên từ tầng trên...",
+      "Khoan đã, nghe hướng âm thanh đó phát ra...",
+      "chẳng phải là phòng của mình sao?"
+    ],
+    "5": [
+      "\"...Mình có linh cảm chẳng lành chút nào.\""
+    ],
+    "6": [
+      "\\nl< >\"Để anh phải chờ lâu rồi~♪\""
+    ],
+    "7": [
+      "\\nl< >\"Y tá riêng \\str[120] của anh, có mặt làm nhiệm vụ!\""
+    ],
+    "8": [
+      "Xuất hiện cùng lời tuyên bố đầy phấn khởi đó là \\str[120],",
+      "trong bộ đồng phục y tá màu hồng trắng.",
+      "Với chiếc mũ y tá đội hơi nghiêng trên đầu,",
+      "em ấy chống nạnh tạo dáng đầy tự hào."
+    ],
+    "9": [
+      "\"Kh-Khoan đã! Bộ đồ đó...!?",
+      "Anh đã nhét nó vào hộp tận góc sâu nhất trong tủ quần áo rồi mà...!\""
+    ],
+    "10": [
+      "\"Em lại lén lục phòng anh lúc dọn dẹp nữa đúng không!?\""
+    ],
+    "11": [
+      "\\nl< >\"Sao anh lại nói là 'nữa' chứ?!",
+      "Anh nói cứ như em là kẻ tái phạm chuyên nghiệp không bằng!",
+      "Tại anh giấu mấy thứ kỳ cục trong phòng trước đấy chứ, \\str[121]!\""
+    ],
+    "13": [
+      "\"Khoan đã, em lén lẻn vào phòng anh thật à...?!\""
+    ],
+    "14": [
+      "\\nl< >\"Em không có lén lút, em vào dọn phòng giùm anh đấy!",
+      "Anh chẳng bao giờ chịu dọn dẹp cả, \\str[121]—nếu em không lo thì",
+      "phòng anh sắp mọc nấm đến nơi rồi!\""
+    ],
+    "15": [
+      "\\nl< >\"...Quan trọng hơn là, \\str[121].",
+      "Anh có muốn giải thích xem tại sao lại giấu một bộ đồ",
+      "như thế này trong tủ quần áo không?\""
+    ],
+    "16": [
+      "\"A-Anh nhặt được nó trong rương kho báu ở hầm ngục đấy!",
+      "Anh chỉ tiện tay mang về thôi, thề luôn!",
+      "Không phải sở thích kỳ quặc gì đâu!\""
+    ],
+    "17": [
+      "\\nl< >\"Hừmmmm?     \\w[60]",
+      "Thôi được, lần này em tạm tin lời anh vậy, \\str[121].\""
+    ],
+    "18": [
+      "Tạm bỏ qua ánh mắt như đang viết rõ rành rành dòng chữ",
+      "'Chắc chắn \\str[121] lại đang nghĩ chuyện đen tối gì rồi',",
+      "bộ đồng phục y tá đó có vẻ không vừa vặn với em ấy cho lắm.",
+      " ",
+      "Lớp vải ôm sát lấy người \\str[120], còn em ấy thì khẽ kéo",
+      "vạt áo trông hơi gượng gạo—chắc hẳn là nó chật quá rồi."
+    ],
+    "19": [
+      "\\nl< >\"Được rồi, thôi tán gẫu nữa!",
+      "Bệnh nhân nguy kịch không được kích động quá mức đâu!",
+      "Từ giờ trở đi, em là y tá riêng của anh, \\str[121]!\""
+    ],
+    "20": [
+      "\\nl< >\"Vết thương nặng thế này thì băng gạc thường không ăn thua đâu.",
+      "Anh phải giao cho chuyên gia điều trị bài bản mới được!\""
+    ],
+    "22": [
+      "\\nl< >\"Vậy nên bước đầu tiên—đến giờ tiêm rồi nhé♪\""
+    ],
+    "23": [
+      "Nở nụ cười ngọt ngào, \\str[120] rút ra một ống tiêm",
+      "to đùng từ sau lưng.",
+      "Mũi kim kim loại dài và sắc lẹm phản chiếu ánh đèn lối vào",
+      "lấp lóe một tia sáng lạnh sống lưng."
+    ],
+    "24": [
+      "\\{\"Khoan, khoan, dừng lại đã!!",
+      "Em lôi đâu ra thứ vũ khí đáng sợ như thế hả!?\""
+    ],
+    "25": [
+      "\\nl< >\"Không phải vũ khí, là ống tiêm mà!",
+      "Y tá trên TV chẳng phải lúc nào cũng tiêm cho bệnh nhân",
+      "một mũi ngay từ đầu sao?\""
+    ],
+    "26": [
+      "\"Vấn đề không phải ở đó—rốt cuộc em kiếm nó ở đâu ra vậy!?\""
+    ],
+    "27": [
+      "\\nl< >\"Hả? Nó nằm chung hộp với bộ đồng phục luôn mà!",
+      "Thậm chí bên trong còn bơm sẵn thuốc nữa cơ.",
+      "Chu đáo ghê ha?\""
+    ],
+    "28": [
+      "Sai lầm lớn rồi... Lúc quyết định mang bộ đồ đó về nhà,",
+      "đáng lẽ mình phải kiểm tra xem bên trong còn thứ gì nữa mới phải...!"
+    ],
+    "29": [
+      "\"Kh-Không cần đâu! Nghiêm túc đấy, anh ổn rồi!",
+      "Anh khỏe lắm, ngủ một giấc là khỏi liền!",
+      "Băng bó sơ qua là đủ rồi, ahaha!\""
+    ],
+    "30": [
+      "\\nl< >\"Không được đâu! ",
+      "Anh lúc nào cũng gắng sức quá độ cả, \\str[121]!",
+      "Ít nhất hãy để em chăm sóc cho anh chứ!\""
+    ],
+    "31": [
+      "\\nl< >\"Nào, nào—",
+      "Làm bệnh nhân ngoan, nằm sấp xuống và tụt quần ra đi♪\""
+    ],
+    "32": [
+      "\"Sao em lại nhắm thẳng vào mông anh thế hả!?\""
+    ],
+    "33": [
+      "Bản năng sinh tồn thuần túy át luôn cơn đau nhức khắp người",
+      "khi tôi cuống cuồng lùi ngược về sau.",
+      "Nhưng \\str[120] lập tức đuổi kịp, ngồi đè thẳng lên chân tôi",
+      "để ghìm chặt xuống rồi bắt đầu kéo quần tôi—"
+    ],
+    "34": [
+      "\\nl< >\"Đừng có giãy giụa nữa, \\str[121]!",
+      "Cứ nhắm mắt lại đi—nhói một cái là xong ngay ấy mà!\""
+    ],
+    "35": [
+      "\"Tránh xa anh ra ngay!!\""
+    ],
+    "36": [
+      "Trong gang tấc, tôi dồn hết sự liều mạng y như lúc",
+      "đối đầu với trùm hầm ngục,",
+      "chụp lấy cổ tay \\str[120] và cả hai rơi vào thế giằng co."
+    ],
+    "37": [
+      "\\nl< >\"B-Buông ra đi, \\str[121]!",
+      "Vật lộn thế này nguy hiểm lắm đấy!\""
+    ],
+    "38": [
+      "\"Cái người đang chĩa mũi kim không rõ nguồn gốc vào mông anh",
+      "mới là người nguy hiểm ở đây đấy!!\""
+    ],
+    "39": [
+      "\\nl< >\"Ư... Đang bị thương mà sao anh vẫn khỏe thế hả...?!",
+      "Tin em một chút đi, \\str[121], em chắc chắn thuốc này có tác dụng mà...!\""
+    ],
+    "40": [
+      "Đúng vào cao trào của cuộc vật lộn khốc liệt",
+      "nhằm bảo vệ tôn nghiêm cho vòng ba của tôi—"
+    ],
+    "41": [
+      "Lớp vải vốn đã chật căng bị kéo giãn tới giới hạn tột cùng",
+      "sau màn giằng co, và một linh cảm chẳng lành khiến cả hai chúng tôi",
+      "cùng khựng lại giữa chừng."
+    ],
+    "42": [
+      "Không khí đông cứng lại.",
+      "Như có hẹn trước, ánh mắt của cả hai cùng từ từ hạ xuống,",
+      "dán chặt vào chiếc cúc áo trước ngực đang rung bần bật",
+      "dưới sức căng không thể chịu nổi."
+    ],
+    "43": [
+      "\\nl< >\"...Hỏng rồi.\""
+    ],
+    "44": [
+      "\\nl< >\"Kyaaaaaaah!?\""
+    ],
+    "45": [
+      "Cuối cùng không trụ nổi nữa, chiếc cúc áo bắn vọt đi như một viên đạn—",
+      "và cùng tiếng 'tách' giòn tan, nó găm trúng ngay chính giữa hai hàng lông mày của tôi."
+    ],
+    "46": [
+      "Đòn chí mạng không ngờ tới đó rút cạn chút sức lực cuối cùng của tôi.",
+      "Cả người tôi mềm nhũn khi thế giới quay cuồng rồi trắng xóa đi..."
+    ],
+    "47": [
+      "Trong giây cuối cùng trước khi ý thức chìm vào bóng tối,",
+      "tất cả những gì còn đọng lại trong tầm nhìn mờ nhòe của tôi là",
+      "khoảng trắng muốt chói lòa lấp ló dưới cổ áo vừa bung ra của em ấy..."
+    ],
+    "48": [
+      "\"Ra là... thiên thần áo trắng...",
+      "thực sự... có tồn tại...\""
+    ],
+    "49": [
+      "\\nl< >\"\\str[121]!? Anh bị sao vậy, \\str[121]?!\""
+    ],
+    "50": [
+      "\\nl< >\"\\str[121]... Tỉnh lại đi mà...!\""
+    ],
+    "60": [
+      "\\nl< >\"Thật tình...",
+      "Anh lại để mình đầy vết thương nữa rồi, \\str[121]...\""
+    ],
+    "61": [
+      "\\nl< >\"Nhưng đừng lo nhé!",
+      "Đây chính là lúc Y tá \\str[120] tỏa sáng!\""
+    ],
+    "62": [
+      "\\nl< >\"Anh cứ ở yên đây chờ em nhé, \\str[121]!\""
+    ],
+    "63": [
+      "Chẳng đợi tôi trả lời, \\str[120] lại chạy vụt lên lầu",
+      "tràn đầy năng lượng.",
+      "Nhìn dáng vẻ thuần thục kia... chẳng lẽ em ấy lại định diễn tiếp trò đó à!?"
+    ],
+    "64": [
+      "\\nl< >\"Y tá riêng \\str[120] đến khám tại nhà đây~♪\""
+    ],
+    "65": [
+      "\"...Hôm nay vẫn diện bộ đó luôn à.\""
+    ],
+    "66": [
+      "\\nl< >\"Tất nhiên rồi!",
+      "Chỉ cần mặc bộ đồng phục này lên là em có cảm giác",
+      "vết thương nào mình cũng chữa khỏi hết được!\""
+    ],
+    "67": [
+      "\\nl< >\"Nào, ngồi yên làm bệnh nhân ngoan đi—",
+      "Không được bỏ chạy như lần trước đâu đấy!!\""
+    ],
+    "68": [
+      "\"Đ-Được rồi, được rồi...",
+      "Miễn là em đừng rút cái ống tiêm kia ra,",
+      "gì anh cũng hợp tác hết...\""
+    ],
+    "69": [
+      "\\nl< >\"Ehehe~",
+      "Chuyện đó còn tùy xem hôm nay anh có ngoan ngoãn",
+      "lúc điều trị không đã nhé, \\str[121]~♪\""
+    ],
+    "70": [
+      "Trong bộ đồng phục y tá, \\str[120] trông tập trung lạ thường.",
+      "Em ấy sát trùng, bôi thuốc mỡ rồi quấn băng gạc",
+      "một mạch trơn tru—hệt như một y tá chuyên nghiệp thực thụ."
+    ],
+    "71": [
+      "Trong bộ đồng phục y tá, \\str[120] trông tập trung lạ thường,",
+      "vừa quấn băng cho tôi vừa lẩm bẩm từng bước một.",
+      "Tuy vẫn còn hơi lóng ngóng, nhưng cẩn thận hơn mọi ngày rất nhiều."
+    ],
+    "72": [
+      "Trong bộ đồng phục y tá, \\str[120] trông tập trung lạ thường.",
+      "Tay em ấy vẫn còn hơi luống cuống và vụng về,",
+      "nhưng ít nhất lần này em ấy không quấn tôi thành xác ướp nữa."
+    ],
+    "73": [
+      "Sau khi em ấy làm xong, cơn rát dịu hẳn và người tôi thấy nhẹ bẫng.",
+      "...Khoan đã, bộ đồng phục y tá đó thực sự có",
+      "chỉ số cộng thêm ẩn nào đấy sao?"
+    ],
+    "74": [
+      "\\nl< >\"Điều trị hoàn tất!",
+      "Hôm nay anh vất vả rồi, \\str[121]~♪\""
+    ],
+    "75": [
+      "\\nl< >\"Em đi thay đồ rồi sẽ",
+      "nấu bữa tối cho anh ngay đây, \\str[121]!\""
+    ],
+    "76": [
+      "\"Kh-Không cần đâu, để hôm nay anh nấu bữa tối cho!!",
+      "Em chữa hiệu quả thần kỳ lắm—anh lấy lại hết sức rồi!",
+      "Nên làm ơn, bữa tối cứ để anh lo!!\""
+    ],
+    "77": [
+      "Tôi vung tay loạn xạ để chứng minh mình khỏe như vâm—",
+      "Vừa mới thoát chết trong gang tấc từ hầm ngục về, tôi thực sự không muốn",
+      "phải đối mặt với mấy món ăn bí ẩn không thể gọi tên kia nữa..."
+    ],
+    "78": [
+      "\\nl< >\"Ồ-Ồ, vậy cũng được...",
+      "Nhưng đừng gắng sức quá đấy nhé, \\str[121]...\""
+    ]
+  }
 }

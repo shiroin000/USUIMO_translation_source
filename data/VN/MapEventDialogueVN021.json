@@ -1,635 +1,1428 @@
 {
-    "1": {
-        "0": [
-            "Mmm, mình dường như không thể ngủ được..."
-        ],
-        "1": [
-            "Bụng mình đau quá... Có phải bị đầy bụng không?",
-            "Có lẽ bữa tối vừa rồi ăn hơi nhiều..."
-        ],
-        "2": [
-            "Ah, tôi bỗng nhiên tỉnh dậy...!"
-        ],
-        "3": [
-            "Vẫn còn giữa đêm.",
-            "Mình có thể ngủ thêm một chút nữa...\\w[30].\\w[30].\\w[30].",
-            "Có nên đi kiểm tra \\str[120] không nhỉ?"
-        ],
-        "4": [
-            "Đến phòng \\str[120]",
-            "Đi ngủ"
-        ],
-        "5": [
-            "Ngủ đến sáng luôn à...?"
-        ],
-        "6": [
-            "Ngủ",
-            "Chờ đã"
-        ],
-        "7": [
-            "\"Ahhhhhhhhhhh—!!?\""
-        ],
-        "8": [
-            "C-Cái quái gì thế? Hở, ra chỉ là một cơn ác mộng à..."
-        ],
-        "9": [
-            "Nó làm tôi giật mình... ",
-            "Tôi nghĩ mình vừa thấy một phiên bản \\str[120] đáng sợ."
-        ],
-        "10": [
-            "...Mình nên đi kiểm tra \\str[120].",
-            "Nếu như giấc mơ đó—"
-        ],
-        "11": [
-            "Ừ, giấc mơ đó thật đáng sợ...",
-            "Tốt hơn là nghỉ ngơi sớm..."
-        ]
-    },
-    "2": {
-        "0": [
-            "\\c[10]—Phát hiện yêu cầu cập nhật dữ liệu từ phiên bản \\str[1].  \\w[60]",
-            "Bạn có muốn thực hiện tự động cập nhật ngay bây giờ không?"
-        ],
-        "1": [
-            "Bắt đầu cập nhật",
-            "Không, thôi"
-        ],
-        "2": [
-            "...Đã sáng rồi sao? ",
-            "Tôi cảm giác vừa có một giấc mơ về ",
-            "\\str[120], ",
-            "nhưng không nhớ rõ..."
-        ],
-        "3": [
-            "...Đã sáng rồi sao? ",
-            "Mình có cảm giác ngủ không được thoải mái lắm..."
-        ],
-        "4": [
-            "Ah, đã sáng rồi sao? Tôi ngủ cực kỳ ngon giấc."
-        ],
-        "5": [
-            "Hôm nay trời đẹp quá...\\w[45]nhỉ? ",
-            "Có phải nắng hơi gắt quá không?"
-        ],
-        "6": [
-            "Hôm nay trời đẹp quá!"
-        ],
-        "7": [
-            "Thời tiết hôm nay trông không được tốt lắm."
-        ],
-        "8": [
-            "Trời đang mưa à? ",
-            "Hi vọng nó không ảnh hưởng đến chuyến phiêu lưu của mình..."
-        ],
-        "9": [
-            "Mấy ngày nay mình chưa đi kiểm tra \\str[120]... ",
-            "Chắc hôm nay nên ghé qua xem sao."
-        ],
-        "10": [
-            "Được rồi, dậy thôi. Kế hoạch hôm nay là—"
-        ],
-        "11": [
-            "Đến phòng \\str[120]",
-            "Rời khỏi nhà",
-            "Nghỉ ngơi ở nhà"
-        ],
-        "12": [
-            "Được rồi, đi kiểm tra \\str[120] thôi!"
-        ],
-        "13": [
-            "Được rồi, giờ sắp xếp lại mọi thứ ",
-            "và chuẩn bị cho chuyến phiêu lưu nào!"
-        ],
-        "14": [
-            "Hmm... mà thôi, thời tiết hôm nay trông cũng chẳng ổn lắm.",
-            "Những lúc thế này, ở nhà chơi với \\str[120] ",
-            "chắc chắn thú vị hơn nhiều..."
-        ],
-        "15": [
-            "Haa... hôm nay mình lười thật, ",
-            "chẳng có chút động lực nào cả.",
-            "Thỉnh thoảng lười biếng một chút mà không thấy tội lỗi",
-            "cũng đâu phải chuyện lớn đâu nhỉ?",
-            "So với mấy chuyện linh tinh bên ngoài, ",
-            "ở nhà với \\str[120] vui hơn nhiều."
-        ]
-    },
-    "3": {
-        "0": [
-            "Tâm trí tôi dần dần tỉnh táo lại... ",
-            "cuối cùng tôi nhận ra mình không ở trong căn phòng quen thuộc.",
-            "Có thứ gì đó ấm áp và mềm mại đang áp sát vào người tôi, ",
-            "hơi thở đều đặn và dịu nhẹ.."
-        ],
-        "1": [
-            "Chỉ là \\str[120]...",
-            "Ký ức bắt đầu ùa về—         \\w[120]",
-            "Phải rồi, hai đứa chúng tôi đã quấn lấy nhau ",
-            "cho đến tận khuya..."
-        ],
-        "2": [
-            "Nhìn gương mặt đang ngủ say không chút phòng bị của em ấy, ",
-            "vẫn còn phảng phất sắc hồng nhè nhẹ như dư âm của đêm qua,",
-            "tôi không kìm được mà đưa tay ra, những đầu ngón tay nhẹ nhàng ",
-            "luồn vào mái tóc em ấy, mềm mượt như tơ lụa."
-        ],
-        "3": [
-            "\\nl< >\"Uu... mm... ♥\""
-        ],
-        "4": [
-            "Như thể cảm nhận được sự âu yếm ấy, em khẽ phát ra một tiếng, ",
-            "rên mơ màng đầy thỏa mãn, vô thức cọ má vào lòng bàn tay tôi."
-        ],
-        "5": [
-            "\"Trời đã sáng rồi đó. Em dậy được không?\""
-        ],
-        "6": [
-            "Tôi nhẹ nhàng chạm vào vai em ấy, ",
-            "cố đánh thức em ấy khỏi giấc ngủ."
-        ],
-        "6.5": [
-            "\\nl< >\".................. Nnn.\""
-        ],
-        "7": [
-            "Hàng mi dài khẽ rung lên vài nhịp, ",
-            "cuối cùng em ấy cũng chậm rãi mở mắt.",
-            " ",
-            " ",
-            "Em ấy ngây người nhìn vào khoảng không một lúc,",
-            "rồi nghiêng đầu sang nhìn tôi đang ở ngay bên cạnh, ",
-            "trong đôi mắt còn vẻ mơ màng của cơn buồn ngủ."
-        ],
-        "8": [
-            "\\nl< >\"Eh... \\str[121]...?     \\w[150]",
-            "Sao... anh cũng ở trên giường vậy...?\""
-        ],
-        "9": [
-            "Có vẻ như đầu óc em ấy vẫn chưa khởi động xong hẳn. ",
-            "Em ấy chỉ nghiêng đầu, ngơ ngác nhìn tôi một cách ngốc nghếch suốt một lúc lâu."
-        ],
-        "10": [
-            "Mãi đến khi những ký ức rời rạc của đêm qua dần ghép lại với nhau, ",
-            "máu mới ồ ạt dồn lên hai má em ấy, ",
-            "đỏ ửng lên thấy rõ."
-        ],
-        "11": [
-            "\\nl< >\"Uu... ♥                   \\w[120]",
-            "C-chào buổi sáng... \\str[121]...    \\w[120]",
-            "Chuyện tối qua... um... cảm ơn anh...\""
-        ],
-        "12": [
-            "Hoàn toàn lúng túng không biết phải xử lý tình huống ngượng ngùng  ",
-            "này ra sao, em ấy chỉ cúi đầu xuống,",
-            "thì thầm một lời cảm ơn nghe có phần lộn xộn, chẳng mạch lạc."
-        ],
-        "13": [
-            "Bầu không khí trở nên gượng gạo và ngột ngạt.",
-            "Chúng tôi im lặng mặc quần áo, quay lưng về phía nhau, ",
-            "rồi như có một sự ăn ý khó diễn tả bằng lời,",
-            "cùng nhau bước vào phòng rửa mặt."
-        ],
-        "14": [
-            "\\nl< >\"...Mmuu... nya...♥         \\w[120]",
-            "\\str[121]... không phải chỗ đó... không được đâu...\""
-        ],
-        "15": [
-            "Em ấy chỉ khẽ phát ra một tiếng thì thầm nho nhỏ, ",
-            "ôm chặt chiếc gối và vùi mặt mình sâu hơn nữa."
-        ],
-        "16": [
-            "Dù tôi cũng tò mò không biết em ấy đang mơ một giấc mơ tuyệt vời đến mức nào, ",
-            "nhưng vì em ấy vẫn đang ngủ rất say,",
-            "tốt hơn là không nên miễn cưỡng đánh thức..."
-        ],
-        "17": [
-            "Dù sao thì vận động đêm qua cũng khá mệt mỏi,",
-            "Cứ để em ấy ngủ thêm một lát nữa vậy..."
-        ],
-        "18": [
-            "Nín thở, ",
-            "nhẹ nhàng gỡ cánh tay em ấy vẫn đang còn quấn quanh người mình ra,",
-            "rời khỏi chiếc giường ấm áp mà không gây ra một tiếng động nào."
-        ],
-        "19": [
-            "Nhìn lại lần cuối dáng vẻ yên tĩnh của em ấy, ",
-            "gương mặt hơi nhợt nhạt trong ánh sáng buổi sớm,",
-            "tôi lặng lẽ bước ra ngoài và khép cửa lại thật khẽ."
-        ],
-        "20": [
-            "Ngắm gương mặt ngủ say không chút phòng bị của em ấy, dù biết rằng ",
-            "em ấy cần được nghỉ ngơi, sự tĩnh lặng đặc trưng của buổi sáng này cùng mùi hương ",
-            "toát ra từ em ấy khiến tôi dần mất đi lý trí."
-        ],
-        "21": [
-            "Tôi định chỉ xoa đầu em ấy thôi, ",
-            "vậy mà những đầu ngón tay lại vô thức trượt dọc xuống chiếc cổ thon thả.",
-            "Từ bờ vai tròn trịa đến đường cong nhẹ của vòng eo, ",
-            "tôi tham lam cảm nhận từng tấc da thịt của em ấy."
-        ],
-        "22": [
-            "\\nl< >\"...Hnngh ♥      \\w[180]",
-            "Uu... nnh... ah... ♥\""
-        ],
-        "23": [
-            "Ngay cả khi đang ngủ, cơ thể vừa mới rũ bỏ nét ngây thơ ấy của em ấy ",
-            "đã phản ứng lại với cái chạm của tôi.",
-            "Em ấy khẽ phát ra vài tiếng rên vô thức khi cảm nhận ",
-            "được hơi ấm lan tỏa từ đầu ngón tay tôi."
-        ],
-        "24": [
-            "...Không! Mình đang nghĩ gì vậy chứ!",
-            "Sao mình có thể làm thế với em ấy ngay từ sáng sớm như vậy...",
-            "Tốt hơn hết là mình nên đứng dậy thôi!"
-        ],
-        "25": [
-            "\\nl< >\"Chọt... chọt...\""
-        ],
-        "26": [
-            "Ý thức tôi vẫn lơ lửng nơi rìa làn sương mơ hồ,",
-            "thì những tiếng thì thầm mềm mại, rõ ràng lọt vào tai, ",
-            "kèm theo những cái chạm khẽ ngắt quãng lên má tôi."
-        ],
-        "27": [
-            "\\nl< >\"Chọt... chọt...      \\w[150]",
-            "\\str[121] vẫn không chịu dậy gì cả...\""
-        ],
-        "28": [
-            "Cảm giác như có ai đó bên cạnh không biết mệt ",
-            "liên tục chạm và chọc vào mặt tôi."
-        ],
-        "29": [
-            "\"Bóp... Bắt được mũi rồi nhé...        \\w[150]",
-            "\\str[121] chịu đựng được bao nhiêu giây đây~?\""
-        ],
-        "29.2": [
-            "Hô hấp của tôi lập tức trở nên khó khăn.",
-            "Tôi cảm nhận được có người đang dùng hai ngón tay bóp mũi mình,",
-            "thậm chí còn nghe thấy hơi thở khẽ, ",
-            "gấp gáp của em ấy khi cố nín cười."
-        ],
-        "29.4": [
-            "............Là \\str[120] chứ còn ai nữa?",
-            "Ký ức bắt đầu ùa về—",
-            "Phải rồi, tối qua chúng tôi ngủ cùng nhau."
-        ],
-        "30": [
-            "Tôi hơi bất ngờ vì em ấy dậy trước tôi,",
-            "nhưng đối diện với trò đùa đáng yêu thế này, ",
-            "tôi vẫn chưa định vạch trần ngay."
-        ],
-        "31": [
-            "Tôi lén hít một hơi sâu bằng miệng, ",
-            "nơi không bị chặn lại,",
-            "sau đó dồn toàn bộ sức lực vào mũi ",
-            "và thổi ra một luồng khí mạnh bất ngờ!"
-        ],
-        "32": [
-            "\\{\\nl< >\"W-Woaah~~! \\str[121] nổ tung rồi~~!?\"",
-            "\\w[90] "
-        ],
-        "33": [
-            "Luồng khí bất ngờ đó như một chiếc bơm hơi tí hon, ",
-            "lập tức hất văng ngón tay em ấy ra.",
-            "Không phòng bị, \\str[120] phát ra một tiếng kêu ",
-            "pha lẫn giữa giật mình và thích thú."
-        ],
-        "34": [
-            "\\nl< >\"...Nhưng vẫn chưa tỉnh nữa~     \\w[120]",
-            "Lạ thật, vừa rồi chỉ là hắt hơi thôi sao?\""
-        ],
-        "35": [
-            "\\nl< >\"Chọt... chọt...    \\w[150]",
-            "\\str[121] thật sự không dậy luôn~\""
-        ],
-        "36": [
-            "Thấy tôi vẫn nhắm mắt không phản ứng, ",
-            "em ấy hơi bực bội nghiêng người lại gần,",
-            "những ngón tay nghịch ngợm lần nữa dò dẫm bên mép môi tôi."
-        ],
-        "37": [
-            "\\{\"Gawuu~~~~!!\"     \\w[60]\\^"
-        ],
-        "38": [
-            "Ngay khoảnh khắc đầu ngón tay em ấy lại gần miệng tôi,",
-            "tôi chớp lấy thời cơ, há miệng cắn chặt, ",
-            "ngậm trọn cả ngón tay vào trong miệng."
-        ],
-        "39": [
-            "\\{\\nl< >\"Wueeeeee~~!? Bị cắn—    \\w[90]",
-            "Không, đang bị liếm~~!\""
-        ],
-        "40": [
-            "\\nl< >\"\\str[121]! ",
-            "Anh tỉnh ngay từ đầu rồi đúng không~!   \\w[90]",
-            "Thả tay em ra coi~~!\""
-        ],
-        "41": [
-            "Bị phản đòn lần thứ hai,",
-            "\\str[120] lại bật ra một tiếng kêu thảng thốt.",
-            "Lúc này, rõ ràng em ấy đã nhận ra mình bị tôi chơi xỏ ",
-            "ngay từ đầu."
-        ],
-        "42": [
-            "\"Con nhóc láo xược!",
-            "Dám xông vào hang rồng,",
-            "chuẩn bị ta nuốt chửng đi!\""
-        ],
-        "43": [
-            "Cảm thấy thời cơ đã đến, tôi bật mở mắt.",
-            "Dù ngón tay em ấy vẫn còn trong miệng, ",
-            "tôi cố tình hạ giọng trầm khàn, gầm lên như quái vật."
-        ],
-        "44": [
-            "\\nl< >\"Em chẳng sợ chút nào đâu~!",
-            "Đại Ác Long vừa nãy còn ngủ say như chết mà...!\""
-        ],
-        "45": [
-            "\\str[120] uốn éo giãy dụa dưới lớp chăn, ",
-            "phản ứng với cảm giác ướt át, nhột nhạt nơi đầu ngón tay.",
-            "Trong tiếng cười khúc khích trong trẻo đầy thỏa mãn của em ấy."
-        ],
-        "46": [
-            "Dáng vẻ không chút phòng bị, hoàn toàn sơ hở ấy của em ấy",
-            "khiến khao khát bị dồn nén suốt cả đêm ",
-            "dâng trào lên đến đỉnh điểm vào khoảnh khắc này—"
-        ],
-        "47": [
-            "\"Grào—! Rồng bắt đầu tấn công rồi!\""
-        ],
-        "48": [
-            "\\nl< >\"Hahaha... nhột quá!",
-            "\\str[121]... dừng lại đi!",
-            "Không phải chỗ đó... ha, haha!\""
-        ],
-        "49": [
-            "...Hôm nay chắc chắn lại sẽ là một ngày yên bình.",
-            "Tôi tiếp tục liếm nhẹ bên cổ và vành tai em ấy, ",
-            "nơi đã nóng lên vì đỏ mặt.",
-            "\\w[30]",
-            "Nghe tiếng cười đáng yêu của em ấy, ",
-            "tôi từ tận đáy lòng cầu mong ",
-            "cuộc sống như thế này có thể kéo dài mãi mãi..."
-        ]
-    },
-    "4": {
-        "0": [
-            "\"...Cái gì thế!?\\w[60]...Chờ đã, \\w[60]",
-            "đã sáng rồi sao...?\""
-        ],
-        "1": [
-            "Mình cảm thấy cực kỳ chóng mặt... ",
-            "Tối qua mình đã ngủ thiếp đi như vậy à...?"
-        ],
-        "2": [
-            "\"Mình không nhớ chuyện gì đã xảy ra tối qua cả...  \\w[90]",
-            "Chắc là mình đã quá mệt mỏi thôi.\""
-        ]
-    },
-    "6": {
-        "1": [
-            "Ugh... Cơ thể mình nặng trĩu quá... Không cử động nổi...",
-            "Khó chịu thật chứ..."
-        ],
-        "2": [
-            "...Hử? Trời sáng rồi sao?"
-        ],
-        "3": [
-            "Sao cái chăn... lại phồng lên như vậy?",
-            "...Là \\str[120] đấy à?"
-        ],
-        "4": [
-            "\"...Thật tình, lại chui xuống chăn để dọa anh nữa sao?",
-            "Trò này của em anh nhìn thấu từ lâu rồi đấy nhé——",
-            "\\w[60]\\^"
-        ]
-    },
-    "7": {
-        "1": [
-            "Ugh... Cơ thể mình nặng trĩu quá... Không cử động nổi...",
-            "Khó chịu thật chứ..."
-        ],
-        "2": [
-            "\"...O...nii...chan...\""
-        ],
-        "3": [
-            "Ngực mình cũng nặng trĩu...",
-            "Cứ như có thứ gì đang đè lên vậy."
-        ],
-        "4": [
-            "\"...Mau... dậy... đi...\""
-        ],
-        "5": [
-            "...Nghĩ lại thì, ",
-            "hình như mình đã nghe thấy tiếng gì đó được một lúc rồi.",
-            "Cứ vo ve quanh đây... Có con bọ nào bay vào phòng sao?"
-        ],
-        "6": [
-            "\"...Nếu anh... không chịu dậy... thì em sẽ...\""
-        ],
-        "7": [
-            "...Hm?",
-            "Mũi mình... ngứa quá...",
-            "Cứ như vừa có thứ gì chạm vào vậy."
-        ],
-        "8": [
-            "Lại nữa rồi...",
-            "Một lần, hai lần... Cứ liên tục chọc vào chóp mũi mình."
-        ],
-        "9": [
-            "Do vẫn còn ngái ngủ, tôi cứ lắc đầu,",
-            "cố xua đuổi con bọ phiền phức đang quấy rầy khuôn mặt mình."
-        ],
-        "10": [
-            "Cơ thể nặng trĩu đến mức ngay cả việc giơ tay lên để đập nó đi cũng trở nên khó khăn.",
-            "...Tối qua mình thức khuya quá sao?"
-        ],
-        "11": [
-            "\"...Hehe... trượt rồi nhé...\""
-        ],
-        "12": [
-            "Vo ve, vo ve, vo ve...",
-            "Thay vì bay đi, con bọ lại càng to gan hơn, tiếp tục trêu chọc chóp mũi tôi."
-        ],
-        "13": [
-            "Ngay khoảnh khắc tiếp theo, mũi tôi đột nhiên bị bịt kín."
-        ],
-        "14": [
-            "\"............Mmph!\""
-        ],
-        "15": [
-            "K-Không thở được...!",
-            "Sau chuyện đó thì tôi chẳng thể nào tiếp tục ngủ được nữa.",
-            "Và tiếng cười khúc khích vang lên bên tai cuối cùng cũng khiến tôi nhận ra—",
-            "đó có lẽ chẳng phải con bọ nào cả."
-        ],
-        "16": [
-            "Tôi cố mở đôi mắt nặng trĩu.",
-            "Qua tầm nhìn còn mờ nhòe, thứ đầu tiên tôi nhìn thấy là mái tóc bạc đang xõa xuống người mình.",
-            "Tiếp đó là đôi mắt đỏ rực chỉ cách tôi vài tấc, ",
-            "đang nhìn tôi đầy vẻ thích thú."
-        ],
-        "17": [
-            "\"............................\\str[120]!?\""
-        ],
-        "18": [
-            "\\nl< >\"Ehehe♥ Cuối cùng cũng tỉnh rồi à~!",
-            "\\str[121], hôm nay anh ngủ say như chết vậy! ",
-            "Không ngờ anh lại ngủ đến tận giờ này luôn~\""
-        ],
-        "19": [
-            "\\nl< >\\{\"Chào buổi sáng nhé, \\str[121]~♪\""
-        ],
-        "20": [
-            "Tôi ngẩn người nhìn em ấy, miệng há hốc, ",
-            "nhất thời chẳng thể hiểu nổi chuyện gì đang xảy ra."
-        ],
-        "21": [
-            "Ánh nắng ban mai dịu nhẹ xuyên qua khung cửa sổ. ",
-            "Không còn nghi ngờ gì nữa, vẫn đang là buổi sáng.",
-            "Vậy mà \\str[120] vốn vào giờ này vẫn thường hay nằm lì ",
-            "trên giường gọi mãi cũng không chịu dậy—",
-            "Lại đang tràn đầy năng lượng, ",
-            "ngồi trên giường tôi và vui vẻ chào buổi sáng."
-        ],
-        "22": [
-            "\"Huh... Ah... Chào... buổi sáng...?\""
-        ],
-        "23": [
-            "\\nl< >\"Trời đã sáng rồi đó?",
-            "Anh vẫn chưa tỉnh ngủ sao, \\str[121]~?",
-            "Nếu anh vẫn không chịu dậy, ",
-            "em sẽ phải làm điều mà anh vẫn thường làm với em đấy nhé——\""
-        ],
-        "24": [
-            "Vừa nói xong, ",
-            "\\str[120] đã dùng cả hai tay ôm lấy má tôi rồi bắt đầu xoa bóp thật mạnh."
-        ],
-        "25": [
-            "\"E-Em... hôm nay không thấy mệt trong người sao?\""
-        ],
-        "26": [
-            "\\nl< >\"Mm-hmm~ Em tràn đầy năng lượng luôn~!",
-            "Tối qua em đã có một giấc mơ rất dài, ",
-            "nhưng khi tỉnh dậy thì cảm thấy khỏe khoắn vô cùng——",
-            "Hehehe~~ \\str[121], mặt anh giờ trông giống hệt một chú heo con này~\""
-        ],
-        "27": [
-            "\\str[120] càng dùng sức nắn mạnh hơn, ép hai má tôi vào giữa.",
-            "Chắc mặt tôi lúc này trông buồn cười lắm, vì em ấy nhanh chóng bật cười khúc khích."
-        ],
-        "28": [
-            "Tôi không ngăn em ấy nghịch ngợm.",
-            "Thay vào đó, một cảm xúc khó tả bất chợt dâng lên trong lòng,",
-            "đến khi nhận ra thì khóe mắt tôi đã hơi đẫm lệ."
-        ],
-        "29": [
-            "——Elixir Rubrum rõ ràng đang phát huy tác dụng.",
-            "Cảnh tượng trước mắt chính là minh chứng rõ ràng nhất mà tôi có thể mong đợi."
-        ],
-        "30": [
-            "\\nl< >\"...\\str[121]?",
-            "Có chuyện gì vậy...? Sao tự nhiên anh im lặng thế?",
-            "Em có hơi xoa mạnh quá à?\""
-        ],
-        "31": [
-            "\"...Không có gì đâu.",
-            "Chỉ là anh chợt nghĩ rằng... khung cảnh này thật tuyệt biết bao.\""
-        ],
-        "32": [
-            "\\nl< >\"Có lẽ từ giờ trở đi, ",
-            "ngày nào em cũng có thể đánh thức \\str[121] dậy rồi ha~♪\"",
-            "\\w[120]"
-        ],
-        "33": [
-            "\"Phải nhỉ... như vậy cũng không tệ——",
-            "nhưng trước tiên, em có thể để anh ngồi dậy được không...? ",
-            "Anh bắt đầu cảm thấy hơi đau rồi đó.\""
-        ],
-        "34": [
-            "Dù \\str[120] có nhỏ nhắn đến đâu,",
-            "việc em ấy ngồi trên ngực tôi rồi cứ nhún nhảy qua lại thế này ",
-            "cuối cùng cũng khiến tôi có cảm giác như đang bị bóng đè vậy."
-        ],
-        "35": [
-            "\\nl< >\"Ehehe~ Anh nói cũng đúng nhỉ~\""
-        ],
-        "36": [
-            "\\nl< >\"Nhưng trước đây mỗi khi \\str[121] đánh thức em dậy,",
-            "anh cũng làm đủ thứ trò trêu chọc với em mà nhớ không nào~?\""
-        ],
-        "37": [
-            "\\nl< >\"Vậy nên bắt đầu từ hôm nay——",
-            "em sẽ từ từ 'trả lại' cho \\str[121] từng chút một đấy nhé♥\""
-        ],
-        "38": [
-            "...Có vẻ không phải mọi thay đổi nào do quá trình ",
-            "chữa trị mang lại đều đáng để ăn mừng nhỉ."
-        ],
-        "39": [
-            "Dù vậy, nhìn nụ cười đắc ý nho nhỏ trên gương mặt của \\str[120],",
-            "tôi vẫn không khỏi mỉm cười theo em ấy."
-        ],
-        "40": [
-            "\"....................\\str[120]?\""
-        ],
-        "41": [
-            "Tôi mở mắt ra.",
-            "Quả nhiên \\str[120] đang nằm dài trên giường, mỉm cười nhìn tôi.",
-            " ",
-            " ",
-            "Vài sợi tóc bạc nhẹ nhàng lướt qua má tôi, ",
-            "mang theo hương thơm ngọt ngào quen thuộc,",
-            "gần như khiến tôi muốn nhắm mắt lại và chìm vào giấc ngủ lần nữa."
-        ],
-        "42": [
-            "\\nl< >\"Huh~~? Anh dậy rồi à?",
-            "Hiếm khi thấy \\str[121] ngủ nướng đấy. ",
-            "Anh có thể ngủ thêm một chút nữa mà~\""
-        ],
-        "43": [
-            "\"Em đã quậy đủ để đánh thức anh rồi còn gì...",
-            "Mà này, chẳng phải đã đến lúc em nên thử cách đánh thức khác sao?",
-            "Lần nào cũng đè anh xuống thế này thật sự khá khó chịu đấy.\""
-        ],
-        "44": [
-            "\\nl< >\"Không đâu~ \\str[121] mới là người phải tự nhìn lại những gì mình đã làm ấy~",
-            "Hồi trước lúc đánh thức em, anh không thể nhẹ nhàng hơn một chút sao?\""
-        ],
-        "45": [
-            "\"Được thôi~ Vậy vào lần sau, ",
-            "Anh sẽ đánh thức em như Công chúa ngủ trong rừng—bằng một nụ hôn đấy nhé!\""
-        ],
-        "46": [
-            "\\nl< >\"Uweeeeh~~!?",
-            "K-kiểu đánh thức nghịch ngợm như thế... không được phép đâu nhé~!\""
-        ],
-        "47": [
-            "\\str[120] lập tức quay mặt đi, ánh mắt đảo quanh đầy bối rối.",
-            "Cuối cùng không chịu nổi ánh nhìn nghiêm túc của tôi, ",
-            "em ấy đỏ mặt rồi nhẹ nhàng nhảy xuống khỏi giường."
-        ],
-        "48": [
-            "\\nl< >\"N-Nếu \\str[121] thật sự làm vậy với em——",
-            "thì lần sau em sẽ làm mấy chuyện nghịch ngợm với \\str[121] lúc anh đang ngủ đấy nhé~!\""
-        ],
-        "49": [
-            "\"Được thôi, được thôi~ Vậy anh sẽ mong chờ nhé——\""
-        ],
-        "50": [
-            "\\nl< >\"Ugh...!!",
-            "T-Tại sao \\str[121] lại mong chờ chuyện đó chứ——!?",
-            "Grrrrrr——!\""
-        ],
-        "51": [
-            "Hoàn toàn lép vế trong cuộc đấu khẩu nho nhỏ này, ",
-            "\\str[120] cuối cùng đành bỏ cuộc, không đấu võ mồm nữa ",
-            "mà bắt đầu liên tục đấm tôi bằng những nắm đấm nhỏ đầy tức tối."
-        ],
-        "52": [
-            "Tôi đỡ lấy từng nắm đấm nhỏ của \\str[120] khi chúng vung tới.",
-            "Nhìn em ấy tràn đầy năng lượng ngay từ sáng sớm thế này,",
-            "tôi dần quen với một cảnh tượng mà trước đây có lẽ tôi ",
-            "chưa bao giờ nghĩ mình sẽ được chứng kiến."
-        ]
-    }
+  "1": {
+    "0": [
+      "Mmm, mình dường như không thể ngủ được..."
+    ],
+    "1": [
+      "Bụng mình đau quá... Có phải bị đầy bụng không?",
+      "Có lẽ bữa tối vừa rồi ăn hơi nhiều..."
+    ],
+    "2": [
+      "Ah, tôi bỗng nhiên tỉnh dậy...!"
+    ],
+    "3": [
+      "Vẫn còn giữa đêm.",
+      "Mình có thể ngủ thêm một chút nữa...\\w[30].\\w[30].\\w[30].",
+      "Có nên đi kiểm tra \\str[120] không nhỉ?"
+    ],
+    "4": [
+      "Đến phòng \\str[120]",
+      "Đi ngủ"
+    ],
+    "5": [
+      "Ngủ đến sáng luôn à...?"
+    ],
+    "6": [
+      "Ngủ",
+      "Chờ đã"
+    ],
+    "7": [
+      "\"Ahhhhhhhhhhh—!!?\""
+    ],
+    "8": [
+      "C-Cái quái gì thế? Hở, ra chỉ là một cơn ác mộng à..."
+    ],
+    "9": [
+      "Nó làm tôi giật mình... ",
+      "Tôi nghĩ mình vừa thấy một phiên bản \\str[120] đáng sợ."
+    ],
+    "10": [
+      "...Mình nên đi kiểm tra \\str[120].",
+      "Nếu như giấc mơ đó—"
+    ],
+    "11": [
+      "Ừ, giấc mơ đó thật đáng sợ...",
+      "Tốt hơn là nghỉ ngơi sớm..."
+    ],
+    "12": [
+      "Ư... đau, đau, đau quá...",
+      "Khắp người đau nhức hết cả lên...",
+      "Thế này thì ngủ thế nào được..."
+    ]
+  },
+  "2": {
+    "0": [
+      "\\c[10]—Phát hiện yêu cầu cập nhật dữ liệu từ phiên bản \\str[1].  \\w[60]",
+      "Bạn có muốn thực hiện tự động cập nhật ngay bây giờ không?"
+    ],
+    "1": [
+      "Bắt đầu cập nhật",
+      "Không, thôi"
+    ],
+    "2": [
+      "...Đã sáng rồi sao? ",
+      "Tôi cảm giác vừa có một giấc mơ về ",
+      "\\str[120], ",
+      "nhưng không nhớ rõ..."
+    ],
+    "3": [
+      "...Đã sáng rồi sao? ",
+      "Mình có cảm giác ngủ không được thoải mái lắm..."
+    ],
+    "4": [
+      "Ah, đã sáng rồi sao? Tôi ngủ cực kỳ ngon giấc."
+    ],
+    "5": [
+      "Hôm nay trời đẹp quá...\\w[45]nhỉ? ",
+      "Có phải nắng hơi gắt quá không?"
+    ],
+    "6": [
+      "Hôm nay trời đẹp quá!"
+    ],
+    "7": [
+      "Thời tiết hôm nay trông không được tốt lắm."
+    ],
+    "8": [
+      "Trời đang mưa à? ",
+      "Hi vọng nó không ảnh hưởng đến chuyến phiêu lưu của mình..."
+    ],
+    "9": [
+      "Mấy ngày nay mình chưa đi kiểm tra \\str[120]... ",
+      "Chắc hôm nay nên ghé qua xem sao."
+    ],
+    "10": [
+      "Được rồi, dậy thôi. Kế hoạch hôm nay là—"
+    ],
+    "11": [
+      "Đến phòng \\str[120]",
+      "Rời khỏi nhà",
+      "Nghỉ ngơi ở nhà"
+    ],
+    "12": [
+      "Được rồi, đi kiểm tra \\str[120] thôi!"
+    ],
+    "13": [
+      "Được rồi, giờ sắp xếp lại mọi thứ ",
+      "và chuẩn bị cho chuyến phiêu lưu nào!"
+    ],
+    "14": [
+      "Hmm... mà thôi, thời tiết hôm nay trông cũng chẳng ổn lắm.",
+      "Những lúc thế này, ở nhà chơi với \\str[120] ",
+      "chắc chắn thú vị hơn nhiều..."
+    ],
+    "15": [
+      "Haa... hôm nay mình lười thật, ",
+      "chẳng có chút động lực nào cả.",
+      "Thỉnh thoảng lười biếng một chút mà không thấy tội lỗi",
+      "cũng đâu phải chuyện lớn đâu nhỉ?",
+      "So với mấy chuyện linh tinh bên ngoài, ",
+      "ở nhà với \\str[120] vui hơn nhiều."
+    ]
+  },
+  "3": {
+    "0": [
+      "Tâm trí tôi dần dần tỉnh táo lại... ",
+      "cuối cùng tôi nhận ra mình không ở trong căn phòng quen thuộc.",
+      "Có thứ gì đó ấm áp và mềm mại đang áp sát vào người tôi, ",
+      "hơi thở đều đặn và dịu nhẹ.."
+    ],
+    "1": [
+      "Chỉ là \\str[120]...",
+      "Ký ức bắt đầu ùa về—         \\w[120]",
+      "Phải rồi, hai đứa chúng tôi đã quấn lấy nhau ",
+      "cho đến tận khuya..."
+    ],
+    "2": [
+      "Nhìn gương mặt đang ngủ say không chút phòng bị của em ấy, ",
+      "vẫn còn phảng phất sắc hồng nhè nhẹ như dư âm của đêm qua,",
+      "tôi không kìm được mà đưa tay ra, những đầu ngón tay nhẹ nhàng ",
+      "luồn vào mái tóc em ấy, mềm mượt như tơ lụa."
+    ],
+    "3": [
+      "\\nl< >\"Uu... mm... ♥\""
+    ],
+    "4": [
+      "Như thể cảm nhận được sự âu yếm ấy, em khẽ phát ra một tiếng, ",
+      "rên mơ màng đầy thỏa mãn, vô thức cọ má vào lòng bàn tay tôi."
+    ],
+    "5": [
+      "\"Trời đã sáng rồi đó. Em dậy được không?\""
+    ],
+    "6": [
+      "Tôi nhẹ nhàng chạm vào vai em ấy, ",
+      "cố đánh thức em ấy khỏi giấc ngủ."
+    ],
+    "6.5": [
+      "\\nl< >\".................. Nnn.\""
+    ],
+    "7": [
+      "Hàng mi dài khẽ rung lên vài nhịp, ",
+      "cuối cùng em ấy cũng chậm rãi mở mắt.",
+      " ",
+      " ",
+      "Em ấy ngây người nhìn vào khoảng không một lúc,",
+      "rồi nghiêng đầu sang nhìn tôi đang ở ngay bên cạnh, ",
+      "trong đôi mắt còn vẻ mơ màng của cơn buồn ngủ."
+    ],
+    "8": [
+      "\\nl< >\"Eh... \\str[121]...?     \\w[150]",
+      "Sao... anh cũng ở trên giường vậy...?\""
+    ],
+    "9": [
+      "Có vẻ như đầu óc em ấy vẫn chưa khởi động xong hẳn. ",
+      "Em ấy chỉ nghiêng đầu, ngơ ngác nhìn tôi một cách ngốc nghếch suốt một lúc lâu."
+    ],
+    "10": [
+      "Mãi đến khi những ký ức rời rạc của đêm qua dần ghép lại với nhau, ",
+      "máu mới ồ ạt dồn lên hai má em ấy, ",
+      "đỏ ửng lên thấy rõ."
+    ],
+    "11": [
+      "\\nl< >\"Uu... ♥                   \\w[120]",
+      "C-chào buổi sáng... \\str[121]...    \\w[120]",
+      "Chuyện tối qua... um... cảm ơn anh...\""
+    ],
+    "12": [
+      "Hoàn toàn lúng túng không biết phải xử lý tình huống ngượng ngùng  ",
+      "này ra sao, em ấy chỉ cúi đầu xuống,",
+      "thì thầm một lời cảm ơn nghe có phần lộn xộn, chẳng mạch lạc."
+    ],
+    "13": [
+      "Bầu không khí trở nên gượng gạo và ngột ngạt.",
+      "Chúng tôi im lặng mặc quần áo, quay lưng về phía nhau, ",
+      "rồi như có một sự ăn ý khó diễn tả bằng lời,",
+      "cùng nhau bước vào phòng rửa mặt."
+    ],
+    "14": [
+      "\\nl< >\"...Mmuu... nya...♥         \\w[120]",
+      "\\str[121]... không phải chỗ đó... không được đâu...\""
+    ],
+    "15": [
+      "Em ấy chỉ khẽ phát ra một tiếng thì thầm nho nhỏ, ",
+      "ôm chặt chiếc gối và vùi mặt mình sâu hơn nữa."
+    ],
+    "16": [
+      "Dù tôi cũng tò mò không biết em ấy đang mơ một giấc mơ tuyệt vời đến mức nào, ",
+      "nhưng vì em ấy vẫn đang ngủ rất say,",
+      "tốt hơn là không nên miễn cưỡng đánh thức..."
+    ],
+    "17": [
+      "Dù sao thì vận động đêm qua cũng khá mệt mỏi,",
+      "Cứ để em ấy ngủ thêm một lát nữa vậy..."
+    ],
+    "18": [
+      "Nín thở, ",
+      "nhẹ nhàng gỡ cánh tay em ấy vẫn đang còn quấn quanh người mình ra,",
+      "rời khỏi chiếc giường ấm áp mà không gây ra một tiếng động nào."
+    ],
+    "19": [
+      "Nhìn lại lần cuối dáng vẻ yên tĩnh của em ấy, ",
+      "gương mặt hơi nhợt nhạt trong ánh sáng buổi sớm,",
+      "tôi lặng lẽ bước ra ngoài và khép cửa lại thật khẽ."
+    ],
+    "20": [
+      "Ngắm gương mặt ngủ say không chút phòng bị của em ấy, dù biết rằng ",
+      "em ấy cần được nghỉ ngơi, sự tĩnh lặng đặc trưng của buổi sáng này cùng mùi hương ",
+      "toát ra từ em ấy khiến tôi dần mất đi lý trí."
+    ],
+    "21": [
+      "Tôi định chỉ xoa đầu em ấy thôi, ",
+      "vậy mà những đầu ngón tay lại vô thức trượt dọc xuống chiếc cổ thon thả.",
+      "Từ bờ vai tròn trịa đến đường cong nhẹ của vòng eo, ",
+      "tôi tham lam cảm nhận từng tấc da thịt của em ấy."
+    ],
+    "22": [
+      "\\nl< >\"...Hnngh ♥      \\w[180]",
+      "Uu... nnh... ah... ♥\""
+    ],
+    "23": [
+      "Ngay cả khi đang ngủ, cơ thể vừa mới rũ bỏ nét ngây thơ ấy của em ấy ",
+      "đã phản ứng lại với cái chạm của tôi.",
+      "Em ấy khẽ phát ra vài tiếng rên vô thức khi cảm nhận ",
+      "được hơi ấm lan tỏa từ đầu ngón tay tôi."
+    ],
+    "24": [
+      "...Không! Mình đang nghĩ gì vậy chứ!",
+      "Sao mình có thể làm thế với em ấy ngay từ sáng sớm như vậy...",
+      "Tốt hơn hết là mình nên đứng dậy thôi!"
+    ],
+    "25": [
+      "\\nl< >\"Chọt... chọt...\""
+    ],
+    "26": [
+      "Ý thức tôi vẫn lơ lửng nơi rìa làn sương mơ hồ,",
+      "thì những tiếng thì thầm mềm mại, rõ ràng lọt vào tai, ",
+      "kèm theo những cái chạm khẽ ngắt quãng lên má tôi."
+    ],
+    "27": [
+      "\\nl< >\"Chọt... chọt...      \\w[150]",
+      "\\str[121] vẫn không chịu dậy gì cả...\""
+    ],
+    "28": [
+      "Cảm giác như có ai đó bên cạnh không biết mệt ",
+      "liên tục chạm và chọc vào mặt tôi."
+    ],
+    "29": [
+      "\"Bóp... Bắt được mũi rồi nhé...        \\w[150]",
+      "\\str[121] chịu đựng được bao nhiêu giây đây~?\""
+    ],
+    "29.2": [
+      "Hô hấp của tôi lập tức trở nên khó khăn.",
+      "Tôi cảm nhận được có người đang dùng hai ngón tay bóp mũi mình,",
+      "thậm chí còn nghe thấy hơi thở khẽ, ",
+      "gấp gáp của em ấy khi cố nín cười."
+    ],
+    "29.4": [
+      "............Là \\str[120] chứ còn ai nữa?",
+      "Ký ức bắt đầu ùa về—",
+      "Phải rồi, tối qua chúng tôi ngủ cùng nhau."
+    ],
+    "30": [
+      "Tôi hơi bất ngờ vì em ấy dậy trước tôi,",
+      "nhưng đối diện với trò đùa đáng yêu thế này, ",
+      "tôi vẫn chưa định vạch trần ngay."
+    ],
+    "31": [
+      "Tôi lén hít một hơi sâu bằng miệng, ",
+      "nơi không bị chặn lại,",
+      "sau đó dồn toàn bộ sức lực vào mũi ",
+      "và thổi ra một luồng khí mạnh bất ngờ!"
+    ],
+    "32": [
+      "\\{\\nl< >\"W-Woaah~~! \\str[121] nổ tung rồi~~!?\"",
+      "\\w[90] "
+    ],
+    "33": [
+      "Luồng khí bất ngờ đó như một chiếc bơm hơi tí hon, ",
+      "lập tức hất văng ngón tay em ấy ra.",
+      "Không phòng bị, \\str[120] phát ra một tiếng kêu ",
+      "pha lẫn giữa giật mình và thích thú."
+    ],
+    "34": [
+      "\\nl< >\"...Nhưng vẫn chưa tỉnh nữa~     \\w[120]",
+      "Lạ thật, vừa rồi chỉ là hắt hơi thôi sao?\""
+    ],
+    "35": [
+      "\\nl< >\"Chọt... chọt...    \\w[150]",
+      "\\str[121] thật sự không dậy luôn~\""
+    ],
+    "36": [
+      "Thấy tôi vẫn nhắm mắt không phản ứng, ",
+      "em ấy hơi bực bội nghiêng người lại gần,",
+      "những ngón tay nghịch ngợm lần nữa dò dẫm bên mép môi tôi."
+    ],
+    "37": [
+      "\\{\"Gawuu~~~~!!\"     \\w[60]\\^"
+    ],
+    "38": [
+      "Ngay khoảnh khắc đầu ngón tay em ấy lại gần miệng tôi,",
+      "tôi chớp lấy thời cơ, há miệng cắn chặt, ",
+      "ngậm trọn cả ngón tay vào trong miệng."
+    ],
+    "39": [
+      "\\{\\nl< >\"Wueeeeee~~!? Bị cắn—    \\w[90]",
+      "Không, đang bị liếm~~!\""
+    ],
+    "40": [
+      "\\nl< >\"\\str[121]! ",
+      "Anh tỉnh ngay từ đầu rồi đúng không~!   \\w[90]",
+      "Thả tay em ra coi~~!\""
+    ],
+    "41": [
+      "Bị phản đòn lần thứ hai,",
+      "\\str[120] lại bật ra một tiếng kêu thảng thốt.",
+      "Lúc này, rõ ràng em ấy đã nhận ra mình bị tôi chơi xỏ ",
+      "ngay từ đầu."
+    ],
+    "42": [
+      "\"Con nhóc láo xược!",
+      "Dám xông vào hang rồng,",
+      "chuẩn bị ta nuốt chửng đi!\""
+    ],
+    "43": [
+      "Cảm thấy thời cơ đã đến, tôi bật mở mắt.",
+      "Dù ngón tay em ấy vẫn còn trong miệng, ",
+      "tôi cố tình hạ giọng trầm khàn, gầm lên như quái vật."
+    ],
+    "44": [
+      "\\nl< >\"Em chẳng sợ chút nào đâu~!",
+      "Đại Ác Long vừa nãy còn ngủ say như chết mà...!\""
+    ],
+    "45": [
+      "\\str[120] uốn éo giãy dụa dưới lớp chăn, ",
+      "phản ứng với cảm giác ướt át, nhột nhạt nơi đầu ngón tay.",
+      "Trong tiếng cười khúc khích trong trẻo đầy thỏa mãn của em ấy."
+    ],
+    "46": [
+      "Dáng vẻ không chút phòng bị, hoàn toàn sơ hở ấy của em ấy",
+      "khiến khao khát bị dồn nén suốt cả đêm ",
+      "dâng trào lên đến đỉnh điểm vào khoảnh khắc này—"
+    ],
+    "47": [
+      "\"Grào—! Rồng bắt đầu tấn công rồi!\""
+    ],
+    "48": [
+      "\\nl< >\"Hahaha... nhột quá!",
+      "\\str[121]... dừng lại đi!",
+      "Không phải chỗ đó... ha, haha!\""
+    ],
+    "49": [
+      "...Hôm nay chắc chắn lại sẽ là một ngày yên bình.",
+      "Tôi tiếp tục liếm nhẹ bên cổ và vành tai em ấy, ",
+      "nơi đã nóng lên vì đỏ mặt.",
+      "\\w[30]",
+      "Nghe tiếng cười đáng yêu của em ấy, ",
+      "tôi từ tận đáy lòng cầu mong ",
+      "cuộc sống như thế này có thể kéo dài mãi mãi..."
+    ]
+  },
+  "4": {
+    "0": [
+      "\"...Cái gì thế!?\\w[60]...Chờ đã, \\w[60]",
+      "đã sáng rồi sao...?\""
+    ],
+    "1": [
+      "Mình cảm thấy cực kỳ chóng mặt... ",
+      "Tối qua mình đã ngủ thiếp đi như vậy à...?"
+    ],
+    "2": [
+      "\"Mình không nhớ chuyện gì đã xảy ra tối qua cả...  \\w[90]",
+      "Chắc là mình đã quá mệt mỏi thôi.\""
+    ]
+  },
+  "6": {
+    "1": [
+      "Ugh... Cơ thể mình nặng trĩu quá... Không cử động nổi...",
+      "Khó chịu thật chứ..."
+    ],
+    "2": [
+      "...Hử? Trời sáng rồi sao?"
+    ],
+    "3": [
+      "Sao cái chăn... lại phồng lên như vậy?",
+      "...Là \\str[120] đấy à?"
+    ],
+    "4": [
+      "\"...Thật tình, lại chui xuống chăn để dọa anh nữa sao?",
+      "Trò này của em anh nhìn thấu từ lâu rồi đấy nhé——",
+      "\\w[60]\\^"
+    ]
+  },
+  "7": {
+    "1": [
+      "Ugh... Cơ thể mình nặng trĩu quá... Không cử động nổi...",
+      "Khó chịu thật chứ..."
+    ],
+    "2": [
+      "\"...O...nii...chan...\""
+    ],
+    "3": [
+      "Ngực mình cũng nặng trĩu...",
+      "Cứ như có thứ gì đang đè lên vậy."
+    ],
+    "4": [
+      "\"...Mau... dậy... đi...\""
+    ],
+    "5": [
+      "...Nghĩ lại thì, ",
+      "hình như mình đã nghe thấy tiếng gì đó được một lúc rồi.",
+      "Cứ vo ve quanh đây... Có con bọ nào bay vào phòng sao?"
+    ],
+    "6": [
+      "\"...Nếu anh... không chịu dậy... thì em sẽ...\""
+    ],
+    "7": [
+      "...Hm?",
+      "Mũi mình... ngứa quá...",
+      "Cứ như vừa có thứ gì chạm vào vậy."
+    ],
+    "8": [
+      "Lại nữa rồi...",
+      "Một lần, hai lần... Cứ liên tục chọc vào chóp mũi mình."
+    ],
+    "9": [
+      "Do vẫn còn ngái ngủ, tôi cứ lắc đầu,",
+      "cố xua đuổi con bọ phiền phức đang quấy rầy khuôn mặt mình."
+    ],
+    "10": [
+      "Cơ thể nặng trĩu đến mức ngay cả việc giơ tay lên để đập nó đi cũng trở nên khó khăn.",
+      "...Tối qua mình thức khuya quá sao?"
+    ],
+    "11": [
+      "\"...Hehe... trượt rồi nhé...\""
+    ],
+    "12": [
+      "Vo ve, vo ve, vo ve...",
+      "Thay vì bay đi, con bọ lại càng to gan hơn, tiếp tục trêu chọc chóp mũi tôi."
+    ],
+    "13": [
+      "Ngay khoảnh khắc tiếp theo, mũi tôi đột nhiên bị bịt kín."
+    ],
+    "14": [
+      "\"............Mmph!\""
+    ],
+    "15": [
+      "K-Không thở được...!",
+      "Sau chuyện đó thì tôi chẳng thể nào tiếp tục ngủ được nữa.",
+      "Và tiếng cười khúc khích vang lên bên tai cuối cùng cũng khiến tôi nhận ra—",
+      "đó có lẽ chẳng phải con bọ nào cả."
+    ],
+    "16": [
+      "Tôi cố mở đôi mắt nặng trĩu.",
+      "Qua tầm nhìn còn mờ nhòe, thứ đầu tiên tôi nhìn thấy là mái tóc bạc đang xõa xuống người mình.",
+      "Tiếp đó là đôi mắt đỏ rực chỉ cách tôi vài tấc, ",
+      "đang nhìn tôi đầy vẻ thích thú."
+    ],
+    "17": [
+      "\"............................\\str[120]!?\""
+    ],
+    "18": [
+      "\\nl< >\"Ehehe♥ Cuối cùng cũng tỉnh rồi à~!",
+      "\\str[121], hôm nay anh ngủ say như chết vậy! ",
+      "Không ngờ anh lại ngủ đến tận giờ này luôn~\""
+    ],
+    "19": [
+      "\\nl< >\\{\"Chào buổi sáng nhé, \\str[121]~♪\""
+    ],
+    "20": [
+      "Tôi ngẩn người nhìn em ấy, miệng há hốc, ",
+      "nhất thời chẳng thể hiểu nổi chuyện gì đang xảy ra."
+    ],
+    "21": [
+      "Ánh nắng ban mai dịu nhẹ xuyên qua khung cửa sổ. ",
+      "Không còn nghi ngờ gì nữa, vẫn đang là buổi sáng.",
+      "Vậy mà \\str[120] vốn vào giờ này vẫn thường hay nằm lì ",
+      "trên giường gọi mãi cũng không chịu dậy—",
+      "Lại đang tràn đầy năng lượng, ",
+      "ngồi trên giường tôi và vui vẻ chào buổi sáng."
+    ],
+    "22": [
+      "\"Huh... Ah... Chào... buổi sáng...?\""
+    ],
+    "23": [
+      "\\nl< >\"Trời đã sáng rồi đó?",
+      "Anh vẫn chưa tỉnh ngủ sao, \\str[121]~?",
+      "Nếu anh vẫn không chịu dậy, ",
+      "em sẽ phải làm điều mà anh vẫn thường làm với em đấy nhé——\""
+    ],
+    "24": [
+      "Vừa nói xong, ",
+      "\\str[120] đã dùng cả hai tay ôm lấy má tôi rồi bắt đầu xoa bóp thật mạnh."
+    ],
+    "25": [
+      "\"E-Em... hôm nay không thấy mệt trong người sao?\""
+    ],
+    "26": [
+      "\\nl< >\"Mm-hmm~ Em tràn đầy năng lượng luôn~!",
+      "Tối qua em đã có một giấc mơ rất dài, ",
+      "nhưng khi tỉnh dậy thì cảm thấy khỏe khoắn vô cùng——",
+      "Hehehe~~ \\str[121], mặt anh giờ trông giống hệt một chú heo con này~\""
+    ],
+    "27": [
+      "\\str[120] càng dùng sức nắn mạnh hơn, ép hai má tôi vào giữa.",
+      "Chắc mặt tôi lúc này trông buồn cười lắm, vì em ấy nhanh chóng bật cười khúc khích."
+    ],
+    "28": [
+      "Tôi không ngăn em ấy nghịch ngợm.",
+      "Thay vào đó, một cảm xúc khó tả bất chợt dâng lên trong lòng,",
+      "đến khi nhận ra thì khóe mắt tôi đã hơi đẫm lệ."
+    ],
+    "29": [
+      "——Elixir Rubrum rõ ràng đang phát huy tác dụng.",
+      "Cảnh tượng trước mắt chính là minh chứng rõ ràng nhất mà tôi có thể mong đợi."
+    ],
+    "30": [
+      "\\nl< >\"...\\str[121]?",
+      "Có chuyện gì vậy...? Sao tự nhiên anh im lặng thế?",
+      "Em có hơi xoa mạnh quá à?\""
+    ],
+    "31": [
+      "\"...Không có gì đâu.",
+      "Chỉ là anh chợt nghĩ rằng... khung cảnh này thật tuyệt biết bao.\""
+    ],
+    "32": [
+      "\\nl< >\"Có lẽ từ giờ trở đi, ",
+      "ngày nào em cũng có thể đánh thức \\str[121] dậy rồi ha~♪\"",
+      "\\w[120]"
+    ],
+    "33": [
+      "\"Phải nhỉ... như vậy cũng không tệ——",
+      "nhưng trước tiên, em có thể để anh ngồi dậy được không...? ",
+      "Anh bắt đầu cảm thấy hơi đau rồi đó.\""
+    ],
+    "34": [
+      "Dù \\str[120] có nhỏ nhắn đến đâu,",
+      "việc em ấy ngồi trên ngực tôi rồi cứ nhún nhảy qua lại thế này ",
+      "cuối cùng cũng khiến tôi có cảm giác như đang bị bóng đè vậy."
+    ],
+    "35": [
+      "\\nl< >\"Ehehe~ Anh nói cũng đúng nhỉ~\""
+    ],
+    "36": [
+      "\\nl< >\"Nhưng trước đây mỗi khi \\str[121] đánh thức em dậy,",
+      "anh cũng làm đủ thứ trò trêu chọc với em mà nhớ không nào~?\""
+    ],
+    "37": [
+      "\\nl< >\"Vậy nên bắt đầu từ hôm nay——",
+      "em sẽ từ từ 'trả lại' cho \\str[121] từng chút một đấy nhé♥\""
+    ],
+    "38": [
+      "...Có vẻ không phải mọi thay đổi nào do quá trình ",
+      "chữa trị mang lại đều đáng để ăn mừng nhỉ."
+    ],
+    "39": [
+      "Dù vậy, nhìn nụ cười đắc ý nho nhỏ trên gương mặt của \\str[120],",
+      "tôi vẫn không khỏi mỉm cười theo em ấy."
+    ],
+    "40": [
+      "\"....................\\str[120]?\""
+    ],
+    "41": [
+      "Tôi mở mắt ra.",
+      "Quả nhiên \\str[120] đang nằm dài trên giường, mỉm cười nhìn tôi.",
+      " ",
+      " ",
+      "Vài sợi tóc bạc nhẹ nhàng lướt qua má tôi, ",
+      "mang theo hương thơm ngọt ngào quen thuộc,",
+      "gần như khiến tôi muốn nhắm mắt lại và chìm vào giấc ngủ lần nữa."
+    ],
+    "42": [
+      "\\nl< >\"Huh~~? Anh dậy rồi à?",
+      "Hiếm khi thấy \\str[121] ngủ nướng đấy. ",
+      "Anh có thể ngủ thêm một chút nữa mà~\""
+    ],
+    "43": [
+      "\"Em đã quậy đủ để đánh thức anh rồi còn gì...",
+      "Mà này, chẳng phải đã đến lúc em nên thử cách đánh thức khác sao?",
+      "Lần nào cũng đè anh xuống thế này thật sự khá khó chịu đấy.\""
+    ],
+    "44": [
+      "\\nl< >\"Không đâu~ \\str[121] mới là người phải tự nhìn lại những gì mình đã làm ấy~",
+      "Hồi trước lúc đánh thức em, anh không thể nhẹ nhàng hơn một chút sao?\""
+    ],
+    "45": [
+      "\"Được thôi~ Vậy vào lần sau, ",
+      "Anh sẽ đánh thức em như Công chúa ngủ trong rừng—bằng một nụ hôn đấy nhé!\""
+    ],
+    "46": [
+      "\\nl< >\"Uweeeeh~~!?",
+      "K-kiểu đánh thức nghịch ngợm như thế... không được phép đâu nhé~!\""
+    ],
+    "47": [
+      "\\str[120] lập tức quay mặt đi, ánh mắt đảo quanh đầy bối rối.",
+      "Cuối cùng không chịu nổi ánh nhìn nghiêm túc của tôi, ",
+      "em ấy đỏ mặt rồi nhẹ nhàng nhảy xuống khỏi giường."
+    ],
+    "48": [
+      "\\nl< >\"N-Nếu \\str[121] thật sự làm vậy với em——",
+      "thì lần sau em sẽ làm mấy chuyện nghịch ngợm với \\str[121] lúc anh đang ngủ đấy nhé~!\""
+    ],
+    "49": [
+      "\"Được thôi, được thôi~ Vậy anh sẽ mong chờ nhé——\""
+    ],
+    "50": [
+      "\\nl< >\"Ugh...!!",
+      "T-Tại sao \\str[121] lại mong chờ chuyện đó chứ——!?",
+      "Grrrrrr——!\""
+    ],
+    "51": [
+      "Hoàn toàn lép vế trong cuộc đấu khẩu nho nhỏ này, ",
+      "\\str[120] cuối cùng đành bỏ cuộc, không đấu võ mồm nữa ",
+      "mà bắt đầu liên tục đấm tôi bằng những nắm đấm nhỏ đầy tức tối."
+    ],
+    "52": [
+      "Tôi đỡ lấy từng nắm đấm nhỏ của \\str[120] khi chúng vung tới.",
+      "Nhìn em ấy tràn đầy năng lượng ngay từ sáng sớm thế này,",
+      "tôi dần quen với một cảnh tượng mà trước đây có lẽ tôi ",
+      "chưa bao giờ nghĩ mình sẽ được chứng kiến."
+    ],
+    "53": [
+      "\"...Được rồi.",
+      "Anh sẽ mang theo cả cái chai nữa...\""
+    ],
+    "54": [
+      "\\nl< >\"...Cái chai á?",
+      "Anh khát nước sao, \\str[121]?\""
+    ],
+    "55": [
+      "\"...Khi nào sẵn sàng anh sẽ tới đón em.",
+      "Nên... chờ thêm một chút nữa nhé...\""
+    ],
+    "56": [
+      "\\nl< >\"...Anh đang nói gì vậy?",
+      "Em mới là người đang gọi anh dậy đây này, \\str[121].\""
+    ],
+    "57": [
+      "\\nl< >\"Sáng rồi đấy—mau dậy đi nào!\""
+    ],
+    "58": [
+      "Khuôn mặt mờ nhòe kia đột nhiên ghé sát lại gần hơn."
+    ],
+    "59": [
+      "Những lọn tóc bạc khẽ lướt nhẹ qua má tôi.",
+      "\\str[120] đang cúi nhìn xuống tôi, khóe môi nén lại một nụ cười."
+    ],
+    "60": [
+      "\"...Ồ.\""
+    ],
+    "61": [
+      "Em ấy không còn ôm thú nhồi bông nữa.",
+      "Và ánh nắng buổi sáng tràn qua khung cửa sổ",
+      "cũng chẳng hề giống căn phòng tôi vừa ở trong mơ."
+    ],
+    "62": [
+      "\"...Ra chỉ là một giấc mơ.\""
+    ],
+    "63": [
+      "\\nl< >\"Cuối cùng cũng chịu tỉnh rồi à?",
+      "Anh cứ lẩm bẩm mãi cái gì đó. Em nghe chẳng hiểu gì hết.\""
+    ],
+    "64": [
+      "\"...Ừ, anh mơ thấy chuyện hồi xưa.",
+      "Hình như... là lời hứa nào đó hai anh em mình nói với nhau hồi còn nhỏ.\""
+    ],
+    "65": [
+      "\\nl< >\"...Lời hứa sao?\""
+    ],
+    "66": [
+      "\\nl< >\"À! Ý anh là...",
+      "chuyện dẫn em đi phiêu lưu một chuyến thật hoành tráng sau khi em khỏi bệnh ấy hả?\""
+    ],
+    "67": [
+      "\"...Một chuyến phiêu lưu hoành tráng à?",
+      "Ồ... đúng rồi. Chắc hồi đó tụi mình cũng từng nói chuyện đó thật.\""
+    ],
+    "68": [
+      "\\nl< >\"Sao lại nói là 'chắc' chứ?",
+      "Chính anh là người đã hứa với em đấy, \\str[121]!\""
+    ],
+    "69": [
+      "\"Haha... Xin lỗi, xin lỗi.",
+      "Đầu óc anh vẫn còn hơi mụ mị. Anh vừa mới tỉnh ngủ mà.\""
+    ],
+    "70": [
+      "...Nhưng trong giấc mơ đó hình như vẫn còn một thứ khác nữa...",
+      "Đúng rồi, hình như có một vùng biển...",
+      "Nhưng làm sao lại có biển ở trong Vực Sâu được cơ chứ?"
+    ],
+    "71": [
+      "...Thôi kệ đi.",
+      "Chắc chỉ là do tâm trí lúc ngủ tự tưởng tượng ra thôi."
+    ],
+    "72": [
+      "\\nl< >\"—Này, \\str[121]!",
+      "Anh lại thẫn thờ ra nữa rồi đấy!\""
+    ],
+    "73": [
+      "\"...Không có gì đâu.",
+      "Anh chỉ đang nghĩ về giấc mơ vừa nãy thôi.\""
+    ],
+    "74": [
+      "\\nl< >\"Thật tình, tạm quên giấc mơ đó đi đã!",
+      "Nếu anh còn ngủ nướng trễ thế này nữa, \\str[121],",
+      "là em sẽ sang bày trò chọc phá anh đấy nhé!\""
+    ],
+    "75": [
+      "\"...Anh đang dậy đây.",
+      "Vậy nên, em không thấy đã đến lúc leo xuống khỏi người anh rồi sao?\""
+    ],
+    "76": [
+      "\\nl< >\"Ehehe~ Thêm một chút xíu nữa thôi.\""
+    ],
+    "77": [
+      "Vừa nói, em ấy tranh thủ rúc sát vào người tôi thêm chút nữa.",
+      "Sức nặng trên ngực cuối cùng cũng khiến tôi tỉnh táo hoàn toàn."
+    ]
+  },
+  "8": {
+    "0": [
+      "\"...Ưm.\""
+    ],
+    "1": [
+      "Từng đợt hơi ấm dịu dàng, dễ chịu bao bọc lấy cơ thể tôi,",
+      "từ từ kéo ý thức tôi trở về từ giấc ngủ sâu."
+    ],
+    "2": [
+      "Tôi thử cựa quậy người, nhưng vùng eo và bụng lại nặng trĩu,",
+      "như thể có thứ gì đó đang đè lên khiến tôi khó mà nhúc nhích được."
+    ],
+    "3": [
+      "\"...Ư, người mình vẫn còn nặng nề thế này...",
+      "Xem ra hôm qua đúng là bị đánh cho tơi tả thật.",
+      "Đến sức ngồi dậy cũng chẳng còn nữa...\""
+    ],
+    "4": [
+      "Chớp mắt mở ra, ánh nắng sớm mai rực rỡ len qua",
+      "khe hở của tấm rèm cửa,",
+      "để lộ trần nhà quen thuộc trong phòng ngủ của tôi."
+    ],
+    "5": [
+      "\"Đã sang sáng hôm sau rồi sao...?\""
+    ],
+    "6": [
+      "Ký ức mơ hồ của tôi dừng lại ở khoảnh khắc chiếc cúc áo bay tới",
+      "đập thẳng vào giữa trán tôi ngày hôm qua.",
+      "Tôi mang máng nhớ mình đã thấy một 'thiên thần áo trắng' trước khi bất tỉnh,",
+      "còn sau đó thì chẳng nhớ gì nữa... Rốt cuộc đã xảy ra chuyện gì trong lúc đó vậy?"
+    ],
+    "7": [
+      "Đúng lúc tôi đang thắc mắc ai đã đưa mình về giường,",
+      "có gì đó rất lạ ở chiếc chăn đang đắp trên người khiến tôi chú ý."
+    ],
+    "8": [
+      "\"...Hở?\""
+    ],
+    "9": [
+      "Cúi xuống nhìn, tôi chợt nhận ra phần chăn",
+      "từ ngang eo trở xuống đang nhô cao lên thành một ụ lớn."
+    ],
+    "10": [
+      "\"Này, này... Người anh bầm dập đến mức còn chẳng nhúc nhích nổi,",
+      "mà 'cậu em nhỏ' đã hừng hực khí thế rồi sao...?\""
+    ],
+    "11": [
+      "Dù có sung sức cỡ nào đi nữa,",
+      "'cậu em nhỏ' của tôi cũng không đời nào dựng lều to đến mức này được!"
+    ],
+    "12": [
+      "Đúng lúc đó, cái ụ lớn dưới lớp chăn kia",
+      "khẽ nhúc nhích nhẹ ngay trước mắt tôi."
+    ],
+    "13": [
+      "\"...N-Nó vừa cử động!?\""
+    ],
+    "14": [
+      "Lập tức tỉnh ngủ hoàn toàn, tôi nhận ra chắc chắn có thứ gì đó",
+      "đang trốn dưới kia. Mặc kệ tay chân đang nặng trĩu,",
+      "tôi đưa hai tay túm lấy mép chăn rồi hất tung lên—"
+    ],
+    "15": [
+      "\\nl< >\"...Ưm...?",
+      "Ch-Chào buổi sáng, \\str[121]...♪\""
+    ],
+    "16": [
+      "Khi ánh nắng sớm dịu nhẹ tràn vào dưới lớp chăn,",
+      "người xuất hiện trước mặt tôi không ai khác ngoài \\str[120],",
+      "vẫn đang mặc nguyên bộ đồng phục y tá màu hồng từ hôm qua!"
+    ],
+    "17": [
+      "Em ấy đang nằm ngay trên người tôi với đôi bàn tay nhỏ nhắn",
+      "đặt nhẹ lên ngực tôi, hai má ửng hồng ngước lên nhìn tôi",
+      "bằng đôi mắt long lanh vẫn còn ngái ngủ."
+    ],
+    "18": [
+      "\"\\str[120]!? S-Sao em lại trốn trong chăn của anh thế!?",
+      "Mà sao em vẫn còn mặc bộ đồ đó nữa...!\""
+    ],
+    "19": [
+      "\\nl< >\"Uwaah... Thì tại vì...",
+      "Hôm qua em thực sự muốn chăm sóc anh thật tốt",
+      "vì anh bị thương mà, \\str[121]...\""
+    ],
+    "20": [
+      "Trước tiếng kêu giật mình của tôi, ",
+      "vẻ ngái ngủ trên gương mặt \\str[120] liền tan biến.",
+      "Đôi tai nhọn của em ấy hơi cụp xuống khi em ấy cúi mắt",
+      "đầy vẻ áy náy."
+    ],
+    "21": [
+      "\\nl< >\"Chẳng những không giúp được gì, ",
+      "em còn làm mọi thứ rối tung lên,",
+      "cuối cùng lại khiến anh ngất xỉu trong khi anh",
+      "đã đang bị thương rồi, \\str[121]...\""
+    ],
+    "22": [
+      "\\nl< >\"Sau khi khó khăn lắm mới đưa được anh về giường,",
+      "em thấy cực kỳ, cực kỳ có lỗi luôn—\""
+    ],
+    "23": [
+      "\\nl< >\"Thế nên em bắt đầu nghĩ...",
+      "Nếu cách chăm sóc vụng về của em chỉ làm anh thấy tệ hơn, \\str[121]—\""
+    ],
+    "24": [
+      "Nói đến đó, một vệt ửng hồng mới lại lan khắp hai má \\str[120].",
+      "Em ấy khẽ cắn môi dưới rồi ngước nhìn lại tôi,",
+      "như thể đang gom hết can đảm của mình."
+    ],
+    "25": [
+      "\\nl< >\"Vậy có lẽ em nên chữa lành cho anh theo cách",
+      "mà thực sự sẽ khiến anh thấy vui hơn, \\str[121]...!\""
+    ],
+    "26": [
+      "\"M-Một cách khiến anh thấy vui hơn sao...?\""
+    ],
+    "27": [
+      "\\nl< >\"Ưm...! Em nghĩ nếu em ở ngay đây lúc anh tỉnh dậy,",
+      "biết đâu sẽ là một bất ngờ lớn giúp anh vui lên ngay...\""
+    ],
+    "28": [
+      "\\nl< >\"Thế là em chui vào chăn của anh nằm đợi,",
+      "\\str[121], cơ mà... người anh ấm quá nên",
+      "cuối cùng em cũng ngủ quên mất luôn... Ehehe...\""
+    ],
+    "29": [
+      "\\str[120] thè lưỡi cười ngượng nghịu.",
+      "Nhìn em ấy vừa áy náy vừa cố gắng hết sức để làm tôi vui như thế",
+      "khiến mọi sự bối rối buổi sáng tan biến sạch, chỉ còn lại nhịp tim đập rộn ràng."
+    ],
+    "30": [
+      "\"...Ra là có chuyện như vậy.",
+      "Đúng là... một bất ngờ lớn thật đấy.\""
+    ],
+    "31": [
+      "\\nl< >\"Thật sao? May quá anh không giận em, \\str[121]...♪\""
+    ],
+    "32": [
+      "\\str[120] hơi nghiêng người lại gần, mái tóc mềm mại xõa xuống trên người tôi",
+      "khi đôi mắt đỏ thẫm khẽ long lanh nhìn chằm chằm vào tôi",
+      "không chớp mắt."
+    ],
+    "33": [
+      "Bị đánh gục thẳng vào tim bởi vẻ ngọt ngào bám người đó—",
+      "chưa kể hơi thở ấm nóng ngay sát bên cạnh",
+      "cùng bộ đồng phục y tá màu hồng bó sát kia..."
+    ],
+    "34": [
+      "Một luồng nhiệt và sự phấn khích không thể kìm nén bỗng dâng trào,",
+      "và 'cậu em nhỏ' mà một phút trước tôi chỉ nói đùa",
+      "lúc này lại âm thầm đứng nghiêm chào cờ dưới lớp chăn."
+    ],
+    "35": [
+      "Thôi chết rồi...",
+      "Đúng lúc này mà lại xảy ra chuyện này...!"
+    ],
+    "36": [
+      "\\nl< >\"...Hở? Khoan đã nào...\""
+    ],
+    "37": [
+      "Vẫn đang áp sát trên người tôi, \\str[120] gần như lập tức nhận ra",
+      "cảm giác kỳ lạ đang chạm vào bụng mình."
+    ],
+    "38": [
+      "\\nl< >\"\\str[121], anh đang giấu thứ gì trên người thế?",
+      "Có cái gì đó vừa cứng vừa to đang chọc vào bụng em này...\""
+    ],
+    "39": [
+      "Chưa kịp nói dứt câu, tính tò mò đã chiến thắng",
+      "\\str[120]—em ấy thò tay xuống dưới chăn và nắm ngay",
+      "vào nó qua lớp quần ngủ của tôi—"
+    ],
+    "40": [
+      "\"Kh-Khoan đã! Đừng chạm vào chỗ đó!!\""
+    ],
+    "41": [
+      "Xui xẻo thay, tôi đã chậm mất một tích tắc.",
+      "Cảm nhận được hình dáng và hơi nóng không thể nhầm lẫn dưới lòng bàn tay,",
+      "các ngón tay của \\str[120] lập tức đông cứng tại chỗ."
+    ],
+    "42": [
+      "\\nl< >\"...Á.\""
+    ],
+    "43": [
+      "Sự im lặng ngượng ngập một lần nữa bao trùm căn phòng.",
+      "\\str[120] rụt phắt tay lại như bị điện giật,",
+      "khuôn mặt đỏ bừng lên tận mang tai khi nhìn chằm chằm vào tôi."
+    ],
+    "44": [
+      "\\nl< >\"X-Xin lỗi, \\str[121]... Em không cố ý...\""
+    ],
+    "45": [
+      "Em ấy cúi đầu lắp bắp, nhưng vẫn không nhịn được liếc trộm",
+      "xuống dưới thêm một cái nữa rồi hạ giọng",
+      "hỏi đầy vẻ khó tin—"
+    ],
+    "46": [
+      "\\nl< >\"...Ưm, \\str[121]...",
+      "Anh bị thương nặng thế này mà vẫn thấy phấn khích được sao...?\""
+    ],
+    "47": [
+      "\"Kh-Khụ...! Th-Thì, em thấy đấy...\""
+    ],
+    "48": [
+      "Để giữ lại chút tôn nghiêm cuối cùng của một người anh trai,",
+      "tôi cố giữ nét mặt nghiêm túc, ngoảnh đi chỗ khác và vội vàng tìm",
+      "một cái cớ nghe có vẻ đứng đắn."
+    ],
+    "49": [
+      "\"Cơ thể con trai nó cấu tạo thế đấy!",
+      "Ngay cả khoảnh khắc ấm áp, chữa lành thế này cũng có thể khiến",
+      "cơ thể con trai tự phấn khích lên được! Hoàn toàn bình thường mà, đúng không!?\""
+    ],
+    "50": [
+      "\\nl< >\"Th-Thật sao...?",
+      "Em cũng không hiểu lắm, nhưng nếu anh tràn đầy năng lượng như vậy,",
+      "thì chắc em cũng yên tâm rồi, \\str[121]...\""
+    ],
+    "51": [
+      "Nhìn \\str[120] gật gù đầy nghiêm túc dù mới chỉ hiểu mang máng,",
+      "tôi cảm thấy mọi thứ sẽ vượt khỏi tầm kiểm soát mất",
+      "nếu hai đứa cứ tiếp tục áp sát vào nhau trò chuyện thế này."
+    ],
+    "52": [
+      "\"Đ-Được rồi! Đằng nào cả hai cũng tỉnh rồi, em xuống trước đi, \\str[120]!",
+      "Tụi mình phải làm bữa sáng nữa—anh chưa ăn gì cả!\""
+    ],
+    "53": [
+      "\\nl< >\"À, đúng rồi! Có lý đấy!",
+      "V-Vậy em đi thay đồ trước đây...\""
+    ],
+    "54": [
+      "Có lẽ cũng thấy bối rối không kém trước bầu không khí ngượng ngập này,",
+      "\\str[120] vội vàng leo xuống giường với gương mặt đỏ bừng",
+      "rồi chạy lạch bạch ra phía cửa phòng ngủ."
+    ],
+    "55": [
+      "Thế nhưng ngay khoảnh khắc tay em ấy chạm vào nắm cửa, em ấy lại khựng lại,",
+      "như thể vừa chợt ngộ ra một điều gì đó,",
+      "rồi ngập ngừng ngoái đầu nhìn lại tôi."
+    ],
+    "56": [
+      "\\nl< >\"Ưm... \\str[121].",
+      "Lúc nãy anh nói rằng cảm thấy được chữa lành và phấn khích",
+      "có nghĩa là anh đang tràn đầy năng lượng và mau hồi phục, đúng không...?\""
+    ],
+    "57": [
+      "\\nl< >\"Vậy nên nếu... nếu anh thích 'điều trị hư hỏng'",
+      "hơn là quấn băng gạc bình thường, \\str[121]...\""
+    ],
+    "58": [
+      "\\nl< >\"L-Lần sau nếu anh bị thương, \\str[121],",
+      "em sẽ thử chữa lành cho anh theo cách đó nữa nhé...!\""
+    ],
+    "59": [
+      "Vừa dứt lời, gương mặt \\str[120] liền đỏ rực",
+      "như quả táo chín. Không dám nhìn phản ứng của tôi,",
+      "em ấy mở tung cửa rồi chạy biến đi nhanh như một cơn gió."
+    ],
+    "60": [
+      "\"................................\""
+    ],
+    "61": [
+      "...Khoan đã nào, em ấy vừa nói cái gì thế?",
+      "'Điều trị hư hỏng'...? Là kiểu điều trị hư hỏng gì cơ chứ!?"
+    ],
+    "62": [
+      "Bị bỏ lại ngồi một mình trên giường trong trạng thái ngơ ngác tột độ,",
+      "tôi nhìn chằm chằm ra khung cửa trống không,",
+      "rất lâu sau vẫn chẳng thể nào tiêu hóa nổi câu nói ấy..."
+    ],
+    "70": [
+      "\"...Mmm.\""
+    ],
+    "71": [
+      "A familiar warmth wrapped around my body,",
+      "slowly drawing me out of a deep sleep.",
+      "Something warm and heavy was weighing down on my waist..."
+    ],
+    "72": [
+      "Waves of tingling pleasure kept washing over me,",
+      "gradually pulling me out of my sleep.",
+      "Not only was something warm weighing down on my waist,",
+      "but a wet, pleasant sensation kept coming from down below..."
+    ],
+    "73": [
+      "Blinking my eyes open, I looked down—",
+      "and once again, the blanket from my waist down",
+      "was bunched up into a big mound."
+    ],
+    "74": [
+      "After last time, I didn't even need to think",
+      "about who was hiding under there."
+    ],
+    "75": [
+      "\"\\str[120]... You snuck under my blanket again, didn't you!\""
+    ],
+    "76": [
+      "Without waiting for an answer,",
+      "I threw the blanket open in one go—"
+    ],
+    "77": [
+      "The moment the blanket flew open, I saw that familiar pink nurse uniform—",
+      "\\str[120] was nestled between my legs, cheeks faintly flushed,",
+      "with her little mouth wrapped right around my rock-hard, burning-hot cock."
+    ],
+    "78": [
+      "\\nl< >\"...Chu...♥",
+      "Ah, \\str[121]... Good morning~\""
+    ],
+    "79": [
+      "\"\\str[120]!? Wh-What are you doing—!?\""
+    ],
+    "80": [
+      "\\nl< >\"Well, obviously... I'm giving you the 'naughty treatment'♥",
+      "Remember? We agreed that if you got hurt again, \\str[121],",
+      "I'd heal you properly this way...\""
+    ],
+    "81": [
+      "\\nl< >\"I was going to wait until you woke up...",
+      "but you were already so energetic down here this morning, \\str[121],",
+      "so I thought I'd help you take the edge off first...♥\""
+    ],
+    "82": [
+      "...No wonder I kept feeling something wet and pleasant",
+      "while I was half asleep.",
+      "She'd been doing this to me since before I even woke up..."
+    ],
+    "83": [
+      "\\nl< >\"Hold still, \\str[121].",
+      "Let me take good care of you from here on out...♥\""
+    ],
+    "84": [
+      "\\nl< >\"Oh my... You caught me after all?",
+      "And here I thought I was being super quiet about it~♪\""
+    ],
+    "85": [
+      "Under the covers, \\str[120]—",
+      "still in that pink nurse uniform—was lying in front of me.",
+      "She hunched her shoulders slightly like she'd been caught red-handed,",
+      "looking up at me carefully with an awkward, guilty blush."
+    ],
+    "86": [
+      "\"I knew it was you... Why are you sneaking in here again?\""
+    ],
+    "87": [
+      "\\nl< >\"Ehehe... It looked like you hadn't fully recovered yet, \\str[121],",
+      "so I couldn't help coming to check on you~\""
+    ],
+    "88": [
+      "\\nl< >\"You still look like you're in pain, \\str[121],",
+      "and just wrapping bandages won't heal you fast enough...",
+      "You'd much rather have some 'special treatment,' right?♥\""
+    ],
+    "89": [
+      "'Special treatment'...? I froze for a second, then it hit me—",
+      "that 'naughty treatment' remark she'd dropped",
+      "right before bolting out of my room red-faced that day."
+    ],
+    "90": [
+      "\"W-Wait, \\str[120]...",
+      "You don't mean...\""
+    ],
+    "91": [
+      "\\str[120]'s eyes shimmered as she looked at me, every word dripping",
+      "with eager, seductive intent. Provoked by how forward",
+      "and alluring she was acting, my lower half instantly hardened under the covers."
+    ],
+    "92": [
+      "Already pressed right up against me, \\str[120] noticed",
+      "the hot change poking against her belly almost immediately.",
+      "Her eyes curved into crescents as a smug little smile appeared on her face."
+    ],
+    "93": [
+      "\\nl< >\"Ehehe♪ Just as I thought...",
+      "I knew you loved naughty stuff like this, \\str[121]♥\""
+    ],
+    "94": [
+      "Without waiting for me to say another word, ",
+      "\\str[120] slipped deep under the covers.",
+      "She hooked both hands into the waistband of my pajama pants",
+      "and smoothly tugged them right down—"
+    ],
+    "95": [
+      "Before the cool air even registered, ",
+      "her hot, wet mouth pressed eagerly against me.",
+      "\\str[120] skillfully took my cock deep into her mouth,",
+      "sucking hard while flicking her slick little tongue around my sensitive tip."
+    ],
+    "95.5": [
+      "With that, \\str[120] gave me a seductive wink and lowered her head once more.",
+      "Opening her wet little mouth, she expertly took me deep inside again,",
+      "sucking with enticing wet sounds while teasingly licking along my shaft."
+    ],
+    "96": [
+      "\\nl< >\"Mmh... Chu... \\str[121], like this...",
+      "Does it feel good? Are you happy...?♥\""
+    ],
+    "97": [
+      "\"Ngh...! \\str[120], that's so sudden... ah...\""
+    ],
+    "98": [
+      "Waves of wet, warm pleasure shot straight up my spine into my head.",
+      "My aching, heavy body was suddenly filled with nothing but comfort,",
+      "making me completely forget all my pain for a moment."
+    ],
+    "99": [
+      "\\nl< >\"Ehehe... You look so relaxed, \\str[121]♥",
+      "Then I'll try even harder to make you feel even better...♪\""
+    ],
+    "100": [
+      "\\str[120] held my cock gently with her right hand as she bobbed her head eagerly,",
+      "while her left hand rested on my slightly tense stomach, rubbing softly",
+      "as if tenderly checking whether my wounds still hurt."
+    ],
+    "101": [
+      "Her impossibly gentle touch made me let go of",
+      "all the tension in my body, sinking even deeper without any guard",
+      "into the tingling pleasure radiating from down below."
+    ],
+    "102": [
+      "\"Ngh... \\str[120]... It feels too good...",
+      "If you keep going like this, I won't be able to hold back...!\""
+    ],
+    "103": [
+      "\\nl< >\"Mm... It's okay, \\str[121]...♥",
+      "Give... everything to me...\""
+    ],
+    "104": [
+      "\"I-I'm coming—!\""
+    ],
+    "105": [
+      "As hot cum spurted out, \\str[120] didn't open her mouth—instead,",
+      "she kept her lips sealed tight and puffed her cheeks, swallowing it all down.",
+      "The few drops that spilled from the corners were quickly licked clean."
+    ],
+    "106": [
+      "\\nl< >\"Haah... So much...",
+      "It tastes a little weird, but as long as you feel better, \\str[121]...♥\""
+    ],
+    "107": [
+      "\\nl< >\"Now you'll be full of energy",
+      "for the whole day, right?♪\""
+    ],
+    "108": [
+      "Seeing her beam with such a satisfied, innocent smile,",
+      "I couldn't bring myself to scold her at all, only managing a wry smile."
+    ],
+    "109": [
+      "Still, after letting her have her way with me,",
+      "the original aches really had faded quite a bit...",
+      "though in their place was an exhausted, jelly-legged weakness."
+    ],
+    "110": [
+      "\"...It doesn't really hurt anymore,",
+      "I just feel like... all my energy got drained first thing in the morning.\""
+    ],
+    "111": [
+      "\\nl< >\"Ehehe... In that case~",
+      "Why not skip going out today and just stay home to rest~\""
+    ],
+    "112": [
+      "\\nl< >\"As long as you stay home like a good boy, \\str[121]...",
+      "if you want to feel even better, I have other ways to heal you too♥\""
+    ],
+    "113": [
+      "Wh-What...!?",
+      "There's another treatment method...?! What on earth should I do...?!"
+    ],
+    "114": [
+      "Give in to \\str[120]",
+      "Insist on getting up"
+    ],
+    "115": [
+      "...No, I can't just let her sweep me along at her pace.",
+      "I took a deep breath, forced down the pounding in my chest,",
+      "and reached out to gently pat \\str[120]'s head."
+    ],
+    "116": [
+      "\"Thanks, but that's plenty.",
+      "Thanks to you, it doesn't hurt at all anymore.\""
+    ],
+    "117": [
+      "\"And I can move around normally now—it's really nothing serious.",
+      "So I really do need to get up.\""
+    ],
+    "118": [
+      "\\nl< >\"Muu... You're always so stubborn at times like this, \\str[121]...",
+      "And here I wanted to spend a little more time with you...\""
+    ],
+    "119": [
+      "\\nl< >\"Okay, fine. Then I'll head back and change first.",
+      "Don't push yourself too hard, \\str[121]—\""
+    ],
+    "120": [
+      "Seeing my mind was made up, \\str[120] didn't press the issue any further.",
+      "She gave an obedient nod and quietly slipped out of the room."
+    ],
+    "121": [
+      "Only after the door clicked softly shut did I let out a long breath.",
+      "That was close... Somehow, I managed to resist her temptation."
+    ],
+    "122": [
+      "Even that alone felt good enough to leave me wanting more...",
+      "If I'd given in and stayed, who knows what kind of secret move",
+      "\\str[120] would've pulled out next—I doubt I'd have survived it..."
+    ],
+    "123": [
+      "...Oh well. Treating myself once in a while can't hurt, right?",
+      "With her clinging to me and begging like this,",
+      "what little willpower I had left didn't stand a chance..."
+    ],
+    "124": [
+      "\"Alright, I'll listen to you today and stay home to rest—",
+      "though... what exactly did you mean by 'an even better way to heal me'?\""
+    ],
+    "125": [
+      "\\str[120]'s eyes lit up right away.",
+      "As if she'd been plotting this whole thing from the start,",
+      "a sly, devilish little smile quickly spread across her face."
+    ],
+    "126": [
+      "\\nl< >\"Ehehe... I knew you'd be curious, \\str[121]~",
+      "Since you're being such a good boy, I'll do it for you♥\""
+    ],
+    "127": [
+      "\\str[120] slowly rose up onto her knees,",
+      "then reached out and began unbuttoning her nurse outfit one by one—"
+    ],
+    "127.5": [
+      "As the front parted to either side, my eyes went wide—",
+      "she wasn't wearing anything underneath that nurse outfit!",
+      "Smooth, snow-white skin was laid completely bare right before my eyes."
+    ],
+    "128": [
+      "\\str[120] deliberately leaned forward, looking down at me with a playful grin.",
+      "As she bent over, her pale, full breasts hung freely and swayed slightly,",
+      "their rosy tips bobbing inches from my face and captivating my gaze."
+    ],
+    "129": [
+      "\\nl< >\"Hehe... \\str[121], your eyes are totally glued to them~?\""
+    ],
+    "130": [
+      "Completely caught off guard by that move, my lower half reacted almost instantly.",
+      "My spent cock quickly hardened back up,",
+      "pressing right against the entrance of \\str[120]'s pussy as she straddled me."
+    ],
+    "131": [
+      "Expecting that exact reaction, \\str[120] didn't pull away.",
+      "Instead, she playfully swayed her hips, rubbing my tip against her soft folds",
+      "while carefully keeping just enough distance so it wouldn't slip inside."
+    ],
+    "132": [
+      "\\nl< >\"You got hard so fast~ ",
+      "You really love this, don't you, \\str[121]♥",
+      "So~ top or bottom... which side does \\str[121] like better~?\""
+    ],
+    "133": [
+      "Soft, pale breasts right in front of me, and her warm pussy pressed below...",
+      "Both temptations were so fatal that I couldn't possibly pick just one."
+    ],
+    "133.5": [
+      "\"...Um, is 'both' an option?\""
+    ],
+    "134": [
+      "\\nl< >\"Ehh~ You're way too greedy, \\str[121]♥",
+      "Besides, you say that, ",
+      "but your eyes haven't left my boobs for a second...\""
+    ],
+    "134.5": [
+      "\\nl< >\"You were like that last time too~ ",
+      "Completely exhausted and about to pass out,",
+      "yet you still couldn't stop staring at my outfit bursting open♥\""
+    ],
+    "135": [
+      "\\nl< >\"Since you like them so much, \\str[121],",
+      "this time I'll heal you properly with my chest first♪\""
+    ],
+    "136": [
+      "With that, \\str[120] slid back down under the covers.",
+      "Leaning over me, she sandwiched my cock snugly between her warm, soft breasts,",
+      "cupping them lightly with both hands as she began gliding up and down my shaft—"
+    ],
+    "137": [
+      "\\nl< >\"How is it, \\str[121]...? ",
+      "So soft and warm, it feels great, right♥",
+      "Making you cum with my mouth wasn't enough—now that my boobs have you,",
+      "are you gonna surrender again right away~?♪\""
+    ],
+    "138": [
+      "\"Ngh...! C-Clamping and rubbing it like that...!\""
+    ],
+    "138.5": [
+      "The saliva and cum left on my cock from earlier made for incredible lubrication.",
+      "Nestled in her warm cleavage, there was no rough friction at all—",
+      "only a slick, pillowy softness enveloping every inch of my shaft."
+    ],
+    "139": [
+      "On top of that, having just finished once, I was still hypersensitive.",
+      "Being squeezed so softly and slickly like this made me ",
+      "feel ready to blow again any second."
+    ],
+    "140": [
+      "...No, I can't! Surrendering this fast would be way too pathetic!",
+      "I desperately steadied my breathing to calm down, ",
+      "forcing myself to act composed."
+    ],
+    "140.5": [
+      "\"It definitely feels good...",
+      "but if that's all you've got, it's not enough to satisfy me yet...!\""
+    ],
+    "141": [
+      "\\str[120] saw right through my bluff, yet didn't call me out directly.",
+      "She just curled her lips into a smile, dipped her head to kiss my tip,",
+      "and dripped even more warm saliva into her cleavage to make me slicker than ever."
+    ],
+    "142": [
+      "Right after, \\str[120] mercilessly sped up her squeezing and stroking rhythm.",
+      "As her breasts bounced up and down, lewd, wet squelches echoed from between them."
+    ],
+    "143": [
+      "\"O-Ohhhh...!",
+      "Th-That's totally unfair...!\""
+    ],
+    "143.5": [
+      "Caught off guard by her follow-up attack, ",
+      "the slick, relentless combo nearly made me cum on the spot,",
+      "but at the very last second, I gritted my teeth and barely held the urge back."
+    ],
+    "144": [
+      "Seeing me still stubbornly holding on, ",
+      "\\str[120] pulled out her final trump card.",
+      "Keeping her hands moving in rhythm, ",
+      "she leaned close and whispered sweetly in my ear—"
+    ],
+    "145": [
+      "\\nl< >\"Just cum already♥ Cum for me♥",
+      "You don't have to hold back anymore♥\""
+    ],
+    "145.5": [
+      "\\nl< >\"Just focus on feeling good, \\str[121], ",
+      "and leave everything else to me♥\""
+    ],
+    "145.6": [
+      "N-No good! I really can't hold out anymore...!"
+    ],
+    "146": [
+      "Those coaxing whispers were the final straw, shattering my last shred of resistance.",
+      "The moment my defenses broke, thick, scalding cum erupted uncontrollably—",
+      "coating her chest and even splattering several ropes straight onto \\str[120]'s face—"
+    ],
+    "147": [
+      "\\nl< >\"Whoa...♥ I-It even got on my face...",
+      "You acted so tough trying to hold it in, yet you shot out this much♪\""
+    ],
+    "148": [
+      "\\str[120] stuck out her tongue, ",
+      "unhurriedly licking away the cum around her lips.",
+      "Looking down at the warm mess covering her chest, ",
+      "she showed no disgust at all—only quiet satisfaction."
+    ],
+    "149": [
+      "Watching such an alluring display,",
+      "a faint urge to pin her down on the bed ",
+      "and pamper her thoroughly welled up inside me again..."
+    ],
+    "150": [
+      "Yet even though my mind wanted to, my body simply wouldn't obey.",
+      "Milked dry twice in a row before I'd even recovered, my face had gone pale,",
+      "leaving me too drained to lift a finger, let alone pin her down..."
+    ],
+    "151": [
+      "Seeing my exhaustion at a glance, \\str[120] looked even more pleased with herself.",
+      "She leaned in close, her crimson eyes brimming with amusement,",
+      "giving me a seductive smile that was equal parts doting and devilishly triumphant."
+    ],
+    "152": [
+      "\\nl< >\"Now you'll stay home and rest like a good boy today, \\str[121].",
+      "I'll take super good care of you, okay~♥\""
+    ],
+    "153": [
+      "Listening to her self-assured tone as I lay in the messy sheets,",
+      "I couldn't help but wonder—",
+      "had she planned all of this from the moment I woke up this morning...?"
+    ],
+    "154": [
+      "And so, for the first time in a long while, \\str[120] and I",
+      "spent a lazy, peaceful daytime together at home."
+    ]
+  }
 }
