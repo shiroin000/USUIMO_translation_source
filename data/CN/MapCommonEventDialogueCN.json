@@ -274,7 +274,7 @@
   },
   "gainRedHeart": {
     "0": [
-      " 春心荡漾 "
+      " 春心蕩漾 "
     ],
     "1": [
       " \\str[120]感觉心动了！ "
@@ -1539,6 +1539,7 @@
         "gamepad": "推动 {attack} 普通攻击",
         "touch": "点击 {attack} 普通攻击",
         "sub": "长按 {chargeAttack} 发动蓄力攻击",
+        "subTouch": "按住 {chargeAttack} 蓄力，拖动瞄准，松手发动",
         "subGamepad": "按住 {specialAttack} 再推 {attack} 发动蓄力攻击"
       },
       "weapon": {
@@ -1594,6 +1595,23 @@
       "goal": {
         "text": "以找到制作\\ii[197]的材料为目标，自由地探索吧！",
         "sub": "但为了不让\\str[120]担心，你最多只能活动到17:00"
+      },
+      "shopBulk": {
+        "text": "点击发光的按钮，开始批量购买",
+        "gamepad": "按 {virtualCursor} 呼出光标，移到发光的按钮上按 {cursorClick}",
+        "sub": "批量购买可以一次选好几件商品，一起付款"
+      },
+      "shopPick": {
+        "text": "点击想买的商品，选中 2 件试试",
+        "touch": "点两下想买的商品就能选中，选 2 件试试",
+        "gamepad": "把光标移到想买的商品上按 {cursorClick}，选中 2 件试试",
+        "sub": "再点一下已选中的商品，就会取消选中",
+        "subTouch": "再点已选中的商品，就会取消选中"
+      },
+      "shopPay": {
+        "text": "选好后再点一次这个按钮，一起付款",
+        "gamepad": "选好后把光标移到这个按钮上再按一次 {cursorClick}，一起付款",
+        "sub": "不想买的话，先取消选中所有商品再关闭商店"
       }
     },
     "skip": {

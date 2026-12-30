@@ -4370,6 +4370,18 @@
     ],
     "ability": ""
   },
+  "492": {
+    "name": [
+      "Abyss"
+    ],
+    "unlockCondition": [
+      "Completed the Fifth Treatment"
+    ],
+    "subtitle": [
+      "\\c[10]\\{『PROJECT ABYSS』"
+    ],
+    "ability": ""
+  },
   "500": {
     "name": [
       "Hidden Quest Guide"

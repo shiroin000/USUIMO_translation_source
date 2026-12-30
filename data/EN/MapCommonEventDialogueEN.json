@@ -1550,6 +1550,7 @@
         "gamepad": "Tilt {attack} for a normal attack",
         "touch": "Tap {attack} for a normal attack",
         "sub": "Hold {chargeAttack} for a charged attack",
+        "subTouch": "Hold {chargeAttack} to charge, drag to aim, release to attack",
         "subGamepad": "Hold {specialAttack} and tilt {attack} for a charged attack"
       },
       "weapon": {
@@ -1606,6 +1607,26 @@
       "goal": {
         "text": "Explore freely and find the materials to make \\ii[197]!",
         "sub": "But so that \\str[120] won't worry, you can only stay out until 17:00"
+      },
+      "shopBulk": {
+        "text": "Click the glowing button to start buying in bulk",
+        "touch": "Tap the glowing button to start buying in bulk",
+        "gamepad": "Press {virtualCursor} for the cursor, then {cursorClick} on the glowing button",
+        "sub": "Buying in bulk lets you pick several items and pay for them all at once"
+      },
+      "shopPick": {
+        "text": "Click the items you want. Try selecting 2",
+        "touch": "Tap an item twice to select it. Try selecting 2",
+        "gamepad": "Press {cursorClick} on the items you want. Try selecting 2",
+        "sub": "Click a selected item again to deselect it",
+        "subTouch": "Tap a selected item again to deselect it",
+        "subGamepad": "Pick a selected item again to deselect it"
+      },
+      "shopPay": {
+        "text": "When you are done, click this button again to buy them all",
+        "touch": "When you are done, tap this button again to buy them all",
+        "gamepad": "When you are done, press {cursorClick} on this button again to buy them all",
+        "sub": "Changed your mind? Deselect every item before closing the shop"
       }
     },
     "skip": {

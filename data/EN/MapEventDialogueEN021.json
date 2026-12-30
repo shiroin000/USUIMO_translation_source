@@ -42,7 +42,7 @@
     ],
     "11": [
       "Yeah, that dream was so scary...",
-      "It’s better to get some rest early..."
+      "It's better to get some rest early..."
     ],
     "12": [
       "Ngh... ow, ow, ow...",
@@ -63,7 +63,7 @@
       "...Is it morning already? ",
       "I feel like I had some kind of dream about ",
       "\\str[120], ",
-      "but I can’t remember it..."
+      "but I can't remember it..."
     ],
     "3": [
       "...Is it already morning? ",
@@ -74,7 +74,7 @@
     ],
     "5": [
       "It's a nice day today...\\w[45]huh? ",
-      "Feels like the sunlight’s a bit too intense?"
+      "Feels like the sunlight's a bit too intense?"
     ],
     "6": [
       "It's a nice day today."
@@ -87,11 +87,11 @@
       "I hope it won't affect our adventure..."
     ],
     "9": [
-      "Haven’t checked on \\str[120] for a few days… ",
+      "Haven't checked on \\str[120] for a few days… ",
       "Guess I should drop by today."
     ],
     "10": [
-      "Alright, I'm up. What’s the plan for today—"
+      "Alright, I'm up. What's the plan for today—"
     ],
     "11": [
       "To \\str[120]'s Room",
@@ -99,7 +99,7 @@
       "Rest at Home"
     ],
     "12": [
-      "Okay, let’s check on \\str[120]!"
+      "Okay, let's check on \\str[120]!"
     ],
     "13": [
       "Okay, time to get everything in order ",
@@ -117,6 +117,58 @@
       "clear conscience every once in a while, right?",
       "Compared to the trivial matters outside, ",
       "staying at home with \\str[120] is much more fun."
+    ],
+    "16": [
+      "\"I'm coming to get you right now…!\""
+    ],
+    "17": [
+      "\"——Huh?\""
+    ],
+    "18": [
+      "When I came to my senses, I'd already thrown the covers aside,",
+      "and one bare foot was resting on the cool floor.",
+      "…Wait. Who was I going to get?"
+    ],
+    "19": [
+      "I must've had a really strange dream.",
+      "I forgot most of it as soon as I opened my eyes,",
+      "but my heart was still racing. It was as if something",
+      "was urging me on. Hurry, before it's too late."
+    ],
+    "20": [
+      "\"Hss… Ow, ow, ow…\""
+    ],
+    "21": [
+      "It wasn't until I looked down that I realized",
+      "how tightly I'd been clenching my fist.",
+      "I slowly opened my hand. My nails had left",
+      "little crescent marks in my palm."
+    ],
+    "22": [
+      "…Come to think of it,",
+      "haven't I been having a lot of weird dreams lately?"
+    ],
+    "23": [
+      "And it's the same every time. The second I wake up,",
+      "I can't remember a thing. All that's left is this",
+      "sense of urgency I can't explain."
+    ],
+    "24": [
+      "When was the last time I had a dream like that…?",
+      "Oh, right. The day after I brought home",
+      "some Elixir Rubrum for \\str[120].",
+      "…Come to think of it, wasn't it the same the time before…?"
+    ],
+    "25": [
+      "…Why do I have a weird dream every time I bring",
+      "\\str[120] a fresh bottle of Elixir Rubrum?",
+      "Always the very next morning, too.",
+      "She's the one drinking it, right…?"
+    ],
+    "26": [
+      "…Oh well. Her treatment's coming along so well,",
+      "I've probably just gotten a little too excited",
+      "and wound myself up."
     ]
   },
   "3": {

@@ -4416,6 +4416,18 @@
     ],
     "ability": ""
   },
+  "492": {
+    "name": [
+      "深淵"
+    ],
+    "unlockCondition": [
+      "5回目の治療を完了する"
+    ],
+    "subtitle": [
+      "\\c[10]\\{『PROJECT ABYSS』"
+    ],
+    "ability": ""
+  },
   "500": {
     "name": [
       "隠しクエストガイド"

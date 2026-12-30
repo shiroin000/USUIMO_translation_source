@@ -1539,6 +1539,7 @@
         "gamepad": "推動 {attack} 普通攻擊",
         "touch": "點擊 {attack} 普通攻擊",
         "sub": "長按 {chargeAttack} 發動蓄力攻擊",
+        "subTouch": "按住 {chargeAttack} 蓄力，拖動瞄準，放開發動",
         "subGamepad": "按住 {specialAttack} 再推 {attack} 發動蓄力攻擊"
       },
       "weapon": {
@@ -1594,6 +1595,23 @@
       "goal": {
         "text": "以找到製作\\ii[197]的材料為目標，自由地探索吧！",
         "sub": "但為了不讓\\str[120]擔心，你最多只能活動到17:00"
+      },
+      "shopBulk": {
+        "text": "點擊發光的按鈕，開始批量購買",
+        "gamepad": "按 {virtualCursor} 呼出游標，移到發光的按鈕上按 {cursorClick}",
+        "sub": "批量購買可以一次選好幾件商品，一起付款"
+      },
+      "shopPick": {
+        "text": "點擊想買的商品，選中 2 件試試",
+        "touch": "點兩下想買的商品就能選中，選 2 件試試",
+        "gamepad": "把游標移到想買的商品上按 {cursorClick}，選中 2 件試試",
+        "sub": "再點一下已選中的商品，就會取消選中",
+        "subTouch": "再點已選中的商品，就會取消選中"
+      },
+      "shopPay": {
+        "text": "選好後再點一次這個按鈕，一起付款",
+        "gamepad": "選好後把游標移到這個按鈕上再按一次 {cursorClick}，一起付款",
+        "sub": "不想買的話，先取消選中所有商品再關閉商店"
       }
     },
     "skip": {
