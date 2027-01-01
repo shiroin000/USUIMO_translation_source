@@ -4366,11 +4366,32 @@
     "name": [
       "深淵"
     ],
+    "subtitle": [
+      "\\c[10]\\{『PROJECT ABYSS』"
+    ],
+    "ability": ""
+  },
+  "493": {
+    "name": [
+      "山的那邊"
+    ],
     "unlockCondition": [
       "完成第五次治療"
     ],
     "subtitle": [
-      "\\c[10]\\{『PROJECT ABYSS』"
+      "『於是，她轉過身，朝山的方向邁步走去。』"
+    ],
+    "ability": ""
+  },
+  "494": {
+    "name": [
+      "美好的每一天"
+    ],
+    "unlockCondition": [
+      "完成第五次治療後，回到標題畫面"
+    ],
+    "subtitle": [
+      "和\\str[120]一起度過的，平凡又美好的每一天。"
     ],
     "ability": ""
   },

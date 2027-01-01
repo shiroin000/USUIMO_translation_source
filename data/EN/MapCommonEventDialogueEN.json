@@ -593,6 +593,11 @@
       "If various shards can be collected",
       "it might help improve ${}'s condition"
     ],
+    "description72": [
+      "A special shard obtained from the Young Dragon",
+      "If various shards can be collected",
+      "it might help improve ${}'s condition"
+    ],
     "description73": [
       "A special shard obtained from the Guardian Golem",
       "If various shards can be collected",
@@ -1485,6 +1490,11 @@
     "padNote": "%1 / %2",
     "cursorSpeed": "Virtual Cursor Speed",
     "cursorSpeedHint": "Left/Right or drag the slider to adjust how fast the virtual cursor moves.",
+    "touchTitle": "Touch Controls Layout",
+    "touchHint": "Drag a button to move it, and use the slider to resize it.",
+    "touchOverlap": "Some buttons overlap and may be tapped by mistake.",
+    "touchClassic": "Classic Layout",
+    "touchDone": "Done",
     "actions": {
       "moveUp": "Move Up",
       "moveLeft": "Move Left",
@@ -1511,7 +1521,10 @@
       "specialAttack": "Special Attack (hold)",
       "virtualCursor": "Virtual Cursor",
       "cursorClick": "Cursor Click",
-      "fastForward": "Fast-Forward Text"
+      "fastForward": "Fast-Forward Text",
+      "touchAttack": "Weapon Attack",
+      "touchSkill": "Charged Attack",
+      "touchItem": "Items"
     }
   },
   "musicRoomScene": {

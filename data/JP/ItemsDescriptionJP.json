@@ -4420,11 +4420,32 @@
     "name": [
       "深淵"
     ],
+    "subtitle": [
+      "\\c[10]\\{『PROJECT ABYSS』"
+    ],
+    "ability": ""
+  },
+  "493": {
+    "name": [
+      "山の向こう"
+    ],
     "unlockCondition": [
       "5回目の治療を完了する"
     ],
     "subtitle": [
-      "\\c[10]\\{『PROJECT ABYSS』"
+      "『それで向き直って山へ歩き出す』"
+    ],
+    "ability": ""
+  },
+  "494": {
+    "name": [
+      "素晴らしき日々"
+    ],
+    "unlockCondition": [
+      "5回目の治療を完了した後、タイトル画面に戻る"
+    ],
+    "subtitle": [
+      "\\str[120]と一緒に過ごす、平凡で素晴らしい毎日。"
     ],
     "ability": ""
   },

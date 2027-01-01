@@ -4374,11 +4374,32 @@
     "name": [
       "Abyss"
     ],
+    "subtitle": [
+      "\\c[10]\\{『PROJECT ABYSS』"
+    ],
+    "ability": ""
+  },
+  "493": {
+    "name": [
+      "Beyond the Mountain"
+    ],
     "unlockCondition": [
       "Completed the Fifth Treatment"
     ],
     "subtitle": [
-      "\\c[10]\\{『PROJECT ABYSS』"
+      "\"And with that, she turns around and starts walking toward the mountain.\""
+    ],
+    "ability": ""
+  },
+  "494": {
+    "name": [
+      "Wonderful Everyday"
+    ],
+    "unlockCondition": [
+      "Return to the title screen after completing the Fifth Treatment"
+    ],
+    "subtitle": [
+      "The ordinary yet wonderful days spent with \\str[120]."
     ],
     "ability": ""
   },

@@ -594,6 +594,11 @@
       "いろいろな欠片をたくさん集めれば",
       "${}の病気に役立つかもしれないね"
     ],
+    "description72": [
+      "幼竜から手に入れた特別な欠片",
+      "いろいろな欠片をたくさん集めれば",
+      "${}の病気に役立つかもしれないね"
+    ],
     "description73": [
       "守護石像から手に入れた特別な欠片",
       "いろいろな欠片をたくさん集めれば",
@@ -1481,6 +1486,11 @@
     "padNote": "%1／%2",
     "cursorSpeed": "仮想カーソルの速度",
     "cursorSpeedHint": "左右キーまたはスライダーのドラッグで仮想カーソルの移動速度を調整します",
+    "touchTitle": "タッチボタンの配置",
+    "touchHint": "ボタンをドラッグして移動、スライダーで大きさを調整できます",
+    "touchOverlap": "ボタンが重なっているため、押し間違えやすくなります",
+    "touchClassic": "以前の配置",
+    "touchDone": "完了",
     "actions": {
       "moveUp": "上に移動",
       "moveLeft": "左に移動",
@@ -1507,7 +1517,10 @@
       "specialAttack": "特殊攻撃（長押し）",
       "virtualCursor": "仮想カーソル",
       "cursorClick": "カーソルでクリック",
-      "fastForward": "メッセージ早送り"
+      "fastForward": "メッセージ早送り",
+      "touchAttack": "武器攻撃",
+      "touchSkill": "チャージ攻撃",
+      "touchItem": "アイテム"
     }
   },
   "musicRoomScene": {

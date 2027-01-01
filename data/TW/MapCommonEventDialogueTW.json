@@ -574,6 +574,11 @@
       "如果能收集到各種各樣的碎片",
       "可能會対${}的病情有所幇助吧"
     ],
+    "description72": [
+      "從幼龍身上獲得的特殊碎片",
+      "如果能收集到各種各樣的碎片",
+      "可能會對${}的病情有所幫助吧"
+    ],
     "description73": [
       "從守衛石像身上獲得的特殊碎片",
       "如果能收集到各種各樣的碎片",
@@ -1474,6 +1479,11 @@
     "padNote": "%1／%2",
     "cursorSpeed": "虛擬游標速度",
     "cursorSpeedHint": "左右鍵或拖動滑桿調整虛擬游標的移動速度",
+    "touchTitle": "觸控按鍵佈局",
+    "touchHint": "拖動按鍵改變位置，用滑桿調整大小",
+    "touchOverlap": "有按鍵重疊在一起了，容易誤觸",
+    "touchClassic": "舊版佈局",
+    "touchDone": "完成",
     "actions": {
       "moveUp": "向上移動",
       "moveLeft": "向左移動",
@@ -1500,7 +1510,10 @@
       "specialAttack": "特殊攻擊（按住）",
       "virtualCursor": "虛擬游標",
       "cursorClick": "游標點擊",
-      "fastForward": "訊息快轉"
+      "fastForward": "訊息快轉",
+      "touchAttack": "武器攻擊",
+      "touchSkill": "蓄力攻擊",
+      "touchItem": "道具"
     }
   },
   "musicRoomScene": {

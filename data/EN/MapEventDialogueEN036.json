@@ -605,5 +605,130 @@
       "It took me a moment to realize they'd agreed just like that.",
       "...Wait. ‘Something else’...?"
     ]
+  },
+  "8": {
+    "0": [
+      "...Where am I?",
+      "The wind brushed past my ears, yet not a leaf rustled.",
+      "The dense woods ahead were blackish purple. The air felt heavy."
+    ],
+    "1": [
+      "Why am I standing here?",
+      "And... what's \\str[120] doing way over there?"
+    ],
+    "2": [
+      "\\nl< >\"...\\str[121].\""
+    ],
+    "3": [
+      "\\nl< >\"You're too slow...",
+      "Hurry up and follow me, or you won't make it in time.\""
+    ],
+    "4": [
+      "\"...\\str[120]?\""
+    ],
+    "5": [
+      "Too slow... What does she mean?",
+      "The darkness in the woods behind her looked bottomless.",
+      "Every instinct told me to stay out of there."
+    ],
+    "6": [
+      "My thoughts felt heavy and slow, as if waterlogged.",
+      "By the time I opened my mouth to ask, she'd already turned away."
+    ],
+    "7": [
+      "\"...Huh?\""
+    ],
+    "8": [
+      "She didn't wait for me to speak.",
+      "Without another word of explanation,",
+      "she walked deeper into the shadows of the trees."
+    ],
+    "9": [
+      "...Hey, wait.",
+      "Something's bound to happen if I let her go in there alone.",
+      "I swallowed hard, steeled myself and followed her in."
+    ],
+    "10": [
+      "\"\\str[120]! Wait!\""
+    ],
+    "11": [
+      "I took off after her.",
+      "A few steps in, I felt a strange tug at my feet."
+    ],
+    "12": [
+      "Somehow, the grass had wound itself around my ankles.",
+      "Each step grew heavier, as if the grass wanted to stop me."
+    ],
+    "13": [
+      "\"Hey...! Where are you taking me?!\""
+    ],
+    "14": [
+      "She wasn't even running,",
+      "yet she stayed just half a step out of reach.",
+      "I reached as far as I could—but my fingers brushed only cold air."
+    ],
+    "15": [
+      "Again and again.",
+      "Each time I was sure I'd catch her, my hand closed on nothing.",
+      "Where... was she taking me?"
+    ],
+    "16": [
+      "\"\\str[120]...! Wait up!!\""
+    ],
+    "17": [
+      "The more frantic I got, the more I stumbled.",
+      "Just as I lunged for her one last time—"
+    ],
+    "18": [
+      "The grass snagged my ankle.",
+      "I lost my balance and went sprawling face down in the grass."
+    ],
+    "19": [
+      "\"...Cough...\""
+    ],
+    "20": [
+      "I pushed myself up and lifted my head out of the tangled grass.",
+      "A moment ago, I could almost touch her back.",
+      "Somehow, she was deep in the woods now."
+    ],
+    "21": [
+      "But she'd stopped.",
+      "In the dim, flickering light, she finally turned around",
+      "and gazed silently at me across that gap I just couldn't close."
+    ],
+    "22": [
+      "She was so far away, yet her soft voice came through",
+      "as clearly as if she'd whispered right into my ear."
+    ],
+    "23": [
+      "\\nl< >\"You know, don't you, \\str[121]?",
+      "We're going to ▓▓▓▓▓▓\""
+    ],
+    "24": [
+      "▓▓▓▓▓▓?",
+      "That word shouldn't have meant anything to me.",
+      "Yet the sound of it was so familiar, it stopped me cold."
+    ],
+    "25": [
+      "...Oh.",
+      "That's right. How could I have forgotten?"
+    ],
+    "26": [
+      "Why I'd been standing at the edge of these woods,",
+      "why I had to go there, no matter what—",
+      "it all came back to me."
+    ],
+    "27": [
+      "I braced my hands on my knees and rose from the grass.",
+      "Somewhere along the way, the grass had let go of my ankles."
+    ],
+    "28": [
+      "She went no farther.",
+      "She just stood there quietly, waiting for me."
+    ],
+    "29": [
+      "I didn't have to run or reach desperately for her anymore.",
+      "One step, then another... At last, I was getting closer to her."
+    ]
   }
 }

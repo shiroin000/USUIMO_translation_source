@@ -4375,14 +4375,35 @@
     "name": [
       "深渊"
     ],
-    "unlockCondition": [
-      "完成第五次治疗"
-    ],
     "subtitle": [
       "\\c[10]\\{『PROJECT ABYSS』"
     ],
     "ability": ""
   },  
+  "493": {
+    "name": [
+      "山的那边"
+    ],
+    "unlockCondition": [
+      "完成第五次治疗"
+    ],
+    "subtitle": [
+      "『于是，她转过身，朝山的方向迈步走去。』"
+    ],
+    "ability": ""
+  },
+  "494": {
+    "name": [
+      "美好的每一天"
+    ],
+    "unlockCondition": [
+      "完成第五次治疗后，回到标题画面"
+    ],
+    "subtitle": [
+      "和\\str[120]一起度过的，平凡又美好的每一天。"
+    ],
+    "ability": ""
+  },
   "500": {
     "name": [
       "隐藏任务指引"
