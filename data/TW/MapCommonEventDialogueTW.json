@@ -1530,6 +1530,9 @@
     "modeShuffle": "隨機播放",
     "original": "本作原創"
   },
+  "titleBonus": {
+    "skip": "長按跳過"
+  },
   "inputTutorial": {
     "steps": {
       "move": {

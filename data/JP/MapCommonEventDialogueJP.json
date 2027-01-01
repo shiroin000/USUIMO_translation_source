@@ -1537,6 +1537,9 @@
     "modeShuffle": "シャッフル再生",
     "original": "本作オリジナル"
   },
+  "titleBonus": {
+    "skip": "長押しでスキップ"
+  },
   "inputTutorial": {
     "steps": {
       "move": {

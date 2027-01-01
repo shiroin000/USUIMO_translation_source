@@ -1541,6 +1541,9 @@
     "modeShuffle": "Shuffle",
     "original": "Original Soundtrack"
   },
+  "titleBonus": {
+    "skip": "Hold to skip"
+  },
   "inputTutorial": {
     "steps": {
       "move": {
